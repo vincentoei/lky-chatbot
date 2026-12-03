@@ -34,6 +34,7 @@ Open `http://localhost:3000` and authenticate as `demo` using `DEMO_PASSWORD`. T
 | `SMOKE_BASE_URL` | Smoke runner only | Existing frontend URL; setting this prevents local fixture servers from starting |
 | `SMOKE_DEMO_PASSWORD` | Smoke runner only | Password for the existing frontend |
 | `SMOKE_MOBILE` | Smoke runner only | Any nonempty value selects a 390 × 844 viewport |
+| `SMOKE_BROWSER_CHANNEL` | Smoke runner only, optional | CI selects preinstalled `chrome`; unset locally to use Playwright’s bundled Chromium |
 
 None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`, or `.vercel` files. The root `.env` may hold local credentials; pass an explicit `--env-file` path when using it. The application does not persist chat history or log question/answer content; requests are sent to OpenRouter and its provider under their data policies.
 

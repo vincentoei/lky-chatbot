@@ -11,8 +11,10 @@ concurrency:
   cancel-in-progress: true
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
+    env:
+      SMOKE_BROWSER_CHANNEL: chrome
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,7 +31,8 @@ jobs:
       - run: npm ci --prefix frontend
       - run: npm --prefix frontend run typecheck
       - run: npm --prefix frontend run build
-      - run: npx --prefix frontend playwright install --with-deps chromium
+      - name: Verify runner browser
+        run: google-chrome --version
       - name: Browser smoke (desktop)
         id: desktop
         run: npm --prefix frontend run smoke

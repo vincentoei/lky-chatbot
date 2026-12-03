@@ -7,6 +7,7 @@ export default defineConfig({
   workers: 1,
   timeout: 70_000,
   use: {
+    channel: process.env.SMOKE_BROWSER_CHANNEL,
     baseURL: process.env.SMOKE_BASE_URL ?? "http://127.0.0.1:3122",
     httpCredentials: { username: "demo", password },
     viewport: process.env.SMOKE_MOBILE ? { width: 390, height: 844 } : { width: 1280, height: 900 },

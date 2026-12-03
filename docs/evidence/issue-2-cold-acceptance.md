@@ -64,6 +64,7 @@ uv run --directory backend --env-file ../.env python ../scripts/check_cold_chat.
 [Workflow](../../.github/workflows/check.yml): **Check streamed baseline**.
 
 - Runs for pull requests, pushes to `main`, and manual dispatch.
+- Uses Ubuntu 24.04 and its preinstalled Chrome (`SMOKE_BROWSER_CHANNEL=chrome`), verified in the job log. Local smoke defaults to bundled Chromium. This avoids a redundant browser/system-dependency download that stalled a later runner; test assertions are unchanged.
 - Uses read-only repository permissions, cancels superseded runs, and bounds the job at 15 minutes.
 - Installs locked Python/Node dependencies, runs **8 API behavior tests**, strict Python typing, TypeScript checks, and a production Next.js build.
 - Runs all **5 desktop and 5 mobile browser checks**, using actual local frontend/API servers and a stubbed provider. The fixture also verifies server-only protected-preview authentication through the real frontend proxy.
@@ -91,3 +92,5 @@ Both requested outcomes are implemented: **cold-start acceptance passed and CI i
 Normal production API: `dpl_E7z6ssxGHdueW2MWagP8Z3P8bZ4V`, https://lky-chatbot-api.vercel.app. Restored frontend: `dpl_3iS6vpW66QD2A78LorDY4643MkX7`, https://lky-chatbot-web.vercel.app. The API review fix only consolidates the shared default generator; generation and startup behavior are unchanged and the API suite/typing pass afterward.
 
 [Sanitized final status](issue-2-ci-cold-status.json) records the configured generator/environment, restored Fluid setting, cleanup confirmation, CI artifact names, and a dated key-usage snapshot. Three short real-model requests were initiated for this check: a warm new-bundle control, the passing preview cold request, and the restored-production browser smoke. Automated CI used no provider credits. Prior evidence records remain available as historical snapshots.
+
+Latest CI state, including the runner-browser setup, is available in [PR checks](https://github.com/vincentoei/lky-chatbot/pull/10/checks). Earlier linked successful runs remain dated evidence for the same behavior suites.
