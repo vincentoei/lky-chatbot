@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-12-03T16:25:18.307Z",
+        "reason": "Agent design decision: DESIGN.md intentionally uses system sans serif for readable chat controls and answers, with Georgia for the title; no external font dependency."
+      }
+    ]
+  }
+}
