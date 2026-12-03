@@ -23,6 +23,7 @@ def main() -> None:
     started_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
     started = time.monotonic()
     events = []
+    chunks = []
     with httpx.stream(
         "POST", args.frontend.rstrip("/") + "/api/chat",
         auth=("demo", password), timeout=55,
@@ -30,13 +31,21 @@ def main() -> None:
     ) as response:
         response.raise_for_status()
         frontend_request_id = response.headers.get("x-vercel-id")
-        for line in response.iter_lines():
-            if line:
-                item = json.loads(line)
-                events.append({"type": item["type"], "seconds": round(time.monotonic() - started, 3)})
+        api_request_id = response.headers.get("x-api-request-id", "").rsplit("::", 1)[-1]
+        buffer = ""
+        for chunk in response.iter_text():
+            seconds = round(time.monotonic() - started, 3)
+            chunks.append({"seconds": seconds, "bytes": len(chunk.encode())})
+            buffer += chunk
+            while "\n" in buffer:
+                line, buffer = buffer.split("\n", 1)
+                if line:
+                    item = json.loads(line)
+                    events.append({"type": item["type"], "seconds": seconds, "chunk": len(chunks) - 1})
     report = {
         "deployment_id": args.deployment, "started_at": started_at,
         "frontend_request_id": frontend_request_id, "events": events,
+        "api_request_id": api_request_id, "chunks": chunks,
         "invocations": [], "verified_cold": False,
     }
     root = Path(__file__).resolve().parents[1]
@@ -56,17 +65,19 @@ def main() -> None:
         records = [json.loads(line) for line in result.stdout.splitlines() if line.startswith("{")]
         matches = [record["data"] for record in records if record.get("type") == "invocation"
                    and record["data"].get("requestPath") == "/chat"
+                   and api_request_id and record["data"].get("requestId") == api_request_id
                    and record["data"].get("deploymentId") == args.deployment]
         if matches:
             report["invocations"] = [{key: record.get(key) for key in fields} for record in matches]
+            delta_chunks = {event["chunk"] for event in events if event["type"] == "delta"}
             report["verified_cold"] = (
                 len(matches) == 1 and matches[0].get("functionStartType") == "cold"
                 and matches[0].get("httpStatus") == 200
                 and matches[0].get("pathType") == "streaming_func"
                 and matches[0].get("coldStartDurationMs", -1) > 0
-                and any(event["type"] == "delta" for event in events)
+                and len(delta_chunks) > 1
                 and events[-1]["type"] == "done"
-                and events[0]["seconds"] < events[-1]["seconds"]
+                and chunks[min(delta_chunks)]["seconds"] < chunks[max(delta_chunks)]["seconds"]
                 and not any(event["type"] == "error" for event in events)
             )
             break

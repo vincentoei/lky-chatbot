@@ -6,7 +6,9 @@ test("visitor receives streamed interpretation and explicit completion through t
   await page.goto("/");
   await expect(page.getByText("This persona is an interpretation", { exact: false })).toBeVisible();
   await page.getByLabel("Your question in English").fill("What makes a country resilient? Answer in two sentences.");
+  const answerResponse = page.waitForResponse((response) => response.url().endsWith("/api/chat"));
   await page.getByRole("button", { name: "Ask question" }).click();
+  expect((await answerResponse).headers()["x-api-request-id"]).toBeTruthy();
   await expect(page.locator(".answer")).not.toBeEmpty({ timeout: 55_000 });
   if (!deployed) {
     await expect(page.getByRole("status")).toHaveText("Receiving answer…");

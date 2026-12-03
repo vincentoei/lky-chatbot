@@ -50,7 +50,7 @@ uv run --directory backend --env-file ../.env python ../scripts/check_cold_chat.
   --output ../docs/evidence/issue-2-cold-chat.json
 ```
 
-This makes exactly one potentially paid frontend request, then reads Vercel invocation logs using pinned CLI 68.5.0. It saves timing and sanitized metadata, never credentials or answer text. A successful exit requires one matching HTTP-200 cold `streaming_func` invocation, positive cold duration, progressive deltas and explicit completion. Warm, missing, ambiguous, or unsuccessful evidence fails; log reads may retry, paid requests do not.
+This makes exactly one potentially paid frontend request, then reads Vercel invocation logs using pinned CLI 68.5.0. It forwards the API platform request ID through the frontend as `X-API-Request-Id`, then requires that exact ID in the invocation logs. It saves network-chunk timing and sanitized metadata, never credentials or answer text. A successful exit requires one exact-ID HTTP-200 cold `streaming_func` invocation, positive cold duration, delta content received in multiple network chunks at distinct arrival times, and explicit completion without an error event. Warm, missing, ambiguous, or unsuccessful evidence fails; log reads may retry, paid requests do not.
 
 Local validation: 7 API tests pass; strict typing passes for `app.py` and the verifier. Static routing is verified on Vercel, since the TestClient does not emulate CDN rewrites. Final deployment, usage snapshot, and restored-setting browser verification are recorded below.
 
@@ -65,3 +65,7 @@ Local validation: 7 API tests pass; strict typing passes for `app.py` and the ve
 - Credentials stay in ignored `.env` and sensitive Vercel storage. No key value or hash is included in these artifacts. Original untracked glossary, ADR, build plan, and local assessment remain untouched.
 
 Outcome: **dedicated development spending is isolated and verified**; **a platform-classified cold chat is still unverified after the recorded targeted attempts**. That remaining evidence gap must be carried forward rather than marking issue #2 fully verified.
+
+## Follow-up review
+
+Standards review found no violations. Spec review identified a possible false association between a stream and unrelated cold metadata when matching only by deployment/time. This was fixed by forwarding and matching the exact backend platform request ID. The verifier now also records network chunks and requires progressive delta content across chunks. The reviewer confirmed the fix and found no new regression. The local browser fixture supplies the platform header and verifies that it survives the real frontend proxy; all 5 local browser checks pass after the fix, with strict Python/frontend typing and the production build also passing. These diagnostic improvements do not turn earlier warm records into cold proof.

@@ -23,3 +23,10 @@ def provider(request: httpx.Request) -> httpx.Response:
 
 
 app = create_app(httpx.MockTransport(provider))
+
+
+@app.middleware("http")
+async def platform_request_id(request, call_next):
+    response = await call_next(request)
+    response.headers["x-vercel-id"] = "local::fixture-api-request"
+    return response

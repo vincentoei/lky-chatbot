@@ -53,9 +53,12 @@ export async function POST(request: Request) {
       return Response.json({ detail: messages[response.status] ?? "The API is unavailable. Please try again." },
         { status: response.status >= 400 && response.status < 600 ? response.status : 502 });
     }
-    return new Response(response.body, { headers: {
+    const headers: Record<string, string> = {
       "Content-Type": "application/x-ndjson", "Cache-Control": "no-store", "X-Accel-Buffering": "no",
-    } });
+    };
+    const apiRequestId = response.headers.get("x-vercel-id");
+    if (apiRequestId) headers["X-API-Request-Id"] = apiRequestId;
+    return new Response(response.body, { headers });
   } catch {
     return Response.json({ detail: "The API could not be reached. Please try again." }, { status: 502 });
   }
