@@ -135,7 +135,8 @@ def create_app(transport: httpx.AsyncBaseTransport | None = None) -> FastAPI:
     @app.get("/health")
     async def health() -> dict[str, str]:
         return {"status": "ok", "mode": "prompt-only",
-                "generator": os.getenv("OPENROUTER_MODEL", "openai/gpt-4.1-mini")}
+                "generator": os.getenv("OPENROUTER_MODEL", "openai/gpt-4.1-mini"),
+                "environment": os.getenv("VERCEL_ENV", "development")}
 
     @app.post("/chat")
     async def chat(body: Question,

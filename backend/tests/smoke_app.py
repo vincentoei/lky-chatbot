@@ -3,6 +3,7 @@ import asyncio
 import json
 
 import httpx
+from fastapi.responses import JSONResponse
 
 from app import create_app
 
@@ -27,6 +28,8 @@ app = create_app(httpx.MockTransport(provider))
 
 @app.middleware("http")
 async def platform_request_id(request, call_next):
+    if request.url.path == "/chat" and request.headers.get("x-vercel-protection-bypass") != "fixture-preview-bypass":
+        return JSONResponse({"detail": "Protected preview requires automation access."}, status_code=401)
     response = await call_next(request)
     response.headers["x-vercel-id"] = "local::fixture-api-request"
     return response

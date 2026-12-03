@@ -33,9 +33,14 @@ export async function POST(request: Request) {
     chunks.push(value);
   }
   try {
+    const apiHeaders: Record<string, string> = {
+      "Content-Type": "application/json", Authorization: `Bearer ${token}`,
+    };
+    const protectionBypass = process.env.API_PROTECTION_BYPASS;
+    if (protectionBypass) apiHeaders["x-vercel-protection-bypass"] = protectionBypass;
     const response = await fetch(`${origin.replace(/\/$/, "")}/chat`, {
       method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+      headers: apiHeaders,
       body: Buffer.concat(chunks),
       cache: "no-store",
       signal: AbortSignal.any([request.signal, AbortSignal.timeout(50_000)]),

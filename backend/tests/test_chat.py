@@ -149,6 +149,7 @@ def test_malformed_access_header_is_rejected_without_provider_work(monkeypatch):
 
 
 def test_health_reports_configured_generator_without_provider_work(monkeypatch):
+    monkeypatch.setenv("VERCEL_ENV", "preview")
     monkeypatch.setenv("OPENROUTER_MODEL", "configured/model")
     monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
 
@@ -157,5 +158,5 @@ def test_health_reports_configured_generator_without_provider_work(monkeypatch):
 
     with TestClient(create_app(httpx.MockTransport(unexpected))) as client:
         assert client.get("/health").json() == {
-            "status": "ok", "mode": "prompt-only", "generator": "configured/model",
+            "status": "ok", "mode": "prompt-only", "generator": "configured/model", "environment": "preview",
         }

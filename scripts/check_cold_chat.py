@@ -61,7 +61,7 @@ def main() -> None:
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n")
     root = Path(__file__).resolve().parents[1]
-    fields = ("timestamp", "requestId", "deploymentId", "requestPath", "httpStatus",
+    fields = ("timestamp", "requestId", "deploymentId", "environment", "requestPath", "httpStatus",
               "pathType", "runtime", "functionStartType", "coldStartDurationMs",
               "functionDurationMs", "peakMemoryMb")
     # Only log reads are retried. Never retry the paid request to manufacture cold evidence.
