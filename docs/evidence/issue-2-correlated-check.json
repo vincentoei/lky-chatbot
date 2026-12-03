@@ -1,0 +1,214 @@
+{
+  "deployment_id": "dpl_FmRQgJLJ58gX2Tbmia55qiNw99Du",
+  "started_at": "2026-12-03T16:54:58.060177+00:00",
+  "frontend_request_id": "sin1::iad1::2pbbn-1796316898677-9a9d2511f5bf",
+  "events": [
+    {
+      "type": "delta",
+      "seconds": 2.181,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 2.181,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 2.246,
+      "chunk": 1
+    },
+    {
+      "type": "delta",
+      "seconds": 2.254,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 2.254,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 2.254,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 2.324,
+      "chunk": 3
+    },
+    {
+      "type": "delta",
+      "seconds": 2.333,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 2.333,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 2.333,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 2.415,
+      "chunk": 5
+    },
+    {
+      "type": "delta",
+      "seconds": 2.424,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 2.424,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 2.424,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 2.424,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 2.424,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 2.424,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 2.424,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 2.424,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 2.452,
+      "chunk": 7
+    },
+    {
+      "type": "delta",
+      "seconds": 2.462,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 2.462,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 2.462,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 2.574,
+      "chunk": 9
+    },
+    {
+      "type": "delta",
+      "seconds": 2.585,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 2.585,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 2.585,
+      "chunk": 10
+    },
+    {
+      "type": "done",
+      "seconds": 2.712,
+      "chunk": 11
+    }
+  ],
+  "api_request_id": "zcxfp-1796316899230-fcbd6a2b3bc5",
+  "chunks": [
+    {
+      "seconds": 2.181,
+      "bytes": 69
+    },
+    {
+      "seconds": 2.246,
+      "bytes": 33
+    },
+    {
+      "seconds": 2.254,
+      "bytes": 108
+    },
+    {
+      "seconds": 2.324,
+      "bytes": 39
+    },
+    {
+      "seconds": 2.333,
+      "bytes": 109
+    },
+    {
+      "seconds": 2.415,
+      "bytes": 37
+    },
+    {
+      "seconds": 2.424,
+      "bytes": 293
+    },
+    {
+      "seconds": 2.452,
+      "bytes": 34
+    },
+    {
+      "seconds": 2.462,
+      "bytes": 107
+    },
+    {
+      "seconds": 2.574,
+      "bytes": 38
+    },
+    {
+      "seconds": 2.585,
+      "bytes": 103
+    },
+    {
+      "seconds": 2.712,
+      "bytes": 42
+    }
+  ],
+  "invocations": [
+    {
+      "timestamp": "2026-12-03T16:54:59.230Z",
+      "requestId": "zcxfp-1796316899230-fcbd6a2b3bc5",
+      "deploymentId": "dpl_FmRQgJLJ58gX2Tbmia55qiNw99Du",
+      "requestPath": "/chat",
+      "httpStatus": 200,
+      "pathType": "streaming_func",
+      "runtime": "python3.12",
+      "functionStartType": "hot",
+      "coldStartDurationMs": -1,
+      "functionDurationMs": 1236,
+      "peakMemoryMb": 201
+    }
+  ],
+  "verified_cold": false
+}

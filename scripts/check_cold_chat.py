@@ -19,6 +19,16 @@ def main() -> None:
     password = os.environ.get("DEMO_PASSWORD")
     if not password:
         parser.error("DEMO_PASSWORD must be set; no request was made")
+    cli = ["npm"]
+    if cache := os.environ.get("npm_config_cache"):
+        cli += ["--cache", cache]
+    cli += ["exec", "--yes", "--package", "vercel@68.5.0", "--", "vercel"]
+    try:
+        preparation = subprocess.run(cli + ["--version"], capture_output=True, timeout=60)
+    except (OSError, subprocess.TimeoutExpired):
+        parser.error("Pinned Vercel CLI unavailable; no paid request was made")
+    if preparation.returncode:
+        parser.error("Pinned Vercel CLI unavailable; no paid request was made")
 
     started_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
     started = time.monotonic()
@@ -48,18 +58,23 @@ def main() -> None:
         "api_request_id": api_request_id, "chunks": chunks,
         "invocations": [], "verified_cold": False,
     }
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(report, indent=2) + "\n")
     root = Path(__file__).resolve().parents[1]
     fields = ("timestamp", "requestId", "deploymentId", "requestPath", "httpStatus",
               "pathType", "runtime", "functionStartType", "coldStartDurationMs",
               "functionDurationMs", "peakMemoryMb")
     # Only log reads are retried. Never retry the paid request to manufacture cold evidence.
     for attempt in range(8):
-        result = subprocess.run(
-            ["npx", "--yes", "vercel@68.5.0", "logs", "function-invocations", "--cwd", "backend",
-             "--scope", "vincent-oeis-projects", "--project", "lky-chatbot-api",
-             "--deployment", args.deployment, "--since", started_at, "--limit", "20", "--json"],
-            cwd=root, capture_output=True, text=True, timeout=30,
-        )
+        try:
+            result = subprocess.run(
+                cli + ["logs", "function-invocations", "--cwd", "backend",
+                       "--scope", "vincent-oeis-projects", "--project", "lky-chatbot-api",
+                       "--deployment", args.deployment, "--since", started_at, "--limit", "20", "--json"],
+                cwd=root, capture_output=True, text=True, timeout=30,
+            )
+        except (OSError, subprocess.TimeoutExpired):
+            break
         if result.returncode:
             break
         records = [json.loads(line) for line in result.stdout.splitlines() if line.startswith("{")]
