@@ -1,0 +1,234 @@
+{
+  "deployment_id": "dpl_DxUpfwMgsMANL41USxyAJLTvXqq8",
+  "started_at": "2026-12-03T17:36:59.729043+00:00",
+  "frontend_request_id": "sin1::iad1::gqcnz-1796319420084-3f21b5e23dbe",
+  "events": [
+    {
+      "type": "delta",
+      "seconds": 3.302,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 3.302,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 3.355,
+      "chunk": 1
+    },
+    {
+      "type": "delta",
+      "seconds": 3.355,
+      "chunk": 1
+    },
+    {
+      "type": "delta",
+      "seconds": 3.365,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.365,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.365,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.401,
+      "chunk": 3
+    },
+    {
+      "type": "delta",
+      "seconds": 3.401,
+      "chunk": 3
+    },
+    {
+      "type": "delta",
+      "seconds": 3.41,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.41,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.41,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.41,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.41,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.41,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.467,
+      "chunk": 5
+    },
+    {
+      "type": "delta",
+      "seconds": 3.477,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.477,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.477,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.505,
+      "chunk": 7
+    },
+    {
+      "type": "delta",
+      "seconds": 3.514,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 3.514,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 3.514,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 3.561,
+      "chunk": 9
+    },
+    {
+      "type": "delta",
+      "seconds": 3.572,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 3.572,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 3.572,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 3.663,
+      "chunk": 11
+    },
+    {
+      "type": "delta",
+      "seconds": 3.663,
+      "chunk": 11
+    },
+    {
+      "type": "delta",
+      "seconds": 3.663,
+      "chunk": 11
+    },
+    {
+      "type": "done",
+      "seconds": 3.71,
+      "chunk": 12
+    }
+  ],
+  "api_request_id": "56bqt-1796319420738-4b16efe262ab",
+  "chunks": [
+    {
+      "seconds": 3.302,
+      "bytes": 69
+    },
+    {
+      "seconds": 3.355,
+      "bytes": 73
+    },
+    {
+      "seconds": 3.365,
+      "bytes": 105
+    },
+    {
+      "seconds": 3.401,
+      "bytes": 80
+    },
+    {
+      "seconds": 3.41,
+      "bytes": 205
+    },
+    {
+      "seconds": 3.467,
+      "bytes": 37
+    },
+    {
+      "seconds": 3.477,
+      "bytes": 108
+    },
+    {
+      "seconds": 3.505,
+      "bytes": 39
+    },
+    {
+      "seconds": 3.514,
+      "bytes": 103
+    },
+    {
+      "seconds": 3.561,
+      "bytes": 43
+    },
+    {
+      "seconds": 3.572,
+      "bytes": 103
+    },
+    {
+      "seconds": 3.663,
+      "bytes": 108
+    },
+    {
+      "seconds": 3.71,
+      "bytes": 42
+    }
+  ],
+  "invocations": [
+    {
+      "timestamp": "2026-12-03T17:37:00.738Z",
+      "requestId": "56bqt-1796319420738-4b16efe262ab",
+      "deploymentId": "dpl_DxUpfwMgsMANL41USxyAJLTvXqq8",
+      "environment": "preview",
+      "requestPath": "/chat",
+      "httpStatus": 200,
+      "pathType": "streaming_func",
+      "runtime": "python3.12",
+      "functionStartType": "cold",
+      "coldStartDurationMs": 900,
+      "functionDurationMs": 1316,
+      "peakMemoryMb": 195
+    }
+  ],
+  "verified_cold": true
+}

@@ -1,6 +1,6 @@
 # Issue #2 follow-up: development budget and cold chat
 
-This record supersedes the original budget limitation in [issue #2 evidence](issue-2.md). The cold-chat gap remains open; no warm invocation is relabeled cold.
+**Historical record:** this documents the earlier budget isolation and unsuccessful cold attempts. The cold-chat gap was subsequently resolved by [the passing protected-preview acceptance check](issue-2-cold-acceptance.md). Statements below describe the earlier state; no warm invocation is relabeled cold.
 
 ## Dedicated development credit cap
 
