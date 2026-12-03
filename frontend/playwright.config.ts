@@ -1,0 +1,30 @@
+import { defineConfig } from "@playwright/test";
+
+const deployed = Boolean(process.env.SMOKE_BASE_URL);
+const password = process.env.SMOKE_DEMO_PASSWORD ?? "local-smoke-password";
+export default defineConfig({
+  testDir: "./tests",
+  workers: 1,
+  timeout: 70_000,
+  use: {
+    baseURL: process.env.SMOKE_BASE_URL ?? "http://127.0.0.1:3000",
+    httpCredentials: { username: "demo", password },
+    viewport: process.env.SMOKE_MOBILE ? { width: 390, height: 844 } : { width: 1280, height: 900 },
+    headless: true,
+  },
+  webServer: deployed ? undefined : [
+    {
+      command: "uv run --no-env-file --directory ../backend uvicorn tests.smoke_app:app --host 127.0.0.1 --port 8000",
+      url: "http://127.0.0.1:8000/health",
+      env: { DEMO_ENABLED: "true", API_ACCESS_TOKEN: "local-smoke-token", OPENROUTER_API_KEY: "stub-only", UV_CACHE_DIR: "/tmp/lky-uv-cache" },
+      reuseExistingServer: false,
+    },
+    {
+      command: "npm run start -- --hostname 127.0.0.1",
+      url: "http://127.0.0.1:3000",
+      // A 401 proves the server is ready; the browser supplies Basic auth.
+      env: { DEMO_PASSWORD: password, API_BASE_URL: "http://127.0.0.1:8000", API_ACCESS_TOKEN: "local-smoke-token" },
+      reuseExistingServer: false,
+    },
+  ],
+});
