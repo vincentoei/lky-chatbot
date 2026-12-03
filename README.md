@@ -40,7 +40,7 @@ None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`,
 
 ```bash
 uv run --directory backend python -m pytest
-uv run --directory backend mypy app.py
+uv run --directory backend mypy app.py ../scripts/check_cold_chat.py
 npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npx --prefix frontend playwright install chromium
@@ -81,6 +81,8 @@ Each directory has its own `vercel.json`. Both functions allow 60 s. Keep the pr
 
 The frontend Basic-auth gate and backend bearer token restrict this milestone to controlled testing. This milestone has no shared rate limiter and must not be advertised for unrestricted use. A process-local counter would not protect serverless spending. Verify shared/platform rate limiting and demo controls in the later final-demo ticket before inviting reviewers.
 
-Budget: $10 total, with planning ceilings of $0.50 embeddings, $2.50 development, $3 evaluation, and $4 reserved for reviewers. Prefer a dedicated development key capped at $2.50 without resets; inspect `/api/v1/key` before and after paid runs. The user chose a shared key capped at $10 for this run. Activity by other projects prevents attributing all key usage to this chatbot or guaranteeing the reviewer reserve through this key alone. See [issue #2 evidence](docs/evidence/issue-2.md) for measured usage and remaining verification limits.
+Budget: $10 total, with planning ceilings of $0.50 embeddings, $2.50 development, $3 evaluation, and $4 reserved for reviewers. Prefer a dedicated development key capped at $2.50 without resets; inspect `/api/v1/key` before and after paid runs. The initial run used a shared $10 key; the follow-up switched this chatbot to a dedicated $2.50 non-resetting development key. Keep a conservative $0.10 historical-testing allowance, $0.50 for embeddings, and at most $2.90 for evaluation, leaving $4 for reviewers within the $10 project budget. These caps do not ring-fence account cash from unrelated projects. See the [budget and cold-chat follow-up](docs/evidence/issue-2-followup.md) for verified settings and reproduction. See [issue #2 evidence](docs/evidence/issue-2.md) for measured usage and remaining verification limits.
 
 Provider/deployment references: [Vercel FastAPI deployment](https://vercel.com/docs/frameworks/backend/fastapi), [OpenRouter streaming](https://openrouter.ai/docs/api/reference/streaming), [OpenRouter credit limits](https://openrouter.ai/docs/api/reference/limits).
+
+The API root and favicon probes use static CDN responses to avoid waking Python for deployment metadata. `/health` checks the running process. The reproducible cold-chat verifier in [the follow-up record](docs/evidence/issue-2-followup.md) requires platform-confirmed cold invocation metadata; warm-only success does not pass.

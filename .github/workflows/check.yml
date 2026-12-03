@@ -15,7 +15,7 @@ jobs:
           enable-cache: true
       - run: uv sync --project backend --frozen
       - run: uv run --directory backend python -m pytest
-      - run: uv run --directory backend mypy app.py
+      - run: uv run --directory backend mypy app.py ../scripts/check_cold_chat.py
       - run: npm ci --prefix frontend
       - run: npm --prefix frontend run typecheck
       - run: npm --prefix frontend run build
