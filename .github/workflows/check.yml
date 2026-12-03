@@ -1,8 +1,18 @@
 name: Check streamed baseline
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,4 +30,25 @@ jobs:
       - run: npm --prefix frontend run typecheck
       - run: npm --prefix frontend run build
       - run: npx --prefix frontend playwright install --with-deps chromium
-      - run: npm --prefix frontend run smoke
+      - name: Browser smoke (desktop)
+        id: desktop
+        run: npm --prefix frontend run smoke
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.desktop.outcome != 'skipped'
+        with:
+          name: browser-desktop
+          path: frontend/test-results/
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Browser smoke (mobile)
+        id: mobile
+        run: npm --prefix frontend run smoke
+        env:
+          SMOKE_MOBILE: '1'
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.mobile.outcome != 'skipped'
+        with:
+          name: browser-mobile
+          path: frontend/test-results/
+          if-no-files-found: ignore
+          retention-days: 7
