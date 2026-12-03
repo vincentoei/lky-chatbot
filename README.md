@@ -83,4 +83,4 @@ The frontend Basic-auth gate and backend bearer token restrict this milestone to
 
 Budget: $10 total, with planning ceilings of $0.50 embeddings, $2.50 development, $3 evaluation, and $4 reserved for reviewers. Prefer a dedicated development key capped at $2.50 without resets; inspect `/api/v1/key` before and after paid runs. The user chose a shared key capped at $10 for this run. Activity by other projects prevents attributing all key usage to this chatbot or guaranteeing the reviewer reserve through this key alone. See [issue #2 evidence](docs/evidence/issue-2.md) for measured usage and remaining verification limits.
 
-Provider/deployment references: [Vercel FastAPI deployment](https://vercel.com/docs/frameworks/backend/fastapi), [OpenRouter streaming](https://openrouter.ai/docs/api-reference/streaming), [OpenRouter credit limits](https://openrouter.ai/docs/api-reference/limits).
+Provider/deployment references: [Vercel FastAPI deployment](https://vercel.com/docs/frameworks/backend/fastapi), [OpenRouter streaming](https://openrouter.ai/docs/api/reference/streaming), [OpenRouter credit limits](https://openrouter.ai/docs/api/reference/limits).
