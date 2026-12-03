@@ -13,6 +13,7 @@ from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 MAX_BODY_BYTES = 12_000
 MAX_OUTPUT_CHARS = 8_000
+DEFAULT_GENERATOR_MODEL = "openai/gpt-4.1-mini"
 QUESTION = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=2_000)]
 SYSTEM_PROMPT = """You are an LKY persona: an interpretation of Lee Kuan Yew's voice,
 not the historical person. Speak with pragmatic clarity and directness, without
@@ -135,7 +136,7 @@ def create_app(transport: httpx.AsyncBaseTransport | None = None) -> FastAPI:
     @app.get("/health")
     async def health() -> dict[str, str]:
         return {"status": "ok", "mode": "prompt-only",
-                "generator": os.getenv("OPENROUTER_MODEL", "openai/gpt-4.1-mini"),
+                "generator": os.getenv("OPENROUTER_MODEL", DEFAULT_GENERATOR_MODEL),
                 "environment": os.getenv("VERCEL_ENV", "development")}
 
     @app.post("/chat")
@@ -149,7 +150,7 @@ def create_app(transport: httpx.AsyncBaseTransport | None = None) -> FastAPI:
         key = os.getenv("OPENROUTER_API_KEY", "")
         if not key:
             raise HTTPException(503, "The generator is not configured. Contact the demo owner.")
-        model = os.getenv("OPENROUTER_MODEL", "openai/gpt-4.1-mini")
+        model = os.getenv("OPENROUTER_MODEL", DEFAULT_GENERATOR_MODEL)
         return StreamingResponse(generate(body.question, key, model, transport),
                                  media_type="application/x-ndjson",
                                  headers={"Cache-Control": "no-store", "X-Accel-Buffering": "no"})
