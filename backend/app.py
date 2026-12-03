@@ -140,7 +140,7 @@ def create_app(transport: httpx.AsyncBaseTransport | None = None) -> FastAPI:
     async def chat(body: Question,
                    authorization: str = Header(default="")) -> StreamingResponse:
         token = os.getenv("API_ACCESS_TOKEN", "")
-        if not token or not secrets.compare_digest(authorization, f"Bearer {token}"):
+        if not token or not secrets.compare_digest(authorization.encode(), f"Bearer {token}".encode()):
             raise HTTPException(401, "Demo access required.")
         if os.getenv("DEMO_ENABLED", "false").lower() != "true":
             raise HTTPException(503, "The controlled demo is paused.")

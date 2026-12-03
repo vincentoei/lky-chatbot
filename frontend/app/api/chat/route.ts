@@ -2,6 +2,16 @@ export const runtime = "nodejs";
 export const maxDuration = 60;
 
 export async function POST(request: Request) {
+  const requestOrigin = request.headers.get("origin");
+  // Next may normalize request.url's hostname; retain the browser-facing Host.
+  const protocol = request.headers.get("x-forwarded-proto") ?? new URL(request.url).protocol.slice(0, -1);
+  const expectedOrigin = `${protocol}://${request.headers.get("host")}`;
+  if (requestOrigin && requestOrigin !== expectedOrigin) {
+    return Response.json({ detail: "Submit your question from this demo page." }, { status: 403 });
+  }
+  if (request.headers.get("content-type")?.split(";")[0].trim().toLowerCase() !== "application/json") {
+    return Response.json({ detail: "Send a JSON question." }, { status: 415 });
+  }
   const origin = process.env.API_BASE_URL;
   const token = process.env.API_ACCESS_TOKEN;
   if (!origin || !token) {

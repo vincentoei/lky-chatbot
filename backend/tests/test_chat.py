@@ -1,15 +1,20 @@
 import json
+
 import httpx
+import pytest
 from fastapi.testclient import TestClient
 
 from app import create_app
 
 
-def test_question_streams_content_then_explicit_completion(monkeypatch):
+@pytest.fixture
+def enabled_demo(monkeypatch):
     monkeypatch.setenv("DEMO_ENABLED", "true")
     monkeypatch.setenv("API_ACCESS_TOKEN", "test-access")
     monkeypatch.setenv("OPENROUTER_API_KEY", "test-provider")
 
+
+def test_question_streams_content_then_explicit_completion(enabled_demo):
     def provider(request: httpx.Request) -> httpx.Response:
         payload = json.loads(request.content)
         assert payload["model"] == "openai/gpt-4.1-mini"
@@ -35,11 +40,7 @@ def test_question_streams_content_then_explicit_completion(monkeypatch):
     ]
 
 
-def test_invalid_requests_never_reach_provider(monkeypatch):
-    monkeypatch.setenv("API_ACCESS_TOKEN", "test-access")
-    monkeypatch.setenv("DEMO_ENABLED", "true")
-    monkeypatch.setenv("OPENROUTER_API_KEY", "test-provider")
-
+def test_invalid_requests_never_reach_provider(enabled_demo):
     def unexpected(request):
         raise AssertionError("Invalid input reached provider")
 
@@ -71,10 +72,7 @@ def test_demo_access_and_configuration_fail_closed(monkeypatch):
         assert "not configured" in response.json()["detail"]
 
 
-def test_provider_failure_is_terminal_and_does_not_expose_details(monkeypatch):
-    monkeypatch.setenv("API_ACCESS_TOKEN", "test-access")
-    monkeypatch.setenv("DEMO_ENABLED", "true")
-    monkeypatch.setenv("OPENROUTER_API_KEY", "test-provider")
+def test_provider_failure_is_terminal_and_does_not_expose_details(enabled_demo):
     for status in (401, 402, 429, 500, 503):
         calls = []
 
@@ -91,10 +89,7 @@ def test_provider_failure_is_terminal_and_does_not_expose_details(monkeypatch):
         assert len(calls) == (2 if status in (429, 503) else 1)
 
 
-def test_interrupted_or_invalid_streams_never_complete_or_replay(monkeypatch):
-    monkeypatch.setenv("API_ACCESS_TOKEN", "test-access")
-    monkeypatch.setenv("DEMO_ENABLED", "true")
-    monkeypatch.setenv("OPENROUTER_API_KEY", "test-provider")
+def test_interrupted_or_invalid_streams_never_complete_or_replay(enabled_demo):
     streams = [
         'data: {"choices":[{"delta":{"content":"Partial answer"}}]}\n\n',
         'data: {"choices":[{"delta":{"content":"Partial answer"}}]}\n\ndata: {"error":{"message":"private"}}\n\n',
@@ -119,10 +114,7 @@ def test_interrupted_or_invalid_streams_never_complete_or_replay(monkeypatch):
         assert len(calls) == 1
 
 
-def test_transient_connection_failure_retries_once_and_model_is_configurable(monkeypatch):
-    monkeypatch.setenv("API_ACCESS_TOKEN", "test-access")
-    monkeypatch.setenv("DEMO_ENABLED", "true")
-    monkeypatch.setenv("OPENROUTER_API_KEY", "test-provider")
+def test_transient_connection_failure_retries_once_and_model_is_configurable(enabled_demo, monkeypatch):
     monkeypatch.setenv("OPENROUTER_MODEL", "configured/model")
     calls = []
 
@@ -142,3 +134,15 @@ def test_transient_connection_failure_retries_once_and_model_is_configurable(mon
         events = [json.loads(line) for line in response.iter_lines() if line]
     assert events[-1] == {"type": "done", "finish_reason": "length"}
     assert len(calls) == 2
+
+
+def test_malformed_access_header_is_rejected_without_provider_work(monkeypatch):
+    monkeypatch.setenv("API_ACCESS_TOKEN", "test-access")
+
+    def unexpected(request):
+        raise AssertionError("Invalid access reached provider")
+
+    with TestClient(create_app(httpx.MockTransport(unexpected))) as client:
+        response = client.post("/chat", json={"question": "Hello"},
+                               headers=[(b"Authorization", b"Bearer \xff")])
+    assert response.status_code == 401

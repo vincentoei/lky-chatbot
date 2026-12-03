@@ -50,3 +50,16 @@ test("frontend and API routes require demo access", async ({ playwright, baseURL
     await anonymous.dispose();
   }
 });
+
+test("the frontend rejects cross-origin and non-JSON generation requests", async ({ request }) => {
+  const crossOrigin = await request.post("/api/chat", {
+    headers: { Origin: "https://untrusted.example", "Content-Type": "application/json" },
+    data: { question: "Should not generate" },
+  });
+  expect(crossOrigin.status()).toBe(403);
+  const form = await request.post("/api/chat", {
+    headers: { "Content-Type": "text/plain" },
+    data: '{"question":"=Should not generate"}',
+  });
+  expect(form.status()).toBe(415);
+});

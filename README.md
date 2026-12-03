@@ -48,13 +48,13 @@ npm --prefix frontend run smoke
 SMOKE_MOBILE=1 npm --prefix frontend run smoke
 ```
 
-API tests replace only the external provider HTTP transport. Browser checks launch the production Next.js server and a real FastAPI socket server with a delayed provider fixture; no OpenRouter credit is consumed. Build before browser tests. CI runs these checks without provider credentials. The build uses the supported webpack builder because this development environment blocks Turbopack worker ports.
+API tests replace only the external provider HTTP transport. Browser checks launch the production Next.js server and a real FastAPI socket server with a delayed provider fixture; no OpenRouter credit is consumed. Build before browser tests. Local smoke servers use dedicated ports 3122 and 8122 to avoid ordinary development servers. CI runs these checks without provider credentials. The build uses the supported webpack builder because this development environment blocks Turbopack worker ports.
 
 To check a real deployment, set `SMOKE_BASE_URL` and `SMOKE_DEMO_PASSWORD` securely, then run `npm --prefix frontend run smoke`. One short paid generation runs; local provider-failure and Stop fixtures are skipped. The same command with `SMOKE_MOBILE=1` costs another generation. Never point deployment smoke tests at unrestricted reviewer traffic.
 
 ## API and limits
 
-`POST /chat`, bearer-authenticated, accepts only `{"question":"..."}`. Unknown fields, blank questions, non-string values, and questions over 2,000 characters receive 422. The raw request body is limited to 12,000 bytes before JSON parsing, including chunked bodies; oversized bodies receive 413. Missing/wrong API access returns 401. Disabled or unconfigured generation returns 503. `/health` returns readiness of the process, not provider readiness.
+`POST /chat`, bearer-authenticated, accepts only `{"question":"..."}`. Unknown fields, blank questions, non-string values, and questions over 2,000 characters receive 422. The raw request body is limited to 12,000 bytes before JSON parsing, including chunked bodies; oversized bodies receive 413. Missing/wrong or malformed API access returns 401. The frontend proxy rejects cross-origin requests with 403 and non-JSON requests with 415 before forwarding. Disabled or unconfigured generation returns 503. `/health` returns readiness of the process, not provider readiness.
 
 Successful HTTP responses stream newline-delimited UTF-8 JSON (`application/x-ndjson`):
 

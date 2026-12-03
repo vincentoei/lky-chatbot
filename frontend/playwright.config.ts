@@ -7,23 +7,23 @@ export default defineConfig({
   workers: 1,
   timeout: 70_000,
   use: {
-    baseURL: process.env.SMOKE_BASE_URL ?? "http://127.0.0.1:3000",
+    baseURL: process.env.SMOKE_BASE_URL ?? "http://127.0.0.1:3122",
     httpCredentials: { username: "demo", password },
     viewport: process.env.SMOKE_MOBILE ? { width: 390, height: 844 } : { width: 1280, height: 900 },
     headless: true,
   },
   webServer: deployed ? undefined : [
     {
-      command: "uv run --no-env-file --directory ../backend uvicorn tests.smoke_app:app --host 127.0.0.1 --port 8000",
-      url: "http://127.0.0.1:8000/health",
+      command: "uv run --no-env-file --directory ../backend uvicorn tests.smoke_app:app --host 127.0.0.1 --port 8122",
+      url: "http://127.0.0.1:8122/health",
       env: { DEMO_ENABLED: "true", API_ACCESS_TOKEN: "local-smoke-token", OPENROUTER_API_KEY: "stub-only", UV_CACHE_DIR: "/tmp/lky-uv-cache" },
       reuseExistingServer: false,
     },
     {
-      command: "npm run start -- --hostname 127.0.0.1",
-      url: "http://127.0.0.1:3000",
+      command: "npm run start -- --hostname 127.0.0.1 --port 3122",
+      url: "http://127.0.0.1:3122",
       // A 401 proves the server is ready; the browser supplies Basic auth.
-      env: { DEMO_PASSWORD: password, API_BASE_URL: "http://127.0.0.1:8000", API_ACCESS_TOKEN: "local-smoke-token" },
+      env: { DEMO_PASSWORD: password, API_BASE_URL: "http://127.0.0.1:8122", API_ACCESS_TOKEN: "local-smoke-token" },
       reuseExistingServer: false,
     },
   ],
