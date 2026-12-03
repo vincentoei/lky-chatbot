@@ -146,3 +146,16 @@ def test_malformed_access_header_is_rejected_without_provider_work(monkeypatch):
         response = client.post("/chat", json={"question": "Hello"},
                                headers=[(b"Authorization", b"Bearer \xff")])
     assert response.status_code == 401
+
+
+def test_health_reports_configured_generator_without_provider_work(monkeypatch):
+    monkeypatch.setenv("OPENROUTER_MODEL", "configured/model")
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
+
+    def unexpected(request):
+        raise AssertionError("Process health reached provider")
+
+    with TestClient(create_app(httpx.MockTransport(unexpected))) as client:
+        assert client.get("/health").json() == {
+            "status": "ok", "mode": "prompt-only", "generator": "configured/model",
+        }
