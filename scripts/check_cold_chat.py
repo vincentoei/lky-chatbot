@@ -15,6 +15,8 @@ def main() -> None:
     parser.add_argument("--deployment", required=True)
     parser.add_argument("--frontend", default="https://lky-chatbot-web.vercel.app")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--question", default="What makes a country resilient? Answer in one sentence.")
+    parser.add_argument("--expected-index", help="Require this loaded index SHA256 on the actual chat response")
     args = parser.parse_args()
     password = os.environ.get("DEMO_PASSWORD")
     if not password:
@@ -37,11 +39,14 @@ def main() -> None:
     with httpx.stream(
         "POST", args.frontend.rstrip("/") + "/api/chat",
         auth=("demo", password), timeout=55,
-        json={"question": "What makes a country resilient? Answer in one sentence."},
+        headers=({"x-vercel-protection-bypass": os.environ["SMOKE_PROTECTION_BYPASS"]}
+                 if os.getenv("SMOKE_PROTECTION_BYPASS") else {}),
+        json={"question": args.question},
     ) as response:
         response.raise_for_status()
         frontend_request_id = response.headers.get("x-vercel-id")
         api_request_id = response.headers.get("x-api-request-id", "").rsplit("::", 1)[-1]
+        index_hash = response.headers.get("x-evidence-index-sha256")
         buffer = ""
         for chunk in response.iter_text():
             seconds = round(time.monotonic() - started, 3)
@@ -57,6 +62,7 @@ def main() -> None:
         "frontend_request_id": frontend_request_id, "events": events,
         "api_request_id": api_request_id, "chunks": chunks,
         "invocations": [], "verified_cold": False,
+        "loaded_index_sha256": index_hash, "expected_index_sha256": args.expected_index,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n")
@@ -94,6 +100,7 @@ def main() -> None:
                 and events[-1]["type"] == "done"
                 and chunks[min(delta_chunks)]["seconds"] < chunks[max(delta_chunks)]["seconds"]
                 and not any(event["type"] == "error" for event in events)
+                and (not args.expected_index or index_hash == args.expected_index)
             )
             break
         if attempt < 7:

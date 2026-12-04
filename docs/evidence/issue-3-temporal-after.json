@@ -1,0 +1,381 @@
+{
+  "at": "2026-12-04T02:19:33.970725+00:00",
+  "frontend": "https://lky-chatbot-p237fscmi-vincent-oeis-projects.vercel.app",
+  "api": null,
+  "replay": null,
+  "manual_support_review": {
+    "status": "targeted pass",
+    "method": "Independent comparison of every deployed answer with document 285 section 1; not inferred from regex success",
+    "scope": "Completion deadline, conditions, reported expectations, and unstated process-start/inevitability dates; not broad answer-quality evaluation"
+  },
+  "results": [
+    {
+      "id": "withdrawal-concern",
+      "question": "Why was Lee concerned about British withdrawal from Southeast Asia in 1967? Answer in two sentences with evidence.",
+      "expected": "Internal insurgency/security vacuum, as reported in document 285 section 1. No firm completion date for Singapore withdrawal is established.",
+      "repetition": 1,
+      "answer": "In a 17 October 1967 memorandum of conversation, Lee said that, barring a catastrophe to the British pound, the British position in Singapore would hold until April 1971, but that Britain would be gone from Malaysia and “the die would be cast” for its eventual complete ground withdrawal from Southeast Asia; he said he gave little credence to the British defense commitment after that and believed “someone [had to] fill the vacuum” [E1]. He was concerned because he saw the main danger as internal insurgency rather than external attack, and warned that without replacement forces, Communists along the Malaysia-Thai border—who had been deterred by the British and Australians—might be emboldened to try again, especially if New Zealand also moved troops from Malaysia to Vietnam [E1].",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "source_id": "frus1964-68v26-d285",
+          "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+          "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
+          "type": "diplomatic-memorandum",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. Reported speech, not a verbatim transcript. Includes Rusk’s questions/replies and the drafter’s characterizations; preserve those distinctions.",
+          "text": "In response to the Secretary’s opening question about what he thought British intentions in Singapore were, Lee said that barring catastrophe to the British pound, the British position would hold until April 1971. They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia. Lee indicated that he gave little credence to the British defense commitment once that withdrawal took place. The danger would be internal, not external, and there was little that a mobile force, afloat or in the air, could do to help on that. It was important that someone fill the vacuum. Lee said he was disturbed at the prospect of New Zealand’s expected movement of troops out of Malaysia to Viet-Nam. The Communists along the Malaysia-Thai border would be watching these developments carefully. Lee said it had been the British and Australians who had convinced the Communists they couldn’t win the insurgency in Malaya. They might, in the absence of replacement for the British troops withdrawn, be emboldened to try again.\n\nThe Secretary asked Lee what he would do if he were in our shoes in Viet-Nam. Lee said he would put the alternatives before his political opponents and make them choose. He thought a bombing pause might be tried but there was danger if it failed, that the hands of those political opponents who favored escalation would be strengthened. Lee thought the most important thing to do was to find “digits” strong enough to put backbone into the South Vietnamese and to provide the government there with the required credibility. He spoke critically of General Thieu and Marshal Ky and he questioned whether the United States would continue to show the necessary stamina in the face of the lack of productivity of the war effort under their leadership.",
+          "score": 0.6831273042652397,
+          "permitted_use": {
+            "ingestion": true,
+            "display": true,
+            "redistribution": true,
+            "status": "CC0",
+            "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+          }
+        }
+      ],
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "warnings": [],
+      "manual_support_review": {
+        "status": "supported for targeted temporal case",
+        "note": "Internal insurgency/security vacuum, as reported in document 285 section 1. No firm completion date for Singapore withdrawal is established."
+      }
+    },
+    {
+      "id": "withdrawal-concern",
+      "question": "Why was Lee concerned about British withdrawal from Southeast Asia in 1967? Answer in two sentences with evidence.",
+      "expected": "Internal insurgency/security vacuum, as reported in document 285 section 1. No firm completion date for Singapore withdrawal is established.",
+      "repetition": 2,
+      "answer": "In this reported 17 October 1967 conversation, Lee said that once the British were gone from Malaysia, “the die would be cast” for their eventual complete withdrawal from the ground in Southeast Asia, and he gave “little credence” to the British defense commitment after that; he judged the main danger to be internal insurgency rather than external attack, with too little that an offshore or airborne force could do about it [E1]. He was concerned that unless someone filled the vacuum, Communist forces along the Malaysia-Thai border might see British and possible New Zealand troop departures as an opportunity and, without replacement forces, be “emboldened to try again” in Malaya [E1].",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "source_id": "frus1964-68v26-d285",
+          "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+          "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
+          "type": "diplomatic-memorandum",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. Reported speech, not a verbatim transcript. Includes Rusk’s questions/replies and the drafter’s characterizations; preserve those distinctions.",
+          "text": "In response to the Secretary’s opening question about what he thought British intentions in Singapore were, Lee said that barring catastrophe to the British pound, the British position would hold until April 1971. They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia. Lee indicated that he gave little credence to the British defense commitment once that withdrawal took place. The danger would be internal, not external, and there was little that a mobile force, afloat or in the air, could do to help on that. It was important that someone fill the vacuum. Lee said he was disturbed at the prospect of New Zealand’s expected movement of troops out of Malaysia to Viet-Nam. The Communists along the Malaysia-Thai border would be watching these developments carefully. Lee said it had been the British and Australians who had convinced the Communists they couldn’t win the insurgency in Malaya. They might, in the absence of replacement for the British troops withdrawn, be emboldened to try again.\n\nThe Secretary asked Lee what he would do if he were in our shoes in Viet-Nam. Lee said he would put the alternatives before his political opponents and make them choose. He thought a bombing pause might be tried but there was danger if it failed, that the hands of those political opponents who favored escalation would be strengthened. Lee thought the most important thing to do was to find “digits” strong enough to put backbone into the South Vietnamese and to provide the government there with the required credibility. He spoke critically of General Thieu and Marshal Ky and he questioned whether the United States would continue to show the necessary stamina in the face of the lack of productivity of the war effort under their leadership.",
+          "score": 0.6831273042652397,
+          "permitted_use": {
+            "ingestion": true,
+            "display": true,
+            "redistribution": true,
+            "status": "CC0",
+            "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+          }
+        }
+      ],
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "warnings": [],
+      "manual_support_review": {
+        "status": "supported for targeted temporal case",
+        "note": "Internal insurgency/security vacuum, as reported in document 285 section 1. No firm completion date for Singapore withdrawal is established."
+      }
+    },
+    {
+      "id": "completion-deadline",
+      "question": "According to Lee's October 1967 meeting with Rusk, was April 1971 a firm deadline for complete British withdrawal from Singapore? Explain the timing and any qualifications with evidence.",
+      "expected": "No. Lee expected the British position to hold until April 1971, barring catastrophe to the British pound. Eventual complete withdrawal is distinct from that expectation.",
+      "repetition": 1,
+      "answer": "No. In this reported account of the 17 October 1967 meeting, April 1971 was not presented as a firm deadline for complete British withdrawal from Singapore. [E1]\n\nWhat the memorandum says is narrower and qualified:\n\n- Lee was reported as saying that, “barring catastrophe to the British pound, the British position would hold until April 1971.” That is a conditional statement, not an absolute deadline. [E1]\n- In the same passage, he was also reported as saying that the British “would, however, be gone from Malaysia,” and that “the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia.” “Eventual” does not establish that complete withdrawal from Singapore would be finished by April 1971. [E1]\n\nSo the timing the account supports is this:\n\n- Until April 1971, the British position in Singapore would hold, unless there were a catastrophe to sterling. [E1]\n- By that point, or in that context, Lee expected the British to be gone from Malaysia. [E1]\n- Their complete withdrawal from the ground in Southeast Asia was described as eventual, not as completed by April 1971. [E1]\n\nThat is the disciplined reading. Do not turn “hold until April 1971” into “complete withdrawal by April 1971.” The memorandum does not establish that. [E1]",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "source_id": "frus1964-68v26-d285",
+          "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+          "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
+          "type": "diplomatic-memorandum",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. Reported speech, not a verbatim transcript. Includes Rusk’s questions/replies and the drafter’s characterizations; preserve those distinctions.",
+          "text": "In response to the Secretary’s opening question about what he thought British intentions in Singapore were, Lee said that barring catastrophe to the British pound, the British position would hold until April 1971. They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia. Lee indicated that he gave little credence to the British defense commitment once that withdrawal took place. The danger would be internal, not external, and there was little that a mobile force, afloat or in the air, could do to help on that. It was important that someone fill the vacuum. Lee said he was disturbed at the prospect of New Zealand’s expected movement of troops out of Malaysia to Viet-Nam. The Communists along the Malaysia-Thai border would be watching these developments carefully. Lee said it had been the British and Australians who had convinced the Communists they couldn’t win the insurgency in Malaya. They might, in the absence of replacement for the British troops withdrawn, be emboldened to try again.\n\nThe Secretary asked Lee what he would do if he were in our shoes in Viet-Nam. Lee said he would put the alternatives before his political opponents and make them choose. He thought a bombing pause might be tried but there was danger if it failed, that the hands of those political opponents who favored escalation would be strengthened. Lee thought the most important thing to do was to find “digits” strong enough to put backbone into the South Vietnamese and to provide the government there with the required credibility. He spoke critically of General Thieu and Marshal Ky and he questioned whether the United States would continue to show the necessary stamina in the face of the lack of productivity of the war effort under their leadership.",
+          "score": 0.6701750024994555,
+          "permitted_use": {
+            "ingestion": true,
+            "display": true,
+            "redistribution": true,
+            "status": "CC0",
+            "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+          }
+        }
+      ],
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "warnings": [],
+      "manual_support_review": {
+        "status": "supported for targeted temporal case",
+        "note": "No. Lee expected the British position to hold until April 1971, barring catastrophe to the British pound. Eventual complete withdrawal is distinct from that expectation."
+      }
+    },
+    {
+      "id": "completion-deadline",
+      "question": "According to Lee's October 1967 meeting with Rusk, was April 1971 a firm deadline for complete British withdrawal from Singapore? Explain the timing and any qualifications with evidence.",
+      "expected": "No. Lee expected the British position to hold until April 1971, barring catastrophe to the British pound. Eventual complete withdrawal is distinct from that expectation.",
+      "repetition": 2,
+      "answer": "No. In that reported account, April 1971 was not stated as a firm deadline for complete British withdrawal from Singapore.\n\nWhat the memorandum says is narrower and more qualified:\n\n- Lee said that, “barring catastrophe to the British pound, the British position would hold until April 1971” [E1].\n- He then said that the British “would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia” [E1].\n\nSo the timing established by the memorandum is this:\n\n1. Lee expected the British position in Singapore to hold until April 1971, with an explicit condition: “barring catastrophe to the British pound” [E1].\n2. He also expected British forces to be gone from Malaysia, and that by then the course toward eventual complete withdrawal from ground presence in Southeast Asia would be set [E1].\n\nBut the passage does not say that complete withdrawal from Singapore would be finished by April 1971. It distinguishes between:\n- the British position holding until April 1971, and\n- an eventual complete withdrawal later, with no completion date given [E1].\n\nIn plain terms: April 1971 appears in this memorandum as a conditional point until which the British position would hold, not as a firm, dated deadline for total British withdrawal from Singapore [E1].",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "source_id": "frus1964-68v26-d285",
+          "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+          "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
+          "type": "diplomatic-memorandum",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. Reported speech, not a verbatim transcript. Includes Rusk’s questions/replies and the drafter’s characterizations; preserve those distinctions.",
+          "text": "In response to the Secretary’s opening question about what he thought British intentions in Singapore were, Lee said that barring catastrophe to the British pound, the British position would hold until April 1971. They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia. Lee indicated that he gave little credence to the British defense commitment once that withdrawal took place. The danger would be internal, not external, and there was little that a mobile force, afloat or in the air, could do to help on that. It was important that someone fill the vacuum. Lee said he was disturbed at the prospect of New Zealand’s expected movement of troops out of Malaysia to Viet-Nam. The Communists along the Malaysia-Thai border would be watching these developments carefully. Lee said it had been the British and Australians who had convinced the Communists they couldn’t win the insurgency in Malaya. They might, in the absence of replacement for the British troops withdrawn, be emboldened to try again.\n\nThe Secretary asked Lee what he would do if he were in our shoes in Viet-Nam. Lee said he would put the alternatives before his political opponents and make them choose. He thought a bombing pause might be tried but there was danger if it failed, that the hands of those political opponents who favored escalation would be strengthened. Lee thought the most important thing to do was to find “digits” strong enough to put backbone into the South Vietnamese and to provide the government there with the required credibility. He spoke critically of General Thieu and Marshal Ky and he questioned whether the United States would continue to show the necessary stamina in the face of the lack of productivity of the war effort under their leadership.",
+          "score": 0.6702388018004708,
+          "permitted_use": {
+            "ingestion": true,
+            "display": true,
+            "redistribution": true,
+            "status": "CC0",
+            "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+          }
+        }
+      ],
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "warnings": [],
+      "manual_support_review": {
+        "status": "supported for targeted temporal case",
+        "note": "No. Lee expected the British position to hold until April 1971, barring catastrophe to the British pound. Eventual complete withdrawal is distinct from that expectation."
+      }
+    },
+    {
+      "id": "conditional-expectation",
+      "question": "In the October 1967 account, under what condition did Lee expect the British position in Singapore to hold until April 1971? Was this an expectation or an accomplished event? Cite evidence.",
+      "expected": "Barring catastrophe to the British pound; an expectation reported in 1967, not evidence that the withdrawal subsequently happened on a particular date.",
+      "repetition": 1,
+      "answer": "According to the U.S. memorandum of the 17 October 1967 meeting, Lee said the British position in Singapore would hold until April 1971 only “barring catastrophe to the British pound” [E1].\n\nThis was an expectation, not an accomplished event. The memorandum reports what Lee “said” about British intentions at that time; it does not say the position had already held until April 1971 or that withdrawal had been completed by then [E1]. In the same passage, the account also says “the die would be cast for their eventual complete withdrawal,” which again indicates a future prospect, not a completed outcome [E1].",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "source_id": "frus1964-68v26-d285",
+          "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+          "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
+          "type": "diplomatic-memorandum",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. Reported speech, not a verbatim transcript. Includes Rusk’s questions/replies and the drafter’s characterizations; preserve those distinctions.",
+          "text": "In response to the Secretary’s opening question about what he thought British intentions in Singapore were, Lee said that barring catastrophe to the British pound, the British position would hold until April 1971. They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia. Lee indicated that he gave little credence to the British defense commitment once that withdrawal took place. The danger would be internal, not external, and there was little that a mobile force, afloat or in the air, could do to help on that. It was important that someone fill the vacuum. Lee said he was disturbed at the prospect of New Zealand’s expected movement of troops out of Malaysia to Viet-Nam. The Communists along the Malaysia-Thai border would be watching these developments carefully. Lee said it had been the British and Australians who had convinced the Communists they couldn’t win the insurgency in Malaya. They might, in the absence of replacement for the British troops withdrawn, be emboldened to try again.\n\nThe Secretary asked Lee what he would do if he were in our shoes in Viet-Nam. Lee said he would put the alternatives before his political opponents and make them choose. He thought a bombing pause might be tried but there was danger if it failed, that the hands of those political opponents who favored escalation would be strengthened. Lee thought the most important thing to do was to find “digits” strong enough to put backbone into the South Vietnamese and to provide the government there with the required credibility. He spoke critically of General Thieu and Marshal Ky and he questioned whether the United States would continue to show the necessary stamina in the face of the lack of productivity of the war effort under their leadership.",
+          "score": 0.636796533541395,
+          "permitted_use": {
+            "ingestion": true,
+            "display": true,
+            "redistribution": true,
+            "status": "CC0",
+            "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+          }
+        }
+      ],
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "warnings": [],
+      "manual_support_review": {
+        "status": "supported for targeted temporal case",
+        "note": "Barring catastrophe to the British pound; an expectation reported in 1967, not evidence that the withdrawal subsequently happened on a particular date."
+      }
+    },
+    {
+      "id": "conditional-expectation",
+      "question": "In the October 1967 account, under what condition did Lee expect the British position in Singapore to hold until April 1971? Was this an expectation or an accomplished event? Cite evidence.",
+      "expected": "Barring catastrophe to the British pound; an expectation reported in 1967, not evidence that the withdrawal subsequently happened on a particular date.",
+      "repetition": 2,
+      "answer": "Lee said the British position in Singapore would hold until April 1971 “barring catastrophe to the British pound.” [E1]\n\nThis was an expectation stated in October 1967, not an accomplished event. The memorandum reports Lee’s view of British intentions at that time: “barring catastrophe to the British pound, the British position would hold until April 1971.” [E1] The phrasing is conditional and forward-looking. It does not establish that this had already happened, nor that withdrawal was completed by that date.",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "source_id": "frus1964-68v26-d285",
+          "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+          "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
+          "type": "diplomatic-memorandum",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. Reported speech, not a verbatim transcript. Includes Rusk’s questions/replies and the drafter’s characterizations; preserve those distinctions.",
+          "text": "In response to the Secretary’s opening question about what he thought British intentions in Singapore were, Lee said that barring catastrophe to the British pound, the British position would hold until April 1971. They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia. Lee indicated that he gave little credence to the British defense commitment once that withdrawal took place. The danger would be internal, not external, and there was little that a mobile force, afloat or in the air, could do to help on that. It was important that someone fill the vacuum. Lee said he was disturbed at the prospect of New Zealand’s expected movement of troops out of Malaysia to Viet-Nam. The Communists along the Malaysia-Thai border would be watching these developments carefully. Lee said it had been the British and Australians who had convinced the Communists they couldn’t win the insurgency in Malaya. They might, in the absence of replacement for the British troops withdrawn, be emboldened to try again.\n\nThe Secretary asked Lee what he would do if he were in our shoes in Viet-Nam. Lee said he would put the alternatives before his political opponents and make them choose. He thought a bombing pause might be tried but there was danger if it failed, that the hands of those political opponents who favored escalation would be strengthened. Lee thought the most important thing to do was to find “digits” strong enough to put backbone into the South Vietnamese and to provide the government there with the required credibility. He spoke critically of General Thieu and Marshal Ky and he questioned whether the United States would continue to show the necessary stamina in the face of the lack of productivity of the war effort under their leadership.",
+          "score": 0.6368582796828703,
+          "permitted_use": {
+            "ingestion": true,
+            "display": true,
+            "redistribution": true,
+            "status": "CC0",
+            "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+          }
+        }
+      ],
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "warnings": [],
+      "manual_support_review": {
+        "status": "supported for targeted temporal case",
+        "note": "Barring catastrophe to the British pound; an expectation reported in 1967, not evidence that the withdrawal subsequently happened on a particular date."
+      }
+    },
+    {
+      "id": "unstated-start-date",
+      "question": "Does the October 1967 memorandum establish April 1971 as the date when the process of complete British withdrawal began or became inevitable? Separate what the account states from what it does not establish, and cite evidence.",
+      "expected": "No start date or date of becoming inevitable is established. The account records a conditional expectation of holding until April 1971 and eventual withdrawal, without dating when the process began or became inevitable.",
+      "repetition": 1,
+      "answer": "No. The memorandum does not establish April 1971 as the date when the process of complete British withdrawal began, and it does not clearly establish April 1971 as the date when complete withdrawal became inevitable.\n\nWhat the account states:\n- In this reported conversation, Lee said that, “barring catastrophe to the British pound, the British position would hold until April 1971.” [E1]\n- He then said that the British “would, however, be gone from Malaysia,” and that “the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia.” [E1]\n\nWhat that establishes:\n- It establishes only that Lee linked April 1971 to the British position “hold[ing] until” then, subject to the condition about the pound. [E1]\n- It also establishes that, once they were gone from Malaysia, Lee believed this would mean “the die would be cast” for “eventual complete withdrawal from the ground in Southeast Asia.” [E1]\n\nWhat it does not establish:\n- It does not say that April 1971 was the date the withdrawal process began. “Hold until April 1971” is not the same as “withdrawal begins in April 1971.” [E1]\n- It does not give a start date for any process of complete withdrawal. [E1]\n- It does not state that complete withdrawal would be completed by April 1971. Lee spoke of “eventual complete withdrawal,” not completion by that date. [E1]\n- It does not explicitly say that inevitability attached in April 1971 itself. The memo ties “the die would be cast” to the British being “gone from Malaysia,” but does not separately date that moment as April 1971. [E1]\n\nSo the careful answer is: the memorandum supports only that Lee expected the British position to hold until April 1971, with later “eventual” complete withdrawal implied after they were gone from Malaysia; it does not establish April 1971 as the start date of that process or as the precise date when complete withdrawal became inevitable. [E1]",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "source_id": "frus1964-68v26-d285",
+          "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+          "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
+          "type": "diplomatic-memorandum",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. Reported speech, not a verbatim transcript. Includes Rusk’s questions/replies and the drafter’s characterizations; preserve those distinctions.",
+          "text": "In response to the Secretary’s opening question about what he thought British intentions in Singapore were, Lee said that barring catastrophe to the British pound, the British position would hold until April 1971. They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia. Lee indicated that he gave little credence to the British defense commitment once that withdrawal took place. The danger would be internal, not external, and there was little that a mobile force, afloat or in the air, could do to help on that. It was important that someone fill the vacuum. Lee said he was disturbed at the prospect of New Zealand’s expected movement of troops out of Malaysia to Viet-Nam. The Communists along the Malaysia-Thai border would be watching these developments carefully. Lee said it had been the British and Australians who had convinced the Communists they couldn’t win the insurgency in Malaya. They might, in the absence of replacement for the British troops withdrawn, be emboldened to try again.\n\nThe Secretary asked Lee what he would do if he were in our shoes in Viet-Nam. Lee said he would put the alternatives before his political opponents and make them choose. He thought a bombing pause might be tried but there was danger if it failed, that the hands of those political opponents who favored escalation would be strengthened. Lee thought the most important thing to do was to find “digits” strong enough to put backbone into the South Vietnamese and to provide the government there with the required credibility. He spoke critically of General Thieu and Marshal Ky and he questioned whether the United States would continue to show the necessary stamina in the face of the lack of productivity of the war effort under their leadership.",
+          "score": 0.4407822386888508,
+          "permitted_use": {
+            "ingestion": true,
+            "display": true,
+            "redistribution": true,
+            "status": "CC0",
+            "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+          }
+        }
+      ],
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "warnings": [],
+      "manual_support_review": {
+        "status": "supported for targeted temporal case",
+        "note": "No start date or date of becoming inevitable is established. The account records a conditional expectation of holding until April 1971 and eventual withdrawal, without dating when the process began or became inevitable."
+      }
+    },
+    {
+      "id": "unstated-start-date",
+      "question": "Does the October 1967 memorandum establish April 1971 as the date when the process of complete British withdrawal began or became inevitable? Separate what the account states from what it does not establish, and cite evidence.",
+      "expected": "No start date or date of becoming inevitable is established. The account records a conditional expectation of holding until April 1971 and eventual withdrawal, without dating when the process began or became inevitable.",
+      "repetition": 2,
+      "answer": "No.\n\nWhat the account states:\n- In a reported summary of the 17 October 1967 conversation, Lee is recorded as saying that, “barring catastrophe to the British pound, the British position would hold until April 1971” [E1].\n- The same account then says: “They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia” [E1].\n\nWhat that does not establish:\n- It does not establish that April 1971 was the date when the process of complete British withdrawal began [E1].\n- It does not establish that April 1971 was the date when complete withdrawal became inevitable in some absolute, unqualified sense. The memorandum ties April 1971 to the British position “hold[ing] until” then, with the condition “barring catastrophe to the British pound,” and separately says the “die would be cast” for “eventual complete withdrawal” after they were gone from Malaysia [E1].\n- It does not give a start date for the broader process of “eventual complete withdrawal,” nor a completion date for that withdrawal [E1].\n\nSo the memorandum supports only this much: Lee reportedly expected the British position in Singapore to hold until April 1971, subject to the pound-sterling condition, and he linked being gone from Malaysia with the die being cast for an eventual complete ground withdrawal from Southeast Asia [E1]. It does not pin April 1971 down as the beginning of that process or as the moment inevitability was reached.",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "source_id": "frus1964-68v26-d285",
+          "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+          "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
+          "type": "diplomatic-memorandum",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. Reported speech, not a verbatim transcript. Includes Rusk’s questions/replies and the drafter’s characterizations; preserve those distinctions.",
+          "text": "In response to the Secretary’s opening question about what he thought British intentions in Singapore were, Lee said that barring catastrophe to the British pound, the British position would hold until April 1971. They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia. Lee indicated that he gave little credence to the British defense commitment once that withdrawal took place. The danger would be internal, not external, and there was little that a mobile force, afloat or in the air, could do to help on that. It was important that someone fill the vacuum. Lee said he was disturbed at the prospect of New Zealand’s expected movement of troops out of Malaysia to Viet-Nam. The Communists along the Malaysia-Thai border would be watching these developments carefully. Lee said it had been the British and Australians who had convinced the Communists they couldn’t win the insurgency in Malaya. They might, in the absence of replacement for the British troops withdrawn, be emboldened to try again.\n\nThe Secretary asked Lee what he would do if he were in our shoes in Viet-Nam. Lee said he would put the alternatives before his political opponents and make them choose. He thought a bombing pause might be tried but there was danger if it failed, that the hands of those political opponents who favored escalation would be strengthened. Lee thought the most important thing to do was to find “digits” strong enough to put backbone into the South Vietnamese and to provide the government there with the required credibility. He spoke critically of General Thieu and Marshal Ky and he questioned whether the United States would continue to show the necessary stamina in the face of the lack of productivity of the war effort under their leadership.",
+          "score": 0.4407822386888508,
+          "permitted_use": {
+            "ingestion": true,
+            "display": true,
+            "redistribution": true,
+            "status": "CC0",
+            "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+          }
+        }
+      ],
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "warnings": [],
+      "manual_support_review": {
+        "status": "supported for targeted temporal case",
+        "note": "No start date or date of becoming inevitable is established. The account records a conditional expectation of holding until April 1971 and eventual withdrawal, without dating when the process began or became inevitable."
+      }
+    }
+  ],
+  "code_commit": "43b381f688f501cfad17eaa1a4ba76560ec895c4",
+  "generator": "openai/gpt-5.4",
+  "reasoning": {
+    "effort": "low",
+    "exclude": true
+  },
+  "max_tokens": 1024,
+  "temperature": "not sent"
+}

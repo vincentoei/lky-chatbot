@@ -5,3 +5,7 @@ __pycache__
 .pytest_cache
 .mypy_cache
 tests
+.cache
+corpus
+acquire_frus.py
+prepare.py

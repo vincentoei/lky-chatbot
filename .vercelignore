@@ -12,3 +12,5 @@ challenge3.md
 GLOSSARY.md
 docs/adr
 docs/build-plan.md
+backend/.cache
+docs/evidence

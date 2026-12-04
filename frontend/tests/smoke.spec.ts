@@ -16,6 +16,17 @@ test("visitor receives streamed interpretation and explicit completion through t
   }
   await expect(page.getByRole("status")).toHaveText(/^Complete/, { timeout: 55_000 });
   await expect(page.getByRole("button", { name: "Ask question" })).toBeEnabled();
+  if (!deployed) {
+    await page.getByRole("button", { name: "Read evidence E1" }).click();
+    const evidence = page.locator("#evidence-E1");
+    await expect(evidence).toHaveAttribute("open", "");
+    await expect(evidence.getByText("1967-10-17", { exact: true })).toBeVisible();
+    await expect(evidence.getByText("2001-08-08", { exact: true })).toBeVisible();
+    await expect(evidence.getByRole("link", { name: "Open original source" })).toHaveAttribute("href", "https://history.state.gov/historicaldocuments/frus1964-68v26/d285");
+    await expect(page.getByText("[unverified reference]", { exact: true })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Read evidence E999" })).toHaveCount(0);
+    await expect(page.getByRole("link")).toHaveCount(1);
+  }
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   await page.screenshot({ path: process.env.SMOKE_MOBILE ? "test-results/chat-mobile.png" : "test-results/chat-desktop.png", fullPage: true });
   await page.reload();

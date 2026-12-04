@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-04T02:22:40.037Z",
+  "frontend": "https://lky-chatbot-p237fscmi-vincent-oeis-projects.vercel.app",
+  "results": [
+    {
+      "viewport": "desktop",
+      "question": "Why was Lee concerned about British withdrawal from Southeast Asia in 1967? Answer in two sentences with evidence.",
+      "status": 200,
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "answer": "Lee was concerned because, in this reported 17 October 1967 conversation, he said that once the British were gone from Malaysia, “the die would be cast” for their eventual complete withdrawal from ground positions in Southeast Asia, and he gave “little credence” to the remaining British defense commitment after that [E1]. He warned that the main danger would be internal rather than external: without a replacement for withdrawn British troops, Communists on the Malaysia-Thai border might be emboldened to renew the Malayan insurgency, while mobile forces “afloat or in the air” could do little to meet that threat [E1].",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "score": 0.6831599804504707
+        }
+      ],
+      "keyboard_disclosure_and_focus": true,
+      "source_navigation": "loaded original document",
+      "horizontal_overflow": false,
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "refresh_clears_answer": true
+    },
+    {
+      "viewport": "mobile",
+      "question": "In his 1967 discussion with Rusk, why did Lee fear that pulling British soldiers out could encourage insurgents to try again? Answer in two sentences with evidence.",
+      "status": 200,
+      "index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "answer": "In the reported 17 October 1967 memorandum, Lee said the Communists along the Malaysia-Thai border would be watching the troop changes carefully, including New Zealand’s expected movement of troops out of Malaysia to Vietnam [E1]. He said it had been the British and Australians who had convinced the Communists they could not win the Malayan insurgency, so if British troops were withdrawn without replacement, the insurgents might be emboldened to try again [E1].",
+      "sources": [
+        {
+          "citation_id": "E1",
+          "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+          "event_date": "1967-10-17",
+          "publication_date": "2001-08-08",
+          "locators": [
+            "Document 285, section 1, pp. 634–635",
+            "Document 285, section 2, pp. 634–635"
+          ],
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+          "score": 0.5893768801121558
+        }
+      ],
+      "keyboard_disclosure_and_focus": true,
+      "source_navigation": null,
+      "horizontal_overflow": false,
+      "completion": {
+        "type": "done",
+        "finish_reason": "stop"
+      },
+      "refresh_clears_answer": true
+    }
+  ]
+}

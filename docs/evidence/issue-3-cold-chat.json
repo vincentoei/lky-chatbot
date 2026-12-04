@@ -1,0 +1,665 @@
+{
+  "deployment_id": "dpl_EUe5apLbKwqjoaac51BLWif26BS1",
+  "started_at": "2026-12-04T00:36:31.173907+00:00",
+  "frontend_request_id": "sin1::iad1::qp2h7-1796344591396-e51110b39300",
+  "events": [
+    {
+      "type": "delta",
+      "seconds": 4.905,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 4.905,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 4.936,
+      "chunk": 1
+    },
+    {
+      "type": "delta",
+      "seconds": 4.936,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 4.936,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 4.941,
+      "chunk": 3
+    },
+    {
+      "type": "delta",
+      "seconds": 4.983,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 4.983,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 4.983,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 4.983,
+      "chunk": 5
+    },
+    {
+      "type": "delta",
+      "seconds": 5.061,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 5.061,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 5.061,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 5.061,
+      "chunk": 7
+    },
+    {
+      "type": "delta",
+      "seconds": 5.111,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 5.111,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 5.111,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 5.111,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 5.135,
+      "chunk": 9
+    },
+    {
+      "type": "delta",
+      "seconds": 5.135,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 5.135,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 5.138,
+      "chunk": 11
+    },
+    {
+      "type": "delta",
+      "seconds": 5.179,
+      "chunk": 12
+    },
+    {
+      "type": "delta",
+      "seconds": 5.179,
+      "chunk": 12
+    },
+    {
+      "type": "delta",
+      "seconds": 5.179,
+      "chunk": 12
+    },
+    {
+      "type": "delta",
+      "seconds": 5.18,
+      "chunk": 13
+    },
+    {
+      "type": "delta",
+      "seconds": 5.228,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 5.228,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 5.228,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 5.228,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 5.37,
+      "chunk": 15
+    },
+    {
+      "type": "delta",
+      "seconds": 5.37,
+      "chunk": 15
+    },
+    {
+      "type": "delta",
+      "seconds": 5.37,
+      "chunk": 15
+    },
+    {
+      "type": "delta",
+      "seconds": 5.37,
+      "chunk": 15
+    },
+    {
+      "type": "delta",
+      "seconds": 5.399,
+      "chunk": 16
+    },
+    {
+      "type": "delta",
+      "seconds": 5.399,
+      "chunk": 16
+    },
+    {
+      "type": "delta",
+      "seconds": 5.399,
+      "chunk": 16
+    },
+    {
+      "type": "delta",
+      "seconds": 5.399,
+      "chunk": 17
+    },
+    {
+      "type": "delta",
+      "seconds": 5.399,
+      "chunk": 18
+    },
+    {
+      "type": "delta",
+      "seconds": 5.437,
+      "chunk": 19
+    },
+    {
+      "type": "delta",
+      "seconds": 5.451,
+      "chunk": 20
+    },
+    {
+      "type": "delta",
+      "seconds": 5.456,
+      "chunk": 21
+    },
+    {
+      "type": "delta",
+      "seconds": 5.456,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 5.459,
+      "chunk": 23
+    },
+    {
+      "type": "delta",
+      "seconds": 5.459,
+      "chunk": 23
+    },
+    {
+      "type": "delta",
+      "seconds": 5.459,
+      "chunk": 24
+    },
+    {
+      "type": "delta",
+      "seconds": 5.459,
+      "chunk": 25
+    },
+    {
+      "type": "delta",
+      "seconds": 5.564,
+      "chunk": 26
+    },
+    {
+      "type": "delta",
+      "seconds": 5.564,
+      "chunk": 27
+    },
+    {
+      "type": "delta",
+      "seconds": 5.564,
+      "chunk": 28
+    },
+    {
+      "type": "delta",
+      "seconds": 5.564,
+      "chunk": 28
+    },
+    {
+      "type": "delta",
+      "seconds": 5.569,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.569,
+      "chunk": 30
+    },
+    {
+      "type": "delta",
+      "seconds": 5.569,
+      "chunk": 31
+    },
+    {
+      "type": "delta",
+      "seconds": 5.569,
+      "chunk": 32
+    },
+    {
+      "type": "delta",
+      "seconds": 5.619,
+      "chunk": 33
+    },
+    {
+      "type": "delta",
+      "seconds": 5.619,
+      "chunk": 34
+    },
+    {
+      "type": "delta",
+      "seconds": 5.619,
+      "chunk": 35
+    },
+    {
+      "type": "delta",
+      "seconds": 5.619,
+      "chunk": 36
+    },
+    {
+      "type": "delta",
+      "seconds": 5.687,
+      "chunk": 37
+    },
+    {
+      "type": "delta",
+      "seconds": 5.687,
+      "chunk": 37
+    },
+    {
+      "type": "delta",
+      "seconds": 5.687,
+      "chunk": 38
+    },
+    {
+      "type": "delta",
+      "seconds": 5.687,
+      "chunk": 38
+    },
+    {
+      "type": "delta",
+      "seconds": 5.717,
+      "chunk": 39
+    },
+    {
+      "type": "delta",
+      "seconds": 5.717,
+      "chunk": 40
+    },
+    {
+      "type": "delta",
+      "seconds": 5.717,
+      "chunk": 41
+    },
+    {
+      "type": "delta",
+      "seconds": 5.717,
+      "chunk": 42
+    },
+    {
+      "type": "delta",
+      "seconds": 5.778,
+      "chunk": 43
+    },
+    {
+      "type": "delta",
+      "seconds": 5.778,
+      "chunk": 43
+    },
+    {
+      "type": "delta",
+      "seconds": 5.778,
+      "chunk": 43
+    },
+    {
+      "type": "delta",
+      "seconds": 5.778,
+      "chunk": 44
+    },
+    {
+      "type": "delta",
+      "seconds": 5.811,
+      "chunk": 45
+    },
+    {
+      "type": "delta",
+      "seconds": 5.811,
+      "chunk": 46
+    },
+    {
+      "type": "delta",
+      "seconds": 5.811,
+      "chunk": 46
+    },
+    {
+      "type": "delta",
+      "seconds": 5.811,
+      "chunk": 46
+    },
+    {
+      "type": "delta",
+      "seconds": 5.88,
+      "chunk": 47
+    },
+    {
+      "type": "delta",
+      "seconds": 5.88,
+      "chunk": 47
+    },
+    {
+      "type": "delta",
+      "seconds": 5.88,
+      "chunk": 48
+    },
+    {
+      "type": "delta",
+      "seconds": 5.88,
+      "chunk": 48
+    },
+    {
+      "type": "delta",
+      "seconds": 5.945,
+      "chunk": 49
+    },
+    {
+      "type": "delta",
+      "seconds": 5.945,
+      "chunk": 50
+    },
+    {
+      "type": "delta",
+      "seconds": 5.947,
+      "chunk": 51
+    },
+    {
+      "type": "sources",
+      "seconds": 6.025,
+      "chunk": 52
+    },
+    {
+      "type": "done",
+      "seconds": 6.025,
+      "chunk": 53
+    }
+  ],
+  "api_request_id": "97fqz-1796344593727-f816edd9c37c",
+  "chunks": [
+    {
+      "seconds": 4.905,
+      "bytes": 67
+    },
+    {
+      "seconds": 4.936,
+      "bytes": 40
+    },
+    {
+      "seconds": 4.936,
+      "bytes": 70
+    },
+    {
+      "seconds": 4.941,
+      "bytes": 34
+    },
+    {
+      "seconds": 4.983,
+      "bytes": 112
+    },
+    {
+      "seconds": 4.983,
+      "bytes": 40
+    },
+    {
+      "seconds": 5.061,
+      "bytes": 109
+    },
+    {
+      "seconds": 5.061,
+      "bytes": 39
+    },
+    {
+      "seconds": 5.111,
+      "bytes": 128
+    },
+    {
+      "seconds": 5.135,
+      "bytes": 31
+    },
+    {
+      "seconds": 5.135,
+      "bytes": 74
+    },
+    {
+      "seconds": 5.138,
+      "bytes": 41
+    },
+    {
+      "seconds": 5.179,
+      "bytes": 110
+    },
+    {
+      "seconds": 5.18,
+      "bytes": 31
+    },
+    {
+      "seconds": 5.228,
+      "bytes": 146
+    },
+    {
+      "seconds": 5.37,
+      "bytes": 140
+    },
+    {
+      "seconds": 5.399,
+      "bytes": 111
+    },
+    {
+      "seconds": 5.399,
+      "bytes": 36
+    },
+    {
+      "seconds": 5.399,
+      "bytes": 34
+    },
+    {
+      "seconds": 5.437,
+      "bytes": 39
+    },
+    {
+      "seconds": 5.451,
+      "bytes": 33
+    },
+    {
+      "seconds": 5.456,
+      "bytes": 36
+    },
+    {
+      "seconds": 5.456,
+      "bytes": 37
+    },
+    {
+      "seconds": 5.459,
+      "bytes": 64
+    },
+    {
+      "seconds": 5.459,
+      "bytes": 37
+    },
+    {
+      "seconds": 5.459,
+      "bytes": 35
+    },
+    {
+      "seconds": 5.564,
+      "bytes": 38
+    },
+    {
+      "seconds": 5.564,
+      "bytes": 32
+    },
+    {
+      "seconds": 5.564,
+      "bytes": 76
+    },
+    {
+      "seconds": 5.569,
+      "bytes": 38
+    },
+    {
+      "seconds": 5.569,
+      "bytes": 37
+    },
+    {
+      "seconds": 5.569,
+      "bytes": 31
+    },
+    {
+      "seconds": 5.569,
+      "bytes": 34
+    },
+    {
+      "seconds": 5.619,
+      "bytes": 37
+    },
+    {
+      "seconds": 5.619,
+      "bytes": 34
+    },
+    {
+      "seconds": 5.619,
+      "bytes": 36
+    },
+    {
+      "seconds": 5.619,
+      "bytes": 38
+    },
+    {
+      "seconds": 5.687,
+      "bytes": 69
+    },
+    {
+      "seconds": 5.687,
+      "bytes": 73
+    },
+    {
+      "seconds": 5.717,
+      "bytes": 34
+    },
+    {
+      "seconds": 5.717,
+      "bytes": 31
+    },
+    {
+      "seconds": 5.717,
+      "bytes": 33
+    },
+    {
+      "seconds": 5.717,
+      "bytes": 34
+    },
+    {
+      "seconds": 5.778,
+      "bytes": 114
+    },
+    {
+      "seconds": 5.778,
+      "bytes": 34
+    },
+    {
+      "seconds": 5.811,
+      "bytes": 41
+    },
+    {
+      "seconds": 5.811,
+      "bytes": 104
+    },
+    {
+      "seconds": 5.88,
+      "bytes": 73
+    },
+    {
+      "seconds": 5.88,
+      "bytes": 65
+    },
+    {
+      "seconds": 5.945,
+      "bytes": 31
+    },
+    {
+      "seconds": 5.945,
+      "bytes": 31
+    },
+    {
+      "seconds": 5.947,
+      "bytes": 32
+    },
+    {
+      "seconds": 6.025,
+      "bytes": 3013
+    },
+    {
+      "seconds": 6.025,
+      "bytes": 42
+    }
+  ],
+  "invocations": [
+    {
+      "timestamp": "2026-12-04T00:36:33.727Z",
+      "requestId": "97fqz-1796344593727-f816edd9c37c",
+      "deploymentId": "dpl_EUe5apLbKwqjoaac51BLWif26BS1",
+      "environment": "preview",
+      "requestPath": "/chat",
+      "httpStatus": 200,
+      "pathType": "streaming_func",
+      "runtime": "python3.12",
+      "functionStartType": "cold",
+      "coldStartDurationMs": 772,
+      "functionDurationMs": 2396,
+      "peakMemoryMb": 197
+    }
+  ],
+  "verified_cold": true,
+  "loaded_index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+  "expected_index_sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269"
+}

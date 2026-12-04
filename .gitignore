@@ -12,3 +12,4 @@
 **/*.tsbuildinfo
 /frontend/playwright-report/
 /frontend/test-results/
+backend/.cache/

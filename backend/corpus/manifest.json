@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "id": "frus1964-68v26-d285",
+      "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+      "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+      "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+      "speaker": "Lee Kuan Yew and Dean Rusk (reported by Galbraith)",
+      "type": "diplomatic-memorandum",
+      "event_date": "1967-10-17",
+      "publication_date": "2001-08-08",
+      "access_date": "2026-12-04",
+      "locators": "FRUS 1964–1968, Volume XXVI, Document 285, pp. 634–635, sections 1–4",
+      "extraction_method": "ElementTree from official TEI XML revision 07d3b195e27c6ccf52bf142383cc46780fb00764; d285 numbered list items; editorial notes excluded; whitespace normalized. See acquire_frus.py and corpus/README.md.",
+      "content_hash": "58dde67b9c350b6037356890a9882ea7384c636801a7cb1a7dd2e147cb1f0f1d",
+      "review_status": "reviewed",
+      "permitted_use": {
+        "ingestion": true,
+        "display": true,
+        "redistribution": true,
+        "status": "CC0",
+        "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+      },
+      "file": "frus-d285.json"
+    }
+  ]
+}

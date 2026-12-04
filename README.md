@@ -1,6 +1,8 @@
-# LKY persona chatbot · prompt-only baseline
+# LKY persona chatbot · historical evidence
 
-Issue [#2](https://github.com/vincentoei/lky-chatbot/issues/2) proves streamed generation through Next.js → FastAPI → OpenRouter. This is an interpretation of Lee Kuan Yew's voice, with no historical evidence, retrieval, quotations, or source citations. Each question is independent. Retrieval and current-chat follow-ups belong to later milestones.
+Issue [#3](https://github.com/vincentoei/lky-chatbot/issues/3) adds offline-built historical evidence and dense cosine retrieval to the Next.js → FastAPI → OpenRouter streaming path. The initial corpus is one CC0 U.S. diplomatic record of Lee Kuan Yew's October 1967 meeting with Dean Rusk. Answers use an LKY persona interpretation and provide expandable evidence when cited. This record is reported dialogue, not a verbatim Lee speech. Each question remains independent; broader corpus coverage, hybrid retrieval, current-chat follow-ups and quality evaluation belong to later tickets.
+
+Try: “Why was Lee concerned about British withdrawal from Southeast Asia in 1967?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [acceptance evidence](docs/evidence/issue-3.md). The real initial index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
 
 ## Local setup
 
@@ -25,7 +27,10 @@ Open `http://localhost:3000` and authenticate as `demo` using `DEMO_PASSWORD`. T
 | Variable | Location | Purpose |
 | --- | --- | --- |
 | `OPENROUTER_API_KEY` | Backend only | Provider credential; use a dedicated key with a non-resetting credit cap |
-| `OPENROUTER_MODEL` | Backend only | Generator, default `openai/gpt-4.1-mini` |
+| `OPENROUTER_MODEL` | Backend only | Generator, default `openai/gpt-5.4`; use a model compatible with low reasoning |
+| `EMBEDDING_MODEL` | Backend only | Query model, must match index; default `openai/text-embedding-3-small` |
+| `EMBEDDING_DIMENSIONS` | Backend only | Query dimensions, must match index; default `1536` |
+| `INDEX_PATH` | Backend only, optional | Read-only artifact; defaults to `data/index.json` beside `app.py` |
 | `API_ACCESS_TOKEN` | Both servers | Matching random server-to-server credential |
 | `API_PROTECTION_BYPASS` | Frontend server only, optional | Temporary Vercel automation authentication for a protected API preview; leave empty for normal production |
 | `DEMO_ENABLED` | Backend only | Explicit `true` enables generation; missing/other values pause it |
@@ -35,6 +40,7 @@ Open `http://localhost:3000` and authenticate as `demo` using `DEMO_PASSWORD`. T
 | `SMOKE_DEMO_PASSWORD` | Smoke runner only | Password for the existing frontend |
 | `SMOKE_MOBILE` | Smoke runner only | Any nonempty value selects a 390 × 844 viewport |
 | `SMOKE_BROWSER_CHANNEL` | Smoke runner only, optional | CI selects preinstalled `chrome`; unset locally to use Playwright’s bundled Chromium |
+| `SMOKE_PROTECTION_BYPASS` | Verification runner only, optional | Header credential for a protected frontend preview |
 
 None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`, or `.vercel` files. The root `.env` may hold local credentials; pass an explicit `--env-file` path when using it. The application does not persist chat history or log question/answer content; requests are sent to OpenRouter and its provider under their data policies.
 
@@ -42,7 +48,7 @@ None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`,
 
 ```bash
 uv run --directory backend python -m pytest
-uv run --directory backend mypy app.py ../scripts/check_cold_chat.py
+uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
 npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npx --prefix frontend playwright install chromium
@@ -50,25 +56,41 @@ npm --prefix frontend run smoke
 SMOKE_MOBILE=1 npm --prefix frontend run smoke
 ```
 
-API tests replace only the external provider HTTP transport. Browser checks launch the production Next.js server and a real FastAPI socket server with a delayed provider fixture; no OpenRouter credit is consumed. Build before browser tests. Local smoke servers use dedicated ports 3122 and 8122 to avoid ordinary development servers. CI runs these checks without provider credentials on PRs and main, adds mobile smoke coverage, and retains separate desktop/mobile artifacts for seven days. The build uses the supported webpack builder because this development environment blocks Turbopack worker ports.
+API tests use a fixed explicitly synthetic corpus, replace only external embedding/generation HTTP calls, and exercise real cosine ranking and citation mapping. Offline checks inspect preparation artifacts/cache and reject restricted, unreviewed or changed input before provider work. Browser checks launch production Next.js and a real FastAPI socket server with delayed provider fixtures and the actual initial index; query semantics are stubbed for UI checks. No OpenRouter credit is consumed. Build before browser tests. Local servers use ports 3122 and 8122. CI runs these checks without credentials on PRs and main, adds mobile coverage, and retains desktop/mobile artifacts for seven days. The build uses webpack because this development environment blocks Turbopack worker ports.
 
 To check a real deployment, set `SMOKE_BASE_URL` and `SMOKE_DEMO_PASSWORD` securely, then run `npm --prefix frontend run smoke`. One short paid generation runs; local provider-failure and Stop fixtures are skipped. The same command with `SMOKE_MOBILE=1` costs another generation. Never point deployment smoke tests at unrestricted reviewer traffic.
 
+For the observed temporal-grounding regression, run the opt-in real-model check against a configured frontend (four questions, twice each):
+
+```bash
+uv run --directory backend --env-file ../.env python ../scripts/check_temporal_grounding.py \
+  --frontend <configured-preview-url> --repeat 2 \
+  --expected-index ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269 \
+  --output ../docs/evidence/issue-3-temporal-after.json
+```
+
+Provide `SMOKE_PROTECTION_BYPASS` securely when Vercel protects the frontend. Review every saved answer against document 285 section 1: holding until April 1971, conditional on the pound, does not establish complete withdrawal by that date. The command checks completion, source mapping, the artifact hash, and the observed bad wording; it explicitly requires a separate semantic-support review. It makes paid calls and is not run by normal CI. `--replay <captured-report.json>` checks saved responses without provider calls.
+
+The initial `gpt-4.1-mini` generator repeated the unsupported deadline even after stronger instructions and temperature zero. A GPT-4.1 comparison removed that error but still invented a start/order for the withdrawal process. The corrected configuration uses `openai/gpt-5.4` with low reasoning, reasoning excluded from returned content, no temperature parameter, and a 1,024-token combined reasoning/output cap. Embeddings remain `openai/text-embedding-3-small`. The regression command also accepts `--api <FastAPI-origin>` with `API_ACCESS_TOKEN` for isolated generator comparisons. This is a narrow development regression, not a held-out quality evaluation or a guarantee that all answers are supported. Existing deployed `OPENROUTER_MODEL` values override the new default; use the corrected generator when releasing this branch.
+
 ## API and limits
 
-`POST /chat`, bearer-authenticated, accepts only `{"question":"..."}`. Unknown fields, blank questions, non-string values, and questions over 2,000 characters receive 422. The raw request body is limited to 12,000 bytes before JSON parsing, including chunked bodies; oversized bodies receive 413. Missing/wrong or malformed API access returns 401. The frontend proxy rejects cross-origin requests with 403 and non-JSON requests with 415 before forwarding. Disabled or unconfigured generation returns 503. `/health` returns process readiness, configured generator, and deployment environment without calling the provider. It does not claim provider readiness.
+`POST /chat`, bearer-authenticated, accepts only `{"question":"..."}`. Unknown fields, blank questions, non-string values, and questions over 2,000 characters receive 422. The raw body is limited to 12,000 bytes before JSON parsing; oversized bodies receive 413. Missing/wrong or malformed API access returns 401. The frontend rejects cross-origin requests with 403 and non-JSON requests with 415. Disabled/unconfigured generation, missing/incompatible indexes and failed query embeddings return 503. `/health` reports process/index readiness, artifact hash/size/count/model/dimensions, generator and environment without provider calls. It returns 503 when the index cannot load; it does not claim provider readiness.
 
 Successful HTTP responses stream newline-delimited UTF-8 JSON (`application/x-ndjson`):
 
 ```json
 {"type":"delta","text":"An interpretation: "}
-{"type":"delta","text":"build resilient institutions."}
+{"type":"delta","text":"the recorded concern was internal insurgency [E1]."}
+{"type":"sources","sources":[{"citation_id":"E1","passage_id":"...","title":"...","url":"https://...","text":"..."}],"unknown_citations":[]}
 {"type":"done","finish_reason":"stop"}
 ```
 
 A provider failure yields `{"type":"error","message":"The answer could not finish. Please try again."}` instead of `done`. EOF alone is never success. Completion requires provider finish reason `stop` or `length` plus `[DONE]` and some text. A `length` finish is visibly marked as reaching the output limit. Partial content remains visible with an Incomplete state after a failure or Stop.
 
-Output is capped at 512 provider tokens and 8,000 received characters. There are at most two provider attempts, with one 250 ms delay for transient HTTP/connection failures before any text. Partial answers are never retried. Provider fallback routing is disabled. Each provider operation has a 15 s HTTP timeout and generation has a 40 s overall deadline; the frontend proxy/browser allow 50/55 s respectively. Client cancellation closes the stream. Provider bodies and credentials are excluded from public errors.
+The `sources` event is sent just before `done` when the answer contains `[E<number>]` markers; it includes only cited IDs that resolve to the retrieved passages. Unknown IDs are listed without source metadata and stay unlinked. The example omits most metadata for brevity; actual entries include event/publication dates, locators, speaker/context and permission status. The frontend renders answer text as text, never model-authored HTML/Markdown links. `X-Evidence-Index-SHA256` on the actual response identifies the loaded artifact through the frontend proxy.
+
+Output is capped at 1,024 combined provider reasoning/output tokens and 8,000 received answer characters. The generator uses low reasoning; reasoning content is excluded from the response and never rendered. Each accepted question makes one query-embedding request (15 s HTTP timeout), then at most two generation attempts, with a single 250 ms retry delay before any text. Partial answers are never retried. Fallback routing is disabled. Generation has a 40 s overall deadline; the frontend/browser allow 50/55 s for the combined path, so a slow embedding can reduce the remaining generation time. Client cancellation closes the stream. Provider bodies and credentials are excluded from public errors.
 
 ## Two-project Vercel deployment
 
@@ -83,10 +105,14 @@ Each directory has its own `vercel.json`. Both functions allow 60 s. Keep the pr
 
 The frontend Basic-auth gate and backend bearer token restrict this milestone to controlled testing. This milestone has no shared rate limiter and must not be advertised for unrestricted use. A process-local counter would not protect serverless spending. Verify shared/platform rate limiting and demo controls in the later final-demo ticket before inviting reviewers.
 
+GitHub PR previews require their own branch-scoped **Preview** secrets; Production variables do not configure them. For `feat/issue-3-dense-evidence`, the API has its provider/model, enable switch, embedding configuration and a separate preview access token. The frontend has the matching token, demo password, stable API branch URL and server-only protection-bypass credential. The stable API branch URL follows subsequent backend deployments. Variable changes apply to new deployments, so rebuild both previews after configuring them. Keep the Vercel protection gate enabled and scope these variables to this branch.
+
 Budget: $10 total, including $4 reserved for reviewers. The current conservative allocation is $0.10 for historical testing, a $2.50 dedicated development cap, $0.50 for embeddings, and at most $2.90 for evaluation. Prefer a dedicated development key capped at $2.50 without resets; inspect `/api/v1/key` before and after paid runs. The initial run used a shared $10 key; the follow-up switched this chatbot to a dedicated $2.50 non-resetting development key. Keep a conservative $0.10 historical-testing allowance, $0.50 for embeddings, and at most $2.90 for evaluation, leaving $4 for reviewers within the $10 project budget. These caps do not ring-fence account cash from unrelated projects. See the [budget and cold-chat follow-up](docs/evidence/issue-2-followup.md) for verified settings and reproduction. See [issue #2 evidence](docs/evidence/issue-2.md) for measured usage and remaining verification limits.
 
 Provider/deployment references: [Vercel FastAPI deployment](https://vercel.com/docs/frameworks/backend/fastapi), [OpenRouter streaming](https://openrouter.ai/docs/api/reference/streaming), [OpenRouter credit limits](https://openrouter.ai/docs/api/reference/limits).
 
 The API root and favicon probes use static CDN responses to avoid waking Python for deployment metadata. `/health` checks the running process. The reproducible cold-chat verifier in [the follow-up record](docs/evidence/issue-2-followup.md) requires platform-confirmed cold invocation metadata; warm-only success does not pass.
 
-Cold-start acceptance passed through the deployed frontend against a protected preview of the same API project: 900 ms cold initialization and explicit streamed completion. Normal production routing was restored and temporary test access revoked. See [the acceptance and CI record](docs/evidence/issue-2-cold-acceptance.md).
+Historical issue #2 baseline cold-start acceptance is recorded in [the acceptance and CI record](docs/evidence/issue-2-cold-acceptance.md). Issue #3 verifies the actual initial index through protected frontend/API previews, with 772 ms cold initialization and explicit streaming completion; see [current acceptance evidence](docs/evidence/issue-3.md). Production routing remains on main until this branch is released.
+
+The [issue #3 PR-fix record](docs/evidence/issue-3-fixes.md) supersedes the original broad answer-support verdict. It records the final GPT-5.4 configuration, targeted source review, repaired automatic previews, and a fresh 989 ms cold start with 195 MB peak memory. Production model overrides must select the corrected generator when this branch is released.
