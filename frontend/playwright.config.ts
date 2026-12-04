@@ -10,6 +10,8 @@ export default defineConfig({
     channel: process.env.SMOKE_BROWSER_CHANNEL,
     baseURL: process.env.SMOKE_BASE_URL ?? "http://127.0.0.1:3122",
     httpCredentials: { username: "demo", password },
+    extraHTTPHeaders: process.env.SMOKE_PROTECTION_BYPASS
+      ? { "x-vercel-protection-bypass": process.env.SMOKE_PROTECTION_BYPASS } : {},
     viewport: process.env.SMOKE_MOBILE ? { width: 390, height: 844 } : { width: 1280, height: 900 },
     headless: true,
   },

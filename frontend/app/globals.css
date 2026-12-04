@@ -16,3 +16,8 @@ textarea::placeholder { color: #52675f; }
 ::selection { background: #c6e7d8; color: #102c22; }
 .error { color: #812822; background: #fff4f2; border-color: #b9736c; }
 .answer { max-width: 70ch; }
+.citation { display: inline; padding: .1rem .25rem; background: #eaf0ed; color: var(--action); text-decoration: underline; text-underline-offset: .2em; }
+.citation:hover:not(:disabled) { background: #c6e7d8; }
+.evidence summary { line-height: 1.6; }
+.evidence dd { overflow-wrap: anywhere; }
+.evidence a { color: var(--action); text-decoration: underline; text-underline-offset: .2em; }

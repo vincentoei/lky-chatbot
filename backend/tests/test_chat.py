@@ -7,6 +7,15 @@ from fastapi.testclient import TestClient
 from app import create_app
 
 
+def generation_transport(provider):
+    """Stub both paid boundaries while keeping retrieval real."""
+    def route(request):
+        if request.url.path.endswith("/embeddings"):
+            return httpx.Response(200, json={"data": [{"index": 0, "embedding": [1, 0, 0]}]})
+        return provider(request)
+    return httpx.MockTransport(route)
+
+
 @pytest.fixture
 def enabled_demo(monkeypatch):
     monkeypatch.setenv("DEMO_ENABLED", "true")
@@ -28,7 +37,7 @@ def test_question_streams_content_then_explicit_completion(enabled_demo):
             'data: [DONE]\n\n'
         ))
 
-    with TestClient(create_app(httpx.MockTransport(provider))) as client:
+    with TestClient(create_app(generation_transport(provider))) as client:
         with client.stream("POST", "/chat", json={"question": "What matters in governance?"},
                            headers={"Authorization": "Bearer test-access"}) as response:
             assert response.status_code == 200
@@ -80,7 +89,7 @@ def test_provider_failure_is_terminal_and_does_not_expose_details(enabled_demo):
             calls.append(request)
             return httpx.Response(status, text="private provider details")
 
-        with TestClient(create_app(httpx.MockTransport(provider))) as client:
+        with TestClient(create_app(generation_transport(provider))) as client:
             response = client.post("/chat", json={"question": "Hello"},
                                    headers={"Authorization": "Bearer test-access"})
             events = [json.loads(line) for line in response.iter_lines() if line]
@@ -105,7 +114,7 @@ def test_interrupted_or_invalid_streams_never_complete_or_replay(enabled_demo):
             calls.append(request)
             return httpx.Response(200, text=stream)
 
-        with TestClient(create_app(httpx.MockTransport(provider))) as client:
+        with TestClient(create_app(generation_transport(provider))) as client:
             response = client.post("/chat", json={"question": "Hello"},
                                    headers={"Authorization": "Bearer test-access"})
             events = [json.loads(line) for line in response.iter_lines() if line]
@@ -128,7 +137,7 @@ def test_transient_connection_failure_retries_once_and_model_is_configurable(ena
             'data: [DONE]\n\n'
         ))
 
-    with TestClient(create_app(httpx.MockTransport(provider))) as client:
+    with TestClient(create_app(generation_transport(provider))) as client:
         response = client.post("/chat", json={"question": "Hello"},
                                headers={"Authorization": "Bearer test-access"})
         events = [json.loads(line) for line in response.iter_lines() if line]
@@ -157,6 +166,11 @@ def test_health_reports_configured_generator_without_provider_work(monkeypatch):
         raise AssertionError("Process health reached provider")
 
     with TestClient(create_app(httpx.MockTransport(unexpected))) as client:
-        assert client.get("/health").json() == {
-            "status": "ok", "mode": "prompt-only", "generator": "configured/model", "environment": "preview",
-        }
+        response = client.get("/health")
+        assert response.status_code == 200
+        metadata = response.json()
+        assert metadata["status"] == "ok"
+        assert metadata["mode"] == "dense"
+        assert metadata["generator"] == "configured/model"
+        assert metadata["environment"] == "preview"
+        assert metadata["index"]["passages"] == 5

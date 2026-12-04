@@ -63,6 +63,8 @@ export async function POST(request: Request) {
     };
     const apiRequestId = response.headers.get("x-vercel-id");
     if (apiRequestId) headers["X-API-Request-Id"] = apiRequestId;
+    const indexHash = response.headers.get("x-evidence-index-sha256");
+    if (indexHash) headers["X-Evidence-Index-SHA256"] = indexHash;
     return new Response(response.body, { headers });
   } catch {
     return Response.json({ detail: "The API could not be reached. Please try again." }, { status: 502 });
