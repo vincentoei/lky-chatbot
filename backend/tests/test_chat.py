@@ -26,7 +26,7 @@ def enabled_demo(monkeypatch):
 def test_question_streams_content_then_explicit_completion(enabled_demo):
     def provider(request: httpx.Request) -> httpx.Response:
         payload = json.loads(request.content)
-        assert payload["model"] == "openai/gpt-4.1-mini"
+        assert payload["model"] == "openai/gpt-4.1"
         assert payload["max_tokens"] == 512
         assert request.headers["authorization"] == "Bearer test-provider"
         return httpx.Response(200, text=(

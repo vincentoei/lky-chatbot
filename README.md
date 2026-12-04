@@ -27,7 +27,7 @@ Open `http://localhost:3000` and authenticate as `demo` using `DEMO_PASSWORD`. T
 | Variable | Location | Purpose |
 | --- | --- | --- |
 | `OPENROUTER_API_KEY` | Backend only | Provider credential; use a dedicated key with a non-resetting credit cap |
-| `OPENROUTER_MODEL` | Backend only | Generator, default `openai/gpt-4.1-mini` |
+| `OPENROUTER_MODEL` | Backend only | Generator, default `openai/gpt-4.1` |
 | `EMBEDDING_MODEL` | Backend only | Query model, must match index; default `openai/text-embedding-3-small` |
 | `EMBEDDING_DIMENSIONS` | Backend only | Query dimensions, must match index; default `1536` |
 | `INDEX_PATH` | Backend only, optional | Read-only artifact; defaults to `data/index.json` beside `app.py` |
@@ -70,6 +70,8 @@ uv run --directory backend --env-file ../.env python ../scripts/check_temporal_g
 ```
 
 Provide `SMOKE_PROTECTION_BYPASS` securely when Vercel protects the frontend. Review every saved answer against document 285 section 1: holding until April 1971, conditional on the pound, does not establish complete withdrawal by that date. The command checks completion, source mapping, the artifact hash, and the observed bad wording; it explicitly requires a separate semantic-support review. It makes paid calls and is not run by normal CI. `--replay <captured-report.json>` checks saved responses without provider calls.
+
+The initial `gpt-4.1-mini` generator repeated the unsupported deadline even after stronger instructions and temperature zero. The corrected configuration uses `openai/gpt-4.1` at temperature zero, selected using the same targeted cases. Embeddings remain `openai/text-embedding-3-small`. The regression command also accepts `--api <FastAPI-origin>` with `API_ACCESS_TOKEN` for isolated generator comparisons. This is a narrow development regression, not a held-out quality evaluation or a guarantee that all answers are supported. Existing deployed `OPENROUTER_MODEL` values override the new default; use the corrected generator when releasing this branch.
 
 ## API and limits
 
