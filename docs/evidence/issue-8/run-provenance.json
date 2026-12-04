@@ -13,5 +13,6 @@
   "answer_captures": 140,
   "distinct_cases": 30,
   "held_out_tuning": "none; no corpus, prompts, serving code, resolver or retrieval settings changed after freeze",
-  "current_serving_code_matches_freeze": true
+  "current_serving_code_matches_freeze": true,
+  "frozen_code_commit": "86bee55478ba66341f84e21f8c38889ea235a3e3"
 }

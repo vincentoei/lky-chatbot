@@ -178,7 +178,7 @@ uv run --no-env-file --directory backend python evaluate_answers.py \
   --output /tmp/issue-8-new-freeze.json
 ```
 
-Replay held-out retrieval offline by substituting `retrieval --split held-out --freeze ../docs/evidence/issue-8/frozen-configuration.json --query-vectors ../docs/evidence/issue-8/held-out-vectors.json --output /tmp/issue-8-held-out-retrieval.json`. The same serving configuration must still match. No provider call is needed with these cached vectors. An older capture keeps its actual code hash; use its recorded Git version if later harness code changes.
+Replay held-out retrieval offline by substituting `retrieval --split held-out --freeze ../docs/evidence/issue-8/frozen-configuration.json --query-vectors ../docs/evidence/issue-8/held-out-vectors.json --output /tmp/issue-8-held-out-retrieval.json`. The same serving configuration must still match. No provider call is needed with these cached vectors. The frozen serving/harness code is committed at **`86bee55478ba66341f84e21f8c38889ea235a3e3`**. If later code changes, use that revision in a separate checkout for this frozen replay. The initial pre-correction capture retains its actual prompt and hashes for historical inspection; the commands above reproduce the final configuration, not the earlier harness state.
 
 Aggregate supplied human judgments without generation:
 
@@ -216,3 +216,25 @@ Until the reviewer fills the worksheet, that report says `human review pending`,
 - `git diff --check` passed. Corpus/index unchanged; local `challenge3.md` and pre-existing untracked planning/domain/metadata files remain untouched.
 
 The matching Playwright Chromium v1255 was installed under `/tmp/lky-playwright`. Full backend/browser checks and the Next.js build ran outside the process sandbox, which otherwise restricts TestClient/browser/subprocess behavior. A public pricing-catalogue fetch failed under sandbox DNS and was replaced by successfully read public model pricing pages. No failed request is counted as paid answer evidence. Browser tests log the existing Next.js `ECONNRESET` while aborting/rejecting requests; all assertions pass and later requests complete. These are local checks, not fresh deployed or cold-start claims.
+
+## Standards
+
+Independent read-only review against main `5586f64` found **no documented-standard violations**. Domain terms, offline-corpus architecture, server-side credentials, budget/reserve documentation, and Conventional Commit format conform to the relevant repository guidance. Human review is consistently disclosed as pending.
+
+One optional maintainability finding: **P3, possible Duplicated Code (judgment call)**. `backend/evaluation_cases.py:95` copies generation settings into the configuration fingerprint: `max_tokens: 1024`, low/excluded reasoning, and disabled provider fallback. `backend/app.py:159` separately supplies the same settings. They currently agree, but a future serving change could leave evaluation metadata inaccurate. Consider sharing the generation settings. This is a baseline smell, not a documented-standard breach or current behavior defect. No serving change was made for this optional suggestion; the captured/frozen configuration stays intact.
+
+The reviewer inspected the scoped merge-base diff and commit list, and only listed the pre-existing untracked files. No paid calls or broad checks were run.
+
+## Spec
+
+Independent read-only review found **no actionable Spec findings or scope creep**. Artifact checks support the report: 30 cases split 20/10, 60 initial plus 60 revised development answers, 20 held-out answers, matching review/capture hashes and support totals, and retrieval metrics matching the published tables. The freeze precedes held-out retrieval/generation, and its recorded code hashes match the current files. Dense selection follows observed development results; h10 remains an explicitly disclosed held-out failure without subsequent tuning.
+
+Known verification gaps are accurately documented, rather than falsely claimed complete:
+
+- “Manually review factual support, citation support, persona/style, extrapolation handling, and helpfulness with an anchored rubric.” All three human worksheets remain pending. Agent judgments do not complete this criterion.
+- “Within three reserved hours, prepare 30 evidence-reviewed cases…” Preparation and capture timestamps exist, but independent human label verification and completion of the entire manual workflow within that window remain unverified.
+- “Preserve the budget allocations and $4 reviewer reserve…” The observed key delta and remaining balance support preservation during these runs; historical cross-key/account-wide reconciliation remains expressly uncertified.
+
+These gaps fit the user's instruction to identify unverified acceptance criteria and explain why. They prevent treating issue #8 as fully human-verified, but do not establish an undisclosed implementation defect.
+
+Review totals: **Standards 0 documented breaches, 1 optional P3 maintainability smell; Spec 0 actionable findings, with the three disclosed verification gaps above.**
