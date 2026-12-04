@@ -1,32 +1,32 @@
 {
   "checks": [
     {
-      "case": "single-page export from saved real NAS HTML",
-      "records": 20,
+      "case": "missing covering date preserved; pagination continues",
       "passed": true
     },
     {
-      "case": "next-page verification response saves completed page and stops",
-      "records": 20,
+      "case": "month/year covering date preserved",
       "passed": true
     },
     {
-      "case": "starting on page 2 preserves its 20 records when page 1 requires verification",
-      "records": 20,
+      "case": "missing title/link preserves raw record for review",
       "passed": true
     },
     {
-      "case": "browser export imports same metadata as earlier reader export",
-      "records": 20,
+      "case": "human-verification response stops and saves partial export",
       "passed": true
     },
     {
-      "case": "private PDF hashes match the seven reviewed candidates",
-      "records": 7,
+      "case": "visible page 2 survives failure fetching page 1",
+      "passed": true
+    },
+    {
+      "case": "resume from page 3 skips page 2 and uses a distinct filename",
       "passed": true
     }
   ],
-  "network": "All browser-exporter check requests intercepted locally; no live pagination success claimed",
-  "script_sha256": "39a47794840f6c900e1443ff7031e1f000382bf43afc31180eaef1db94ac77e1",
-  "saved_search_html_sha256": "c8b02cb4b8a8e15d3797ac9c6fef147284f8f685b13766a8d2c59e2658d63362"
+  "reproduce": "PLAYWRIGHT_BROWSERS_PATH=/tmp/lky-playwright node scripts/check_nas_exporter.cjs",
+  "network": "All regression requests intercepted locally; no live resume from page 58 claimed",
+  "script_sha256": "ac22593dcf07ed03f375993e7f8e6d97dc7ebde72033c0833e441fad516da122",
+  "harness_sha256": "dab12a183586d9d0c1bf623ecd9c00cf0b87cfa815a77a51f97fe6d1ced7d7a5"
 }

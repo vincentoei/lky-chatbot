@@ -4,6 +4,8 @@ Branch: `feat/issue-4-evidence-boundaries`, created from updated `main` at `62ff
 
 The implementation improves answer boundaries and expands permitted evidence, but **does not satisfy the 15–25 speech/interview target or all requested topic categories**. Do not close the ticket as fully accepted on this evidence.
 
+The later [NAS sourcing continuation](issue-4-nas/README.md) catalogues a user-supplied 57-page export (1,140 records, 1,109 exact Lee speaker/attachment candidates) and proposes 21 privately content-screened speeches/interviews across the six topics. All NAS use clearance remains unresolved; the proposal has not changed the serving corpus or the original acceptance verdict below.
+
 ## Acceptance criteria
 
 | Criterion | Evidence and remaining limits |

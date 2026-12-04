@@ -29,7 +29,7 @@ Reviewed on 4 December 2026. These are metadata-only leads, not sources in the s
 
 No rights-holder communication was sent. Remaining work is specific reuse clearance or discovery of attributable openly licensed speech/interview, memoir and article material. No broad claim that such sources do not exist is made.
 
-The [NAS sourcing continuation](../../docs/evidence/issue-4-nas/README.md) provides a partial 20-result catalogue, seven privately inspected PDFs, six recommended candidates plus a reserve, and an itemised permission-request draft. Pagination encountered a human-verification challenge, so the full inventory and 20–25-source selection remain pending. Downloaded PDFs/text are ignored private review material; this catalogue does not grant permission or change the serving manifest.
+The [NAS sourcing continuation](../../docs/evidence/issue-4-nas/README.md) now catalogues the user's 57-page browser export: 1,140 distinct records, 1,109 exact Lee speaker/attachment candidates, and one potential duplicate/revision pair. Private inspection supports a 21-source proposal spanning 1959–2011 and an itemised permission-request draft. One 1978 translated discussion is excluded pending explicit clarification of its NOT FOR GENERAL RELEASE notice. Pages 58–100 remain uncollected; the exporter now retains sparse metadata and can resume at 58. Downloaded PDFs/text remain ignored private review material; all proposed NAS use is unresolved and the serving manifest/index are unchanged.
 
 ## Original seed provenance
 

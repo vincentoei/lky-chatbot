@@ -76,3 +76,50 @@ def test_repeated_records_merge_formats_before_deciding_review_eligibility(tmp_p
     with (output / "catalogue.csv").open() as file:
         csv_row = next(csv.DictReader(file))
     assert csv_row["title"] == "'=Synthetic title"
+
+
+def test_structured_exports_preserve_missing_partial_and_ranged_dates_for_review(tmp_path):
+    from catalogue_nas import main
+
+    records = []
+    for number, raw_date in enumerate(("", "04/1967", "1967–1968"), 1):
+        records.append({"title": f"Synthetic metadata {number}", "speaker": "Lee, Kuan Yew",
+                        "covering_date": raw_date, "agency": "Synthetic agency",
+                        "record_url": f"https://www.nas.gov.sg/archivesonline/speeches/record-details/synthetic-{number}",
+                        "pdf_urls": [f"https://www.nas.gov.sg/archivesonline/data/pdfdoc/test-{number}.pdf"],
+                        "html_urls": []})
+    page = tmp_path / "structured.json"
+    page.write_text(json.dumps({"ok": True, "schema_version": 2, "items": [{
+        "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?synthetic=1",
+        "range": {"start": 1, "end": 3, "total": 3}, "records": records}]}))
+    output = tmp_path / "out"
+    report = main(["--input", str(page), "--output", str(output)])
+    rows = json.loads((output / "catalogue.json").read_text())
+    assert [row["event_date"] for row in rows] == ["", "1967-04", ""]
+    assert [row["event_date_raw"] for row in rows] == ["", "04/1967", "1967–1968"]
+    assert [row["metadata_flags"] for row in rows] == [
+        ["missing-covering-date"], ["partial-covering-date"], ["unparsed-covering-date"]]
+    assert all(row["publication_date"] == "" and row["permission_status"] == "unresolved" for row in rows)
+    assert report["records_with_metadata_flags"] == 3
+
+
+def test_matching_titles_speakers_and_dates_flag_duplicate_candidates_without_dropping_rows(tmp_path):
+    from catalogue_nas import main
+
+    records = []
+    for number, title in enumerate(("Synthetic INTERVIEW Part I", "Synthetic interview — Part I"), 1):
+        records.append({"title": title, "speaker": "Lee, Kuan Yew", "covering_date": "18/12/1999",
+                        "agency": "Synthetic agency",
+                        "record_url": f"https://www.nas.gov.sg/archivesonline/speeches/record-details/synthetic-{number}",
+                        "pdf_urls": [f"https://www.nas.gov.sg/archivesonline/data/pdfdoc/different-{number}.pdf"]})
+    source = tmp_path / "page.json"
+    source.write_text(json.dumps({"ok": True, "items": [{
+        "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?synthetic=1",
+        "range": {"start": 1, "end": 2, "total": 2}, "records": records}]}))
+    output = tmp_path / "out"
+    main(["--input", str(source), "--output", str(output)])
+    rows = json.loads((output / "catalogue.json").read_text())
+    assert len(rows) == 2
+    assert rows[0]["duplicate_candidate_ids"] == ["synthetic-2"]
+    assert rows[0]["duplicate_reasons"] == {"synthetic-2": ["same-title-speaker-date"]}
+    assert rows[1]["duplicate_candidate_ids"] == ["synthetic-1"]

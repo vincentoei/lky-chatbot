@@ -4,7 +4,7 @@ To the National Archives of Singapore permissions team,
 
 I am developing an engineering-assessment prototype that answers questions using an explicitly labelled interpretation of Lee Kuan Yew's voice. The repository contains application code; the demonstration initially has controlled access, with intended assessment/reviewer access. Historical claims link to identifiable sources and distinguish interpretation from recorded statements.
 
-The attached initial candidate list identifies seven NAS records (six speeches/remarks and one interview). We have reviewed representative passages privately, but have not added this material to the deployed retrieval corpus or published the PDFs, transcript text or embeddings in the public repository. The code currently serves separately licensed U.S. diplomatic material.
+The attached initial candidate list identifies 21 NAS records (18 speeches/lectures/talks and three interviews). We have reviewed representative passages privately, but have not added this material to the deployed retrieval corpus or published the PDFs, transcript text or embeddings in the public repository. The code currently serves separately licensed U.S. diplomatic material.
 
 Could you confirm which uses are permitted for the listed records, and whether NAS can grant the relevant rights or another agency, publisher or rights holder must be contacted?
 
@@ -20,42 +20,112 @@ A longer-term corpus may include hundreds of eligible speeches/interviews. Is co
 
 We will follow the scope actually granted rather than treating public access as permission for every use. For the interview, please also clarify any separate rights in the interviewer's questions or publisher's transcript.
 
-Initial candidate appendix (metadata only; Youth Olympics remarks are a lower-priority reserve):
+Initial candidate appendix (metadata only; chronological order; all require source-specific use clearance):
 
-1. TRANSCRIPT OF MINISTER MENTOR LEE KUAN YEW’S INTERVIEW WITH SETH MYDANS OF NEW YORK TIMES & IHT ON 1 SEPTEMBER 2010
-Event date: 2010-09-01
-Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/80e4563e-115d-11e3-83d5-0050568939ad
-PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20100920006/transcript_of_minister_mentor_lee_kuan_yew.pdf
+1. SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW AT THE OPENING OF THE CIVIL SERVICE STUDY CENTRE ON SATURDAY, AUGUST, 15, 1959
+Event date: 1959-08-15
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/73cd4052-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590815.pdf
 
-2. ADDRESS BY MINISTER MENTOR LEE KUAN YEW AT THE ASIAN STRATEGY AND LEADERSHIP INSTITUTE'S "WORLD ETHICS AND INTEGRITY FORUM 2005" AT KUALA LUMPUR ON 28 APRIL 2005
-Event date: 2005-04-28
-Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/78ad7a52-115d-11e3-83d5-0050568939ad
-PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/2005042803/2005042803.pdf
+2. SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE EDUCATION MINISTRY'S RALLY OF TEACHERS AT THE HAPPY WORLD STADIUM AT 3 P.M. ON TUESDAY, DECEMBER, 8, 1959
+Event date: 1959-12-08
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/73fa99f6-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591208.pdf
 
-3. SPEECH BY SENIOR MINISTER LEE KUAN YEW, AT THE SCCCI MILLENNIUM CELEBRATION DINNER, TUESDAY 28 DEC 1999, 8 PM
+3. TRANSCRIPT OF THE PRIME MINISTER, MR LEE KUAN YEW'S SPEECH AT THE POLITICAL STUDY CENTRE ON 16TH AUGUST, 1964, IN CONNECTION WITH THE SEMINAR ON "THE CONCEPT OF DEMOCRACY" ORGANISED BY THE JOINT COMMITTEE FOR RADIO COURSES.
+Event date: 1964-08-16
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/72f820c8-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19640816.pdf
+
+4. TRANSCRIPT OF AN INTERVIEW GIVEN BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO FOUR FOREIGN CORRESPONDENTS ON AUGUST 14,1965, AT THE STUDIOS OF TELEVISION SINGAPURA.
+Event date: 1965-08-14
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/740b40f5-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650814.pdf
+
+5. TALK BY THE PRIME MINISTER, MR. LEE KUAN YEW, ON THE SUBJECT "BIG AND SMALL FISHES IN ASIAN WATERS" AT A MEETING OF THE UNIVERSITY OF SINGAPORE DEMOCRATIC SOCIALIST CLUB AT THE UNIVERSITY CAMPUS, JUNE, 15, 1966
+Event date: 1966-06-15
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/73d574ca-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19660615.pdf
+
+6. TRANSCRIPT OF INTERVIEW GIVEN BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO PETER SIMMS OF NEW YORK TIMES AND LOUIS KRAAL OF THE TIME MAGAZINE ON VIETNAM AND REGIONAL GROUPING APRIL, 11, 1967
+Event date: 1967-04-11
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/74363241-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19670411.pdf
+
+7. ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT LOWELL LECTURE HALL, HARVARD UNIVERSITY ON WEDNESDAY, DECEMBER, 4, 1968
+Event date: 1968-12-04
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/7388840a-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19681204.pdf
+
+8. ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE SEMINAR ON COMMUNISM AND DEMOCRACY, WEDNESDAY, 28TH APRIL, 1971
+Event date: 1971-04-28
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/73513e13-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710428.pdf
+
+9. TRANSCRIPT OF SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW, ON "EDUCATION AND ECONOMIC DEVELOPMENT IN NEW COUNTRIES" TO THE STUDENTS OF THE SINGAPORE POLYTECHNIC ON 5TH JANUARY, 1972
+Event date: 1972-01-05
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/72e837f6-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19720105a.pdf
+
+10. JACOB BLAUSTEIN LECTURES LECTURE I - SOUTHEAST ASIAN VIEW OF THE NEW WORLD POWER BALANCE IN THE MAKING BY LEE KUAN YEW
+Event date: 1973-03-30
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/73377f87-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730330.pdf
+
+11. SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE NTUC'S INTERNATIONAL WOMEN'S YEAR SEMINAR CUM EXHIBITION AT THE DBS AUDITORIUM ON MONDAY, 1 SEPTEMBER, 1975
+Event date: 1975-09-01
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/73ec014a-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19750901.pdf
+
+12. SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE NTUC SEMINAR ON "THE FAMILY AND THE TRADE UNION -- A PROGRAMME FOR HUMANISATION AND SOCIALISATION" AT CHANGI, ON SUNDAY, 5 DECEMBER 1976
+Event date: 1976-12-05
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/7389b8ac-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19761205a.pdf
+
+13. SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE OPENING OF THE FOURTEENTH MEETING OF THE ASEAN ECONOMIC MINISTERS ON 11 NOVEMBER 1982 AT THE HYATT REGENCY
+Event date: 1982-11-11
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/73f43bb1-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19821111.pdf
+
+14. LI KA SHING LECTURE BY MR LEE KUAN YEW, SENIOR MINISTER OF SINGAPORE AT THE UNIVERSITY OF HONG KONG ON 14 DECEMBER 1992, 5.30 PM
+Event date: 1992-12-14
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/7408e50c-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19921214.pdf
+
+15. KEYNOTE ADDRESS BY SENIOR MINISTER MR. LEE KUAN YEW AT THE WORLD ECONOMIC FORUM SUMMIT ON 20 SEPT. 95 AT THE SHANGRI-LA HOTEL
+Event date: 1995-09-20
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/72f062e4-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19950920.pdf
+
+16. SPEECH BY SENIOR MINISTER LEE KUAN YEW, AT THE SCCCI MILLENNIUM CELEBRATION DINNER, TUESDAY 28 DEC 1999, 8 PM
 Event date: 1999-12-28
 Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/75623b7b-115d-11e3-83d5-0050568939ad
 PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/1999122802/lky19991228c.pdf
 
-4. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT TANJONG PAGAR GRC FAMILY DAY 2011, 23 APRIL 2011, 7:00 PM AT BUKIT MERAH VIEW
-Event date: 2011-04-23
-Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/81253f71-115d-11e3-83d5-0050568939ad
-PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20110502002/tpgrc_family_day_%28f%29.pdf
+17. ADDRESS BY MINISTER MENTOR LEE KUAN YEW AT THE ASIAN STRATEGY AND LEADERSHIP INSTITUTE'S "WORLD ETHICS AND INTEGRITY FORUM 2005" AT KUALA LUMPUR ON 28 APRIL 2005
+Event date: 2005-04-28
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/78ad7a52-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/2005042803/2005042803.pdf
 
-5. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT LAUNCH OF THE NEW CAAS AND THE CHANGI AIRPORT GROUP , 01 JULY 2009, 4:00 PM AT CHANGI AIRPORT TERMINAL 3
-Event date: 2009-07-01
-Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/803cbf8b-115d-11e3-83d5-0050568939ad
-PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20090708001/caaslaunch6f.pdf
-
-6. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT NARAYANA MURTHY'S BOOK LAUNCH OF "A BETTER INDIA: A BETTER WORLD", 11 MAY 2009, 5:35 PM AT 1 MEI CHIN ROAD
+18. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT NARAYANA MURTHY'S BOOK LAUNCH OF "A BETTER INDIA: A BETTER WORLD", 11 MAY 2009, 5:35 PM AT 1 MEI CHIN ROAD
 Event date: 2009-05-11
 Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/8023f350-115d-11e3-83d5-0050568939ad
 PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20090519002/mm11may09.pdf
 
-7. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT CLOSE OF THE SINGAPORE LEG OF THE JOURNEY OF THE YOUTH OLYMPIC FLAME AND OPENING OF THE SINGAPORE 2010 CITY CELEBRATION SITE, 13 AUGUST 2010, 7:30 PM AT MARINA BAY PROMENADE
-Event date: 2010-08-13
-Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/80dc548a-115d-11e3-83d5-0050568939ad
-PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20100823002/speech_by_mm_lee_13_aug_2010_730pm.pdf
+19. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT LAUNCH OF THE NEW CAAS AND THE CHANGI AIRPORT GROUP , 01 JULY 2009, 4:00 PM AT CHANGI AIRPORT TERMINAL 3
+Event date: 2009-07-01
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/803cbf8b-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20090708001/caaslaunch6f.pdf
+
+20. TRANSCRIPT OF MINISTER MENTOR LEE KUAN YEW’S INTERVIEW WITH SETH MYDANS OF NEW YORK TIMES & IHT ON 1 SEPTEMBER 2010
+Event date: 2010-09-01
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/80e4563e-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20100920006/transcript_of_minister_mentor_lee_kuan_yew.pdf
+
+21. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT TANJONG PAGAR GRC FAMILY DAY 2011, 23 APRIL 2011, 7:00 PM AT BUKIT MERAH VIEW
+Event date: 2011-04-23
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/81253f71-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20110502002/tpgrc_family_day_%28f%29.pdf
 
 Thank you,
 [Your name]

@@ -20,6 +20,46 @@ DATE = re.compile(r"^(?:(.+?)\s*\|\s*)?(\d{2}/\d{2}/\d{4})\s*$", re.M)
 RANGE = re.compile(r"(\d+)\s*[-–]\s*(\d+)\s+of\s+(\d+)\s+items", re.I)
 
 
+def normalize_record(metadata: dict[str, Any], url: str, position: int) -> dict[str, Any]:
+    flags = []
+    raw_date = str(metadata.get("covering_date") or "").strip()
+    event_date = ""
+    for pattern, output in (("%d/%m/%Y", "%Y-%m-%d"), ("%m/%Y", "%Y-%m"), ("%Y", "%Y")):
+        try:
+            event_date = datetime.datetime.strptime(raw_date, pattern).strftime(output)
+            break
+        except ValueError:
+            pass
+    if not event_date:
+        flags.append("missing-covering-date" if not raw_date else "unparsed-covering-date")
+    elif len(event_date) != 10:
+        flags.append("partial-covering-date")
+    title = str(metadata.get("title") or "").strip()
+    if not title:
+        flags.append("missing-title")
+    record_url = str(metadata.get("record_url") or "")
+    parts = urlsplit(record_url)
+    if parts.scheme == "https" and parts.netloc == "www.nas.gov.sg" and parts.path.startswith("/archivesonline/speeches/record-details/"):
+        identity = parts.path.rstrip("/").split("/")[-1]
+    else:
+        # An internal placeholder preserves the row, not an invented NAS ID/link.
+        identity = "unresolved-" + hashlib.sha256(f"{url}|{position}".encode()).hexdigest()[:20]
+        flags.append("missing-or-invalid-record-url")
+    speaker = str(metadata.get("speaker") or "").strip()
+    pdfs = list(metadata.get("pdf_urls") or [])
+    html = list(metadata.get("html_urls") or [])
+    return {"record_id": identity, "title": title, "speaker": speaker,
+            "event_date": event_date, "event_date_raw": raw_date,
+            "publication_date": "", "agency": str(metadata.get("agency") or "").strip(),
+            "record_url": record_url, "pdf_urls": pdfs, "html_urls": html,
+            "document_number_hint": "",
+            "eligible_for_review": speaker == "Lee, Kuan Yew" and bool(title and record_url and (pdfs or html)),
+            "selection_reason": "Speaker field matches; content/language/use still require review"
+                                if speaker == "Lee, Kuan Yew" else "No exact Lee speaker attribution in result metadata",
+            "review_status": "metadata-only", "permission_status": "unresolved",
+            "source_pages": [url], "duplicate_candidate_ids": [], "duplicate_reasons": {}, "metadata_flags": flags}
+
+
 def parse_page(text: str, url: str) -> tuple[list[dict[str, Any]], tuple[int, int, int]]:
     ranges = {tuple(map(int, match)) for match in RANGE.findall(text)}
     if len(ranges) != 1:
@@ -40,17 +80,8 @@ def parse_page(text: str, url: str) -> tuple[list[dict[str, Any]], tuple[int, in
         links = sorted(set(LINK.findall(section)))
         pdfs = [link for link in links if urlsplit(link).path.lower().endswith(".pdf")]
         html = [link for link in links if urlsplit(link).path.lower().endswith((".htm", ".html"))]
-        rows.append({"record_id": urlsplit(match[2]).path.rstrip("/").split("/")[-1],
-                     "title": match[1], "speaker": speaker,
-                     "event_date": datetime.datetime.strptime(date[2], "%d/%m/%Y").date().isoformat(),
-                     "publication_date": "", "agency": agency, "record_url": match[2],
-                     "pdf_urls": pdfs, "html_urls": html,
-                     "document_number_hint": "",
-                     "eligible_for_review": speaker == "Lee, Kuan Yew" and bool(pdfs or html),
-                     "selection_reason": "Speaker field matches; content/language/use still require review"
-                                         if speaker == "Lee, Kuan Yew" else "No exact Lee speaker attribution in result metadata",
-                     "review_status": "metadata-only", "permission_status": "unresolved",
-                     "source_pages": [url], "duplicate_candidate_ids": []})
+        rows.append(normalize_record({"title": match[1], "speaker": speaker, "covering_date": date[2],
+                                      "agency": agency, "record_url": match[2], "pdf_urls": pdfs, "html_urls": html}, url, position))
     return rows, (start, end, total)
 
 
@@ -72,14 +103,20 @@ def main(argv: list[str] | None = None) -> dict[str, Any]:
             parts = urlsplit(url)
             if parts.scheme != "https" or parts.netloc != "www.nas.gov.sg" or parts.path != "/archivesonline/speeches/search-result":
                 raise ValueError("Input is not a NAS speech search-results export")
-            rows, (start, end, total) = parse_page(page["text"], url)
+            if "records" in page:
+                start, end, total = (page["range"][key] for key in ("start", "end", "total"))
+                if not 1 <= start <= end <= total or len(page["records"]) != end - start + 1:
+                    raise ValueError("Structured record count disagrees with displayed page range")
+                rows = [normalize_record(record, url, position) for position, record in enumerate(page["records"])]
+            else:
+                rows, (start, end, total) = parse_page(page["text"], url)
             pages.append({"input": path.name, "sha256": hashlib.sha256(raw).hexdigest(),
                           "url": url, "start": start, "end": end, "observed_total": total})
             appearances += len(rows)
             for row in rows:
                 previous = records.get(row["record_id"])
                 if previous:
-                    for field in ("title", "speaker", "event_date", "agency"):
+                    for field in ("title", "speaker", "event_date", "event_date_raw", "agency"):
                         if previous[field] != row[field]:
                             raise ValueError(f"Conflicting {field} for {row['record_id']}; review exports")
                     for field in ("source_pages", "pdf_urls", "html_urls"):
@@ -88,15 +125,28 @@ def main(argv: list[str] | None = None) -> dict[str, Any]:
                     records[row["record_id"]] = row
     rows = list(records.values())
     for row in rows:
-        row["eligible_for_review"] = row["speaker"] == "Lee, Kuan Yew" and bool(row["pdf_urls"] or row["html_urls"])
+        row["eligible_for_review"] = (row["speaker"] == "Lee, Kuan Yew" and bool(row["title"])
+                                      and not row["record_id"].startswith("unresolved-")
+                                      and bool(row["pdf_urls"] or row["html_urls"]))
         links = row["pdf_urls"] + row["html_urls"]
         hints = {hint[1] for link in links if (hint := re.search(r"/pdfdoc/(\d{8,14})(?:/|\.htm)", link))}
         row["document_number_hint"] = next(iter(hints)) if len(hints) == 1 else ""
+    groups: dict[tuple[str, str], set[str]] = {}
     for row in rows:
+        keys = [("shared-attachment", link) for link in row["pdf_urls"] + row["html_urls"]]
         if row["document_number_hint"]:
-            row["duplicate_candidate_ids"] = [other["record_id"] for other in rows
-                                              if other["record_id"] != row["record_id"]
-                                              and other["document_number_hint"] == row["document_number_hint"]]
+            keys.append(("shared-document-number-hint", row["document_number_hint"]))
+        if row["title"] and row["speaker"] and row["event_date"]:
+            title = "".join(char for char in row["title"].casefold() if char.isalnum())
+            keys.append(("same-title-speaker-date", json.dumps([title, row["speaker"], row["event_date"]])))
+        for key in keys:
+            groups.setdefault(key, set()).add(row["record_id"])
+    for (reason, _), identities in groups.items():
+        for identity in identities:
+            for other in sorted(identities - {identity}):
+                records[identity]["duplicate_reasons"].setdefault(other, []).append(reason)
+    for row in rows:
+        row["duplicate_candidate_ids"] = sorted(row["duplicate_reasons"])
     totals = {page["observed_total"] for page in pages}
     # Page ranges alone cannot prove completeness: different queries may overlap
     # or shift while browsing. Completion requires an independently checked crawl.
@@ -104,16 +154,18 @@ def main(argv: list[str] | None = None) -> dict[str, Any]:
               "pages_imported": len(pages), "record_appearances": appearances,
               "distinct_records": len(rows), "repeated_record_appearances": appearances - len(rows),
               "eligible_for_review": sum(row["eligible_for_review"] for row in rows),
-              "other_or_uncertain_attribution": sum(not row["eligible_for_review"] for row in rows),
+              "other_or_uncertain_attribution": sum(row["speaker"] != "Lee, Kuan Yew" for row in rows),
+              "records_with_metadata_flags": sum(bool(row["metadata_flags"]) for row in rows),
+              "duplicate_candidate_records": sum(bool(row["duplicate_candidate_ids"]) for row in rows),
               "sources_approved_for_serving": 0, "pages": pages}
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "catalogue.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n")
     (args.output / "summary.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     with (args.output / "catalogue.csv").open("w", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(file, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         for row in rows:
-            values = {key: json.dumps(value, ensure_ascii=False) if isinstance(value, list) else str(value)
+            values = {key: json.dumps(value, ensure_ascii=False) if isinstance(value, (list, dict)) else str(value)
                       for key, value in row.items()}
             # Quoting CSV alone does not prevent spreadsheet formula execution.
             writer.writerow({key: "'" + value if value.startswith(("=", "+", "-", "@", "\t", "\r")) else value
