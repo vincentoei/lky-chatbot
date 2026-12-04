@@ -4,7 +4,7 @@ The Next.js → FastAPI → OpenRouter chatbot uses dense retrieval over **272 s
 
 Answers use an LKY persona interpretation, cite historical claims, label extrapolations and acknowledge evidence limits. Memoir excerpts and periodical articles remain absent. The first expansion milestone is integrated locally; the enlarged index has not been pushed or deployed. The owner accepts the current corpus as sufficient; expansion to 1,000+ is optional future work. Of the 170 HTML files supplied through the owner’s browser session, 139 were admitted after passage review. Hybrid retrieval, current-chat follow-ups and full held-out evaluation remain in their existing tickets.
 
-Try: “What economic priorities did Lee emphasize to Carter in October 1977?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [issue #4 current acceptance evidence](docs/evidence/issue-4-nas/batch-003.md). The real index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
+Try: “What economic priorities did Lee emphasize to Carter in October 1977?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [issue #4 current acceptance evidence](docs/evidence/issue-4-nas/pre-pr.md). The real index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
 
 ## Local setup
 

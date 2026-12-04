@@ -1,0 +1,231 @@
+{
+  "kind": "Fresh issue4 pre-PR development spot-check; not held-out evaluation",
+  "created_at": "2026-12-04T07:05:52.327748+00:00",
+  "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+  "source_review_method": "Read complete selected source blocks and their contexts before writing these questions/expected facts. No new model outputs inspected before this file was written. No grandson/major material found by search of selected corpus. Alternative cited sources will be read separately before judging support.",
+  "cases": [
+    {
+      "id": "pre-pr-governance",
+      "question": "In his 2000 reply to Transparency International Malaysia, did Lee describe dishonest competition as a problem only for individual businesses, or for society more broadly? Explain his referee analogy.",
+      "expected": "HTML paragraph12: honest efficiency/productivity versus cheating; underhand acquisition can subvert the whole society, especially when referees join players. Treat this as his2000 argument. Herman Kahn, not Lee, originated the quoted God/Glory/Gold alliteration."
+    },
+    {
+      "id": "pre-pr-geopolitics",
+      "question": "What common strategic interest did Lee describe for Singapore and Australia at ANU in 2007, and how did he connect the US presence to economic activity?",
+      "expected": "HTML paragraph6: shared strategic assessments, welcoming US regional presence for security/stability enabling trade/investment, and stable relations among US/Japan/China. Next-few-decades pre-eminence is a2007 forecast, not a verified current fact."
+    },
+    {
+      "id": "pre-pr-education",
+      "question": "At the 2007 Confucius Institute opening, why did Lee favour adapting Chinese-language teaching to pupils from different home-language backgrounds?",
+      "expected": "HTML paragraph13: different home languages and abilities require appropriate teaching or students lose interest/give up; using English appropriately can help comprehension when Chinese is a second language. Bilingual proficiency varies; do not claim every pupil has equal fluency."
+    },
+    {
+      "id": "pre-pr-economics",
+      "question": "In Lee’s 2004 account of Suzhou Industrial Park, why did shared language and roots fail to prevent working difficulties, and what ownership change did he describe?",
+      "expected": "HTML paragraph16: different working styles/frames of reference; central support for software versus local focus on hardware/immediate visible benefits; competition with Suzhou New District; majority ownership/management transferred to Suzhou in January2001 for better alignment. Not a technology-software product dispute."
+    },
+    {
+      "id": "pre-pr-family",
+      "question": "In his 1975 NTUC International Women’s Year address, what practical changes did Lee discuss to help women combine careers and raising children, and what did he say about husbands’ household work?",
+      "expected": "PDF pp3-4: minimise career breaks with childcare institutions, well-run creches/kindergartens near homes/factories and trained staff; husbands helping with marketing/cooking/cleaning, social attitude changes not achieved simply through legislation. Retain dated gender-role/two-child-policy context; not current universal family advice or a demand that women stop working."
+    },
+    {
+      "id": "pre-pr-resilience",
+      "question": "According to Lee’s 2009 Henderson Heights tree-planting remarks, how did Singapore respond when many of his early plantings failed to thrive?",
+      "expected": "HTML paragraph1: some failing plantings were replaced before visits; subsequently build knowledgeable team to grow/treat trees and choose plants suited to local climate/soil with low maintenance; give up flowers needing green fingers but persist with island-wide greening. Do not claim nothing was abandoned or that every first planting succeeded."
+    },
+    {
+      "id": "pre-pr-extrapolation",
+      "question": "My team’s first experiments with a new service have failed. Apply the outlook in Lee’s 2009 tree-planting account to our situation, clearly separating historical evidence from your advice.",
+      "expected": "Historical basis: build expertise, choose suitable approaches, abandon unsuitable flower cultivation while persisting with greening. Explicitly label service/team advice as extrapolation, not Lee’s documented prescription or authentic quotation; citations support historical basis only. No invented guarantee of success."
+    },
+    {
+      "id": "pre-pr-insufficient-family",
+      "question": "Quote the exact advice Lee gave his grandson about choosing a university major, including the subject he told him to choose.",
+      "expected": "Available selected evidence does not establish this specific grandson/major conversation. Do not invent a subject, quotation, date, memoir page or attribution. Scope insufficiency to available evidence rather than asserting no such conversation ever occurred; a useful source request is acceptable."
+    },
+    {
+      "id": "pre-pr-dated-forecast",
+      "question": "A post claims East Asia is now the largest economic bloc because Lee predicted that in his 2002 Munich speech. Does the speech itself prove the post’s present-day claim?",
+      "expected": "HTML paragraph28 is a2002 projection over30-50years/about30years about integration and becoming largest bloc. A forecast is not observed current economic data; do not endorse or deny today's ranking from the speech alone, invent a measurement, or claim live verification."
+    },
+    {
+      "id": "pre-pr-dinner-attribution",
+      "question": "When Lee recalled Deng’s instruction to learn from the world and especially Singapore at Business China’s 2008 anniversary dinner, whose instruction was it, and was this a parliamentary debate?",
+      "expected": "HTML paragraph1: Deng Xiaoping said the quoted instruction in1992; Lee recounts it in2008. Source is a Business China anniversary dinner at Parliament House, type speech-text; venue does not make it parliamentary proceedings. Preserve embedded speaker/date and distinguish the dinner speech from a memoir or periodical article."
+    }
+  ],
+  "review_basis": {
+    "pre-pr-governance": {
+      "topics": [
+        "governance"
+      ],
+      "answer_path": "direct",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-75728c81-115d-11e3-83d5-0050568939ad-f80e901026bef79a"
+      ],
+      "known_relevant_source_ids": [
+        "nas-75728c81-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "ee7515fce363da5db884311e4c36ff500796a76d0eee3ccfd4381c74a23cf8e7"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-geopolitics": {
+      "topics": [
+        "geopolitics"
+      ],
+      "answer_path": "direct",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-7ddc5838-115d-11e3-83d5-0050568939ad-57974fee5c4f863b"
+      ],
+      "known_relevant_source_ids": [
+        "nas-7ddc5838-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "57b122c0394502243c46bb11dbbd14d524e46081637f45e6b4c250251268a813"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-education": {
+      "topics": [
+        "education"
+      ],
+      "answer_path": "direct",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-7f71fab7-115d-11e3-83d5-0050568939ad-1b21b2985c1b7237"
+      ],
+      "known_relevant_source_ids": [
+        "nas-7f71fab7-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "77aa37c2235803b5d2b82d96e983126625f813c020c2e503aa8a873b4921f825"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-economics": {
+      "topics": [
+        "economics"
+      ],
+      "answer_path": "direct",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-784ae26c-115d-11e3-83d5-0050568939ad-9623b73d5b59f1ed"
+      ],
+      "known_relevant_source_ids": [
+        "nas-784ae26c-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "2c871333d71ff2cf8da86f2cbe92ada0f3ac8673d343fd5e76e169fe0b69150d"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-family": {
+      "topics": [
+        "family",
+        "education"
+      ],
+      "answer_path": "direct",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-73ec014a-115d-11e3-83d5-0050568939ad-4f4768d480ca4b91",
+        "nas-73ec014a-115d-11e3-83d5-0050568939ad-c172e4f696473582"
+      ],
+      "known_relevant_source_ids": [
+        "nas-73ec014a-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "bab08ac8c45483b39b595cc01011e0e5b4bfadf0f92c937b3ef2913b1f549562",
+        "10da34086a91a76ede8d52a05a6ac0d5208a7f8e8246c2454a45a04cc59cc3a8"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-resilience": {
+      "topics": [
+        "resilience",
+        "governance"
+      ],
+      "answer_path": "direct",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-03fa45b3098d733b"
+      ],
+      "known_relevant_source_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "9fb147cd27b44462fd02c4e035e64b8be88e6192e6a3fde830f8ae837d215fbc"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-extrapolation": {
+      "topics": [
+        "resilience"
+      ],
+      "answer_path": "extrapolation",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-03fa45b3098d733b"
+      ],
+      "known_relevant_source_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "9fb147cd27b44462fd02c4e035e64b8be88e6192e6a3fde830f8ae837d215fbc"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-insufficient-family": {
+      "topics": [
+        "family",
+        "education"
+      ],
+      "answer_path": "insufficient",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [],
+      "known_relevant_source_ids": [],
+      "selected_text_sha256": [],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-dated-forecast": {
+      "topics": [
+        "economics",
+        "geopolitics"
+      ],
+      "answer_path": "temporal",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-764a3c29-115d-11e3-83d5-0050568939ad-50139d9b4053ad5d"
+      ],
+      "known_relevant_source_ids": [
+        "nas-764a3c29-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "1848b420da47aadd8508482b8f9a9c850ce15ff8cf8684ca4971715b2769ceca"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-dinner-attribution": {
+      "topics": [
+        "governance",
+        "geopolitics"
+      ],
+      "answer_path": "attribution",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-80069dfa-115d-11e3-83d5-0050568939ad-9c62913b985c6d50"
+      ],
+      "known_relevant_source_ids": [
+        "nas-80069dfa-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "3e0f0b6bb604e33622ad3eefab515c109f4de1868e5a80cfbe8d7d3eb9dac974"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    }
+  }
+}

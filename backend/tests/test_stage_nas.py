@@ -166,3 +166,25 @@ def test_html_selections_retain_paragraph_locators_and_reject_changed_original_b
     with pytest.raises(ValueError, match='pinned HTML/text changed'):
         main(args)
     assert manifest.read_bytes() == before
+
+
+def test_restaging_existing_source_preserves_manifest_order_for_exact_rebuilds(tmp_path):
+    from stage_nas import main
+    from tests.test_prepare import write_manifest
+
+    cache, ledger, plan = write_review(tmp_path)
+    output = tmp_path / 'corpus'
+    output.mkdir()
+    manifest = write_manifest(output)
+    args = ['--cache', str(cache), '--ledger', str(ledger), '--plan', str(plan),
+            '--output', str(output), '--merge']
+    main(args)
+    data = json.loads(manifest.read_text())
+    first = data['sources'][0]
+    later = {**first, 'id': 'later-source', 'file': 'later.json'}
+    (output / later['file']).write_bytes((output / first['file']).read_bytes())
+    data['sources'].append(later)
+    manifest.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n')
+    before = manifest.read_bytes()
+    main(args)
+    assert manifest.read_bytes() == before

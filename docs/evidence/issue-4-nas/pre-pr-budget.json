@@ -1,0 +1,14 @@
+{
+  "before": {
+    "limit": 10,
+    "limit_remaining": 8.11985003,
+    "usage": 1.88014997
+  },
+  "observed_after": {
+    "limit": 10,
+    "limit_remaining": 7.90032867,
+    "usage": 2.09967133
+  },
+  "observed_usage_difference_usd": 0.2195213600000001,
+  "note": "Provider accounting can lag and snapshots are not a final invoice. Earlier per-run zero deltas do not mean free generation; do not sum them. There were 22 captured local chat calls, each requiring a query embedding and allowing up to two generation attempts under existing retry limits, plus two new passage embeddings. The $4 reviewer reserve remains. Broad evaluation/deployment checks were not run."
+}

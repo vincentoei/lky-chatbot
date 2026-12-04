@@ -143,14 +143,16 @@ def stage(ledger_path: Path, plan_path: Path, cache: Path, output: Path,
     existing: list[Source] = []
     manifest_path = output / "manifest.json"
     if merge and manifest_path.exists():
-        batch_ids = {source.id for source in sources}
-        existing = [Source.model_validate(row) for row in json.loads(manifest_path.read_text())["sources"]
-                    if row["id"] not in batch_ids]
+        existing = [Source.model_validate(row) for row in json.loads(manifest_path.read_text())["sources"]]
+    replacements = {source.id: source for source in sources}
+    combined = [replacements.get(source.id, source) for source in existing]
+    existing_ids = {source.id for source in existing}
+    combined.extend(source for source in sources if source.id not in existing_ids)
     # Validate the whole batch before writing text or replacing an existing manifest.
     for filename, raw in files.items():
         output.mkdir(parents=True, exist_ok=True)
         (output / filename).write_bytes(raw)
-    save_json(manifest_path, {"sources": [source.model_dump() for source in existing + sources]})
+    save_json(manifest_path, {"sources": [source.model_dump() for source in combined]})
     return {"scope": "Manually selected passages, not complete source transcripts or an independent historical fact audit",
             "sources_staged": len(sources), "blocks_staged": sum(row["blocks"] for row in summaries),
             "passages_staged": sum(row["passages"] for row in summaries),

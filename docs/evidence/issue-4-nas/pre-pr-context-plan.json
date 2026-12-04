@@ -1,0 +1,57 @@
+{
+  "access_date": "2026-12-04",
+  "sources": [
+    {
+      "record_id": "764a3c29-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "6a94500a31a5dae0280f0f4fc3e324a32b20b14ac00a8a87c063e712ae6d4416",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2002-06-07: Historical forecast at the Munich Economic Summit. The first sentence projects a regional value chain in 30 to 50 years. The final sentence predicts closer integration over the next 30 years and that the region will emerge as the largest economic bloc. Keep these clauses and their time windows distinct; do not attach the first sentence’s 30-to-50-year wording as a verbatim qualifier to the final largest-bloc claim. Neither forecast establishes a measured contemporary ranking.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2002 projection of East Asian integration over thirty to fifty years; not a verified outcome or contemporary ranking. Pre-PR source rereview distinguished the first sentence’s value-chain horizon from the final sentence’s integration/largest-bloc projection; original paragraph wording is unchanged.",
+          "parts": [
+            {
+              "paragraph": 28,
+              "start": 0,
+              "end": 636
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80780135-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "519d485b8e8896d4e8b199f635fbc464d90c09a76f679c45bdf85ebe6b9afa6c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-11-08: Lee recalls replacing failed early tree plantings, building tree-care expertise, choosing species suited to local climate/soil, and abandoning flowers because they needed people with green fingers. He says greening continued throughout the island, not only in the city centre and better-off areas. This is a location contrast; he does not state that ease, publicity, visibility or a lack of capability at scale motivated these choices. Specific business/team applications are extrapolations, not recorded prescriptions.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. November 2009 recollection of failed early tree planting, building expertise and persisting with island-wide greening. Pre-PR rereview preserves the exact location contrast and does not assign unstated motives or a staffing-capacity explanation.",
+          "parts": [
+            {
+              "paragraph": 1,
+              "start": 0,
+              "end": 685
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

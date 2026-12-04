@@ -1,6 +1,6 @@
 # Historical evidence and source review
 
-Current local artifact: **272 sources / 302 passages**, including **267 NAS historical sources / 287 passages** and the unchanged five FRUS records / 15 passages. The next batches added 107 PDF excerpts and 139 HTML paragraphs after comparison with the first NAS snapshot. Source types remain explicit: an archive précis, film script, comments and written message are not relabelled as certified verbatim interviews or memoirs. [Current acceptance evidence](../../docs/evidence/issue-4-nas/batch-003.md) records the acquisition inventory, source review, resource/retrieval comparison, answer checks and remaining limits. The owner confirmed that NAS permission covers additional sources; the basis is recorded in expansion-permission.json.
+Current local artifact: **272 sources / 302 passages**, including **267 NAS historical sources / 287 passages** and the unchanged five FRUS records / 15 passages. The next batches added 107 PDF excerpts and 139 HTML paragraphs after comparison with the first NAS snapshot. Source types remain explicit: an archive précis, film script, comments and written message are not relabelled as certified verbatim interviews or memoirs. [Current acceptance evidence](../../docs/evidence/issue-4-nas/pre-pr.md) records the acquisition inventory, source review, resource/retrieval comparison, answer checks and remaining limits. The owner confirmed that NAS permission covers additional sources; the basis is recorded in expansion-permission.json.
 
 ## First NAS batch (historical snapshot)
 
@@ -104,3 +104,14 @@ uv run --no-env-file --directory backend python stage_nas.py --output corpus --m
 ```
 
 The raw export and full HTML/text caches remain ignored. A fresh clone can use the committed reviewed excerpts directly without these private files. Source type and event date describe the archived occasion; embedded quotations may have a different speaker or original date, explicitly retained in each passage context.
+
+## Apply the pre-PR context clarification
+
+The two observed development ambiguities and corrected contexts are recorded in [pre-pr.md](../../docs/evidence/issue-4-nas/pre-pr.md). After reproducing earlier batches, apply this existing-source update to recover the current contexts; all archival wording is unchanged. Staging preserves existing manifest order.
+
+```bash
+uv run --no-env-file --directory backend python stage_nas.py --output corpus --merge \
+  --ledger ../docs/evidence/issue-4-nas/pre-pr-context-ledger.json \
+  --plan ../docs/evidence/issue-4-nas/pre-pr-context-plan.json \
+  --permission ../docs/evidence/issue-4-nas/pre-pr-context-permission.json
+```

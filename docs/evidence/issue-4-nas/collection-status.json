@@ -72,5 +72,7 @@
     "accepted_sources": 272,
     "accepted_passages": 302,
     "numerical_target_claimed_achieved": false
-  }
+  },
+  "pre_pr_evidence": "pre-pr.md",
+  "current_index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347"
 }

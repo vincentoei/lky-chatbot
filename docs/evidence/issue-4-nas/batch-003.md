@@ -1,4 +1,6 @@
-# Issue #4 — HTML expansion and current acceptance evidence
+# Issue #4 — HTML expansion acceptance snapshot
+
+[pre-pr.md](pre-pr.md) records the subsequent fresh development check, two context clarifications and current artifact hash. Counts and captures below describe this earlier expansion snapshot.
 
 The local branch `feat/issue-4-evidence-boundaries` now contains **272 sources / 302 passages**: **267 NAS historical sources / 287 passages** and the unchanged **five FRUS records / 15 passages**. The owner supplied all **170 HTML attachments** requested by the exporter. Offline import succeeded; **139 sources / 139 complete selected paragraphs** were reviewed and admitted, and **31 records remain deferred**. The prior PDF expansion added 107 sources; its historical evidence remains in [batch-002.md](batch-002.md).
 

@@ -1,0 +1,39 @@
+{
+  "sources": 272,
+  "passages": 302,
+  "embedded": 2,
+  "reused": 300,
+  "unchanged_rebuild": {
+    "embedded": 0,
+    "reused": 302
+  },
+  "bytes": 10620786,
+  "sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+  "previous_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+  "unchanged_passage_objects_and_vectors": 300,
+  "all_archival_passage_texts_unchanged": true,
+  "changes": [
+    {
+      "source_id": "nas-764a3c29-115d-11e3-83d5-0050568939ad",
+      "before_passage_id": "nas-764a3c29-115d-11e3-83d5-0050568939ad-50139d9b4053ad5d",
+      "after_passage_id": "nas-764a3c29-115d-11e3-83d5-0050568939ad-e89cf1e079eeb17d",
+      "source_text_unchanged": true,
+      "before_context": "2002-06-07: June 2002 projection of East Asian integration over thirty to fifty years; not a verified outcome or contemporary ranking.",
+      "after_context": "2002-06-07: Historical forecast at the Munich Economic Summit. The first sentence projects a regional value chain in 30 to 50 years. The final sentence predicts closer integration over the next 30 years and that the region will emerge as the largest economic bloc. Keep these clauses and their time windows distinct; do not attach the first sentence’s 30-to-50-year wording as a verbatim qualifier to the final largest-bloc claim. Neither forecast establishes a measured contemporary ranking."
+    },
+    {
+      "source_id": "nas-80780135-115d-11e3-83d5-0050568939ad",
+      "before_passage_id": "nas-80780135-115d-11e3-83d5-0050568939ad-03fa45b3098d733b",
+      "after_passage_id": "nas-80780135-115d-11e3-83d5-0050568939ad-0adc98e292d267da",
+      "source_text_unchanged": true,
+      "before_context": "2009-11-08: November 2009 recollection of failed early tree planting, building expertise and persisting with island-wide greening.",
+      "after_context": "2009-11-08: Lee recalls replacing failed early tree plantings, building tree-care expertise, choosing species suited to local climate/soil, and abandoning flowers because they needed people with green fingers. He says greening continued throughout the island, not only in the city centre and better-off areas. This is a location contrast; he does not state that ease, publicity, visibility or a lack of capability at scale motivated these choices. Specific business/team applications are extrapolations, not recorded prescriptions."
+    }
+  ],
+  "embedding": {
+    "model": "openai/text-embedding-3-small",
+    "dimensions": 1536
+  },
+  "first_fix_snapshot_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+  "embedding_calls": "Two successive one-passage rebuilds; each reused301embeddings. Final unchanged rebuild reused302 with no provider key."
+}

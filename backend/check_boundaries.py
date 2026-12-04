@@ -88,21 +88,32 @@ async def budget() -> dict[str, Any]:
     return {key: data.get(key) for key in ("limit", "limit_remaining", "usage")}
 
 
-async def run(output: Path, selected: str | None, *, nas_only: bool = False, growth_only: bool = False, html_only: bool = False) -> None:
+async def run(output: Path, selected: str | None, *, nas_only: bool = False, growth_only: bool = False, html_only: bool = False, cases_file: Path | None = None) -> None:
     before = await budget()
     if before["limit_remaining"] is None or before["limit_remaining"] < 4.25:
         raise ValueError("Insufficient verified budget above reviewer reserve")
     original_path = Path(os.getenv("INDEX_PATH", "data/index.json"))
     raw = original_path.read_bytes()
+    cases = CASES
+    if cases_file is not None:
+        payload = json.loads(cases_file.read_text())
+        if payload["corpus_sha256"] != digest(raw):
+            raise ValueError("Development case labels do not match the selected corpus")
+        cases = [(row["id"], row["question"], row["expected"]) for row in payload["cases"]]
+        if (not cases or any(not isinstance(value, str) or not value.strip() for case in cases for value in case)
+                or len({case[0] for case in cases}) != len(cases)):
+            raise ValueError("Development cases require unique IDs and nonempty question/expected strings")
     report: dict[str, Any] = {"at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
                               "kind": "development; human support review required; not held-out evaluation",
                               "budget_before": before, "max_incremental_cost_usd": 0.25,
                               "corpus_sha256": digest(raw), "results": []}
+    if cases_file is not None:
+        report["cases_file_sha256"] = digest(cases_file.read_bytes())
     output.parent.mkdir(parents=True, exist_ok=True)
     os.environ["API_ACCESS_TOKEN"] = "local-development-only"
     os.environ["DEMO_ENABLED"] = "true"
     with tempfile.TemporaryDirectory() as temporary:
-        for identity, question, expected in CASES:
+        for identity, question, expected in cases:
             if selected and identity != selected:
                 continue
             if nas_only and not identity.startswith("nas-"):
@@ -152,5 +163,6 @@ if __name__ == "__main__":
     group.add_argument("--nas-only", action="store_true", help="Run only the eight first-batch NAS development cases")
     group.add_argument("--growth-only", action="store_true", help="Run only the six expansion development cases")
     group.add_argument("--html-only", action="store_true", help="Run only the seven reviewed HTML development cases")
+    group.add_argument("--cases-file", type=Path, help="Run corpus-pinned reviewed cases from a JSON file")
     args = parser.parse_args()
-    asyncio.run(run(args.output, args.case, nas_only=args.nas_only, growth_only=args.growth_only, html_only=args.html_only))
+    asyncio.run(run(args.output, args.case, nas_only=args.nas_only, growth_only=args.growth_only, html_only=args.html_only, cases_file=args.cases_file))

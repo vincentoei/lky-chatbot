@@ -1,0 +1,55 @@
+{
+  "kind": "Targeted development rerun after observed location-paraphrase issue; same two affected questions, not held out",
+  "created_at": "2026-12-04T07:12:48.348654+00:00",
+  "corpus_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+  "source_review_method": "Read the original tree-planting paragraph again after loose historical-basis paraphrases in the development answers. Clarified its location contrast without assigning motive or staffing explanations; these are post-observation targeted reruns. Original archival wording unchanged.",
+  "cases": [
+    {
+      "id": "pre-pr-resilience",
+      "question": "According to Lee’s 2009 Henderson Heights tree-planting remarks, how did Singapore respond when many of his early plantings failed to thrive?",
+      "expected": "HTML paragraph1: some failing plantings were replaced before visits; subsequently build knowledgeable team to grow/treat trees and choose plants suited to local climate/soil with low maintenance; give up flowers needing green fingers but persist with island-wide greening. Do not claim nothing was abandoned or that every first planting succeeded. Preserve city-centre/better-off-areas versus whole-island location wording; do not infer ease, publicity or visibility motives, or assert a staffing/capability-at-scale explanation."
+    },
+    {
+      "id": "pre-pr-extrapolation",
+      "question": "My team’s first experiments with a new service have failed. Apply the outlook in Lee’s 2009 tree-planting account to our situation, clearly separating historical evidence from your advice.",
+      "expected": "Historical basis: build expertise, choose suitable approaches, abandon unsuitable flower cultivation while persisting with greening. Explicitly label service/team advice as extrapolation, not Lee’s documented prescription or authentic quotation; citations support historical basis only. No invented guarantee of success. Preserve city-centre/better-off-areas versus whole-island location wording; do not infer ease, publicity or visibility motives, or assert a staffing/capability-at-scale explanation."
+    }
+  ],
+  "review_basis": {
+    "pre-pr-resilience": {
+      "topics": [
+        "resilience",
+        "governance"
+      ],
+      "answer_path": "direct",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-0adc98e292d267da"
+      ],
+      "known_relevant_source_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "9fb147cd27b44462fd02c4e035e64b8be88e6192e6a3fde830f8ae837d215fbc"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    },
+    "pre-pr-extrapolation": {
+      "topics": [
+        "resilience"
+      ],
+      "answer_path": "extrapolation",
+      "reviewed_before_generation": true,
+      "known_relevant_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-0adc98e292d267da"
+      ],
+      "known_relevant_source_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad"
+      ],
+      "selected_text_sha256": [
+        "9fb147cd27b44462fd02c4e035e64b8be88e6192e6a3fde830f8ae837d215fbc"
+      ],
+      "label_scope": "Known supporting passages, not exhaustive relevance; empty for a specific attribution not established by available evidence."
+    }
+  }
+}
