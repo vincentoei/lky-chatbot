@@ -51,6 +51,27 @@ class Budget:
         spent = snapshot['usage'] - ledger['before']['usage']
         if spent < 0 or spent + NEXT_REQUEST_ALLOWANCE_USD > EVALUATION_CAP_USD:
             raise ValueError('Evaluation allocation exhausted or key usage reset')
+        prior_usage = ledger.get('prior_project_usage_usd', 0)
+        if (not isinstance(prior_usage, (float, int)) or isinstance(prior_usage, bool)
+                or not math.isfinite(prior_usage) or prior_usage < 0):
+            raise ValueError('Finite prior project usage required')
+        project_remaining = 10 - prior_usage - snapshot['usage']
+        if project_remaining < 4 + NEXT_REQUEST_ALLOWANCE_USD:
+            raise ValueError('Insufficient combined project allowance for reviewer reserve and next request')
+        snapshot['project_allowance_remaining'] = project_remaining
+        async with httpx.AsyncClient(transport=self.transport, timeout=15) as client:
+            response = await client.get('https://openrouter.ai/api/v1/credits', headers={
+                'Authorization': f"Bearer {os.environ['OPENROUTER_API_KEY']}"})
+            response.raise_for_status()
+        credits = response.json()['data']
+        totals = [credits.get(field) for field in ('total_credits', 'total_usage')]
+        if any(not isinstance(value, (float, int)) or isinstance(value, bool)
+               or not math.isfinite(value) or value < 0 for value in totals):
+            raise ValueError('Finite account credit metadata required to verify reviewer reserve')
+        account_remaining = totals[0] - totals[1]
+        if account_remaining < 4 + NEXT_REQUEST_ALLOWANCE_USD:
+            raise ValueError('Insufficient account credit for reviewer reserve and next request')
+        snapshot['account_credit_remaining'] = account_remaining
         ledger['observations'].append({'at': now(), **snapshot, 'observed_increment_usd': spent})
         save_json(self.path, ledger)
         return snapshot
@@ -111,19 +132,58 @@ def freeze(args: argparse.Namespace, index: DenseIndex) -> dict[str, Any]:
     serving = json.loads(json.dumps(current))
     serving['code_sha256'].pop('evaluate_answers.py')
     cases, _ = load_cases(args.cases, args.index)
-    expected = {(case.id, mode) for case in cases.cases if case.split == 'development'
+    prior_cases = cases
+    prior_cases_path = args.cases
+    if args.retests:
+        if args.prior_cases is None:
+            raise ValueError('Follow-up retests require --prior-cases')
+        prior_cases, _ = load_cases(args.prior_cases, args.index)
+        prior_cases_path = args.prior_cases
+        # This narrow reuse is only for a resolver/harness correction. Any
+        # generator, prompt, corpus or retrieval change needs a full new pass.
+        prior['code_sha256'].pop('conversation.py')
+        serving['code_sha256'].pop('conversation.py')
+    expected = {(case.id, mode) for case in prior_cases.cases if case.split == 'development'
                 for mode in ('prompt-only', 'dense', 'hybrid')}
     actual = {(row['id'], row['mode']) for row in development['results']}
     if (development['split'] != 'development' or prior != serving or actual != expected
-            or development['cases_sha256'] != digest(args.cases.read_bytes())
+            or development['cases_sha256'] != digest(prior_cases_path.read_bytes())
             or len(development['results']) != 60 or not all(row['complete'] for row in development['results'])):
         raise ValueError('Freeze requires complete 20-case, three-mode development on the current configuration')
+    provenance: dict[str, Any] = {}
+    if args.retests:
+        retests = json.loads(args.retests.read_text())
+        old_rows = {(row['id'], row['mode']): row for row in development['results']}
+        current_cases = {case.id: case for case in cases.cases if case.split == 'development'}
+        affected = {case.id for case in current_cases.values() if case.history or any(
+            (case.id, mode) not in old_rows
+            or old_rows[(case.id, mode)]['question'] != case.question
+            or old_rows[(case.id, mode)].get('history', []) != [turn.model_dump() for turn in case.history]
+            or old_rows[(case.id, mode)]['expected'] != case.expected
+            for mode in ('prompt-only', 'dense', 'hybrid'))}
+        required = {(identity, mode) for identity in affected for mode in ('prompt-only', 'dense', 'hybrid')}
+        rows = retests['results']
+        if (retests['split'] != 'development' or retests['configuration'] != current
+                or retests['cases_sha256'] != digest(args.cases.read_bytes())
+                or len(rows) != len(required) or {(row['id'], row['mode']) for row in rows} != required
+                or not all(row['complete'] for row in rows)):
+            raise ValueError('Current three-mode retests required for every follow-up or changed development case')
+        for row in rows:
+            case = current_cases[row['id']]
+            if (row['question'] != case.question or row['expected'] != case.expected
+                    or row['history'] != [turn.model_dump() for turn in case.history]):
+                raise ValueError('Development retests do not match the current case inputs')
+        provenance = {'development_retests_sha256': digest(args.retests.read_bytes()),
+                      'prior_cases_sha256': digest(prior_cases_path.read_bytes()),
+                      'development_retested_cases': sorted(affected),
+                      'development_scope': 'Historical full development pass plus current three-mode follow-up/new-case retests; not a full new 60-answer pass'}
     return {'frozen_at': now(), 'cases_sha256': digest(args.cases.read_bytes()),
             'development_sha256': digest(args.development.read_bytes()), 'selected_mode': args.mode,
             'development_runner_sha256': prior_runner,
             'selection_rationale': args.rationale, 'configuration': current,
             'human_review_status': 'pending; this manifest records an agent-selected candidate, not human approval',
-            'held_out_tuning': 'none at freeze time; disclose any later changes as development'}
+            'held_out_tuning': 'none on this case file\'s held-out subset at freeze; disclose previously exposed cases used for development',
+            **provenance}
 
 
 async def answers(args: argparse.Namespace, cases: EvaluationSet, index: DenseIndex,
@@ -132,6 +192,14 @@ async def answers(args: argparse.Namespace, cases: EvaluationSet, index: DenseIn
         raise ValueError('Generation requires explicit --paid and --ledger')
     current = configuration(index)
     modes = ['prompt-only', 'dense', 'hybrid']
+    selected = [case for case in cases.cases if case.split == args.split]
+    if args.case_ids:
+        if args.split == 'held-out':
+            raise ValueError('Held-out runs must use the complete frozen set')
+        wanted = set(args.case_ids)
+        if not wanted.issubset({case.id for case in selected}):
+            raise ValueError('Unknown development case selection')
+        selected = [case for case in selected if case.id in wanted]
     frozen = None
     if args.split == 'held-out':
         frozen = require_freeze(args, index)
@@ -141,6 +209,7 @@ async def answers(args: argparse.Namespace, cases: EvaluationSet, index: DenseIn
                               'cases_sha256': digest(args.cases.read_bytes()), 'configuration': current,
                               'review_status': 'human evidence review required; no automatic quality grades',
                               'freeze_sha256': digest(args.freeze.read_bytes()) if frozen else None,
+                              'case_selection': [case.id for case in selected],
                               'budget_before': await guard.check(), 'results': []}
     save_json(args.output, report)
     # Only this local process is enabled; never reconfigure a remote deployment.
@@ -149,7 +218,7 @@ async def answers(args: argparse.Namespace, cases: EvaluationSet, index: DenseIn
     os.environ['DEMO_ENABLED'] = 'true'
     original_mode = os.environ.get('RETRIEVAL_MODE')
     try:
-        for case in (case for case in cases.cases if case.split == args.split):
+        for case in selected:
             for mode in modes:
                 await guard.check()
                 started = time.perf_counter()
@@ -211,8 +280,12 @@ def main(argv: list[str] | None = None, *, transport: httpx.AsyncBaseTransport |
         if name == 'retrieval':
             command.add_argument('--query-vectors', type=Path, required=True)
             command.add_argument('--repeat', type=int, choices=range(1, 201), default=25)
+        if name == 'answers':
+            command.add_argument('--case', action='append', dest='case_ids', help='Development only; repeat to select targeted regressions')
         if name == 'freeze':
             command.add_argument('--development', type=Path, required=True)
+            command.add_argument('--prior-cases', type=Path, help='Original labels for the full historical development pass')
+            command.add_argument('--retests', type=Path, help='Current three-mode retests for a resolver/harness-only correction')
             command.add_argument('--mode', choices=('dense', 'hybrid'), required=True)
             command.add_argument('--rationale', required=True)
     args = parser.parse_args(argv)

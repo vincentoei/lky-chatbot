@@ -27,6 +27,8 @@ def experiment(tmp_path, fixed_corpus):
 def provider(request):
     if request.url.path.endswith('/key'):
         return httpx.Response(200, json={"data": {"limit": 10, "limit_remaining": 7, "usage": 3}})
+    if request.url.path.endswith('/credits'):
+        return httpx.Response(200, json={"data": {"total_credits": 10, "total_usage": 3}})
     payload = json.loads(request.content)
     if request.url.path.endswith('/embeddings'):
         return httpx.Response(200, json={"data": [{"index": i, "embedding": [-1, 0, 0]}
@@ -44,6 +46,7 @@ def test_capture_compares_baseline_and_rag_then_pins_before_held_out(tmp_path, f
     common = ['--cases', str(cases), '--index', str(fixed_corpus)]
     main([*common, 'answers', '--split', 'development', '--output', str(dev), '--ledger', str(ledger), '--paid'],
          transport=httpx.MockTransport(provider))
+
     report = json.loads(dev.read_text())
     assert len(report['results']) == 60
     baseline, dense = report['results'][:2]
@@ -65,6 +68,75 @@ def test_capture_compares_baseline_and_rag_then_pins_before_held_out(tmp_path, f
     with pytest.raises(ValueError, match='exists'):
         main([*common, 'answers', '--split', 'held-out', '--freeze', str(freeze), '--output', str(held),
               '--ledger', str(ledger), '--paid'], transport=httpx.MockTransport(provider))
+
+
+def test_targeted_development_is_saved_but_cannot_be_used_as_full_development(tmp_path, fixed_corpus, monkeypatch):
+    from evaluate_answers import main
+
+    monkeypatch.setenv('OPENROUTER_API_KEY', 'synthetic')
+    cases = experiment(tmp_path, fixed_corpus)
+    output = tmp_path / 'targeted.json'
+    common = ['--cases', str(cases), '--index', str(fixed_corpus)]
+    main([*common, 'answers', '--split', 'development', '--case', 'case-0', '--case', 'case-1',
+          '--paid', '--ledger', str(tmp_path / 'budget.json'), '--output', str(output)],
+         transport=httpx.MockTransport(provider))
+    report = json.loads(output.read_text())
+    assert len(report['results']) == 6
+    assert {row['id'] for row in report['results']} == {'case-0', 'case-1'}
+    assert report['case_selection'] == ['case-0', 'case-1']
+    with pytest.raises(ValueError, match='complete'):
+        main([*common, 'freeze', '--development', str(output), '--mode', 'dense', '--rationale', 'partial',
+              '--output', str(tmp_path / 'freeze.json')])
+    with pytest.raises(ValueError, match='Held-out.*complete'):
+        main([*common, 'answers', '--split', 'held-out', '--case', 'case-20', '--paid',
+              '--ledger', str(tmp_path / 'budget.json'), '--output', str(tmp_path / 'held.json')],
+             transport=httpx.MockTransport(provider))
+
+
+def test_followup_only_freeze_requires_current_retests_and_retains_prior_provenance(tmp_path, fixed_corpus, monkeypatch):
+    from evaluate_answers import main
+
+    monkeypatch.setenv('OPENROUTER_API_KEY', 'synthetic')
+    prior_cases = experiment(tmp_path, fixed_corpus)
+    old = tmp_path / 'prior-answers.json'
+    ledger = tmp_path / 'budget.json'
+    common = ['--index', str(fixed_corpus)]
+    main([*common, '--cases', str(prior_cases), 'answers', '--split', 'development',
+          '--paid', '--ledger', str(ledger), '--output', str(old)], transport=httpx.MockTransport(provider))
+    # Historical artifact fixture: only resolver code differs from this runner.
+    prior = json.loads(old.read_text())
+    prior['configuration']['code_sha256']['conversation.py'] = '0' * 64
+    old.write_text(json.dumps(prior))
+    current_cases = tmp_path / 'current-cases.json'
+    payload = json.loads(prior_cases.read_text())
+    payload['cases'][0]['history'] = [{'question': 'What happened in 1971?', 'answer': 'Prior topic.'}]
+    payload['cases'][19]['id'] = 'new-case'
+    payload['cases'][19]['question'] = 'Describe the sports account.'
+    current_cases.write_text(json.dumps(payload))
+    retests = tmp_path / 'retests.json'
+    main([*common, '--cases', str(current_cases), 'answers', '--split', 'development',
+          '--case', 'case-0', '--case', 'new-case', '--paid', '--ledger', str(ledger), '--output', str(retests)],
+         transport=httpx.MockTransport(provider))
+    args = [*common, '--cases', str(current_cases), 'freeze', '--development', str(old),
+            '--prior-cases', str(prior_cases), '--retests', str(retests), '--mode', 'dense',
+            '--rationale', 'Synthetic follow-up correction; historical outputs retain their original code.']
+    output = tmp_path / 'new-freeze.json'
+    frozen = main([*args, '--output', str(output)])
+    assert frozen['development_sha256'] == digest(old.read_bytes())
+    assert frozen['development_retests_sha256'] == digest(retests.read_bytes())
+    assert frozen['prior_cases_sha256'] == digest(prior_cases.read_bytes())
+    assert frozen['cases_sha256'] == digest(current_cases.read_bytes())
+    valid_retests = json.loads(retests.read_text())
+    incomplete = json.loads(retests.read_text())
+    incomplete['results'].pop()
+    retests.write_text(json.dumps(incomplete))
+    with pytest.raises(ValueError, match='retests'):
+        main([*args, '--output', str(tmp_path / 'invalid-freeze.json')])
+    retests.write_text(json.dumps(valid_retests))
+    prior['configuration']['code_sha256']['app.py'] = '0' * 64
+    old.write_text(json.dumps(prior))
+    with pytest.raises(ValueError, match='complete'):
+        main([*args, '--output', str(tmp_path / 'changed-generator-freeze.json')])
 
 
 def test_freeze_rejects_sixty_copies_of_one_answer(tmp_path, fixed_corpus):
@@ -121,6 +193,53 @@ def test_cumulative_evaluation_allocation_is_shared_across_runs(tmp_path, monkey
     ledger = tmp_path / 'budget.json'
     ledger.write_text(json.dumps({'before': {'usage': 0.1}, 'observations': []}))
     with pytest.raises(ValueError, match='allocation'):
+        asyncio.run(Budget(ledger, httpx.MockTransport(provider)).check())
+
+
+def test_paid_runner_requires_funded_account_reserve_not_just_key_allowance(tmp_path, fixed_corpus, monkeypatch):
+    from evaluate_answers import main
+
+    monkeypatch.setenv('OPENROUTER_API_KEY', 'synthetic')
+    cases = experiment(tmp_path, fixed_corpus)
+
+    def unfunded(request):
+        if request.url.path.endswith('/key'):
+            return httpx.Response(200, json={'data': {'limit': 10, 'limit_remaining': 6.4394, 'usage': 3.5606}})
+        if request.url.path.endswith('/credits'):
+            return httpx.Response(200, json={'data': {'total_credits': 25, 'total_usage': 21.5346}})
+        raise AssertionError('Paid work attempted with account credit below reviewer reserve')
+
+    with pytest.raises(ValueError, match='account.*reserve'):
+        main(['--cases', str(cases), '--index', str(fixed_corpus), 'answers', '--split', 'development',
+              '--paid', '--ledger', str(tmp_path / 'budget.json'), '--output', str(tmp_path / 'answers.json')],
+             transport=httpx.MockTransport(unfunded))
+
+
+@pytest.mark.parametrize('credits', [
+    {'total_credits': None, 'total_usage': 0},
+    {'total_credits': 10, 'total_usage': float('nan')},
+    {'total_credits': True, 'total_usage': 0},
+    {'total_credits': 10, 'total_usage': -1},
+])
+def test_paid_runner_fails_closed_on_invalid_account_credit_metadata(tmp_path, monkeypatch, credits):
+    from evaluate_answers import Budget
+
+    monkeypatch.setenv('OPENROUTER_API_KEY', 'synthetic')
+    def invalid(request):
+        if request.url.path.endswith('/credits'):
+            return httpx.Response(200, content=json.dumps({'data': credits}).encode())
+        return provider(request)
+    with pytest.raises(ValueError, match='account credit metadata'):
+        asyncio.run(Budget(tmp_path / 'budget.json', httpx.MockTransport(invalid)).check())
+
+
+def test_other_project_keys_count_toward_the_ten_dollar_project_limit(tmp_path, monkeypatch):
+    from evaluate_answers import Budget
+
+    monkeypatch.setenv('OPENROUTER_API_KEY', 'synthetic')
+    ledger = tmp_path / 'budget.json'
+    ledger.write_text(json.dumps({'before': {'usage': 3}, 'prior_project_usage_usd': 3.0, 'observations': []}))
+    with pytest.raises(ValueError, match='project.*reserve'):
         asyncio.run(Budget(ledger, httpx.MockTransport(provider)).check())
 
 

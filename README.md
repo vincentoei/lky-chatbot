@@ -4,6 +4,8 @@ The Next.js → FastAPI → OpenRouter chatbot uses dense retrieval over **272 s
 
 Answers use an LKY persona interpretation, cite historical claims, label extrapolations and acknowledge evidence limits. Memoir excerpts and periodical articles remain absent. The owner accepts the current corpus as sufficient; expansion to 1,000+ is optional future work. Of the 170 HTML files supplied through the owner’s browser session, 139 were admitted after passage review. Dense, BM25 and hybrid retrieval are selectable on the server. [Issue #8's evaluation](docs/evidence/issue-8/acceptance.md) selects dense from development results, freezes configuration before held-out testing, and discloses remaining support failures. Agent evidence assessments are provisional; the required human review remains pending. Current-chat follow-ups are implemented. Production release and verification remain issue #9.
 
+[The follow-up correction](docs/evidence/issue-8/postfix.md) preserves dated source context and checks actual account credit plus spending across the known project keys before evaluation calls. [Human-review instructions and packets](docs/evidence/issue-8/human-review/README.md) explain the independent evidence review still required for acceptance.
+
 Try: “What economic priorities did Lee emphasize to Carter in October 1977?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [issue #4 current acceptance evidence](docs/evidence/issue-4-nas/pre-pr.md). The real index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
 
 ## Local setup

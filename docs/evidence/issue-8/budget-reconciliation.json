@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-12-04T11:50:07.148907+00:00",
+  "scope": "Metadata-only requests using the already configured local key; no production environment accessed.",
+  "account": {
+    "total_credits": 25,
+    "total_usage": 21.53458008
+  },
+  "current_key": {
+    "limit": 10,
+    "limit_remaining": 6.439368249999999,
+    "usage": 3.56063175,
+    "limit_reset": null
+  },
+  "prior_project_usage_basis": {
+    "owner_reported_earlier_development_key_usage_usd": 1.86,
+    "conservative_upper_bound_usd": 1.87,
+    "historical_shared_testing_allowance_usd": 0.1,
+    "source": "Owner clarification in this conversation: earlier $2.50 key $1.86; current key $3.56. Current key is already included in provider usage, not added again.",
+    "note": "Historical shared allowance may overlap the current key; retaining the full allowance is conservative. Original planning allocations remain recorded; category-level historical attribution cannot be proven by key totals."
+  },
+  "prior_project_usage_upper_bound_usd": 1.97,
+  "combined_project_usage_upper_bound_usd": 5.53063175,
+  "project_allowance_remaining_usd": 4.46936825,
+  "reviewer_reserve_usd": 4,
+  "account_credit_remaining_usd": 3.4654199199999987,
+  "account_reserve_funded_at_observation": false,
+  "historical_category_accounting": "Key totals reconcile aggregate spending conservatively. Development versus embeddings categorization remains unverified; earlier category ceilings are not retroactively claimed met.",
+  "owner_top_up_status": "Owner says they will add $2; do not resume paid calls until provider metadata verifies funded reserve."
+}
