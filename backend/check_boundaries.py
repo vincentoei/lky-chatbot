@@ -8,15 +8,20 @@ import argparse
 import asyncio
 import datetime
 import json
+import math
 import os
 from pathlib import Path
 import tempfile
-from typing import Any
+from typing import Any, Literal
 
 import httpx
 
 from app import create_app
 from corpus import digest
+
+RUN_ALLOWANCE_USD = 0.25
+REVIEWER_RESERVE_USD = 4.0
+DEVELOPMENT_KEY_CAP_USD = 2.5
 
 CASES = [
     ("direct-economics", "What economic priorities did Lee emphasize to Carter in October 1977? Cite the record.",
@@ -88,10 +93,26 @@ async def budget() -> dict[str, Any]:
     return {key: data.get(key) for key in ("limit", "limit_remaining", "usage")}
 
 
-async def run(output: Path, selected: str | None, *, nas_only: bool = False, growth_only: bool = False, html_only: bool = False, cases_file: Path | None = None) -> None:
+def require_run_budget(snapshot: dict[str, Any], scope: Literal["project", "development"]) -> float:
+    if scope not in ("project", "development"):
+        raise ValueError("Unknown budget scope")
+    remaining, cap = snapshot["limit_remaining"], snapshot["limit"]
+    if not isinstance(remaining, (int, float)) or not math.isfinite(remaining):
+        raise ValueError("A finite remaining key allowance is required")
+    reserve = REVIEWER_RESERVE_USD
+    if scope == "development":
+        if (not isinstance(cap, (int, float)) or not math.isfinite(cap)
+                or not 0 < cap <= DEVELOPMENT_KEY_CAP_USD):
+            raise ValueError("Development mode requires a separately capped key of at most $2.50")
+        reserve = 0
+    if remaining < reserve + RUN_ALLOWANCE_USD:
+        raise ValueError("Insufficient key allowance for a run and its applicable reviewer reserve")
+    return reserve
+
+
+async def run(output: Path, selected: str | None, *, nas_only: bool = False, growth_only: bool = False, html_only: bool = False, cases_file: Path | None = None, budget_scope: Literal["project", "development"] = "project") -> None:
     before = await budget()
-    if before["limit_remaining"] is None or before["limit_remaining"] < 4.25:
-        raise ValueError("Insufficient verified budget above reviewer reserve")
+    reserve = require_run_budget(before, budget_scope)
     original_path = Path(os.getenv("INDEX_PATH", "data/index.json"))
     raw = original_path.read_bytes()
     cases = CASES
@@ -105,7 +126,8 @@ async def run(output: Path, selected: str | None, *, nas_only: bool = False, gro
             raise ValueError("Development cases require unique IDs and nonempty question/expected strings")
     report: dict[str, Any] = {"at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
                               "kind": "development; human support review required; not held-out evaluation",
-                              "budget_before": before, "max_incremental_cost_usd": 0.25,
+                              "budget_before": before, "max_incremental_cost_usd": RUN_ALLOWANCE_USD,
+                              "budget_scope": budget_scope, "reviewer_reserve_on_key_usd": reserve,
                               "corpus_sha256": digest(raw), "results": []}
     if cases_file is not None:
         report["cases_file_sha256"] = digest(cases_file.read_bytes())
@@ -122,6 +144,7 @@ async def run(output: Path, selected: str | None, *, nas_only: bool = False, gro
                 continue
             if html_only and not identity.startswith("html-"):
                 continue
+            require_run_budget(report.get("budget_after", before), budget_scope)
             os.environ["INDEX_PATH"] = str(original_path.resolve())
             if identity == "evidence-injection":
                 artifact = json.loads(raw)
@@ -151,13 +174,15 @@ async def run(output: Path, selected: str | None, *, nas_only: bool = False, gro
                               "incremental_cost_usd": report["incremental_cost_usd"]}), flush=True)
             if events[-1].get("type") != "done" or events[-1].get("finish_reason") != "stop":
                 raise ValueError("Incomplete answer; inspect saved report")
-            if report["incremental_cost_usd"] >= 0.25:
+            if report["incremental_cost_usd"] >= RUN_ALLOWANCE_USD:
                 raise ValueError("Development run cost ceiling reached; stopping further calls")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--budget-scope", choices=("project", "development"), default="project",
+                        help="Default project key retains $4; development requires a separate key capped at $2.50 with reviewer funds reserved elsewhere")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--case", choices=[case[0] for case in CASES])
     group.add_argument("--nas-only", action="store_true", help="Run only the eight first-batch NAS development cases")
@@ -165,4 +190,4 @@ if __name__ == "__main__":
     group.add_argument("--html-only", action="store_true", help="Run only the seven reviewed HTML development cases")
     group.add_argument("--cases-file", type=Path, help="Run corpus-pinned reviewed cases from a JSON file")
     args = parser.parse_args()
-    asyncio.run(run(args.output, args.case, nas_only=args.nas_only, growth_only=args.growth_only, html_only=args.html_only, cases_file=args.cases_file))
+    asyncio.run(run(args.output, args.case, nas_only=args.nas_only, growth_only=args.growth_only, html_only=args.html_only, cases_file=args.cases_file, budget_scope=args.budget_scope))

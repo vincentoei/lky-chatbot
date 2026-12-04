@@ -21,6 +21,13 @@ DATE = re.compile(r"^(?:(.+?)\s*\|\s*)?(\d{2}/\d{2}/\d{4})\s*$", re.M)
 RANGE = re.compile(r"(\d+)\s*[-–]\s*(\d+)\s+of\s+(\d+)\s+items", re.I)
 
 
+def eligible_for_review(row: dict[str, Any]) -> bool:
+    return (row["speaker"] == "Lee, Kuan Yew" and bool(row["title"])
+            and "missing-or-invalid-record-url" not in row["metadata_flags"]
+            and "record-id-conflict" not in row["metadata_flags"]
+            and bool(row["pdf_urls"] or row["html_urls"]))
+
+
 def normalize_record(metadata: dict[str, Any], url: str, position: int) -> dict[str, Any]:
     flags = []
     raw_date = str(metadata.get("covering_date") or "").strip()
@@ -69,18 +76,19 @@ def normalize_record(metadata: dict[str, Any], url: str, position: int) -> dict[
     speaker = str(metadata.get("speaker") or "").strip()
     pdfs = list(metadata.get("pdf_urls") or [])
     html = list(metadata.get("html_urls") or [])
-    return {"record_id": identity, "supplied_record_id": supplied_id, "record_id_basis": identity_basis,
+    row = {"record_id": identity, "supplied_record_id": supplied_id, "record_id_basis": identity_basis,
             "title": title, "speaker": speaker,
             "event_date": event_date, "event_date_raw": raw_date,
             "publication_date": "", "agency": str(metadata.get("agency") or "").strip(),
             "record_url": record_url, "pdf_urls": pdfs, "html_urls": html,
             "document_number_hint": "",
-            "eligible_for_review": speaker == "Lee, Kuan Yew" and valid_url and bool(title and (pdfs or html))
-                                   and "record-id-conflict" not in flags,
+            "eligible_for_review": False,
             "selection_reason": "Speaker field matches; content/language/use still require review"
                                 if speaker == "Lee, Kuan Yew" else "No exact Lee speaker attribution in result metadata",
             "review_status": "metadata-only", "permission_status": "unresolved",
             "source_pages": [url], "duplicate_candidate_ids": [], "duplicate_reasons": {}, "metadata_flags": flags}
+    row["eligible_for_review"] = eligible_for_review(row)
+    return row
 
 
 def parse_page(text: str, url: str) -> tuple[list[dict[str, Any]], tuple[int, int, int]]:
@@ -148,10 +156,7 @@ def main(argv: list[str] | None = None) -> dict[str, Any]:
                     records[row["record_id"]] = row
     rows = list(records.values())
     for row in rows:
-        row["eligible_for_review"] = (row["speaker"] == "Lee, Kuan Yew" and bool(row["title"])
-                                      and "missing-or-invalid-record-url" not in row["metadata_flags"]
-                                      and "record-id-conflict" not in row["metadata_flags"]
-                                      and bool(row["pdf_urls"] or row["html_urls"]))
+        row["eligible_for_review"] = eligible_for_review(row)
         links = row["pdf_urls"] + row["html_urls"]
         hints = {hint[1] for link in links if (hint := re.search(r"/pdfdoc/(\d{8,14})(?:/|\.htm)", link))}
         row["document_number_hint"] = next(iter(hints)) if len(hints) == 1 else ""
