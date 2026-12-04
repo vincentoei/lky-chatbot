@@ -3961,13 +3961,14 @@
     "extracted_characters": 4717,
     "extraction_method": "stdlib HTMLParser p/li/div blocks; declared charset or strict cp1252 fallback; whitespace joined",
     "recommendation": "recommend",
-    "source_type": "parliamentary-speech-text",
+    "source_type": "speech-text",
     "language": "English selected paragraph manually inspected",
     "review_status": "selected paragraph and neighboring excerpts inspected; not full historical fact audit",
     "reviewed_topics": [
       "economics",
       "geopolitics"
-    ]
+    ],
+    "genre_review_note": "Business China anniversary dinner held at Parliament House; the venue does not make this parliamentary proceedings."
   },
   {
     "record_id": "800f3409-115d-11e3-83d5-0050568939ad",

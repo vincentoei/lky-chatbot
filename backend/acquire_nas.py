@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 import re
 import time
-from typing import Any
+from typing import Any, Literal
 from urllib.parse import urlsplit
 from uuid import UUID
 
@@ -102,13 +102,36 @@ def retrieve(url: str, path: Path, client: httpx.Client, delay: float) -> tuple[
         return b''.join(chunks), {**details, 'download': 'downloaded'}
 
 
+def review_metadata(row: dict[str, Any], attachment: Literal["pdf", "html"]) -> dict[str, Any]:
+    return {"record_id": row["record_id"], "title": row["title"], "event_date": row["event_date"],
+            "publication_date": None, "record_url": row["record_url"],
+            f"{attachment}_url": row[f"{attachment}_urls"][0],
+            "access_date": datetime.date.today().isoformat(), "title_topic_hints": row["title_topic_hints"],
+            "status": "queued", "approved_for_serving": False}
+
+
+def preserve_extraction(path: Path, units: list[str]) -> None:
+    if path.exists():
+        if json.loads(path.read_bytes()) != units:
+            raise ValueError("Cached extraction changed; renewed review required")
+    else:
+        path.write_text(json.dumps(units, ensure_ascii=False))
+
+
+def extraction_status(header: str, dates: list[str], event_date: str, characters: int) -> str:
+    if re.search(r"NOT\s+FOR\s+GENERAL\s+RELEASE|\bCONFIDENTIAL\b|\bSECRET\b", header, re.I):
+        return "source-specific-use-review-required"
+    if dates and event_date not in dates:
+        return "attachment-date-conflict-review-required"
+    if characters < 250:
+        return "little-extractable-text-review-required"
+    return "extracted-awaiting-review"
+
+
 def acquisition(row: dict[str, Any], cache: Path, client: httpx.Client, delay: float) -> dict[str, Any]:
     identity = row["record_id"]
     url = row["pdf_urls"][0]
-    result = {"record_id": identity, "title": row["title"], "event_date": row["event_date"],
-              "publication_date": None, "record_url": row["record_url"], "pdf_url": url,
-              "access_date": datetime.date.today().isoformat(), "title_topic_hints": row["title_topic_hints"],
-              "status": "queued", "approved_for_serving": False}
+    result = review_metadata(row, "pdf")
     path = cache / "pdfs" / f"{identity}.pdf"
     raw, details = retrieve(url, path, client, delay)
     result.update(details)
@@ -125,24 +148,14 @@ def acquisition(row: dict[str, Any], cache: Path, client: httpx.Client, delay: f
         return result
     pages = [page.extract_text() or '' for page in reader.pages]
     page_path = path.with_name(f"{identity}-pages.json")
-    if page_path.exists():
-        if json.loads(page_path.read_bytes()) != pages:
-            raise ValueError(f"{identity}: cached extraction changed; renewed review required")
-    else:
-        page_path.write_text(json.dumps(pages, ensure_ascii=False))
+    preserve_extraction(page_path, pages)
     result.update(pdf_sha256=digest(raw), pdf_bytes=len(raw), pdf_pages=len(pages),
                   pages_sha256=digest(page_path.read_bytes()), extracted_characters=sum(map(len, pages)),
                   extraction_method="pypdf 7.2.0; no OCR or wording correction")
     dates = header_dates(pages[0]) if pages else []
     result['observed_header_dates'] = dates
-    if re.search(r"NOT\s+FOR\s+GENERAL\s+RELEASE|\bCONFIDENTIAL\b|\bSECRET\b", '\n'.join(pages[:1]), re.I):
-        result["status"] = "source-specific-use-review-required"
-    elif sum(map(len, pages)) < 250:
-        result["status"] = "little-extractable-text-review-required"
-    elif dates and row['event_date'] not in dates:
-        result['status'] = 'attachment-date-conflict-review-required'
-    else:
-        result["status"] = "extracted-awaiting-review"
+    result["status"] = extraction_status('\n'.join(pages[:1]), dates, row['event_date'],
+                                         result['extracted_characters'])
     return result
 
 
@@ -183,10 +196,7 @@ class ArchiveParagraphs(HTMLParser):
 
 def acquire_html(row: dict[str, Any], cache: Path, client: httpx.Client, delay: float) -> dict[str, Any]:
     identity, url = row['record_id'], row['html_urls'][0]
-    result = {"record_id": identity, "title": row["title"], "event_date": row["event_date"],
-              "publication_date": None, "record_url": row["record_url"], "html_url": url,
-              "access_date": datetime.date.today().isoformat(), "title_topic_hints": row["title_topic_hints"],
-              "status": "queued", "approved_for_serving": False}
+    result = review_metadata(row, "html")
     path = cache / 'html' / f'{identity}.html'
     raw, details = retrieve(url, path, client, delay)
     result.update(details)
@@ -211,23 +221,13 @@ def acquire_html(row: dict[str, Any], cache: Path, client: httpx.Client, delay: 
     if not path.exists():
         path.write_bytes(raw)
     paragraph_path = path.with_name(f'{identity}-paragraphs.json')
-    if paragraph_path.exists():
-        if json.loads(paragraph_path.read_text()) != paragraphs:
-            raise ValueError('HTML extraction changed; renewed review required')
-    else:
-        paragraph_path.write_text(json.dumps(paragraphs, ensure_ascii=False))
+    preserve_extraction(paragraph_path, paragraphs)
     result.update(html_sha256=digest(raw), html_bytes=len(raw), html_paragraphs=len(paragraphs),
                   paragraphs_sha256=digest(paragraph_path.read_bytes()), encoding_used=encoding,
                   observed_header_dates=dates, extracted_characters=sum(map(len, paragraphs)),
                   extraction_method='stdlib HTMLParser p/li/div blocks; declared charset or strict cp1252 fallback; whitespace joined')
-    if re.search(r'NOT\s+FOR\s+GENERAL\s+RELEASE|\bCONFIDENTIAL\b|\bSECRET\b', ' '.join(paragraphs[:10]), re.I):
-        result['status'] = 'source-specific-use-review-required'
-    elif dates and row['event_date'] not in dates:
-        result['status'] = 'attachment-date-conflict-review-required'
-    elif result['extracted_characters'] < 250:
-        result['status'] = 'little-extractable-text-review-required'
-    else:
-        result['status'] = 'extracted-awaiting-review'
+    result['status'] = extraction_status(' '.join(paragraphs[:10]), dates, row['event_date'],
+                                         result['extracted_characters'])
     return result
 
 

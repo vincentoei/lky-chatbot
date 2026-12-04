@@ -1153,7 +1153,7 @@
     {
       "record_id": "80069dfa-115d-11e3-83d5-0050568939ad",
       "decision": "accept",
-      "source_type": "parliamentary-speech-text",
+      "source_type": "speech-text",
       "reason": "November 2008 recollection of China visits and Suzhou development, quoting Deng Xiaoping with attribution; Tianjin Eco City is a prospective project.",
       "paragraph": 1,
       "selected_text_sha256": "3e0f0b6bb604e33622ad3eefab515c109f4de1868e5a80cfbe8d7d3eb9dac974"

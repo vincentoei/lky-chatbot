@@ -187,3 +187,46 @@ def test_html_only_source_preserves_paragraphs_and_encoding_without_treating_scr
     assert len(paragraphs) == 2 and 'school’s teachers & students' in paragraphs[1]
     assert 'stealEverything' not in ''.join(paragraphs)
     assert result['observed_header_dates'] == ['2005-04-04']
+
+
+def test_short_wrong_date_sources_keep_the_date_conflict_visible_for_both_formats(tmp_path):
+    from acquire_nas import main
+
+    identity = '73cd4052-115d-11e3-83d5-0050568939ad'
+    for attachment in ['pdf', 'html']:
+        row = catalogue_row(identity, '2001-09-10', 'Synthetic dated speech')
+        if attachment == 'html':
+            row.update(pdf_urls=[], html_urls=['https://www.nas.gov.sg/archivesonline/data/pdfdoc/fixture.htm'])
+        directory = tmp_path / attachment
+        directory.mkdir()
+        catalogue = directory / 'catalogue.json'
+        catalogue.write_text(json.dumps([row]))
+        manifest = directory / 'manifest.json'
+        manifest.write_text('{"sources":[]}')
+        cache = directory / 'private'
+        if attachment == 'pdf':
+            pdfs = cache / 'pdfs'
+            pdfs.mkdir(parents=True)
+            # Pinned short extraction from a real synthetic PDF, not fabricated archive text.
+            writer = PdfWriter()
+            page = writer.add_blank_page(width=600, height=800)
+            font = DictionaryObject({NameObject('/Type'): NameObject('/Font'), NameObject('/Subtype'): NameObject('/Type1'),
+                                     NameObject('/BaseFont'): NameObject('/Helvetica')})
+            page[NameObject('/Resources')] = DictionaryObject({NameObject('/Font'): DictionaryObject({NameObject('/F1'): font})})
+            stream = DecodedStreamObject()
+            stream.set_data(b'BT /F1 12 Tf 50 700 Td (LEE KUAN YEW ON 6 SEPTEMBER 2001) Tj ET')
+            page[NameObject('/Contents')] = writer._add_object(stream)
+            output = io.BytesIO()
+            writer.write(output)
+            raw = output.getvalue()
+        else:
+            raw = b'<html><p>LEE KUAN YEW ON 6 SEPTEMBER 2001</p></html>'
+        args = ['--catalogue', str(catalogue), '--manifest', str(manifest), '--cache', str(cache),
+                '--report', str(directory / 'report.json'), '--delay', '0']
+        if attachment == 'html':
+            args.append('--html-only')
+        result = main(args, transport=httpx.MockTransport(lambda request: httpx.Response(200, content=raw)))
+        record = result['records'][0]
+        assert record['extracted_characters'] < 250
+        assert record['status'] == 'attachment-date-conflict-review-required'
+        assert record['approved_for_serving'] is False

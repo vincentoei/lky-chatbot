@@ -4,8 +4,8 @@
   "nas_sources": 267,
   "embedded": 139,
   "reused": 163,
-  "bytes": 10619946,
-  "sha256": "c09a8584ac53b53e5da983554464e39484c483e7040d24f029d8e31e441206d6",
+  "bytes": 10619932,
+  "sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
   "embedding": {
     "model": "openai/text-embedding-3-small",
     "dimensions": 1536
@@ -16,5 +16,22 @@
     "identical_sha256": true
   },
   "retained_163_passage_objects_and_vectors_unchanged": true,
-  "deployment": "not pushed or deployed"
+  "deployment": "not pushed or deployed",
+  "final_rebuild": {
+    "embedded": 0,
+    "reused": 302
+  },
+  "answer_capture_snapshot_sha256": "c09a8584ac53b53e5da983554464e39484c483e7040d24f029d8e31e441206d6",
+  "metadata_only_review_correction": {
+    "changes": [
+      {
+        "source_id": "nas-80069dfa-115d-11e3-83d5-0050568939ad",
+        "field": "source.type",
+        "before": "parliamentary-speech-text",
+        "after": "speech-text"
+      }
+    ],
+    "all302passage_texts_contexts_ids_vectors_unchanged": true,
+    "answer_captures_not_relabelled_or_regenerated": "Historical captures retain their actual preceding hash. Genre correction does not certify new real-model outputs on final hash."
+  }
 }

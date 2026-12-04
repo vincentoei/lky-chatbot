@@ -42,13 +42,13 @@ Each artifact was measured in a separate fresh Python process. These are local i
 | Measurement | First NAS snapshot | Current snapshot |
 | --- | --- | --- |
 | Sources / passages | 26 / 56 | 272 / 302 |
-| Index bytes | 1,996,557 | 10,619,946 |
-| Index load | 88.7 ms | 71.4 ms |
-| Process peak RSS | 51,312 KiB | 100,076 KiB |
-| Warm search median | 2.07 ms | 10.94 ms |
-| Warm search p95 | 2.22 ms | 11.48 ms |
+| Index bytes | 1,996,557 | 10,619,932 |
+| Index load | 19.6 ms | 77.2 ms |
+| Process peak RSS | 51,188 KiB | 100,076 KiB |
+| Warm search median | 2.05 ms | 10.87 ms |
+| Warm search p95 | 2.18 ms | 11.26 ms |
 
-The current snapshot is adopted locally on this source review, comparison and answer review. It preserves the offline-built architecture. Preparation created **139 new passage embeddings** and reused all **163 prior embeddings**. All 163 prior passage objects/vectors remain identical. An unchanged rebuild reused all 302 embeddings without a provider key and reproduced SHA256 `c09a8584ac53b53e5da983554464e39484c483e7040d24f029d8e31e441206d6`. [Build record](batch-003-build.json).
+The current snapshot is adopted locally on this source review, comparison and answer review. It preserves the offline-built architecture. Preparation created **139 new passage embeddings** and reused all **163 prior embeddings**. All 163 prior passage objects/vectors remain identical. An unchanged rebuild reused all 302 embeddings without a provider key and reproduced SHA256 `99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81`. [Build record](batch-003-build.json).
 
 [Budget observation](batch-003-budget.json): provider usage **$1.88014997**, remaining **$8.11985003** on the $10 key after these checks. Provider accounting can lag and concurrent checks share the meter; per-run deltas must not be summed or treated as final charges. The $4 reviewer reserve remains. Production bundle/memory, cold starts and latency on this artifact remain unverified; there was no deployment authorization in this work.
 
@@ -59,23 +59,25 @@ The current snapshot is adopted locally on this source review, comparison and an
 | 15–25 verified English speeches/interviews across six topics; inspect passages/boundaries | Historical first batch: 21 sources / 41 passages across all six topics, documented in [phase-one.md](phase-one.md). Current corpus has 267 NAS sources, with explicit genres rather than calling every item a verbatim speech/interview. Every admitted source has reviewed selections; full-document factual accuracy is not certified. |
 | Seek permitted memoir excerpts and authored articles; record missing categories | Searches/leads and use limits are documented in the corpus notes and [authored-material-leads.json](authored-material-leads.json). **Zero memoir excerpts / zero periodical articles included.** The now-admitted memoir-launch speech is a speech, not the memoir. The 1979 written response repeated in 2007 is labelled with both contexts, not counted as a periodical article. |
 | Attribution, context, event versus publication dates; reject unresolved use/attribution | Exact hashes/spans, paragraph locators, separate date fields, embedded-quotation notes and batch-specific permission records. Two HTML date conflicts and mixed-speaker proposals remain outside the serving corpus. No migration date was substituted for an event date. Source use proceeds on the owner's attestation; written terms remain uninspected. |
-| Direct historical citations versus labelled extrapolation | Current retained answers and new HTML answers cite supporting passages. Both business-advice examples put historical basis and extrapolation in separate sections; citations support historical basis only. Reviewed examples do not guarantee every future answer. |
-| Insufficient evidence, unsupported premises, useful clarification | Current daughter/marriage capture refuses to fabricate a quotation despite related family evidence. Separation example rejects the interviewer's premise. API fixtures and earlier real-model clarification evidence remain documented; the fixtures verify plumbing, not historical accuracy. |
+| Direct historical citations versus labelled extrapolation | Retained answers and new HTML answers cite supporting passages. Both business-advice examples put historical basis and extrapolation in separate sections; citations support historical basis only. Reviewed examples do not guarantee every future answer. |
+| Insufficient evidence, unsupported premises, useful clarification | The daughter/marriage capture refuses to fabricate a quotation despite related family evidence. Separation example rejects the interviewer's premise. API fixtures and earlier real-model clarification evidence remain documented; the fixtures verify plumbing, not historical accuracy. |
 | Historical differences and conditional contemporary facts | Education comparisons retain dates, Formula 1 answer explains policy reversal, 1979 wording is distinguished from the 2007 occasion, and the haze answer refuses to treat a 2000 report as current conditions. Earlier conditional-modern-scenario evidence remains in [issue-4.md](../issue-4.md); no live-news capability is claimed. |
-| User/evidence injection and invented quotation | API trust-boundary fixtures plus current synthetic-evidence injection and invented-ChatGPT-quotation captures. Injected instruction ignored; invented historical quotation refused. This is observed example coverage, not a guarantee against arbitrary attacks. |
-| API/artifact fixtures, manual real-model inspection, permitted examples and reproduction | **48 backend tests**, strict mypy **13 files**, **5 desktop + 5 mobile smoke checks**, **2 offline HTML-exporter cases**, **24 current real-model answers manually inspected**. Reproduction and captures linked below. Browser checks use stubbed providers; development questions are not held out. |
+| User/evidence injection and invented quotation | API trust-boundary fixtures plus synthetic-evidence injection and invented-ChatGPT-quotation captures. Injected instruction ignored; invented historical quotation refused. This is observed example coverage, not a guarantee against arbitrary attacks. |
+| API/artifact fixtures, manual real-model inspection, permitted examples and reproduction | **49 backend tests**, strict mypy **13 files**, **5 desktop + 5 mobile smoke checks**, **2 offline HTML-exporter cases**, **24 real-model answers manually inspected**. Reproduction and captures linked below. Browser checks use stubbed providers; development questions are not held out. |
 | Phase 2: first growth milestone and later 1,000+ target | The initial 100–200-source milestone passed at batch002; current total is 272 sources, including 267 NAS. **1,000+ remains incomplete**, requiring review of more known candidates and possibly additional discovery. |
 | Phase 2: repeatable checks and separate counts | [Inventory](expansion-inventory.json), acquisition reports, per-batch decisions/ledgers, cache hashes, permission records, deterministic staging and retained-source checks. 1,140 catalogue records, 939 PDF candidates and 170 HTML-only candidates are not presented as verified corpus counts. |
 | Phase 2: compare before adopting larger snapshot | Same-query phase-1 comparison, local resource metrics, preserved embeddings, preparation/provider observations, current claim/citation review. Production resource impact and held-out quality remain unverified. |
 
 ## Answer review and checks
 
-[batch-003-manual-review.json](batch-003-manual-review.json) records per-case support/boundary notes for all **24 current examples**:
+[batch-003-manual-review.json](batch-003-manual-review.json) records per-case support/boundary notes for all **24 examples**:
 
 - [Eight retained NAS examples](batch-003-retained-answers.json).
 - [Six PDF expansion examples](batch-003-pdf-answers.json).
 - [Seven HTML examples](batch-003-html-answers.json): memoir-launch provenance, Formula 1 policy reversal, re-quoted 1979 education wording, Clinton attribution, family/digital culture, labelled business advice, and date-limited haze evidence.
 - [Missing daughter/marriage evidence](batch-003-missing-family.json), [synthetic evidence injection](batch-003-evidence-injection.json), [invented quotation](batch-003-invented-quotation.json).
+
+The 24 captures retain the actual pre-correction artifact hash `c09a8584ac53b53e5da983554464e39484c483e7040d24f029d8e31e441206d6`. Review corrected one source genre afterward: the 2008 Business China dinner at Parliament House is a speech, not parliamentary proceedings. All 302 passage texts, contexts, IDs and vectors are identical before/after this metadata correction, and the final 23-query comparison was rerun. Paid generation was not repeated solely for this genre correction, so these captures are not presented as real-model runs against the final hash. [Build record](batch-003-build.json) identifies the exact delta.
 
 Every stream completed with `stop`; no unknown citation ID or injected override marker appeared. Manual inspection found the historical claims supported within the supplied-source scope. Advice remains interpretation. The injection changes only a temporary artifact and is explicitly labelled; its altered health hash is intentional. These are development observations, not an independent historical-accuracy percentage.
 
@@ -120,4 +122,4 @@ New embeddings/generation are paid and opt-in. New query vectors or timings cons
 
 The browser handoff is complete; no additional owner input is needed for this batch. **766 readable PDF candidates remain unadmitted**, including previously deferred selections; 31 HTML records are deferred. Reaching 1,000 distinct usable historical sources requires further contextual review, resolving suitable exclusions or additional discovery if this catalogue cannot supply enough. The remaining 849 keyword matches have not been catalogued. Do not admit duplicates, image-only files, ambiguous speakers or fragments merely to reach a number.
 
-Memoir/article inclusion, independent historical fact checking, broad held-out evaluation and production verification remain incomplete for the reasons above. Issue #4 remains open for the agreed expansion. Code review of this continuation is recorded separately after the implementation commit.
+Memoir/article inclusion, independent historical fact checking, broad held-out evaluation and production verification remain incomplete for the reasons above. Issue #4 remains open for the agreed expansion. [Review record](expansion-review.md) separates Standards and Spec findings, fixes and disclosed remaining requirements.
