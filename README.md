@@ -124,6 +124,15 @@ The initial `gpt-4.1-mini` generator repeated the unsupported deadline even afte
 
 ## Current-chat follow-ups
 
+The initial chat offers editable starting questions. Completed answers without
+inspectable cited passages say so explicitly. Source citations open keyboard-accessible
+evidence panels with provenance and original-source links. Failed or stopped requests
+keep their partial answer visibly incomplete and leave the question available to
+edit and send again; duplicate in-flight submissions are blocked. Public failures
+use fixed guidance rather than backend/provider exception text. See the
+[issue #7 acceptance evidence](docs/evidence/issue-7/acceptance.md) for desktop/mobile
+screenshots, recovery checks and verification limits.
+
 The browser keeps completed exchanges in memory only. Refresh starts a new chat;
 there is no local/session storage or server-side conversation store. Earlier answers
 remain expandable with their own evidence. Failed/stopped answers are excluded from

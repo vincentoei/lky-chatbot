@@ -1,3 +1,5 @@
+import { requestErrorMessage } from "../../chat-errors";
+
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
@@ -47,15 +49,8 @@ export async function POST(request: Request) {
       redirect: "error",
     });
     if (!response.ok) {
-      const messages: Record<number, string> = {
-        401: "Demo access is not configured correctly. Contact the demo owner.",
-        413: "Request too large. Shorten your question.",
-        422: "Enter a question of at most 2,000 characters.",
-        429: "The demo is busy. Please try again later.",
-        503: "The answer service is unavailable. Try again, or include the topic in your question. Contact the demo owner if this continues.",
-      };
       await response.body?.cancel();
-      return Response.json({ detail: messages[response.status] ?? "The API is unavailable. Please try again." },
+      return Response.json({ detail: requestErrorMessage(response.status) },
         { status: response.status >= 400 && response.status < 600 ? response.status : 502 });
     }
     const headers: Record<string, string> = {
