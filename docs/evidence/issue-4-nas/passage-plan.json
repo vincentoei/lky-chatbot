@@ -1,0 +1,977 @@
+{
+  "access_date": "2026-12-04",
+  "sources": [
+    {
+      "record_id": "73cd4052-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "fcaa1792400649e52ddbf78b6dc646a242733f1a82176289e9796b78fc11222c",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "political-change",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-08-15 historical speech-text as archived by NAS. Event date 15 August 1959 appears in the heading and closing issue line. Preserve the democratic-socialist and newly self-governing context; institutional views are dated statements. Selection: Complete opening paragraph crosses pp. 1–2; retain the 1959 self-government and democratic-socialist setting.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Complete opening paragraph crosses pp. 1–2; retain the 1959 self-government and democratic-socialist setting.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 188,
+              "end": 1278
+            },
+            {
+              "page": 2,
+              "start": 23,
+              "end": 106
+            }
+          ]
+        },
+        {
+          "id": "efficient-civil-service",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-08-15 historical speech-text as archived by NAS. Event date 15 August 1959 appears in the heading and closing issue line. Preserve the democratic-socialist and newly self-governing context; institutional views are dated statements. Selection: Two complete paragraphs distinguish ministerial policy from civil-service efficiency.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Two complete paragraphs distinguish ministerial policy from civil-service efficiency.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 144,
+              "end": 926
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fa99f6-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "1e02098d7b9287de1cb2845c6af5a448b68cb244278bfea4674c02c550db4575",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "teachers-and-cohesion",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-12-08 historical speech-text as archived by NAS. Heading and issue line identify 8 December 1959. Keep enrolment figures and references to Malayan identity in their 1959 context. Selection: Full paragraph crosses pp. 1–2. Enrolment and age figures are 1959 claims, not current statistics.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "Full paragraph crosses pp. 1–2. Enrolment and age figures are 1959 claims, not current statistics.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 510,
+              "end": 1151
+            },
+            {
+              "page": 2,
+              "start": 23,
+              "end": 140
+            }
+          ]
+        },
+        {
+          "id": "language-policy",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-12-08 historical speech-text as archived by NAS. Heading and issue line identify 8 December 1959. Keep enrolment figures and references to Malayan identity in their 1959 context. Selection: Complete language-policy paragraph retains Malay national-language, mother-tongue and English-employment context in 1959.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Complete language-policy paragraph retains Malay national-language, mother-tongue and English-employment context in 1959.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 141,
+              "end": 1309
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "72f820c8-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "4a632ba16d29e4d37f91124f281abd74118751b13a24636ecb9b0270b3de7c21",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "malaysia-representative-government",
+          "speaker": "Lee Kuan Yew",
+          "context": "1964-08-16 historical speech-transcript as archived by NAS. Heading and final date say 16 August 1964, agreeing with NAS covering date. Repeated source filename says lky/1960; that folder label is not the event year. Do not infer a timeless position or later outcome. Selection: Complete cross-page paragraph pair on Malaysia and representative government; retain dated argument and uncertainty. Folder label 1960 is not event year.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "Complete cross-page paragraph pair on Malaysia and representative government; retain dated argument and uncertainty. Folder label 1960 is not event year.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 1748,
+              "end": 2154
+            },
+            {
+              "page": 3,
+              "start": 27,
+              "end": 1000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "740b40f5-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "22d05a3f25c72b2ce37be9c31d42b6a87e9a5a999f67d02bb2818291bfc27afa",
+      "author": "Lee Kuan Yew (speaker); transcript recorder not identified in the selected text",
+      "speaker": "Lee Kuan Yew and Richard Croll (turns labelled)",
+      "selections": [
+        {
+          "id": "separation-premise",
+          "speaker": "Lee Kuan Yew and Richard Croll (turns labelled)",
+          "context": "1965-08-14 historical interview-transcript as archived by NAS. Heading and final date identify 14 August 1965. Richard Croll, Sam Lipski, Gavin Young and Rene Muccoll have separate turns. Preserve Lee’s rejection of the reported premise rather than attributing the question’s claim to him. Selection: Entire opening exchange across pp. 1–3. Croll presents the disputed premise; Lee rejects it and explains reluctant separation. All turn labels retained.",
+          "topics": [
+            "governance",
+            "geopolitics",
+            "resilience"
+          ],
+          "review_notes": "Entire opening exchange across pp. 1–3. Croll presents the disputed premise; Lee rejects it and explains reluctant separation. All turn labels retained.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 516,
+              "end": 818
+            },
+            {
+              "page": 2,
+              "start": 23,
+              "end": 830
+            },
+            {
+              "page": 3,
+              "start": 23,
+              "end": 1200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73d574ca-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "47f0b8235cd2818c7cbf8371ff314b77615cf28f21aab96e4d3c612b5442def2",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "small-state-security",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-06-15 historical talk-and-question-answer-transcript as archived by NAS. Heading dates the event to 15 June 1966; the final issue line is 18 June 1966. These are distinct. The Q&A starts on p. 27; questions are not Lee’s statements. Preserve qualified scenarios and historical context. Selection: Two complete talk paragraphs preserve the limited five-to-ten-year horizon; no claim about later outcomes.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Two complete talk paragraphs preserve the limited five-to-ten-year horizon; no claim about later outcomes.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 767
+            }
+          ]
+        },
+        {
+          "id": "formal-equality",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-06-15 historical talk-and-question-answer-transcript as archived by NAS. Heading dates the event to 15 June 1966; the final issue line is 18 June 1966. These are distinct. The Q&A starts on p. 27; questions are not Lee’s statements. Preserve qualified scenarios and historical context. Selection: Complete paragraph contrasting formal UN voting equality with differences of power; figures remain dated.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete paragraph contrasting formal UN voting equality with differences of power; figures remain dated.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 466,
+              "end": 1259
+            }
+          ]
+        },
+        {
+          "id": "contingency-planning",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-06-15 historical talk-and-question-answer-transcript as archived by NAS. Heading dates the event to 15 June 1966; the final issue line is 18 June 1966. These are distinct. The Q&A starts on p. 27; questions are not Lee’s statements. Preserve qualified scenarios and historical context. Selection: Two final talk paragraphs only, ending before the separate Q&A heading. No audience question becomes Lee speech text.",
+          "topics": [
+            "geopolitics",
+            "resilience"
+          ],
+          "review_notes": "Two final talk paragraphs only, ending before the separate Q&A heading. No audience question becomes Lee speech text.",
+          "parts": [
+            {
+              "page": 27,
+              "start": 334,
+              "end": 650
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74363241-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "ba56479172bd1f9843530094b6bdca132e077a9d2bfdedadddbab129a8a5bff1",
+      "author": "Lee Kuan Yew (speaker); transcript recorder not identified in the selected text",
+      "speaker": "Lee Kuan Yew and interviewers Peter Simms / Louis Kraal (Q/A labelled)",
+      "selections": [
+        {
+          "id": "vietnam-conditional-answer",
+          "speaker": "Lee Kuan Yew and interviewers Peter Simms / Louis Kraal (Q/A labelled)",
+          "context": "1967-04-11 historical interview-transcript as archived by NAS. Heading identifies 11 April 1967 and interviewers Peter Simms and Louis Kraal. Keep Q and A distinct, retain conditions, and do not equate support for preventing defeat with a prediction of decisive victory. Selection: Complete first question and answer across pp. 1–2; preserves conditional alternatives and lack of decisive-victory prediction.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete first question and answer across pp. 1–2; preserves conditional alternatives and lack of decisive-victory prediction.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 195,
+              "end": 1184
+            },
+            {
+              "page": 2,
+              "start": 23,
+              "end": 485
+            }
+          ]
+        },
+        {
+          "id": "changed-view-premise",
+          "speaker": "Lee Kuan Yew and interviewers Peter Simms / Louis Kraal (Q/A labelled)",
+          "context": "1967-04-11 historical interview-transcript as archived by NAS. Heading identifies 11 April 1967 and interviewers Peter Simms and Louis Kraal. Keep Q and A distinct, retain conditions, and do not equate support for preventing defeat with a prediction of decisive victory. Selection: Full question and answer across pp. 2–3. Interviewer asserts change; Lee qualifies that premise and explains narrowed options.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Full question and answer across pp. 2–3. Interviewer asserts change; Lee qualifies that premise and explains narrowed options.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 893,
+              "end": 1174
+            },
+            {
+              "page": 3,
+              "start": 23,
+              "end": 441
+            }
+          ]
+        },
+        {
+          "id": "regional-associations",
+          "speaker": "Lee Kuan Yew and interviewers Peter Simms / Louis Kraal (Q/A labelled)",
+          "context": "1967-04-11 historical interview-transcript as archived by NAS. Heading identifies 11 April 1967 and interviewers Peter Simms and Louis Kraal. Keep Q and A distinct, retain conditions, and do not equate support for preventing defeat with a prediction of decisive victory. Selection: Entire final Q/A; retain the condition excluding ethnic or ideological exclusiveness.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Entire final Q/A; retain the condition excluding ethnic or ideological exclusiveness.",
+          "parts": [
+            {
+              "page": 4,
+              "start": 23,
+              "end": 469
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7388840a-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "927ba7ee700b0c81e7c9b758093b51bcc109315fda3ef76ed7fb7e66ef0cf40b",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "lecture-perspective",
+          "speaker": "Lee Kuan Yew",
+          "context": "1968-12-04 historical lecture-text as archived by NAS. Heading gives Harvard and 4 December 1968. Dated cultural generalisations and historical interpretations must remain attributed views, not timeless facts or modern endorsements. Selection: Two complete introductory paragraphs locate the lecture in 1968 and explicitly qualify the speaker’s political perspective.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Two complete introductory paragraphs locate the lecture in 1968 and explicitly qualify the speaker’s political perspective.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 317,
+              "end": 755
+            },
+            {
+              "page": 2,
+              "start": 23,
+              "end": 529
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73513e13-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "91b0e767fff9740e72acd20dc897af65fc738a8c475374b4bf0ca550146f616b",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "education-after-separation",
+          "speaker": "Lee Kuan Yew",
+          "context": "1971-04-28 historical speech-text as archived by NAS. Heading and release line identify 28 April 1971. Preserve the speech’s contemporary statistics and media/political context. Do not treat examples about colleagues’ children as personal advice to Lee’s own daughter. Selection: Complete paragraphs cross pp. 1–2, preserving the shift in education/industry policy and political-security argument.",
+          "topics": [
+            "education",
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete paragraphs cross pp. 1–2, preserving the shift in education/industry policy and political-security argument.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 529,
+              "end": 1148
+            },
+            {
+              "page": 2,
+              "start": 23,
+              "end": 657
+            }
+          ]
+        },
+        {
+          "id": "leadership-and-capacity",
+          "speaker": "Lee Kuan Yew",
+          "context": "1971-04-28 historical speech-text as archived by NAS. Heading and release line identify 28 April 1971. Preserve the speech’s contemporary statistics and media/political context. Do not treat examples about colleagues’ children as personal advice to Lee’s own daughter. Selection: Complete paragraph crosses pp. 2–3; preserve the shortage-of-capacity context rather than extracting a leadership slogan.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Complete paragraph crosses pp. 2–3; preserve the shortage-of-capacity context rather than extracting a leadership slogan.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 961,
+              "end": 1256
+            },
+            {
+              "page": 3,
+              "start": 23,
+              "end": 138
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "72e837f6-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "6d8e41c293b055e5ea7f8c4a9bae78808cc061fc24afe97bba003c56cd6fce22",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "skills-and-development",
+          "speaker": "Lee Kuan Yew",
+          "context": "1972-01-05 historical speech-transcript as archived by NAS. Heading gives 5 January 1972. Retrospective redundancy figures, training costs and labour-market observations are historical, not current career or financial facts. Selection: Three complete paragraphs cross pp. 1–2; retain the explicit qualification that development is not simply becoming a technician.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Three complete paragraphs cross pp. 1–2; retain the explicit qualification that development is not simply becoming a technician.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 208,
+              "end": 1041
+            },
+            {
+              "page": 2,
+              "start": 24,
+              "end": 110
+            }
+          ]
+        },
+        {
+          "id": "training-and-economic-demand",
+          "speaker": "Lee Kuan Yew",
+          "context": "1972-01-05 historical speech-transcript as archived by NAS. Heading gives 5 January 1972. Retrospective redundancy figures, training costs and labour-market observations are historical, not current career or financial facts. Selection: Three complete paragraphs connect training, jobs and country-specific development. Career and migration claims remain dated.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Three complete paragraphs connect training, jobs and country-specific development. Career and migration claims remain dated.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 24,
+              "end": 823
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73377f87-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "d334a34c3d4cf8785dd3eb29e8d7d720fc134e45ec24c6a30bbc86377393e79a",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "power-balance-perspective",
+          "speaker": "Lee Kuan Yew",
+          "context": "1973-03-30 historical lecture-text as archived by NAS. NAS covering date is 30 March 1973; inspected heading names Lee and Lecture I but does not print the full event date. Keep that date provenance explicit. Conditions and forecasts must not become established later outcomes. Selection: Complete opening; event date comes from NAS catalogue rather than the selected heading.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete opening; event date comes from NAS catalogue rather than the selected heading.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 140,
+              "end": 698
+            }
+          ]
+        },
+        {
+          "id": "national-interest",
+          "speaker": "Lee Kuan Yew",
+          "context": "1973-03-30 historical lecture-text as archived by NAS. NAS covering date is 30 March 1973; inspected heading names Lee and Lecture I but does not print the full event date. Keep that date provenance explicit. Conditions and forecasts must not become established later outcomes. Selection: Two complete paragraphs retain the time-limited qualification and the specific 1973 relationships.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Two complete paragraphs retain the time-limited qualification and the specific 1973 relationships.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 23,
+              "end": 535
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73ec014a-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "4a0a60a8c4f1e646c0aeb32a0c021aca440d58b9480968905708df4c9bd5b259",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "working-women-and-family",
+          "speaker": "Lee Kuan Yew",
+          "context": "1975-09-01 historical speech-text as archived by NAS. Heading gives 1 September 1975. Treat gender-role and two-child-family statements as dated views/policy context, not universal modern advice or an endorsement by this project. Selection: Full career-break/childcare paragraph and following household-role paragraph cross pp. 3–4. Gender roles and two-child policy are dated views; statistical appendices excluded.",
+          "topics": [
+            "family",
+            "education",
+            "governance"
+          ],
+          "review_notes": "Full career-break/childcare paragraph and following household-role paragraph cross pp. 3–4. Gender roles and two-child policy are dated views; statistical appendices excluded.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 500,
+              "end": 1299
+            },
+            {
+              "page": 4,
+              "start": 23,
+              "end": 404
+            }
+          ]
+        },
+        {
+          "id": "education-and-potential",
+          "speaker": "Lee Kuan Yew",
+          "context": "1975-09-01 historical speech-text as archived by NAS. Heading gives 1 September 1975. Treat gender-role and two-child-family statements as dated views/policy context, not universal modern advice or an endorsement by this project. Selection: Complete closing paragraph about women’s education, work and family institutions. No appendix table figures included.",
+          "topics": [
+            "education",
+            "family"
+          ],
+          "review_notes": "Complete closing paragraph about women’s education, work and family institutions. No appendix table figures included.",
+          "parts": [
+            {
+              "page": 4,
+              "start": 405,
+              "end": 821
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7389b8ac-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "9297ca9494a6fa0f8a7faa021aa923494d791fb6b5c99d9e5ede21a9fe81890a",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "conditional-economic-outlook",
+          "speaker": "Lee Kuan Yew",
+          "context": "1976-12-05 historical speech-text as archived by NAS. Heading dates the event to 5 December 1976. The 1977 outlook is a forecast, including conditional oil/shock scenarios; do not recast it as verified events. Do not count this as substantive personal-family guidance. Selection: Two complete paragraphs preserve conditional oil-embargo forecast. These are 1976 expectations, not verified 1977 events.",
+          "topics": [
+            "economics",
+            "resilience"
+          ],
+          "review_notes": "Two complete paragraphs preserve conditional oil-embargo forecast. These are 1976 expectations, not verified 1977 events.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 216,
+              "end": 764
+            }
+          ]
+        },
+        {
+          "id": "competence-and-promotion",
+          "speaker": "Lee Kuan Yew",
+          "context": "1976-12-05 historical speech-text as archived by NAS. Heading dates the event to 5 December 1976. The 1977 outlook is a forecast, including conditional oil/shock scenarios; do not recast it as verified events. Do not count this as substantive personal-family guidance. Selection: Complete paragraph on professional competence; this labour speech is not counted as personal family advice.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete paragraph on professional competence; this labour speech is not counted as personal family advice.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 437,
+              "end": 1055
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73f43bb1-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "a3eb1b0a4352470314f5442cbb4c8c002326d85aa6cc8539dd1d70896a5c5ce9",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "asean-trade-cooperation",
+          "speaker": "Lee Kuan Yew",
+          "context": "1982-11-11 historical speech-text as archived by NAS. Heading gives 11 November 1982. Tariff counts, growth rates and forecasts belong to the 1982 setting, not current ASEAN policy. Selection: Complete trade paragraph and follow-on proposals cross pp. 1–2. Historical tariff figures remain 1982 claims.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete trade paragraph and follow-on proposals cross pp. 1–2. Historical tariff figures remain 1982 claims.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 853,
+              "end": 1186
+            },
+            {
+              "page": 2,
+              "start": 23,
+              "end": 359
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7408e50c-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "f949816b35578ad40cfcf86d3a00fe2283804e383d3e32cadb1c62f27257cbd3",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "earlier-address-quoted",
+          "speaker": "Lee Kuan Yew",
+          "context": "1992-12-14 historical lecture-text as archived by NAS. Heading gives 14 December 1992. The lecture quotes an earlier 1970 address: distinguish the quoted view/date from the 1992 commentary. Hong Kong’s 1997 transition and future growth are prospective in this source. Selection: Full paragraph 2 and paragraph 3 quotation of the February 1970 address, including its closing. Distinguish quoted 1970 forecast from 1992 commentary.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Full paragraph 2 and paragraph 3 quotation of the February 1970 address, including its closing. Distinguish quoted 1970 forecast from 1992 commentary.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 563,
+              "end": 799
+            },
+            {
+              "page": 2,
+              "start": 23,
+              "end": 1211
+            },
+            {
+              "page": 3,
+              "start": 23,
+              "end": 180
+            }
+          ]
+        },
+        {
+          "id": "forecast-limits",
+          "speaker": "Lee Kuan Yew",
+          "context": "1992-12-14 historical lecture-text as archived by NAS. Heading gives 14 December 1992. The lecture quotes an earlier 1970 address: distinguish the quoted view/date from the 1992 commentary. Hong Kong’s 1997 transition and future growth are prospective in this source. Selection: Complete numbered paragraphs 4–5 contrast 1992 retrospective commentary with the uncertainty of fifty-year forecasts.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete numbered paragraphs 4–5 contrast 1992 retrospective commentary with the uncertainty of fifty-year forecasts.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 181,
+              "end": 849
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "72f062e4-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "44c506db1f6bacdaf221e5fd087c72cb9e242ccff4a19a9bf06f78b7e251ce51",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "conditional-growth-projections",
+          "speaker": "Lee Kuan Yew",
+          "context": "1995-09-20 historical speech-text as archived by NAS. Heading gives 20 September 1995. The source explicitly conditions its 2020/2025 projections on assumed growth rates and no major upheavals; do not state the projections as accomplished facts. Selection: Two complete paragraphs across pp. 1–2 retain the growth assumptions and major-upheaval condition. Forecasts are not accomplished facts.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Two complete paragraphs across pp. 1–2 retain the growth assumptions and major-upheaval condition. Forecasts are not accomplished facts.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 290,
+              "end": 1015
+            },
+            {
+              "page": 2,
+              "start": 23,
+              "end": 122
+            }
+          ]
+        },
+        {
+          "id": "integration-and-interdependence",
+          "speaker": "Lee Kuan Yew",
+          "context": "1995-09-20 historical speech-text as archived by NAS. Heading gives 20 September 1995. The source explicitly conditions its 2020/2025 projections on assumed growth rates and no major upheavals; do not state the projections as accomplished facts. Selection: Three complete paragraphs on alternative policies and interdependence; preserve 1995 conditional argument.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Three complete paragraphs on alternative policies and interdependence; preserve 1995 conditional argument.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 162,
+              "end": 1058
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75623b7b-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "043e991aedf65137db0af2865a7748ad3f6e4d0362636a014bcb649a1daaa427",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "recovery-and-skills",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-12-28 historical prepared-speech as archived by NAS. Keep retrospective recession statistics and workforce comparisons attached to the 1999 event; they do not establish current statistics. Selection: Complete opening question and explanatory paragraphs; 1999 workforce figures and recession history remain dated.",
+          "topics": [
+            "economics",
+            "education",
+            "resilience"
+          ],
+          "review_notes": "Complete opening question and explanatory paragraphs; 1999 workforce figures and recession history remain dated.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 148,
+              "end": 2149
+            }
+          ]
+        },
+        {
+          "id": "adaptation-and-learning",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-12-28 historical prepared-speech as archived by NAS. Keep retrospective recession statistics and workforce comparisons attached to the 1999 event; they do not establish current statistics. Selection: Complete paragraphs through the first continual-upgrading paragraph; ends before the next employer-training discussion.",
+          "topics": [
+            "economics",
+            "education",
+            "resilience"
+          ],
+          "review_notes": "Complete paragraphs through the first continual-upgrading paragraph; ends before the next employer-training discussion.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 13,
+              "end": 1359
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "78ad7a52-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "4b932b1cc0c6303a1a3336c116d51542813ecbd9858f71abeb7925db0e909bf8",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "ethical-leadership",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-04-28 historical prepared-speech as archived by NAS. Historical descriptions of constitutional mechanisms must stay dated to 2005. Do not present every country comparison as verified contemporary fact. Selection: Complete opening paragraph, ending at its substantive conclusion. Country comparisons are Lee’s 2005 argument.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete opening paragraph, ending at its substantive conclusion. Country comparisons are Lee’s 2005 argument.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 469,
+              "end": 1152
+            }
+          ]
+        },
+        {
+          "id": "safeguards-and-limits",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-04-28 historical prepared-speech as archived by NAS. Historical descriptions of constitutional mechanisms must stay dated to 2005. Do not present every country comparison as verified contemporary fact. Selection: Full constitutional-safeguards explanation and two following qualifying paragraphs across pp. 3–4. This is Lee’s 2005 description, not current legal advice.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Full constitutional-safeguards explanation and two following qualifying paragraphs across pp. 3–4. This is Lee’s 2005 description, not current legal advice.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 1583,
+              "end": 2950
+            },
+            {
+              "page": 4,
+              "start": 0,
+              "end": 788
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "8023f350-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "d428acbd4490a7b7399a139fc9eea89bc1a7cf1fed5c20765b43293936383a9d",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "entrepreneurship",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-05-11 historical prepared-speech as archived by NAS. The book being launched is Narayana Murthy’s; this is a Lee speech, not a Lee-authored book excerpt. Keep Manmohan Singh’s reported remark separate from Lee’s own observations. Marked for checking against delivery. Selection: Two complete opening paragraphs in a prepared speech marked check against delivery; claims are attributed to Lee, not independently verified.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Two complete opening paragraphs in a prepared speech marked check against delivery; claims are attributed to Lee, not independently verified.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 221,
+              "end": 1161
+            }
+          ]
+        },
+        {
+          "id": "book-and-enterprise",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-05-11 historical prepared-speech as archived by NAS. The book being launched is Narayana Murthy’s; this is a Lee speech, not a Lee-authored book excerpt. Keep Manmohan Singh’s reported remark separate from Lee’s own observations. Marked for checking against delivery. Selection: Two complete paragraphs cross pp. 1–2. The book and collected speeches belong to Murthy, not Lee; retain attribution.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Two complete paragraphs cross pp. 1–2. The book and collected speeches belong to Murthy, not Lee; retain attribution.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 1164,
+              "end": 1617
+            },
+            {
+              "page": 2,
+              "start": 0,
+              "end": 81
+            }
+          ]
+        },
+        {
+          "id": "governance-and-example",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-05-11 historical prepared-speech as archived by NAS. The book being launched is Narayana Murthy’s; this is a Lee speech, not a Lee-authored book excerpt. Keep Manmohan Singh’s reported remark separate from Lee’s own observations. Marked for checking against delivery. Selection: Complete final paragraphs keep the reported Singh remark, Murthy’s reply and Lee’s conditional forecasts distinct.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete final paragraphs keep the reported Singh remark, Murthy’s reply and Lee’s conditional forecasts distinct.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 85,
+              "end": 1608
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "803cbf8b-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "b13f8e1456ecd96f5b38a19d93785795a11e5311c3144e1b86d73fc6367d1be2",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "airport-development",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-07-01 historical prepared-speech as archived by NAS. The text is marked for checking against delivery, so do not claim a certified as-delivered transcript. Keep recalled investment decisions and 2009 conditions separate. Selection: Complete opening paragraphs cross pp. 1–2; marked check against delivery. Airport figures and investment recollections remain dated.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete opening paragraphs cross pp. 1–2; marked check against delivery. Airport figures and investment recollections remain dated.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 217,
+              "end": 1757
+            },
+            {
+              "page": 2,
+              "start": 0,
+              "end": 395
+            }
+          ]
+        },
+        {
+          "id": "competition-and-restructuring",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-07-01 historical prepared-speech as archived by NAS. The text is marked for checking against delivery, so do not claim a certified as-delivered transcript. Keep recalled investment decisions and 2009 conditions separate. Selection: Complete paragraphs cross pp. 2–3, preserving the 2009 recession setting, restructuring and conditional recovery forecast.",
+          "topics": [
+            "economics",
+            "resilience"
+          ],
+          "review_notes": "Complete paragraphs cross pp. 2–3, preserving the 2009 recession setting, restructuring and conditional recovery forecast.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 399,
+              "end": 2198
+            },
+            {
+              "page": 3,
+              "start": 0,
+              "end": 668
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80e4563e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "f4308cc6c7446c974cebdaf37bb8b672c7a75c22e7772da600fbfc260a91793f",
+      "author": "Lee Kuan Yew (speaker); transcript recorder not identified in the selected text",
+      "speaker": "Lee Kuan Yew, Seth Mydans and Mdm Yeong (turns labelled)",
+      "selections": [
+        {
+          "id": "books-and-care",
+          "speaker": "Lee Kuan Yew, Seth Mydans and Mdm Yeong (turns labelled)",
+          "context": "2010-09-01 historical interview-transcript as archived by NAS. Keep Q, Mr Lee and Mdm Yeong turns distinct. Embedded references to earlier interviews are not themselves memoir excerpts. A question is not automatically a view endorsed in the answer. Preserve the historical and personal context. Selection: Complete labelled exchanges about books and reading favourite poems to his wife. Her literary interests are not automatically his own preferences.",
+          "topics": [
+            "family"
+          ],
+          "review_notes": "Complete labelled exchanges about books and reading favourite poems to his wife. Her literary interests are not automatically his own preferences.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 548,
+              "end": 1532
+            },
+            {
+              "page": 6,
+              "start": 7,
+              "end": 945
+            }
+          ]
+        },
+        {
+          "id": "challenge-and-interaction",
+          "speaker": "Lee Kuan Yew, Seth Mydans and Mdm Yeong (turns labelled)",
+          "context": "2010-09-01 historical interview-transcript as archived by NAS. Keep Q, Mr Lee and Mdm Yeong turns distinct. Embedded references to earlier interviews are not themselves memoir excerpts. A question is not automatically a view endorsed in the answer. Preserve the historical and personal context. Selection: Complete question, Lee’s cross-page answer, Mdm Yeong’s reply and Lee’s acknowledgement. Personal experience is not universal health advice.",
+          "topics": [
+            "resilience"
+          ],
+          "review_notes": "Complete question, Lee’s cross-page answer, Mdm Yeong’s reply and Lee’s acknowledgement. Personal experience is not universal health advice.",
+          "parts": [
+            {
+              "page": 19,
+              "start": 1324,
+              "end": 1860
+            },
+            {
+              "page": 20,
+              "start": 6,
+              "end": 254
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "81253f71-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "09b3da5611135d25bac387a9393bd0523e4ae866a703590dc4ebe03ed04f0101",
+      "author": "Lee Kuan Yew (attributed speech/lecture text)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "human-resources",
+          "speaker": "Lee Kuan Yew",
+          "context": "2011-04-23 historical prepared-speech as archived by NAS. Use as education/talent-policy evidence rather than broad family-life guidance. Preserve its 2011 statistics and policy context. Selection: Complete paragraph crosses pp. 1–2; large-print pagination is genuine, and 2011 education statements remain dated.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Complete paragraph crosses pp. 1–2; large-print pagination is genuine, and 2011 education statements remain dated.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 349,
+              "end": 541
+            },
+            {
+              "page": 2,
+              "start": 4,
+              "end": 69
+            }
+          ]
+        },
+        {
+          "id": "english-and-mother-tongues",
+          "speaker": "Lee Kuan Yew",
+          "context": "2011-04-23 historical prepared-speech as archived by NAS. Use as education/talent-policy evidence rather than broad family-life guidance. Preserve its 2011 statistics and policy context. Selection: Two complete paragraphs cross pp. 3–4; English and mother-tongue claims remain attributed 2011 policy views, not family-life guidance.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Two complete paragraphs cross pp. 3–4; English and mother-tongue claims remain attributed 2011 policy views, not family-life guidance.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 238,
+              "end": 618
+            },
+            {
+              "page": 4,
+              "start": 4,
+              "end": 351
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

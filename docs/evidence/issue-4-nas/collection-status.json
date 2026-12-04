@@ -18,13 +18,12 @@
   "private_pdf_bytes": 2237946,
   "private_pdf_pages": 364,
   "representative_content_inspected": 22,
-  "recommended_for_future_clearance": 21,
   "reserve_candidates": 1,
   "excluded_pending_explicit_clearance": 1,
-  "sources_added_to_serving_corpus": 0,
+  "sources_added_to_serving_corpus": 21,
   "full_catalogue_complete": false,
   "first_20_to_25_candidate_proposal_finalized": true,
-  "first_20_to_25_sources_approved": false,
+  "first_20_to_25_sources_approved": true,
   "user_export_sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
   "browser_run": {
     "started_at": "2026-12-04T03:55:59.427Z",
@@ -37,13 +36,25 @@
   "diagnosis": {
     "verified": "The exporter stopped at its strict title/day-date guard when attempting the next page. Missing dates reproduce this exact stop message in an offline regression.",
     "unverified": "The offending page-58 record was not saved, so its exact missing field is unknown; no live page-58 rerun is claimed.",
-    "fix": "Structured export v2 retains missing/non-day metadata, and importer flags it for review. Start-page prompt supports resuming at 58; existing visible page is also retained."
+    "fix": "Structured export v2 retains missing/non-day metadata, and importer flags it for review. Start-page prompt supports resuming at 58; existing visible page is also retained.",
+    "latest_resume": "The supplied from-58 fragment saved page 1 only, then stopped because the response had no expected result counts. It cannot establish that verification was the cause. No new pages collected."
   },
   "remaining": [
-    "Pages 58–100 (849 keyword matches) are uncollected.",
-    "The source identity/content of the potential duplicate pair still needs comparison.",
-    "The 21-source proposal has unresolved permitted use and is not in the serving index.",
-    "Memoir excerpts and authored articles remain missing."
+    "Memoir excerpts and authored articles remain absent; existing leads and exclusion decisions are documented.",
+    "Phase 2 toward 1,000+ is pending under issue #4; no later-batch permission is inferred.",
+    "849 keyword matches remain uncollected; completing this catalogue is optional for phase 1.",
+    "The catalogue duplicate/revision pair is uninspected and is not in the first batch.",
+    "Written NAS terms have not been independently inspected; proceed on the owner confirmation as requested.",
+    "No new deployment, cold-start measurement or held-out evaluation is claimed."
   ],
-  "next_input": "Run the revised scripts/export_nas_catalogue.js on the NAS results page, enter 58 at its start-page prompt, and provide nas-search-metadata-from-58.json alongside the original export."
+  "next_input": "No further browser export or permission confirmation requested. Continue current-batch validation; later expansion stays in issue #4.",
+  "selected_first_batch": 21,
+  "permission_status": "NAS permission reported by project owner; written terms not inspected",
+  "permission_evidence_type": "owner-attestation",
+  "selected_passages": 41,
+  "total_serving_sources": 26,
+  "total_serving_passages": 56,
+  "first_batch_selected_text_characters": 41553,
+  "full_pdf_transcripts_in_corpus": false,
+  "catalogue_collection_required_for_phase_one": false
 }

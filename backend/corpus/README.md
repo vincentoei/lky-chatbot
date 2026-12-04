@@ -1,8 +1,8 @@
 # Historical evidence and source review
 
-Issue #4 expands the seed to **5 English diplomatic memoranda, 15 passages, event dates 1967–1978**. Achieved speech/interview count: **0 of the target 15–25**. Memoirs: **0**. Authored articles: **0**. These government-authored records are not relabeled as Lee-authored material. The source-count/category target remains unmet; this is a limited demonstration of evidence boundaries.
+Issue #4 now serves a local artifact of **26 sources / 56 passages**: **21 English NAS speeches/interviews / 41 selected passages, event dates 1959–2011**, plus the existing **5 FRUS diplomatic memoranda / 15 passages**. The speech/interview target of 15–25 is met for the first batch on the owner-reported NAS permission basis. Memoirs: **0**. Authored articles: **0**. [Phase-one evidence](../../docs/evidence/issue-4-nas/phase-one.md) records the source review, permission attestation, actual tests and remaining limitations. The NAS selections are not the complete PDF transcripts, and the artifact has not been deployed in this continuation.
 
-All five records use the pinned official FRUS repository's worldwide CC0 dedication, copied in `FRUS-LICENSE.md`. This review covers the selected U.S. government records, not arbitrary third-party enclosures or an open license on Lee's writings generally. Only the reviewed selections below are acquired. No excluded text or embeddings are committed.
+The five FRUS records use the pinned official FRUS repository's worldwide CC0 dedication, copied in `FRUS-LICENSE.md`. This review covers the selected U.S. government records, not arbitrary third-party enclosures or an open license on Lee's writings generally. Only the reviewed selections below are acquired. No excluded text or embeddings are committed.
 
 | Source | Event date | Publication date | Reviewed content and attribution |
 | --- | --- | --- | --- |
@@ -14,22 +14,22 @@ All five records use the pinned official FRUS repository's worldwide CC0 dedicat
 
 The [E–12 release notice](https://history.state.gov/historicaldocuments/frus1969-76ve12/pressrelease) gives 3 March 2011; this takes precedence over its XML imprint year 2010. Volume XXII's XML publication statement gives only 2017, so no day/month is invented. Its 2020–2021 asset dates are not used as historical or publication dates.
 
-Topic coverage is qualitative, not a benchmark: geopolitics is the strongest area (all five); economics and governance have limited evidence (293, 298, 199, 209); resilience is limited to responses to regional setbacks (298), not personal biography or family advice. Education and family have **no reviewed substantive coverage**. General advice must acknowledge that limitation instead of borrowing an unrelated citation.
+Before the NAS addition, FRUS-only topic coverage was qualitative, not a benchmark: geopolitics is the strongest area (all five); economics and governance have limited evidence (293, 298, 199, 209); resilience is limited to responses to regional setbacks (298), not personal biography or family advice. The FRUS subset has no substantive education or family coverage. NAS selected passages now add both; family remains limited to a 1975 policy speech and the 2010 personal interview. General advice must acknowledge the actual evidence rather than borrowing an unrelated citation.
 
 ## Excluded candidates and category gaps
 
-Reviewed on 4 December 2026. These are metadata-only leads, not sources in the serving corpus:
+Initial use research on 4 December 2026 is retained below. The later owner confirmation supersedes the first NAS exclusion for the identified 21 records only; it does not clear the separate PMO copy, memoirs or articles:
 
 | Category / candidate | Access and use decision |
 | --- | --- |
-| English speeches: NAS, e.g. education address `lky19710428.pdf`, 28 April 1971 | [NAS terms](https://corporate.nas.gov.sg/terms-of-use/) restrict reproduction/public redistribution. Public-demo ingestion/display/redistribution clearance not established. Excluded. |
-| Interview: PMO transcript of Seth Mydans interview, event 1 September 2010, page dated 12 September | [PMO terms](https://www.pmo.gov.sg/terms-of-use/) require prior written permission for reproduction. Excluded; neither date is treated as a corpus event. |
+| English speeches: NAS, e.g. education address `lky19710428.pdf`, 28 April 1971 | [NAS terms](https://corporate.nas.gov.sg/terms-of-use/) restrict reproduction/public redistribution. Initially excluded. Subsequently included for the identified 21-source batch on the owner’s explicit confirmation of NAS permission; written terms not inspected. |
+| Interview: PMO transcript of Seth Mydans interview, event 1 September 2010, page dated 12 September | [PMO terms](https://www.pmo.gov.sg/terms-of-use/) require prior written permission for reproduction. The separate PMO copy remains excluded; the NAS-sourced interview uses its own 1 September event metadata. |
 | Memoirs: *The Singapore Story* and *From Third World to First* | [Publisher catalogue](https://www.marshallcavendish.com/docs/default-source/default-document-library/catalogue/catalogue-2022.pdf), [volume 1 preview/catalogue](https://books.google.com/books?id=9m5PBAAAQBAJ), [volume 2 preview/catalogue](https://books.google.com/books?id=-Wqq6MFcQrcC). Accessible bibliographic/preview material was sought, but no license for corpus ingestion, public passage display and redistribution was established. No memoir excerpt included; third-party PDF mirrors do not establish rights. |
 | Authored articles: Lee's Forbes commentary, e.g. *On Events at Home and Abroad* (1 October 2001) | [Article lead](https://www.forbes.com/global/2001/1001/019.html); [Forbes terms](https://www.forbes.com/terms-and-conditions/) restrict database incorporation, extraction and republication without permission. Excluded. A commemorative article quoting him is not a Lee-authored article. |
 
-No rights-holder communication was sent. Remaining work is specific reuse clearance or discovery of attributable openly licensed speech/interview, memoir and article material. No broad claim that such sources do not exist is made.
+The agent sent no rights-holder communication. The owner reported receiving NAS permission and instructed continuation; exact scope and evidence limitations are in permission-status.json. Memoir/article material remains missing. No broad claim that such sources do not exist is made.
 
-The [NAS sourcing continuation](../../docs/evidence/issue-4-nas/README.md) now catalogues the user's 57-page browser export: 1,140 distinct records, 1,109 exact Lee speaker/attachment candidates, and one potential duplicate/revision pair. Private inspection supports a 21-source proposal spanning 1959–2011 and an itemised permission-request draft. One 1978 translated discussion is excluded pending explicit clarification of its NOT FOR GENERAL RELEASE notice. Pages 58–100 remain uncollected; the exporter now retains sparse metadata and can resume at 58. Downloaded PDFs/text remain ignored private review material; all proposed NAS use is unresolved and the serving manifest/index are unchanged.
+The [NAS sourcing continuation](../../docs/evidence/issue-4-nas/README.md) retains the 1,140-record catalogue. [passage-plan.json](../../docs/evidence/issue-4-nas/passage-plan.json) identifies exact reviewed character spans in hash-pinned page caches; `stage_nas.py` reproduces the 41 selected evidence blocks, joins whitespace across page boundaries, preserves turn labels and merges them into the corpus manifest. All 21 PDFs were re-extracted with pypdf 7.2.0 and compared with their cached pages. Full PDFs/page-text caches stay ignored. The ceremonial reserve and the 1978 NOT FOR GENERAL RELEASE discussion remain outside the serving corpus. Completing catalogue pagination is optional; phase 2 toward 1,000+ remains in issue #4.
 
 ## Original seed provenance
 
@@ -42,7 +42,7 @@ The seed is one English U.S. diplomatic record of Lee Kuan Yew's meeting with De
 
 Access/review: **4 December 2026**. Source research was bounded to two hours and ended upon verification of the CC0 seed: branch creation at 00:18:48 UTC, official source downloaded at 00:20:25, license retrieved at 00:21:09, first real build at 00:28. These timestamped observations bound the sourcing work in this session well below two hours; they are not a claim to have surveyed all possible sources.
 
-PMO material was excluded: its [terms](https://www.pmo.gov.sg/terms-of-use/) require written permission for reproduction. NAS records also remain outside this seed pending specific reuse clearance. No PMO/NAS restricted text, extracts, or embeddings are committed. Public readability alone was not used as permission.
+PMO material was excluded: its [terms](https://www.pmo.gov.sg/terms-of-use/) require written permission for reproduction. The original seed excluded NAS pending clearance. The later NAS batch uses the owner-confirmed permission recorded separately; public readability was not used as that permission.
 
 ## Reproduce
 
@@ -51,10 +51,14 @@ From the repository root:
 ```bash
 uv sync --project backend --frozen
 uv run --no-env-file --directory backend python acquire_frus.py --expanded
+uv run --no-env-file --directory backend python stage_nas.py --output corpus --merge \
+  --permission ../docs/evidence/issue-4-nas/permission-status.json
 uv run --directory backend --env-file ../.env python prepare.py
 # Prove an unchanged rebuild needs no provider credential:
 uv run --no-env-file --directory backend python prepare.py
 ```
+
+The NAS staging command requires the hash-pinned private PDF/page-text cache; see phase-one.md for cache reproduction. A fresh clone can build directly from the committed reviewed source files with `prepare.py` without reacquiring PDFs. FRUS acquisition replaces its manifest, so run NAS staging with `--merge` after FRUS acquisition to recover all 26 sources.
 
 The acquisition command downloads pinned official XML into ignored `backend/.cache`, checks each volume hash, and extracts only the selections above. Omit `--expanded` to reproduce the historical one-document seed. `acquire_topics.py` fixes the reviewed direct-paragraph ranges and paragraph counts; the positions count only direct TEI `p` children, including document headers before selection, not page wrapping or editorial footnotes. Notes are removed with inline tails retained. `manifest.json` records each source's provenance/use fields and exact input content hash. A changed XML hash or paragraph count requires renewed review.
 
@@ -64,7 +68,9 @@ Preparation rejects unreviewed or unpermitted sources and changed input hashes *
 
 The committed `backend/data/index.json` contains only permitted evidence, metadata and normalized real embeddings, with model/dimension/version metadata. It can be served immediately without the preparation cache or API calls at startup. Exact cosine retrieval normalizes queries and ranks the loaded vectors. Serving embeds only the question, never source documents. Model/dimension configuration mismatches, malformed vectors and missing artifacts fail closed; there is no prompt-only fallback.
 
-## Expanded passage review and index
+## Earlier FRUS-only passage review and index
+
+This section describes the pre-NAS artifact. The current artifact has 56 passages / 1,996,557 bytes, SHA256 `fdb75a98bb89edd06efacd5e76646699d6e5872d49a2818e2a7cca1223ec7121`. The 15 FRUS passage identities and vectors are unchanged. NAS adds 41 passages (63–604 approximate tokens), all with locators and historical/attribution context. Short complete statements are retained without padding. Both same-page passages and page-crossing selections were manually inspected. See passage-review.json for every NAS boundary and selected-text hash.
 
 The expanded artifact has 15 passages, **172–503 approximate tokens**, **541,165 bytes**, SHA256 `7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f`. The two original passage texts and identities remain unchanged; 13 were added. All 15 vectors were rebuilt with source context after the initial development failures. An unchanged rebuild reused all 15 embeddings with no provider key.
 
@@ -74,4 +80,4 @@ The local adversarial development check appends an explicitly synthetic injectio
 
 ## Coverage limits
 
-This limited corpus does not meet issue #4's broad source-count/category target. Missing categories are recorded above. Hybrid retrieval, follow-up resolution and the full evaluation remain separate tickets. Diplomatic reporting has a recorder's perspective and can contain contested characterizations. Citations establish provenance and identity, not automatic semantic support. Scores are similarities, not calibrated confidence. Prompt instructions and the small development check do not guarantee resistance to every injection or unsupported attribution.
+The first NAS batch meets the initial speech/interview count and adds coverage across six topics. Memoir/article inclusion and expansion toward 1,000+ remain incomplete. Only selected passages from each PDF are included, and family coverage is narrow. Hybrid retrieval, follow-up resolution and the full evaluation remain separate tickets. Diplomatic reporting has a recorder's perspective and can contain contested characterizations. Citations establish provenance and identity, not automatic semantic support. Scores are similarities, not calibrated confidence. Prompt instructions and the small development check do not guarantee resistance to every injection or unsupported attribution.

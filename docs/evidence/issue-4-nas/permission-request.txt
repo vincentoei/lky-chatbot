@@ -1,3 +1,5 @@
+Historical unsent enquiry draft. Superseded for the first 21 records by the owner-reported NAS permission recorded in permission-status.json. No enquiry was sent by the agent. Retained for provenance or future-batch use; it is not evidence of a written licence.
+
 Subject: Permission enquiry — selected Lee Kuan Yew speeches/interview for an assessment chatbot
 
 To the National Archives of Singapore permissions team,
@@ -18,7 +20,7 @@ Please consider these uses separately:
 
 A longer-term corpus may include hundreds of eligible speeches/interviews. Is collection-level permission available, or should we submit an itemised list for each batch? We would appreciate any approved access/export route, fees, required credit lines, permitted duration, restrictions on third-party API processing, and relevant source-specific conditions.
 
-We will follow the scope actually granted rather than treating public access as permission for every use. For the interview, please also clarify any separate rights in the interviewer's questions or publisher's transcript.
+We will follow the scope actually granted rather than treating public access as permission for every use. For the interviews, please also clarify any separate rights in the interviewer's questions or publisher's transcript.
 
 Initial candidate appendix (metadata only; chronological order; all require source-specific use clearance):
 
