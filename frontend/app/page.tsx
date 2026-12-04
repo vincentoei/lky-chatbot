@@ -10,6 +10,31 @@ type Evidence = {
   permitted_use: { status: string; display: boolean };
 };
 
+type Exchange = { question: string; answer: string };
+type PastAnswer = Exchange & { sources: Evidence[]; unknownCitations: boolean };
+
+// Same conservative byte-token budget as the API, including JSON framing.
+function boundHistory(history: Exchange[]): Exchange[] {
+  const encoder = new TextEncoder();
+  const fits = (turns: Exchange[]) => encoder.encode(JSON.stringify(turns)).length <= 6000;
+  let selected: Exchange[] = [];
+  for (const turn of history.slice(-6).reverse()) {
+    if (fits([turn, ...selected])) selected = [turn, ...selected];
+    else {
+      if (!selected.length) {
+        let answer = turn.answer.slice(0, 7980);
+        while (answer) {
+          const shortened = { question: turn.question, answer: answer + " [truncated]" };
+          if (fits([shortened])) { selected = [shortened]; break; }
+          answer = answer.slice(0, -128);
+        }
+      }
+      break;
+    }
+  }
+  return selected;
+}
+
 export default function Chat() {
   const [question, setQuestion] = useState("");
   const [submitted, setSubmitted] = useState("");
@@ -19,13 +44,19 @@ export default function Chat() {
   const [limited, setLimited] = useState(false);
   const [sources, setSources] = useState<Evidence[]>([]);
   const [unknownCitations, setUnknownCitations] = useState(false);
+  const history = useRef<Exchange[]>([]);
+  const [previous, setPrevious] = useState<PastAnswer[]>([]);
   const controller = useRef<AbortController | null>(null);
   const busy = status === "waiting" || status === "streaming";
 
   async function ask(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (busy || !question.trim()) return;
-    setSubmitted(question.trim());
+    const currentQuestion = question.trim();
+    if (status === "done") {
+      setPrevious(old => [...old, { question: submitted, answer, sources, unknownCitations }].slice(-5));
+    }
+    setSubmitted(currentQuestion);
     setAnswer("");
     setError("");
     setLimited(false);
@@ -34,11 +65,12 @@ export default function Chat() {
     setStatus("waiting");
     const abort = new AbortController();
     controller.current = abort;
+    let completedAnswer = "";
     let reader: ReadableStreamDefaultReader<string> | undefined;
     try {
       const response = await fetch("/api/chat", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: question.trim() }),
+        body: JSON.stringify({ question: currentQuestion, history: history.current }),
         signal: AbortSignal.any([abort.signal, AbortSignal.timeout(55_000)]),
       });
       if (!response.ok) {
@@ -59,6 +91,7 @@ export default function Chat() {
           if (!line.trim()) continue;
           const item = JSON.parse(line);
           if (item.type === "delta" && typeof item.text === "string") {
+            completedAnswer += item.text;
             setAnswer((previous) => previous + item.text);
             setStatus("streaming");
           } else if (item.type === "sources" && Array.isArray(item.sources)) {
@@ -68,6 +101,8 @@ export default function Chat() {
             setUnknownCitations(Boolean(item.unknown_citations?.length));
           } else if (item.type === "done") {
             setLimited(item.finish_reason === "length");
+            history.current = boundHistory([...history.current, { question: currentQuestion, answer: completedAnswer }]);
+            setQuestion("");
             setStatus("done");
             return;
           } else if (item.type === "error") {
@@ -85,15 +120,6 @@ export default function Chat() {
     } finally {
       await reader?.cancel().catch(() => {});
       controller.current = null;
-    }
-  }
-
-  function showEvidence(id: string) {
-    const passage = document.getElementById(`evidence-${id}`) as HTMLDetailsElement | null;
-    if (passage) {
-      passage.open = true;
-      passage.querySelector("summary")?.focus();
-      passage.scrollIntoView({ block: "nearest" });
     }
   }
 
@@ -119,16 +145,45 @@ export default function Chat() {
           </div>
         </div>
       </form>
+      {previous.length > 0 && <details className="mb-8 border-t pt-5">
+        <summary className="cursor-pointer font-semibold">Earlier in this chat</summary>
+        {previous.map((turn, index) => <article key={index} className="mt-6 border-t pt-5">
+          <h3 className="mb-4 break-words font-semibold">{turn.question}</h3>
+          <AnswerEvidence answer={turn.answer} sources={turn.sources} status="done"
+            unknownCitations={turn.unknownCitations} prefix={`previous-${index}-`} />
+        </article>)}
+      </details>}
       <section aria-labelledby="answer-heading" aria-busy={busy} className="border-t pt-7">
         <h2 id="answer-heading" className="mb-3 text-xl font-semibold">{submitted ? "Persona interpretation" : "Start with a question"}</h2>
         {submitted && <p className="mb-5 break-words font-semibold">{submitted}</p>}
         <p role="status" className="mb-4 text-sm">
-          {status === "idle" && "The initial evidence covers Lee’s October 1967 meeting with Dean Rusk. Each question is independent."}
+          {status === "idle" && "Ask a question, then follow up. Recent exchanges provide context; refreshing clears this chat."}
           {status === "waiting" && "Finding evidence and preparing an answer… This may take a moment after a cold start."}
           {status === "streaming" && "Receiving answer…"}
           {status === "done" && (limited ? "Complete · Output limit reached" : "Complete")}
           {status === "error" && "Incomplete · Answer could not finish"}
         </p>
+        <AnswerEvidence answer={answer} sources={sources} status={status} unknownCitations={unknownCitations} />
+        {error && <p role="alert" className="error mt-5 rounded-lg border p-4">{error}</p>}
+      </section>
+      <footer className="mt-auto pt-12 text-sm">Controlled test access · Up to six recent exchanges provide context · Refresh to clear</footer>
+    </main>
+  );
+}
+
+function AnswerEvidence({ answer, sources, status, unknownCitations, prefix = "" }: {
+  answer: string; sources: Evidence[]; status: Status; unknownCitations: boolean; prefix?: string;
+}) {
+  function showEvidence(id: string) {
+    const passage = document.getElementById(`${prefix}evidence-${id}`) as HTMLDetailsElement | null;
+    if (passage) {
+      passage.open = true;
+      passage.querySelector("summary")?.focus();
+      passage.scrollIntoView({ block: "nearest" });
+    }
+  }
+
+  return <>
         {answer && <div className="answer whitespace-pre-wrap break-words leading-8">{
           answer.split(/(\[E\d+\])/g).map((part, position) => {
             const id = part.match(/^\[(E\d+)\]$/)?.[1];
@@ -139,10 +194,10 @@ export default function Chat() {
           })
         }</div>}
         {unknownCitations && <p className="mt-4 text-sm">An unverified reference was omitted from the evidence list.</p>}
-        {sources.length > 0 && <section aria-labelledby="evidence-heading" className="mt-8">
-          <h3 id="evidence-heading" className="mb-3 text-lg font-semibold">Evidence behind this answer</h3>
+        {sources.length > 0 && <section aria-labelledby={`${prefix}evidence-heading`} className="mt-8">
+          <h3 id={`${prefix}evidence-heading`} className="mb-3 text-lg font-semibold">Evidence behind this answer</h3>
           <p className="mb-4 text-sm">These passages are cited by the answer. A citation identifies its source; check whether the passage supports the claim.</p>
-          {sources.map((source) => <details id={`evidence-${source.citation_id}`} key={source.passage_id} className="evidence border-t py-4">
+          {sources.map((source) => <details id={`${prefix}evidence-${source.citation_id}`} key={source.passage_id} className="evidence border-t py-4">
             <summary className="cursor-pointer font-semibold">[{source.citation_id}] {source.title}</summary>
             <div className="pt-4">
               <dl className="mb-4 grid gap-x-3 gap-y-1 text-sm sm:grid-cols-[auto_1fr]">
@@ -159,9 +214,5 @@ export default function Chat() {
             </div>
           </details>)}
         </section>}
-        {error && <p role="alert" className="error mt-5 rounded-lg border p-4">{error}</p>}
-      </section>
-      <footer className="mt-auto pt-12 text-sm">Controlled test access · Historical evidence with dense retrieval · No chat is saved</footer>
-    </main>
-  );
+  </>;
 }

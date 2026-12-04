@@ -96,7 +96,7 @@ uvicorn.run(local_app, host="127.0.0.1", port=8000)
 PY
 ```
 
-This opt-in prints original/resolved query, mode/configuration, index hash, candidates/ranks, selected/skipped passages and embedding/retrieval timings before generation. Query resolution is currently the identity operation; current-chat follow-up rewriting belongs to issue #6. Treat this console output as local chat data. The default deployed `app` installs no callback, persists no diagnostics, and returns no trace/query text or ranking scores in the stream. Source citations keep their existing metadata/identity contract in all modes.
+This opt-in prints original/resolved query, mode/configuration, index hash, candidates/ranks, selected/skipped passages and embedding/retrieval timings before generation. The local resolution trace includes the original question, retrieval question, retained turn count and resolution timing. Treat this console output as local chat data. The default deployed `app` installs no callback, persists no diagnostics, and returns no trace/query text or ranking scores in the stream. Source citations keep their existing metadata/identity contract in all modes.
 
 For a bounded group of issue #4 opt-in development examples (seven HTML cases, separate from CI):
 
@@ -122,9 +122,44 @@ Provide `SMOKE_PROTECTION_BYPASS` securely when Vercel protects the frontend. Re
 
 The initial `gpt-4.1-mini` generator repeated the unsupported deadline even after stronger instructions and temperature zero. A GPT-4.1 comparison removed that error but still invented a start/order for the withdrawal process. The corrected configuration uses `openai/gpt-5.4` with low reasoning, reasoning excluded from returned content, no temperature parameter, and a 1,024-token combined reasoning/output cap. Embeddings remain `openai/text-embedding-3-small`. The regression command also accepts `--api <FastAPI-origin>` with `API_ACCESS_TOKEN` for isolated generator comparisons. This is a narrow development regression, not a held-out quality evaluation or a guarantee that all answers are supported. Existing deployed `OPENROUTER_MODEL` values override the new default; use the corrected generator when releasing this branch.
 
+## Current-chat follow-ups
+
+The browser keeps completed exchanges in memory only. Refresh starts a new chat;
+there is no local/session storage or server-side conversation store. Earlier answers
+remain expandable with their own evidence. Failed/stopped answers are excluded from
+future context. Up to six recent exchanges are sent with each question. The API
+reapplies the limit even for direct callers (at most 24 input exchanges, 2,000
+characters per prior question, 8,000 per prior answer).
+
+History has a conservative 6,000-token budget: count serialized UTF-8 bytes, including
+JSON framing, as one token each. This deliberately overestimates normal English
+byte-token model usage, rather than relying on a characters/4 approximation. Keep a
+contiguous recent suffix; if the newest exchange alone is too large, shorten its
+answer with an explicit `[truncated]` marker. Never shorten a prior question; if it
+cannot fit with any answer, omit that exchange. The original current question is
+always preserved, with its existing 2,000-character limit. History, retrieved
+evidence, system instructions and output have separate budgets.
+
+An English reference heuristic gates `RESOLVER_MODEL` (default
+`openai/gpt-4.1-mini`). Pronoun/reference follow-ups such as “Would that work in
+Indonesia?” receive one non-streaming resolution call, at most 256 output tokens,
+a six-second total deadline, no retries and no provider fallback. Self-contained
+questions bypass it; explicit “New topic:” also bypasses it. This heuristic can miss
+implicit references or call the resolver unnecessarily for some pronouns; it is not
+a general language-understanding guarantee. The resolver is instructed to return
+self-contained questions unchanged and avoid inventing a topic when ambiguous.
+Failure produces a 503 before embedding or generation; retry or explicitly name the
+topic. No unresolved fallback silently inherits the preceding retrieval query.
+
+Dense, BM25 and hybrid retrieval all use the resolved query. Generation still gets
+the original question and bounded recent chat, marked as untrusted context rather
+than historical evidence. Only newly retrieved evidence supplies citation identities.
+The default deployed app saves no chat diagnostics; an opt-in local diagnostics sink
+can capture the query resolution. See [issue #6 acceptance evidence](docs/evidence/issue-6/acceptance.md).
+
 ## API and limits
 
-`POST /chat`, bearer-authenticated, accepts only `{"question":"..."}`. Unknown fields, blank questions, non-string values, and questions over 2,000 characters receive 422. The raw body is limited to 12,000 bytes before JSON parsing; oversized bodies receive 413. Missing/wrong or malformed API access returns 401. The frontend rejects cross-origin requests with 403 and non-JSON requests with 415. Disabled/unconfigured generation, missing/incompatible indexes and failed query embeddings return 503. `/health` reports process/index readiness, artifact hash/size/count/model/dimensions, generator and environment without provider calls. It returns 503 when the index cannot load; it does not claim provider readiness.
+`POST /chat`, bearer-authenticated, accepts `{"question":"...", "history":[{"question":"...", "answer":"..."}]}`; history is optional. Unknown fields, blank questions, non-string values, and questions over 2,000 characters receive 422. The raw body is limited to 48,000 bytes before JSON parsing; oversized bodies receive 413. Missing/wrong or malformed API access returns 401. The frontend rejects cross-origin requests with 403 and non-JSON requests with 415. Disabled/unconfigured generation, missing/incompatible indexes and failed query embeddings return 503. `/health` reports process/index readiness, artifact hash/size/count/model/dimensions, generator and environment without provider calls. It returns 503 when the index cannot load; it does not claim provider readiness.
 
 Successful HTTP responses stream newline-delimited UTF-8 JSON (`application/x-ndjson`):
 
@@ -139,7 +174,7 @@ A provider failure yields `{"type":"error","message":"The answer could not finis
 
 The `sources` event is sent just before `done` when the answer contains `[E<number>]` markers; it includes only cited IDs that resolve to the retrieved passages. Unknown IDs are listed without source metadata and stay unlinked. The example omits most metadata for brevity; actual entries include event/publication dates, locators, speaker/context and permission status. The frontend renders answer text as text, never model-authored HTML/Markdown links. `X-Evidence-Index-SHA256` on the actual response identifies the loaded artifact through the frontend proxy.
 
-Output is capped at 1,024 combined provider reasoning/output tokens and 8,000 received answer characters. The generator uses low reasoning; reasoning content is excluded from the response and never rendered. Dense/hybrid questions make one query-embedding request (15 s HTTP timeout); BM25 skips embedding. Each accepted question then makes at most two generation attempts, with a single 250 ms retry delay before any text. Partial answers are never retried. Fallback routing is disabled. Generation has a 40 s overall deadline; the frontend/browser allow 50/55 s for the combined path, so a slow embedding can reduce the remaining generation time. Client cancellation closes the stream. Provider bodies and credentials are excluded from public errors.
+Output is capped at 1,024 combined provider reasoning/output tokens and 8,000 received answer characters. The generator uses low reasoning; reasoning content is excluded from the response and never rendered. Dense/hybrid questions make one query-embedding request (15 s HTTP timeout); BM25 skips embedding. Each accepted question then makes at most two generation attempts, with a single 250 ms retry delay before any text. Partial answers are never retried. Fallback routing is disabled. Generation has a 40 s overall deadline; the frontend/browser allow 50/55 s for the combined path, so resolution or a slow embedding can reduce the remaining generation time. Client cancellation closes the stream. Provider bodies and credentials are excluded from public errors.
 
 ## Two-project Vercel deployment
 

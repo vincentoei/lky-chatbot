@@ -26,7 +26,7 @@ export async function POST(request: Request) {
     const { done, value } = await reader.read();
     if (done) break;
     size += value.byteLength;
-    if (size > 12_000) {
+    if (size > 48_000) {
       await reader.cancel();
       return Response.json({ detail: "Request too large. Shorten your question." }, { status: 413 });
     }
@@ -52,7 +52,7 @@ export async function POST(request: Request) {
         413: "Request too large. Shorten your question.",
         422: "Enter a question of at most 2,000 characters.",
         429: "The demo is busy. Please try again later.",
-        503: "The controlled demo is paused or the generator is not configured. Contact the demo owner.",
+        503: "The answer service is unavailable. Try again, or include the topic in your question. Contact the demo owner if this continues.",
       };
       await response.body?.cancel();
       return Response.json({ detail: messages[response.status] ?? "The API is unavailable. Please try again." },

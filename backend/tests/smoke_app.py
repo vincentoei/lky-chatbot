@@ -26,7 +26,12 @@ def provider(request: httpx.Request) -> httpx.Response:
         # Select the reviewed seed via its actual vector, independent of corpus
         # size/embedding rebuilds. This stubs query semantics, not historical accuracy.
         return httpx.Response(200, json={"data": [{"index": 0, "embedding": withdrawal_vector}]})
-    question = json.loads(request.content)["messages"][-1]["content"]
+    payload = json.loads(request.content)
+    if not payload.get("stream"):
+        context = json.loads(payload["messages"][-1]["content"])
+        assert context["history"][-1]["question"] == "Why was withdrawal worrying?"
+        return httpx.Response(200, json={"choices": [{"message": {"content": "Would retaining troops deter insurgency in Indonesia?"}, "finish_reason": "stop"}]})
+    question = payload["messages"][-1]["content"]
     if question == "Trigger provider failure":
         return httpx.Response(402)
     return httpx.Response(200, stream=SlowAnswer())

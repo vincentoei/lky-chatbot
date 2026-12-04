@@ -60,7 +60,7 @@ def test_invalid_requests_never_reach_provider(enabled_demo):
         for body in ({"question": " "}, {"question": "x" * 2001},
                      {"question": 4}, {"question": "hello", "model": "expensive"}, {}):
             assert client.post("/chat", json=body, headers=headers).status_code == 422
-        assert client.post("/chat", content=b"x" * 12001, headers=headers).status_code == 413
+        assert client.post("/chat", content=b"x" * 48001, headers=headers).status_code == 413
         assert client.post("/chat", content=b"{", headers=headers).status_code == 422
 
 

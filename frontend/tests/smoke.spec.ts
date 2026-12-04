@@ -15,7 +15,8 @@ test("visitor receives streamed interpretation and explicit completion through t
     await expect(page.locator(".answer")).toHaveText("An interpretation: ");
   }
   await expect(page.getByRole("status")).toHaveText(/^Complete/, { timeout: 55_000 });
-  await expect(page.getByRole("button", { name: "Ask question" })).toBeEnabled();
+  await expect(page.getByLabel("Your question in English")).toBeEnabled();
+  await expect(page.getByLabel("Your question in English")).toHaveValue("");
   if (!deployed) {
     await page.getByRole("button", { name: "Read evidence E1" }).click();
     const evidence = page.locator("#evidence-E1");
@@ -75,4 +76,42 @@ test("the frontend rejects cross-origin and non-JSON generation requests", async
     data: '{"question":"=Should not generate"}',
   });
   expect(form.status()).toBe(415);
+});
+
+test("current chat sends completed exchanges and refresh clears context", async ({ page }) => {
+  test.skip(deployed, "Deterministic multi-turn fixture; live follow-up is inspected separately.");
+  await page.goto("/");
+  const sent: { question: string; history: { question: string; answer: string }[] }[] = [];
+  page.on("request", request => {
+    if (request.url().endsWith("/api/chat")) sent.push(request.postDataJSON());
+  });
+  const ask = async (question: string) => {
+    await page.getByLabel("Your question in English").fill(question);
+    await page.getByRole("button", { name: "Ask question" }).click();
+    await expect(page.getByRole("status")).toHaveText(/^Complete/, { timeout: 55_000 });
+  };
+  await ask("Why was withdrawal worrying?");
+  await ask("Would that work in Indonesia?");
+  expect(sent[0].history).toEqual([]);
+  expect(sent[1].history).toHaveLength(1);
+  expect(sent[1].history[0].question).toBe("Why was withdrawal worrying?");
+  expect(sent[1].history[0].answer).toContain("withdrawal");
+  await page.getByText("Earlier in this chat", { exact: true }).click();
+  await expect(page.getByText("Why was withdrawal worrying?", { exact: true })).toBeVisible();
+  const previous = page.locator("article").first();
+  await previous.getByRole("button", { name: "Read evidence E1", exact: true }).click();
+  await expect(previous.locator("#previous-0-evidence-E1")).toHaveAttribute("open", "");
+  await previous.locator("#previous-0-evidence-E1 summary").click();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await page.screenshot({ path: process.env.SMOKE_MOBILE ? "test-results/current-chat-mobile.png" : "test-results/current-chat-desktop.png", fullPage: true });
+  await ask("Explain education policy.");
+  expect(sent[2].history).toHaveLength(2);
+  for (let round = 0; round < 5; round++) await ask(`What did Lee say about schools? Round ${round}.`);
+  expect(sent[7].history).toHaveLength(6);
+  expect(sent[7].history[0].question).toBe("Would that work in Indonesia?");
+  expect(new TextEncoder().encode(JSON.stringify(sent[7].history)).length).toBeLessThanOrEqual(6000);
+  await page.reload();
+  await expect(page.locator(".answer")).toHaveCount(0);
+  await ask("What did Lee say about schools?");
+  expect(sent[8].history).toEqual([]);
 });
