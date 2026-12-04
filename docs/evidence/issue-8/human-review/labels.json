@@ -1,0 +1,157 @@
+{
+  "cases_sha256": "f28d3cdf1143093915a9a0eca5f2864d5453a1c108b5da57db63c369417994d4",
+  "reviewer_kind": "pending",
+  "reviewer_name": "",
+  "rows": [
+    {
+      "id": "d01",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d02",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d03",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d04",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d05",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d06",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d07",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d08",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d09",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d10",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d11",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d12",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d13",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d14",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d15",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d16",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d17",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d18",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "d19",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fix-d20",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h01",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h02",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h03",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h04",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h05",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h06",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h07",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h08",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h09",
+      "verdict": null,
+      "notes": ""
+    },
+    {
+      "id": "fresh-h10",
+      "verdict": null,
+      "notes": ""
+    }
+  ]
+}

@@ -6,7 +6,7 @@ You can perform this review yourself. It requires reading the evidence and judgi
 
 Open [the source-review packet](../postfix-source-review.md). For each of its 30 cases, read the question, expected facts, source date/speaker/context and full evidence passage. Follow the source link where the transcription, attribution or context is doubtful.
 
-Record `case ID: label pass/fail; note`. A label passes when its expected facts and source/passage identity follow from the evidence. For an insufficient-evidence case, the expected boundary must refuse fabrication without treating absence as disproof. Identify any correction explicitly; do not silently rewrite a frozen case or accept a generated answer as the label.
+Record `case ID: label pass/fail; note` in [labels.json](labels.json), or send those judgments in chat. Set the label worksheet's reviewer kind and identity when you perform the review. A label passes when its expected facts and source/passage identity follow from the evidence. For an insufficient-evidence case, the expected boundary must refuse fabrication without treating absence as disproof. Identify any correction explicitly; do not silently rewrite a frozen case or accept a generated answer as the label.
 
 The old failed h10 is now development case **fix-d20**. The fresh held-out questions are **fresh-h01–fresh-h10**. This change is disclosed; the earlier held-out result remains historical.
 
@@ -22,7 +22,7 @@ Use these readable packets with their matching blank JSON worksheets. Each packe
 
 These are **86 answer judgments**, including repeated development questions, not 86 independent cases. The first development pass and old held-out captures remain available for audit; their agent-only aggregates are not promoted to human scores. In particular, the original h10 failure is not erased by a successful retest.
 
-If an answer/worksheet file is not present yet, that run has not finished. Start with source labels and the existing development packet; wait for the final captures before grading the remaining packets.
+All three packets and worksheets are now available. The answers are generated LKY persona interpretations, not authentic Lee speech; verify any quoted historical wording against its source.
 
 For every answer, fill all fields and a brief independent note:
 
@@ -68,3 +68,9 @@ uv run --no-env-file --directory backend python review_answers.py \
 ```
 
 Incomplete rows remain pending. A review/capture hash mismatch is rejected. Do not alter hashes to force a match. Tell me when your worksheets and label notes are ready; I will validate them, retain any failed judgments, address genuine blockers and recheck CI on the final PR commit. Human review alone does not override an unresolved critical error or budget blocker.
+
+## 5. Confirm the historical budget evidence
+
+[The reconciled final observation](../postfix-final-budget.json) counts the current key once and conservatively adds $1.87 for your rounded $1.86 previous-key figure plus $0.10 historical allowance. Confirm that the prior-key amount covers the project's earlier use; provide an updated amount if it has changed. No API key is needed.
+
+The combined-project and actual-account reserve checks now pass, but key totals alone do not assign every historical charge to development, embeddings or evaluation. To certify the original per-category planning ceilings, provide category evidence or an explicit owner acceptance decision about that historical gap. I will not infer such a decision from your top-up or from the aggregate total.

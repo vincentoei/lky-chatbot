@@ -1,0 +1,19 @@
+{
+  "frozen_code_commit": "ad8d964042a5effd048411c2a4478de25eb24438",
+  "cases_sha256": "f28d3cdf1143093915a9a0eca5f2864d5453a1c108b5da57db63c369417994d4",
+  "cases_prepared_at": "2026-12-04T11:58:33.393149+00:00",
+  "retests_started_at": "2026-12-04T12:08:29.664685+00:00",
+  "retests_finished_at": "2026-12-04T12:10:03.049982+00:00",
+  "configuration_frozen_at": "2026-12-04T12:17:49.486870+00:00",
+  "fresh_held_out_started_at": "2026-12-04T12:19:00.348841+00:00",
+  "fresh_held_out_finished_at": "2026-12-04T12:23:24.282916+00:00",
+  "current_development_retests": 6,
+  "fresh_held_out_answers": 20,
+  "all_historical_and_current_captures": 166,
+  "distinct_question_texts_across_all_captures": 40,
+  "fresh_held_out_tuning": "none",
+  "exposed_original_h10": "Development case fix-d20; old held-out captures remain historical",
+  "human_source_and_answer_review": "pending; no human grades supplied",
+  "historical_category_accounting": "unverified; aggregate known-key usage is reconciled separately",
+  "frozen_code_hashes_still_match": true
+}

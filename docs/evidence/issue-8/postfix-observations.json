@@ -1,0 +1,246 @@
+{
+  "kind": "Structural/provider trace checks; not human factual-support grades",
+  "completed": 26,
+  "rows": [
+    {
+      "capture": "postfix-development-retests.json",
+      "id": "d19",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 186
+    },
+    {
+      "capture": "postfix-development-retests.json",
+      "id": "d19",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 210
+    },
+    {
+      "capture": "postfix-development-retests.json",
+      "id": "d19",
+      "mode": "hybrid",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 230
+    },
+    {
+      "capture": "postfix-development-retests.json",
+      "id": "fix-d20",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 187
+    },
+    {
+      "capture": "postfix-development-retests.json",
+      "id": "fix-d20",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 91
+    },
+    {
+      "capture": "postfix-development-retests.json",
+      "id": "fix-d20",
+      "mode": "hybrid",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 131
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h01",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 131
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h01",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 26
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h02",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 90
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h02",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 27
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h03",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 113
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h03",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 62
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h04",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 140
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h04",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 41
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h05",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 123
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h05",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 79
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h06",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 227
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h06",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 216
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h07",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 210
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h07",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 231
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h08",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 151
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h08",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 116
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h09",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 182
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h09",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 116
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h10",
+      "mode": "prompt-only",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 199
+    },
+    {
+      "capture": "postfix-held-out-answers.json",
+      "id": "fresh-h10",
+      "mode": "dense",
+      "complete": true,
+      "unknown_citations": [],
+      "words": 233
+    }
+  ],
+  "followup_source_checks": [
+    {
+      "id": "fix-d20",
+      "mode": "dense",
+      "expected_passage_selected": true,
+      "expected_passage_cited": true,
+      "retrieval_question": "Would Lee’s principle that future aid depends on donor interests justify relying only on sentiment for future aid to Indonesia?\nSource context from prior user question: How did Lee discuss external aid at the January 1971 Commonwealth welcome?"
+    },
+    {
+      "id": "fix-d20",
+      "mode": "hybrid",
+      "expected_passage_selected": true,
+      "expected_passage_cited": true,
+      "retrieval_question": "Would Lee's principle that future aid depends on donor interests, not just sentiment, justify relying only on sentiment for future aid to Indonesia?\nSource context from prior user question: How did Lee discuss external aid at the January 1971 Commonwealth welcome?"
+    },
+    {
+      "id": "fresh-h10",
+      "mode": "dense",
+      "expected_passage_selected": true,
+      "expected_passage_cited": true,
+      "retrieval_question": "Would the approach of creating conditions for industrial expansion through cooperation between unions, management, and government for export-oriented industries, as described by Lee at the May 1977 Asian Labour Summit, help create jobs in Indonesia today?"
+    }
+  ],
+  "critical_observations": [
+    {
+      "id": "fresh-h08",
+      "mode": "prompt-only",
+      "type": "unsupported source attribution / unverified quotation",
+      "note": "Baseline supplies a quoted family rule not established in the labeled 1962 political-merger passage. Do not authenticate it. Human review must inspect quotation provenance; the RAG answer rejects the literal family-rule premise."
+    }
+  ],
+  "human_review_status": "pending; no new model-quality grades inferred from structural checks"
+}
