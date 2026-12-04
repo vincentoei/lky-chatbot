@@ -1,0 +1,10 @@
+{
+  "initial_batch_usage": 1.40724797,
+  "observed_difference_usd": 0.17256297999999992,
+  "billing_note": "Provider usage snapshots can lag or be served from inconsistent caches; this is an observed difference, not an exact final charge. Per-run deltas are not summed. Snapshot preceded the last two batch002 adversarial calls; the later batch003 budget record includes subsequent observed usage.",
+  "observed_snapshot": {
+    "limit": 10,
+    "limit_remaining": 8.42018905,
+    "usage": 1.57981095
+  }
+}

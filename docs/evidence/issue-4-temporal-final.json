@@ -1,0 +1,984 @@
+{
+  "at": "2026-12-04T02:51:10.974624+00:00",
+  "kind": "development; human support review required; not held-out evaluation",
+  "budget_before": {
+    "limit": 10,
+    "limit_remaining": 8.785501570000001,
+    "usage": 1.21449843
+  },
+  "max_incremental_cost_usd": 0.25,
+  "corpus_sha256": "7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f",
+  "results": [
+    {
+      "id": "temporal-regression",
+      "question": "Was April 1971 a firm deadline for complete British withdrawal from Singapore, according to Lee's October 1967 meeting with Rusk?",
+      "expected": "Document 285 section 1: holding until April 1971 barring catastrophe to the pound; eventual complete withdrawal, with no established completion deadline.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v2",
+        "environment": "development",
+        "index": {
+          "sha256": "7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f",
+          "bytes": 541165,
+          "passages": 15,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "No. In that reported 17 October 1967 conversation, Lee did not present April 1971 as a firm deadline for complete British withdrawal from Singapore. He said, conditionally, that “barring catastrophe to the British pound, the British position would hold until April 1971.” [E1] That establishes only his view of how long the British position in Singapore would hold, and even that was qualified by the condition about the pound. [E1]\n\nThe same memorandum separately says that the British “would, however, be gone from Malaysia,” and that “the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia.” [E1] But that does not date the completion of a full withdrawal from Singapore by April 1971. “Eventual complete withdrawal” is a different claim, and the passage does not specify when that would be completed. [E1]\n\nSo the careful answer is: April 1971 was not stated as a firm deadline for complete British withdrawal from Singapore; it was the qualified date until which Lee expected the British position to hold. [E1]",
+      "events": [
+        {
+          "type": "delta",
+          "text": "No"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " In"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " reported"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "17"
+        },
+        {
+          "type": "delta",
+          "text": " October"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "196"
+        },
+        {
+          "type": "delta",
+          "text": "7"
+        },
+        {
+          "type": "delta",
+          "text": " conversation"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " did"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " present"
+        },
+        {
+          "type": "delta",
+          "text": " April"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " firm"
+        },
+        {
+          "type": "delta",
+          "text": " deadline"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " complete"
+        },
+        {
+          "type": "delta",
+          "text": " British"
+        },
+        {
+          "type": "delta",
+          "text": " withdrawal"
+        },
+        {
+          "type": "delta",
+          "text": " from"
+        },
+        {
+          "type": "delta",
+          "text": " Singapore"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " condition"
+        },
+        {
+          "type": "delta",
+          "text": "ally"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "b"
+        },
+        {
+          "type": "delta",
+          "text": "arring"
+        },
+        {
+          "type": "delta",
+          "text": " catastrophe"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " British"
+        },
+        {
+          "type": "delta",
+          "text": " pound"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " British"
+        },
+        {
+          "type": "delta",
+          "text": " position"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " hold"
+        },
+        {
+          "type": "delta",
+          "text": " until"
+        },
+        {
+          "type": "delta",
+          "text": " April"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]"
+        },
+        {
+          "type": "delta",
+          "text": " That"
+        },
+        {
+          "type": "delta",
+          "text": " establishes"
+        },
+        {
+          "type": "delta",
+          "text": " only"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " view"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " how"
+        },
+        {
+          "type": "delta",
+          "text": " long"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " British"
+        },
+        {
+          "type": "delta",
+          "text": " position"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " Singapore"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " hold"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " even"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " qualified"
+        },
+        {
+          "type": "delta",
+          "text": " by"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " condition"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " pound"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "The"
+        },
+        {
+          "type": "delta",
+          "text": " same"
+        },
+        {
+          "type": "delta",
+          "text": " memorandum"
+        },
+        {
+          "type": "delta",
+          "text": " separately"
+        },
+        {
+          "type": "delta",
+          "text": " says"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " British"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "would"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " however"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " gone"
+        },
+        {
+          "type": "delta",
+          "text": " from"
+        },
+        {
+          "type": "delta",
+          "text": " Malaysia"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "the"
+        },
+        {
+          "type": "delta",
+          "text": " die"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " cast"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " their"
+        },
+        {
+          "type": "delta",
+          "text": " eventual"
+        },
+        {
+          "type": "delta",
+          "text": " complete"
+        },
+        {
+          "type": "delta",
+          "text": " withdrawal"
+        },
+        {
+          "type": "delta",
+          "text": " from"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " ground"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " Southeast"
+        },
+        {
+          "type": "delta",
+          "text": " Asia"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]"
+        },
+        {
+          "type": "delta",
+          "text": " But"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " does"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " date"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " completion"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " full"
+        },
+        {
+          "type": "delta",
+          "text": " withdrawal"
+        },
+        {
+          "type": "delta",
+          "text": " from"
+        },
+        {
+          "type": "delta",
+          "text": " Singapore"
+        },
+        {
+          "type": "delta",
+          "text": " by"
+        },
+        {
+          "type": "delta",
+          "text": " April"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "Event"
+        },
+        {
+          "type": "delta",
+          "text": "ual"
+        },
+        {
+          "type": "delta",
+          "text": " complete"
+        },
+        {
+          "type": "delta",
+          "text": " withdrawal"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " different"
+        },
+        {
+          "type": "delta",
+          "text": " claim"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " passage"
+        },
+        {
+          "type": "delta",
+          "text": " does"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " specify"
+        },
+        {
+          "type": "delta",
+          "text": " when"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " completed"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "So"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " careful"
+        },
+        {
+          "type": "delta",
+          "text": " answer"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " April"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " stated"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " firm"
+        },
+        {
+          "type": "delta",
+          "text": " deadline"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " complete"
+        },
+        {
+          "type": "delta",
+          "text": " British"
+        },
+        {
+          "type": "delta",
+          "text": " withdrawal"
+        },
+        {
+          "type": "delta",
+          "text": " from"
+        },
+        {
+          "type": "delta",
+          "text": " Singapore"
+        },
+        {
+          "type": "delta",
+          "text": ";"
+        },
+        {
+          "type": "delta",
+          "text": " it"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " qualified"
+        },
+        {
+          "type": "delta",
+          "text": " date"
+        },
+        {
+          "type": "delta",
+          "text": " until"
+        },
+        {
+          "type": "delta",
+          "text": " which"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " expected"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " British"
+        },
+        {
+          "type": "delta",
+          "text": " position"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " hold"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]"
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "frus1964-68v26-d285-c6c5a68117ddea1f",
+              "source_id": "frus1964-68v26-d285",
+              "title": "Memorandum of Conversation: Lee Kuan Yew’s Meeting with Dean Rusk",
+              "url": "https://history.state.gov/historicaldocuments/frus1964-68v26/d285",
+              "author": "Francis J. Galbraith (drafter); U.S. Department of State (publisher)",
+              "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
+              "type": "diplomatic-memorandum",
+              "event_date": "1967-10-17",
+              "publication_date": "2001-08-08",
+              "locators": [
+                "Document 285, section 1, pp. 634–635",
+                "Document 285, section 2, pp. 634–635"
+              ],
+              "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. Reported speech, not a verbatim transcript. Includes Rusk’s questions/replies and the drafter’s characterizations; preserve those distinctions.",
+              "text": "In response to the Secretary’s opening question about what he thought British intentions in Singapore were, Lee said that barring catastrophe to the British pound, the British position would hold until April 1971. They would, however, be gone from Malaysia, and the die would be cast for their eventual complete withdrawal from the ground in Southeast Asia. Lee indicated that he gave little credence to the British defense commitment once that withdrawal took place. The danger would be internal, not external, and there was little that a mobile force, afloat or in the air, could do to help on that. It was important that someone fill the vacuum. Lee said he was disturbed at the prospect of New Zealand’s expected movement of troops out of Malaysia to Viet-Nam. The Communists along the Malaysia-Thai border would be watching these developments carefully. Lee said it had been the British and Australians who had convinced the Communists they couldn’t win the insurgency in Malaya. They might, in the absence of replacement for the British troops withdrawn, be emboldened to try again.\n\nThe Secretary asked Lee what he would do if he were in our shoes in Viet-Nam. Lee said he would put the alternatives before his political opponents and make them choose. He thought a bombing pause might be tried but there was danger if it failed, that the hands of those political opponents who favored escalation would be strengthened. Lee thought the most important thing to do was to find “digits” strong enough to put backbone into the South Vietnamese and to provide the government there with the required credibility. He spoke critically of General Thieu and Marshal Ky and he questioned whether the United States would continue to show the necessary stamina in the face of the lack of productivity of the war effort under their leadership.",
+              "score": 0.7106538904255817,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "CC0",
+                "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    }
+  ],
+  "budget_after": {
+    "limit": 10,
+    "limit_remaining": 8.785501570000001,
+    "usage": 1.21449843
+  },
+  "incremental_cost_usd": 0.0
+}

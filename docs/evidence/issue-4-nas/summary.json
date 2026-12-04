@@ -1,0 +1,471 @@
+{
+  "coverage": "partial",
+  "observed_total": 1989,
+  "pages_imported": 57,
+  "record_appearances": 1140,
+  "distinct_records": 1140,
+  "repeated_record_appearances": 0,
+  "eligible_for_review": 1109,
+  "other_or_uncertain_attribution": 31,
+  "records_with_metadata_flags": 0,
+  "duplicate_candidate_records": 2,
+  "sources_approved_for_serving": 0,
+  "pages": [
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=1&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 1,
+      "end": 20,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=2&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 21,
+      "end": 40,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=3&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 41,
+      "end": 60,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=4&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 61,
+      "end": 80,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=5&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 81,
+      "end": 100,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=6&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 101,
+      "end": 120,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=7&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 121,
+      "end": 140,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=8&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 141,
+      "end": 160,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=9&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 161,
+      "end": 180,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=10&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 181,
+      "end": 200,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=11&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 201,
+      "end": 220,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=12&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 221,
+      "end": 240,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=13&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 241,
+      "end": 260,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=14&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 261,
+      "end": 280,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=15&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 281,
+      "end": 300,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=16&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 301,
+      "end": 320,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=17&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 321,
+      "end": 340,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=18&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 341,
+      "end": 360,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=19&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 361,
+      "end": 380,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=20&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 381,
+      "end": 400,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=21&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 401,
+      "end": 420,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=22&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 421,
+      "end": 440,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=23&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 441,
+      "end": 460,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=24&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 461,
+      "end": 480,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=25&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 481,
+      "end": 500,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=26&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 501,
+      "end": 520,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=27&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 521,
+      "end": 540,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=28&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 541,
+      "end": 560,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=29&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 561,
+      "end": 580,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=30&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 581,
+      "end": 600,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=31&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 601,
+      "end": 620,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=32&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 621,
+      "end": 640,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=33&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 641,
+      "end": 660,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=34&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 661,
+      "end": 680,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=35&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 681,
+      "end": 700,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=36&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 701,
+      "end": 720,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=37&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 721,
+      "end": 740,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=38&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 741,
+      "end": 760,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=39&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 761,
+      "end": 780,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=40&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 781,
+      "end": 800,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=41&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 801,
+      "end": 820,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=42&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 821,
+      "end": 840,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=43&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 841,
+      "end": 860,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=44&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 861,
+      "end": 880,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=45&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 881,
+      "end": 900,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=46&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 901,
+      "end": 920,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=47&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 921,
+      "end": 940,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=48&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 941,
+      "end": 960,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=49&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 961,
+      "end": 980,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=50&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 981,
+      "end": 1000,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=51&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 1001,
+      "end": 1020,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=52&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 1021,
+      "end": 1040,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=53&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 1041,
+      "end": 1060,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=54&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 1061,
+      "end": 1080,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=55&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 1081,
+      "end": 1100,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=56&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 1101,
+      "end": 1120,
+      "observed_total": 1989
+    },
+    {
+      "input": "search-pages-001-057.json",
+      "sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=57&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+      "start": 1121,
+      "end": 1140,
+      "observed_total": 1989
+    }
+  ]
+}

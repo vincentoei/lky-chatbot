@@ -27,12 +27,20 @@ jobs:
           enable-cache: true
       - run: uv sync --project backend --frozen
       - run: uv run --directory backend python -m pytest
-      - run: uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
+      - run: uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py acquire_topics.py catalogue_nas.py stage_nas.py acquire_nas.py import_nas_html.py benchmark_corpus.py check_boundaries.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
+      - run: node --check scripts/export_nas_catalogue.js
+      - run: node --check scripts/check_nas_exporter.cjs
+      - run: node --check scripts/export_nas_html.js
+      - run: node --check scripts/check_nas_html_exporter.cjs
       - run: npm ci --prefix frontend
       - run: npm --prefix frontend run typecheck
       - run: npm --prefix frontend run build
       - name: Verify runner browser
         run: google-chrome --version
+      - name: NAS exporter regressions (offline)
+        run: node scripts/check_nas_exporter.cjs
+      - name: NAS HTML exporter regressions (offline)
+        run: node scripts/check_nas_html_exporter.cjs
       - name: Browser smoke (desktop)
         id: desktop
         run: npm --prefix frontend run smoke

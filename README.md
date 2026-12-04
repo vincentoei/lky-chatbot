@@ -1,8 +1,10 @@
 # LKY persona chatbot · historical evidence
 
-Issue [#3](https://github.com/vincentoei/lky-chatbot/issues/3) adds offline-built historical evidence and dense cosine retrieval to the Next.js → FastAPI → OpenRouter streaming path. The initial corpus is one CC0 U.S. diplomatic record of Lee Kuan Yew's October 1967 meeting with Dean Rusk. Answers use an LKY persona interpretation and provide expandable evidence when cited. This record is reported dialogue, not a verbatim Lee speech. Each question remains independent; broader corpus coverage, hybrid retrieval, current-chat follow-ups and quality evaluation belong to later tickets.
+The Next.js → FastAPI → OpenRouter chatbot uses dense retrieval over **272 sources / 302 passages**: 267 NAS historical texts (1959–2011) and five CC0 U.S. diplomatic records (1967–1978). The NAS texts include speeches/interviews and explicitly labelled messages, comments, a film script and a speech précis. The corpus contains selected reviewed excerpts, not full source transcripts. NAS use proceeds on the owner’s confirmation of permission, including additional sources; written terms were not independently inspected.
 
-Try: “Why was Lee concerned about British withdrawal from Southeast Asia in 1967?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [acceptance evidence](docs/evidence/issue-3.md). The real initial index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
+Answers use an LKY persona interpretation, cite historical claims, label extrapolations and acknowledge evidence limits. Memoir excerpts and periodical articles remain absent. The first expansion milestone is integrated locally; the enlarged index has not been pushed or deployed. The owner accepts the current corpus as sufficient; expansion to 1,000+ is optional future work. Of the 170 HTML files supplied through the owner’s browser session, 139 were admitted after passage review. Hybrid retrieval, current-chat follow-ups and full held-out evaluation remain in their existing tickets.
+
+Try: “What economic priorities did Lee emphasize to Carter in October 1977?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [issue #4 current acceptance evidence](docs/evidence/issue-4-nas/pre-pr.md). The real index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
 
 ## Local setup
 
@@ -48,7 +50,7 @@ None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`,
 
 ```bash
 uv run --directory backend python -m pytest
-uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
+uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py acquire_topics.py catalogue_nas.py stage_nas.py acquire_nas.py import_nas_html.py benchmark_corpus.py check_boundaries.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
 npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npx --prefix frontend playwright install chromium
@@ -56,7 +58,16 @@ npm --prefix frontend run smoke
 SMOKE_MOBILE=1 npm --prefix frontend run smoke
 ```
 
-API tests use a fixed explicitly synthetic corpus, replace only external embedding/generation HTTP calls, and exercise real cosine ranking and citation mapping. Offline checks inspect preparation artifacts/cache and reject restricted, unreviewed or changed input before provider work. Browser checks launch production Next.js and a real FastAPI socket server with delayed provider fixtures and the actual initial index; query semantics are stubbed for UI checks. No OpenRouter credit is consumed. Build before browser tests. Local servers use ports 3122 and 8122. CI runs these checks without credentials on PRs and main, adds mobile coverage, and retains desktop/mobile artifacts for seven days. The build uses webpack because this development environment blocks Turbopack worker ports.
+API tests use a fixed explicitly synthetic corpus, replace only external embedding/generation HTTP calls, and exercise real cosine ranking and citation mapping. Offline checks inspect preparation artifacts/cache and reject restricted, unreviewed, unattributed or changed input before provider work. Browser checks launch production Next.js and a real FastAPI socket server with delayed provider fixtures and the actual index; query semantics are stubbed for UI checks. No OpenRouter credit is consumed. Build before browser tests. Local servers use ports 3122 and 8122. CI runs these checks without credentials on PRs and main, adds mobile coverage, and retains desktop/mobile artifacts for seven days. The build uses webpack because this development environment blocks Turbopack worker ports.
+
+For a bounded group of issue #4 opt-in development examples (seven HTML cases, separate from CI):
+
+```bash
+uv run --directory backend --env-file ../.env python check_boundaries.py --html-only \
+  --output /tmp/issue-4-html-development.json
+```
+
+The runner exercises the local API with actual embeddings/generation, records `/health` configuration and stream events, and checks observed usage before/after calls. It stops further calls at an observed $0.25 increment; provider accounting can lag, so this is not a hard spending cap. Use a provider-capped development key. The evidence-injection case modifies only a temporary artifact and labels that mutation in the report. Inspect the expected facts and every generated claim/citation manually; fixtures and completed streams do not establish historical accuracy. The prompt is versioned as `evidence-boundaries-v3`, exposed by `/health`; retrieval and output settings remain unchanged.
 
 To check a real deployment, set `SMOKE_BASE_URL` and `SMOKE_DEMO_PASSWORD` securely, then run `npm --prefix frontend run smoke`. One short paid generation runs; local provider-failure and Stop fixtures are skipped. The same command with `SMOKE_MOBILE=1` costs another generation. Never point deployment smoke tests at unrestricted reviewer traffic.
 
@@ -107,7 +118,9 @@ The frontend Basic-auth gate and backend bearer token restrict this milestone to
 
 GitHub PR previews require their own branch-scoped **Preview** secrets; Production variables do not configure them. For `feat/issue-3-dense-evidence`, the API has its provider/model, enable switch, embedding configuration and a separate preview access token. The frontend has the matching token, demo password, stable API branch URL and server-only protection-bypass credential. The stable API branch URL follows subsequent backend deployments. Variable changes apply to new deployments, so rebuild both previews after configuring them. Keep the Vercel protection gate enabled and scope these variables to this branch.
 
-Budget: $10 total, including $4 reserved for reviewers. The current conservative allocation is $0.10 for historical testing, a $2.50 dedicated development cap, $0.50 for embeddings, and at most $2.90 for evaluation. Prefer a dedicated development key capped at $2.50 without resets; inspect `/api/v1/key` before and after paid runs. The initial run used a shared $10 key; the follow-up switched this chatbot to a dedicated $2.50 non-resetting development key. Keep a conservative $0.10 historical-testing allowance, $0.50 for embeddings, and at most $2.90 for evaluation, leaving $4 for reviewers within the $10 project budget. These caps do not ring-fence account cash from unrelated projects. See the [budget and cold-chat follow-up](docs/evidence/issue-2-followup.md) for verified settings and reproduction. See [issue #2 evidence](docs/evidence/issue-2.md) for measured usage and remaining verification limits.
+Budget: $10 total, including $4 reserved for reviewers. The allocation is $0.10 for historical testing, a $2.50 development cap, $0.50 for embeddings, and at most $2.90 for evaluation. Inspect `/api/v1/key` before and after paid runs. Issue #2 used a separate $2.50 development key; the latest issue #4 checks report a $10 key with observed usage $2.09967133 and remaining allowance $7.90032867. Those are historical observations, not a current balance or independent project-wide accounting. See the [latest budget record](docs/evidence/issue-4-nas/pre-pr-budget.json) and [issue #2 budget follow-up](docs/evidence/issue-2-followup.md).
+
+`check_boundaries.py` defaults to `--budget-scope project`: it requires at least $4.25 remaining before a question, retaining the $4 reviewer reserve plus a $0.25 run allowance. For a separate development key capped at **at most $2.50 without resets**, add `--budget-scope development` to the documented commands. That mode requires at least $0.25 remaining and records that the reviewer reserve is held outside this key; use it only when the overall project ledger keeps that $4 available separately. A larger or uncapped key is rejected in development mode. Neither mode changes provider key limits or increases the project budget. Reconcile usage across all project keys against the allocations before paid work; key caps do not reserve account cash against unrelated spending. The runner checks observed remaining allowance before each question and stops at $0.25 observed incremental usage. Provider accounting can lag and an in-flight question can exceed that observed ceiling, so it is not a guaranteed billing cap.
 
 Provider/deployment references: [Vercel FastAPI deployment](https://vercel.com/docs/frameworks/backend/fastapi), [OpenRouter streaming](https://openrouter.ai/docs/api/reference/streaming), [OpenRouter credit limits](https://openrouter.ai/docs/api/reference/limits).
 

@@ -1,0 +1,10 @@
+{
+  "observed_after_checks": {
+    "limit": 10,
+    "limit_remaining": 8.11985003,
+    "usage": 1.88014997
+  },
+  "earlier_batch_002_observation": 1.57981095,
+  "observed_difference_usd": 0.30033902,
+  "billing_note": "Observed provider snapshots can lag or come from inconsistent caches. Concurrent runs share one meter. Do not sum per-run deltas or treat this snapshot as a final invoice. The $4 reviewer reserve is preserved."
+}

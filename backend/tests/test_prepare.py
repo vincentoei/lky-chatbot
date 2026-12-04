@@ -68,16 +68,52 @@ def test_preparation_preserves_provenance_deduplicates_and_reuses_embeddings(tmp
     assert json.loads(output.read_text()) == first
 
 
-@pytest.mark.parametrize("change", ["restricted", "unreviewed", "changed-content"])
+def test_preparation_embeds_source_context_and_rebuilds_after_date_correction(tmp_path, monkeypatch):
+    from prepare import main
+
+    manifest = write_manifest(tmp_path)
+    monkeypatch.setenv("OPENROUTER_API_KEY", "test-only")
+    inputs = []
+
+    def provider(request):
+        texts = json.loads(request.content)["input"]
+        inputs.extend(texts)
+        return httpx.Response(200, json={"data": [
+            {"index": i, "embedding": [1, i, 0]} for i, _ in enumerate(texts)
+        ]})
+
+    args = ["--manifest", str(manifest), "--output", str(tmp_path / "index.json"),
+            "--cache", str(tmp_path / "cache.json"), "--dimensions", "3"]
+    main(args, transport=httpx.MockTransport(provider))
+    assert all("1967-10-17" in text and "Synthetic conversation" in text for text in inputs)
+    original = len(inputs)
+    data = json.loads(manifest.read_text())
+    data["sources"][0]["event_date"] = "1967-10-18"
+    manifest.write_text(json.dumps(data))
+    main(args, transport=httpx.MockTransport(provider))
+    assert len(inputs) == original * 2
+    assert all("1967-10-18" in text for text in inputs[original:])
+
+
+@pytest.mark.parametrize("change", ["restricted", "unreviewed", "changed-content", "unattributed-source", "unattributed-block"])
 def test_unverified_material_is_rejected_before_embedding(tmp_path, monkeypatch, change):
     from prepare import main
 
+    monkeypatch.setenv("OPENROUTER_API_KEY", "test-only")
     manifest = write_manifest(tmp_path)
     data = json.loads(manifest.read_text())
     if change == "restricted":
         data["sources"][0]["permitted_use"]["display"] = False
     elif change == "unreviewed":
         data["sources"][0]["review_status"] = "unreviewed"
+    elif change == "unattributed-source":
+        data["sources"][0]["speaker"] = " "
+    elif change == "unattributed-block":
+        blocks = json.loads((tmp_path / "source.json").read_text())
+        blocks[0]["speaker"] = " "
+        raw = json.dumps(blocks).encode()
+        (tmp_path / "source.json").write_bytes(raw)
+        data["sources"][0]["content_hash"] = hashlib.sha256(raw).hexdigest()
     else:
         (tmp_path / "source.json").write_text("changed source text")
     manifest.write_text(json.dumps(data))

@@ -1,0 +1,3581 @@
+{
+  "access_date": "2026-12-04",
+  "sources": [
+    {
+      "record_id": "7911cb26-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "5a2a5c56ddd778053e30c4df434574e4d5c3722b4a5e7364373913143fcb37fc",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-04-04: 2005 assessment of India and China; projections about China's political evolution are recorded expectations, not verified later outcomes.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2005 assessment of India and China; projections about China's political evolution are recorded expectations, not verified later outcomes.",
+          "parts": [
+            {
+              "paragraph": 56,
+              "start": 0,
+              "end": 635
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7a80add8-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "f93560a4e21c23e9d24e445852ade167bbf4481a5b2c48e05fd1b8e1d0e78a08",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-06-02: Lee recounts Tony Ong's language-learning anecdote; the businessman's quoted words and reported experiences remain attributed to him.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. Lee recounts Tony Ong's language-learning anecdote; the businessman's quoted words and reported experiences remain attributed to him.",
+          "parts": [
+            {
+              "paragraph": 7,
+              "start": 0,
+              "end": 963
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7ed8972c-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "6a0d129a9f2fcd0422d537d19119eeba13c519e8dba301d43066f4c58062a917",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-09-04: 2007 account of the university and public-policy school's development; no later institutional status inferred.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2007 account of the university and public-policy school's development; no later institutional status inferred.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 657
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74cc43de-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "a26bd2faf1b4ab7aef3384c38009a6809b2d07298a9142ab8d761ea6029479dd",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-11-25: 1997 recommendation that Chinese clan associations preserve historical records using multimedia and the Internet.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1997 recommendation that Chinese clan associations preserve historical records using multimedia and the Internet.",
+          "parts": [
+            {
+              "paragraph": 11,
+              "start": 0,
+              "end": 561
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74471a63-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "bc32f61588aa879d43bf243482d5f27fd644c1514aa0e6b767e3ca8f0b8be453",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-10-04: Lee's retrospective personal comparison of old boys' associations, including his work with Chinese middle-school students.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. Lee's retrospective personal comparison of old boys' associations, including his work with Chinese middle-school students.",
+          "parts": [
+            {
+              "paragraph": 7,
+              "start": 0,
+              "end": 678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7468afba-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "448efe393252ae105adf2385f393c42895c5f6990d47d5df98e89feac51b3d29",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-10-23: Lee's 1997 interpretation of Chinese reform politics and the Tiananmen crackdown; not an independent historical fact audit.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. Lee's 1997 interpretation of Chinese reform politics and the Tiananmen crackdown; not an independent historical fact audit.",
+          "parts": [
+            {
+              "paragraph": 29,
+              "start": 0,
+              "end": 669
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74c17dda-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "cb853a7cfa9bd0444f7dda434513e9929d3debff5903ffbdd8ad30019e4d97f8",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1998-10-29: 1998 opinion on media responsibilities and social institutions; normative comparisons remain Lee's recorded views.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1998 opinion on media responsibilities and social institutions; normative comparisons remain Lee's recorded views.",
+          "parts": [
+            {
+              "paragraph": 36,
+              "start": 0,
+              "end": 893
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74cdbb58-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "d349cbebf9b7ceda8643586ef9897581850a9fc73e723f51e6f46cec9529fb46",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1998-02-07: February 1998 Asian financial crisis assessment, including expectations about South Korea; all market observations belong to that date.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 1998 Asian financial crisis assessment, including expectations about South Korea; all market observations belong to that date.",
+          "parts": [
+            {
+              "paragraph": 23,
+              "start": 0,
+              "end": 1001
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74dcdff1-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "1dc7de6069061b3d92d9e5941ad283c675b812a44f4bac514108d1d25ca0ed62",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1998-12-01: December 1998 account of ship repair and the marine industry; employment and output figures are historical speech claims.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. December 1998 account of ship repair and the marine industry; employment and output figures are historical speech claims.",
+          "parts": [
+            {
+              "paragraph": 14,
+              "start": 0,
+              "end": 567
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74df0e0a-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "e35b934aad803212d7bdf6b833b900349f6f1252be71c9aefe7becfc83b062a8",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1998-09-01: 1998 discussion of the National Heart Centre's priorities, quoted WHO projection and healthcare costs; not present medical guidance.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1998 discussion of the National Heart Centre's priorities, quoted WHO projection and healthcare costs; not present medical guidance.",
+          "parts": [
+            {
+              "paragraph": 19,
+              "start": 0,
+              "end": 626
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7503b8dd-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "ac090167ee6d36d9d2f15054cf26bcf6450f13ceaf0b9a4450de2e6e38b3af95",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1998-06-28: June 1998 assessment of regional financial turmoil; currency levels and recession references are date-bound.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 1998 assessment of regional financial turmoil; currency levels and recession references are date-bound.",
+          "parts": [
+            {
+              "paragraph": 8,
+              "start": 0,
+              "end": 503
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75210746-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "a40c55e8c13d581ac01505e2ea2a44c403790af69b69766c713d4bf02e7d8553",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-08-15: 1997 airline competition and partnerships argument; recommendations and airline relationships are historical.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1997 airline competition and partnerships argument; recommendations and airline relationships are historical.",
+          "parts": [
+            {
+              "paragraph": 6,
+              "start": 0,
+              "end": 591
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "752847c5-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "39e941175113fff6bac0e7e7df5d306516223f75f5b9681b1f7691ebe3be1a63",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1998-09-16: Speech at the 1998 memoir launch describing Lee's writing process and fallibility; this speech is not an excerpt from the memoir.",
+          "topics": [
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. Speech at the 1998 memoir launch describing Lee's writing process and fallibility; this speech is not an excerpt from the memoir.",
+          "parts": [
+            {
+              "paragraph": 15,
+              "start": 0,
+              "end": 820
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "752f685a-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "7fa392e0e2d7521184e799173b078750e2e4432b906cc90a7a218f799654a0e7",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1998-09-20: September 1998 assessment of Malaysia, Indonesia and food distribution during the regional crisis; preserve political and historical setting.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 1998 assessment of Malaysia, Indonesia and food distribution during the regional crisis; preserve political and historical setting.",
+          "parts": [
+            {
+              "paragraph": 17,
+              "start": 0,
+              "end": 822
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75329562-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "ac9afe1b1a1e0ac2d2b5316ab84ba9905df039ec86bea9300979349d6789a40c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1998-10-23: 1998 appeal for US leadership during the Asian financial crisis; the Clinton statement is attributed within Lee's argument.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1998 appeal for US leadership during the Asian financial crisis; the Clinton statement is attributed within Lee's argument.",
+          "parts": [
+            {
+              "paragraph": 49,
+              "start": 0,
+              "end": 837
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "754a9a79-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "6d6504b6ef128d64f8a03b64e3fdcb26751fe51983fca231ce9ae3ce897445ce",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1998-08-15: August 1998 crisis-leadership argument uses an army analogy; not a description of an actual military battle.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 1998 crisis-leadership argument uses an army analogy; not a description of an actual military battle.",
+          "parts": [
+            {
+              "paragraph": 12,
+              "start": 0,
+              "end": 613
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "754dc3d1-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "c7a2db5a33bf7e2d9964fe9f9af2d4cdb0f5ab845710c9f004e46553f0665658",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-12-07: December 2000 opinion on Hong Kong's post-handover domestic politics; not an assertion about Hong Kong today.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. December 2000 opinion on Hong Kong's post-handover domestic politics; not an assertion about Hong Kong today.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 659
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7550484a-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "7e23064ce8595c0f693d4179f566e2121f889bc12eca254292b9191e8f83bd2b",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-08-13: 2000 call for the working population to learn computers and the Internet; the CEO examples are Lee's reported anecdotes.",
+          "topics": [
+            "education",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2000 call for the working population to learn computers and the Internet; the CEO examples are Lee's reported anecdotes.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 883
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "755c466d-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "60bb8f7126e01f704a8c5c6f4d9eae5da9f8e0dbc5e0f6d008d0cdb0a3d5e44e",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-03-26: 1999 expectations for East Asian recovery over three to five years, with a quoted 1998 competitiveness survey; not proof the forecast came true.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1999 expectations for East Asian recovery over three to five years, with a quoted 1998 competitiveness survey; not proof the forecast came true.",
+          "parts": [
+            {
+              "paragraph": 35,
+              "start": 0,
+              "end": 590
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7565f142-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "49cff44ea1314927ec0f2d3da67c056feee797224f31ad8760116ab4d3db34ce",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-09-29: 1999 interpretation of Chinese citizens' aspirations and political legitimacy; conditional demand for adjustment retained.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1999 interpretation of Chinese citizens' aspirations and political legitimacy; conditional demand for adjustment retained.",
+          "parts": [
+            {
+              "paragraph": 49,
+              "start": 0,
+              "end": 626
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75671c45-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "0bda5878772ea89dc5df291b4488b33113b83d580d4cd8dc8a8e8aa07c3dc2ef",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-03-31: March 2000 explanation of advancing Singapore telecom liberalisation in response to Internet competition.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. March 2000 explanation of advancing Singapore telecom liberalisation in response to Internet competition.",
+          "parts": [
+            {
+              "paragraph": 9,
+              "start": 0,
+              "end": 654
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "756fb3a5-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "5a21d94308b3299db45bfc9b2912c3a93440d2787497bc9672c2b90276a5f6a6",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-08-16: 2000 account of Japan's industrialisation as a source of East Asian self-confidence; broad cultural interpretation remains attributed.",
+          "topics": [
+            "economics",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2000 account of Japan's industrialisation as a source of East Asian self-confidence; broad cultural interpretation remains attributed.",
+          "parts": [
+            {
+              "paragraph": 29,
+              "start": 0,
+              "end": 656
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75711696-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "4fe6dbba054fceef2923ae06a3a2b2333baf964d7b67a863c77404ee27798c07",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-04-11: April 2000 case for predictable law, administration and corporate governance; ranking claims are historical speech claims.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. April 2000 case for predictable law, administration and corporate governance; ranking claims are historical speech claims.",
+          "parts": [
+            {
+              "paragraph": 14,
+              "start": 0,
+              "end": 674
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75728c81-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "6bb457398fbe46de29be3e7f11a6091d3eed71475f9f6594765a9b1eb9ce1fcf",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-09-16: 2000 integrity argument quotes Herman Kahn's God, Glory, Gold phrase with explicit third-party attribution.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2000 integrity argument quotes Herman Kahn's God, Glory, Gold phrase with explicit third-party attribution.",
+          "parts": [
+            {
+              "paragraph": 12,
+              "start": 0,
+              "end": 612
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7572a364-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "b4cc6491674b84819ff83d84471c5f58df5a1ce06076a03d5cad44e7a02d50c5",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-09-16: 2000 contrast between earlier overseas scholar training and continuous learning for the whole workforce.",
+          "topics": [
+            "education",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2000 contrast between earlier overseas scholar training and continuous learning for the whole workforce.",
+          "parts": [
+            {
+              "paragraph": 8,
+              "start": 0,
+              "end": 547
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "757bdf15-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "dd3697a14f98f1f0e5479e41f16eaf3ced3ffad280c928029feef87d120d418a",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-06-08: June 2001 discussion of Suzhou Industrial Park (SIP); prospective investment confidence is distinct from completed achievements.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2001 discussion of Suzhou Industrial Park (SIP); prospective investment confidence is distinct from completed achievements.",
+          "parts": [
+            {
+              "paragraph": 15,
+              "start": 0,
+              "end": 678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75844fbd-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "6e73f607a4d67665c5e246b59ccd033750358fefcb379ce5a69aff0620b2157c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-10-07: 1999 concern about parents, children and digital culture; claimed effects on authority remain Lee's interpretation.",
+          "topics": [
+            "family",
+            "education",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1999 concern about parents, children and digital culture; claimed effects on authority remain Lee's interpretation.",
+          "parts": [
+            {
+              "paragraph": 19,
+              "start": 0,
+              "end": 942
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7589f17c-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "8caba685e884801dc60b5878d018aed1fcb3a0ac4c46df2b15a6398214f4c1ff",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-09-06: 1999 parliamentary retrospective about backbench scrutiny, trade unions and 1965-71 legislation; not independent validation of the government's self-assessment.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1999 parliamentary retrospective about backbench scrutiny, trade unions and 1965-71 legislation; not independent validation of the government's self-assessment.",
+          "parts": [
+            {
+              "paragraph": 21,
+              "start": 0,
+              "end": 904
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7591bc2f-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "d418b3eded7a7541fd11dee498d85daa60c76b1d8d8742dd7c268c1b6411241f",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-06-04: June 2001 market observations and a hoped-for U-shaped recovery; no investment recommendation or later-outcome claim.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2001 market observations and a hoped-for U-shaped recovery; no investment recommendation or later-outcome claim.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 763
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75965c30-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "771af90307df06479ae9ecfdd8b25f7303e8aba22971f5f238ffa614db773b7f",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-08-26: August 2000 education funding and school technology argument at the Nanyang Girls' campus opening.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2000 education funding and school technology argument at the Nanyang Girls' campus opening.",
+          "parts": [
+            {
+              "paragraph": 15,
+              "start": 0,
+              "end": 594
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75999797-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "62bf408c401f2578d6d0ee4d3382a2e9eebecd59c4114815f78e5ad369872229",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-06-14: June 2000 argument for younger Internet-era regulators and a lighter regulatory hand.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2000 argument for younger Internet-era regulators and a lighter regulatory hand.",
+          "parts": [
+            {
+              "paragraph": 33,
+              "start": 0,
+              "end": 674
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "759ac688-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "f98ac020823b51595e2a43345cc49b89d33088ca1bcbac688b0b8410be59040c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-11-15: 2000 retrospective on the Singapore International Chamber of Commerce and colonial political representation.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2000 retrospective on the Singapore International Chamber of Commerce and colonial political representation.",
+          "parts": [
+            {
+              "paragraph": 6,
+              "start": 0,
+              "end": 684
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75a29319-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "89a3dd970c215fb21ab130a2c1f9362ace5af759c73d1d8e56297cc2e4041ff5",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-06-06: June 1999 differentiated country assessment during Asian crisis recovery; country rankings are date-bound.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 1999 differentiated country assessment during Asian crisis recovery; country rankings are date-bound.",
+          "parts": [
+            {
+              "paragraph": 12,
+              "start": 0,
+              "end": 505
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75a69296-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "0edac34aa41937a9b5415448e8c72847ac180622f587a72457f035ae2aa5d96c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-02-20: February 1999 account of transparency during the crisis, including Lee's acknowledgement that property overbuilding should have been stopped earlier.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 1999 account of transparency during the crisis, including Lee's acknowledgement that property overbuilding should have been stopped earlier.",
+          "parts": [
+            {
+              "paragraph": 8,
+              "start": 0,
+              "end": 807
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75b27883-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "d42c8df399ae0226c8a0128a68f34fc5d0c1c632eca6752cad79b23b398c655b",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-03-09: March 2000 technology-economy optimism and market-growth figures; preserve the dotcom-era setting and uncertainty.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. March 2000 technology-economy optimism and market-growth figures; preserve the dotcom-era setting and uncertainty.",
+          "parts": [
+            {
+              "paragraph": 46,
+              "start": 0,
+              "end": 811
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75c96033-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "90bc24ac433ba91ee91113760361705ce2eb8a5ebef6e2cee3c0b8d80590d0b9",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-06-30: June 2000 ministerial-salary debate uses Robert Rubin's public/private career as a comparative example.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2000 ministerial-salary debate uses Robert Rubin's public/private career as a comparative example.",
+          "parts": [
+            {
+              "paragraph": 34,
+              "start": 0,
+              "end": 693
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75c9a28f-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "3916f9932300092f50bd161b87ab043556e9ede5a17588157783f12119e7bbec",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-11-20: November 2000 argument for the US as a regional balancer; Russian and Chinese future roles are historical projections.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. November 2000 argument for the US as a regional balancer; Russian and Chinese future roles are historical projections.",
+          "parts": [
+            {
+              "paragraph": 10,
+              "start": 0,
+              "end": 1052
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75cbaf8a-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "89bea873fce121714e31e338ad1fbb86aa59273981dbc6a56fb9e06d13cc464a",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-02-06: February 2001 argument for honest leadership and generational renewal; the named prospective leaders and political claims are date-bound.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2001 argument for honest leadership and generational renewal; the named prospective leaders and political claims are date-bound.",
+          "parts": [
+            {
+              "paragraph": 16,
+              "start": 0,
+              "end": 957
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75ce7c7b-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "caab5e10c1c730a1592daa19563f3f9969b0184178d6cf1712ba2226245064f6",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-09-18: 1999 argument for social cohesion through housing, schooling and integration; no claim that all integration goals were achieved.",
+          "topics": [
+            "governance",
+            "family"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1999 argument for social cohesion through housing, schooling and integration; no claim that all integration goals were achieved.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 1025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75d0c182-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "30dc20eadc280110f78d26c13b548f3fd5b56506692ea01649539a1b5116d6a7",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-10-25: 1999 comparison of Hong Kong and Singapore governance priorities; Lee characterises British expectations in his own argument.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 1999 comparison of Hong Kong and Singapore governance priorities; Lee characterises British expectations in his own argument.",
+          "parts": [
+            {
+              "paragraph": 10,
+              "start": 0,
+              "end": 1079
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75d4dfc2-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "1fcca5c168075bb5d1c41617982d0e9672d060f8e68cdc356d0713b152011605",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-01-28: January 2000 assessment of Japanese business restructuring in response to technology, finance and trade changes.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. January 2000 assessment of Japanese business restructuring in response to technology, finance and trade changes.",
+          "parts": [
+            {
+              "paragraph": 19,
+              "start": 0,
+              "end": 560
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75dbd969-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "78a56f9e0c3d786ced4956c91fec93eb5e6922e6e8587de34a6f1ebb9a23ff36",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-02-10: February 2000 retrospective on MNC-led development distinguishes earlier industrialisation from later entrepreneurial needs.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2000 retrospective on MNC-led development distinguishes earlier industrialisation from later entrepreneurial needs.",
+          "parts": [
+            {
+              "paragraph": 17,
+              "start": 0,
+              "end": 487
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75de8a0f-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "b7fd4085431ad57becdf5caba9c51419141b37b641930fa0cd703c79ca5b2146",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-08-07: August 2000 discussion of transboundary forest-fire haze and cooperation with Indonesia; current-at-the-time fire reports are not current conditions.",
+          "topics": [
+            "geopolitics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2000 discussion of transboundary forest-fire haze and cooperation with Indonesia; current-at-the-time fire reports are not current conditions.",
+          "parts": [
+            {
+              "paragraph": 15,
+              "start": 0,
+              "end": 1083
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75e2159c-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "370858e6f51c17b4eef7488a49747b969768413c624a2d431d1c3f328ed55a56",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-09-06: September 2000 explanation of TradeNet Plus and telecom/financial liberalisation as measures to sustain a trade hub.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 2000 explanation of TradeNet Plus and telecom/financial liberalisation as measures to sustain a trade hub.",
+          "parts": [
+            {
+              "paragraph": 16,
+              "start": 0,
+              "end": 828
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75e52e5b-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "371787957501d857e756c1bff0e41e59db7fea53884000d12a3d70daaf9fbb83",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-10-23: October 2000 INSEAD opening argument about global networks and Southeast Asian business education.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. October 2000 INSEAD opening argument about global networks and Southeast Asian business education.",
+          "parts": [
+            {
+              "paragraph": 8,
+              "start": 0,
+              "end": 781
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75f0aff4-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "f56da39435c80d7bba162dde67c808109bc9b670a8ff7c9179159f4922fd8a6c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-06-24: June 1997 expectations for Hong Kong after the handover; the fifty-year outlook remains a forecast.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 1997 expectations for Hong Kong after the handover; the fifty-year outlook remains a forecast.",
+          "parts": [
+            {
+              "paragraph": 29,
+              "start": 0,
+              "end": 841
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "75f47cff-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "e73c08dfaf8ceeaeef48169d5b54fd4d996c0049bb83394842d56f436531a5ed",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2002-08-16: August 2002 policy argument linking migration, talent retention and redistribution; historical comparisons remain attributed opinions.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2002 policy argument linking migration, talent retention and redistribution; historical comparisons remain attributed opinions.",
+          "parts": [
+            {
+              "paragraph": 22,
+              "start": 0,
+              "end": 883
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "76030e30-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "1af85741fdf85f3f693fafe27b7847edafe4920416646562c914ebd10b5c7b35",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-10-15: October 2001 service-sector prospects and visitor figures; seven-hour market potential is a historical assessment.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. October 2001 service-sector prospects and visitor figures; seven-hour market potential is a historical assessment.",
+          "parts": [
+            {
+              "paragraph": 14,
+              "start": 0,
+              "end": 763
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "761daa05-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "1bebb6abec0812827a5f6a0967f68f72805380a21a8987423d985113b8226f9b",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-02-26: February 2001 account of financial news and rapid capital movements during the Asian financial crisis.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2001 account of financial news and rapid capital movements during the Asian financial crisis.",
+          "parts": [
+            {
+              "paragraph": 4,
+              "start": 0,
+              "end": 596
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "761f0c43-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "db251b722e7e32c075fcf11f8a4408360bf305bc2542c81759e54e4954d3c5ef",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-09-06: September 2001 NTUC anniversary argument for cooperative industrial relations; the opening counterfactual remains hypothetical.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 2001 NTUC anniversary argument for cooperative industrial relations; the opening counterfactual remains hypothetical.",
+          "parts": [
+            {
+              "paragraph": 5,
+              "start": 0,
+              "end": 831
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "76389b45-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "d7f550c07b6627e82f5738a5bea35393914e0135b71961e54714a63f841d77d1",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-02-10: February 1997 speech quotes President Clinton's November 1996 Canberra statement, explicitly attributed; the long quotation must not be presented as Lee's own wording.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 1997 speech quotes President Clinton's November 1996 Canberra statement, explicitly attributed; the long quotation must not be presented as Lee's own wording.",
+          "parts": [
+            {
+              "paragraph": 3,
+              "start": 0,
+              "end": 1083
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "763d2db0-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "21938fd37a53334ba2c87b4c452bd6fcfc085709072339fc947a16faf6c84159",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-11-12: 2001 Sun Yat Sen Memorial Hall speech recounting supporters and revolutionary history; historical claims remain sourced to Lee's address.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2001 Sun Yat Sen Memorial Hall speech recounting supporters and revolutionary history; historical claims remain sourced to Lee's address.",
+          "parts": [
+            {
+              "paragraph": 9,
+              "start": 0,
+              "end": 630
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "764a3c29-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "6a94500a31a5dae0280f0f4fc3e324a32b20b14ac00a8a87c063e712ae6d4416",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2002-06-07: June 2002 projection of East Asian integration over thirty to fifty years; not a verified outcome or contemporary ranking.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2002 projection of East Asian integration over thirty to fifty years; not a verified outcome or contemporary ranking.",
+          "parts": [
+            {
+              "paragraph": 28,
+              "start": 0,
+              "end": 636
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "764e85c3-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "92f5e4d2a3aa91f3a39e4fb08bb2f179826c87fd4aa41bae64db054e20f77433",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-08-04: August 2001 Duxton Plain plan intended to rejuvenate an ageing Tanjong Pagar population; household numbers and completion dates are announced plans, not built outcomes.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2001 Duxton Plain plan intended to rejuvenate an ageing Tanjong Pagar population; household numbers and completion dates are announced plans, not built outcomes.",
+          "parts": [
+            {
+              "paragraph": 7,
+              "start": 0,
+              "end": 929
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "765172f4-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "dfb61da6b152e82a63b734260aa0c42cfb316be9adf2e73e9bf0d9628d42518b",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-09-19: September 2001 argument linking English education, foreign talent and international business networks.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 2001 argument linking English education, foreign talent and international business networks.",
+          "parts": [
+            {
+              "paragraph": 17,
+              "start": 0,
+              "end": 997
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7656c032-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "3474b87af3348be6b073d1538414234ce65e809ae7f2b0f496d40d2fffae2b61",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2002-02-05: February 2002 interpretation of scholarship and government careers in Confucian-influenced societies; broad generalisations remain attributed historical views.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2002 interpretation of scholarship and government careers in Confucian-influenced societies; broad generalisations remain attributed historical views.",
+          "parts": [
+            {
+              "paragraph": 20,
+              "start": 0,
+              "end": 869
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "765ff50f-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "47fb9fd128c441bf3c7ed19722d052f75b324feb3a0925380093029fb576a9d6",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2002-02-17: February 2002 call for morale and political cohesion; praise for the leadership remains Lee's political assessment.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2002 call for morale and political cohesion; praise for the leadership remains Lee's political assessment.",
+          "parts": [
+            {
+              "paragraph": 18,
+              "start": 0,
+              "end": 542
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7660aa90-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "96c09d52d7420b77c9fc572fc87434e4a6d67b2205364ae19876947c66a3547a",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1996-11-26: November 1996 Everton Park housing values and upgrading argument; prices are historical, not current valuations.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. November 1996 Everton Park housing values and upgrading argument; prices are historical, not current valuations.",
+          "parts": [
+            {
+              "paragraph": 7,
+              "start": 0,
+              "end": 701
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "766b652e-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "e4b94c492da75c986bd8866e8b27f56ef3b4e74e17bf0d5eeac6c7280ba8ca95",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2002-09-15: September 2002 Merlion Park address describing changing tourism demands; named attractions and current-at-the-time conditions are historical.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 2002 Merlion Park address describing changing tourism demands; named attractions and current-at-the-time conditions are historical.",
+          "parts": [
+            {
+              "paragraph": 11,
+              "start": 0,
+              "end": 705
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "76701950-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "360b7a707cbecccecc2f5209e8624f7b777c52ed6ec17d4f04e3552b982133d8",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-05-16: May 1997 expectations for Hong Kong after handover; promises and views about autonomy and leadership are date-bound expectations.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. May 1997 expectations for Hong Kong after handover; promises and views about autonomy and leadership are date-bound expectations.",
+          "parts": [
+            {
+              "paragraph": 20,
+              "start": 0,
+              "end": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7675faa2-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "badf95b0f2726a831dc8560f42098ff4e5ff1c3662b235fcac27b4e5e0718ea2",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-08-17: August 2001 warning about relocation of manufacturing jobs and advice on retraining or changing to service-sector work.",
+          "topics": [
+            "economics",
+            "education",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2001 warning about relocation of manufacturing jobs and advice on retraining or changing to service-sector work.",
+          "parts": [
+            {
+              "paragraph": 11,
+              "start": 0,
+              "end": 741
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "76846b60-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "171ecaac11eca88e1cf8f848ec49184bad43e227ab8d0e93ca5038d7c51c41e2",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2001-05-22: May 2001 GIC anniversary assessment; fund-size and country counts refer to that date, not current holdings.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. May 2001 GIC anniversary assessment; fund-size and country counts refer to that date, not current holdings.",
+          "parts": [
+            {
+              "paragraph": 6,
+              "start": 0,
+              "end": 589
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7687e471-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "2fc3bf0bf7756b0b029ce9768fe70008ae589e02fcf71d8ca04ff76832d4eb95",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-09-21: September 1997 interpretation of political causes of the Thai baht crisis; sweeping causal claim remains Lee's opinion.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 1997 interpretation of political causes of the Thai baht crisis; sweeping causal claim remains Lee's opinion.",
+          "parts": [
+            {
+              "paragraph": 41,
+              "start": 0,
+              "end": 772
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "76a1949e-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "3bd2b0a4d1802db5172cace64420fb96db3d45d6888fac3fefbadc697d3a6844",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2003-06-04: June 2003 advice to Japan on creativity and enterprise; the Internet/Web history is Lee's compressed account, not independently verified technical history.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2003 advice to Japan on creativity and enterprise; the Internet/Web history is Lee's compressed account, not independently verified technical history.",
+          "parts": [
+            {
+              "paragraph": 16,
+              "start": 0,
+              "end": 747
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "76a57fca-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "de643b046d9696d35514646928417acedc8b75c9fda306aa69ad347537e706d3",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2003-02-07: February 2003 expectation of an Iraq invasion and argument for economic and educational restructuring; distinguish prediction from outcome.",
+          "topics": [
+            "geopolitics",
+            "education",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2003 expectation of an Iraq invasion and argument for economic and educational restructuring; distinguish prediction from outcome.",
+          "parts": [
+            {
+              "paragraph": 7,
+              "start": 0,
+              "end": 608
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "76b9bd18-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "7ef4f2eb8105a37f1a1456b14d575b48f78e46d9f1fd75be29b987c08a765c4a",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2003-08-15: August 2003 competitiveness argument; population figures and unemployment target remain historical and conditional.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2003 competitiveness argument; population figures and unemployment target remain historical and conditional.",
+          "parts": [
+            {
+              "paragraph": 24,
+              "start": 0,
+              "end": 709
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "76bf1b8d-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "44993ee5c657eb3aab0857abb653bf86f6d4f8e7df6f84e7870e501ebe7a6163",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-10-07: Video-recorded 1999 convention speech distinguishes political loyalty from cultural identity; embassy bombing reactions are Lee's reported observations.",
+          "topics": [
+            "geopolitics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. Video-recorded 1999 convention speech distinguishes political loyalty from cultural identity; embassy bombing reactions are Lee's reported observations.",
+          "parts": [
+            {
+              "paragraph": 16,
+              "start": 0,
+              "end": 989
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "76dda8b2-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "8494982cc776104f5782e90856352b49ac50a730716a54904ff7e95ee8c32005",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2003-12-16: December 2003 argument for ASEAN economic integration and outward-looking engagement with China and India.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. December 2003 argument for ASEAN economic integration and outward-looking engagement with China and India.",
+          "parts": [
+            {
+              "paragraph": 37,
+              "start": 0,
+              "end": 804
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7750583f-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "1a92e1d90d087e8b55355b0cd2250dfcd9c640773ba1f1e5071119a3f2eea05f",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2003-09-06: September 2003 argument for maintaining a Chinese-language newspaper; readership projections remain forecasts.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 2003 argument for maintaining a Chinese-language newspaper; readership projections remain forecasts.",
+          "parts": [
+            {
+              "paragraph": 24,
+              "start": 0,
+              "end": 718
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "776a522e-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "b90bb69ac9ac2e53b1e0b06f812192affe065963641bbea6ef8fbd9627d2f027",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-08-26: August 1997 distinction between political/national identity and Chinese ethnic affinity; population counts and trade argument are historical.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 1997 distinction between political/national identity and Chinese ethnic affinity; population counts and trade argument are historical.",
+          "parts": [
+            {
+              "paragraph": 21,
+              "start": 0,
+              "end": 615
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "77864fa5-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "5efc21ddd24915dc8a65a54490a45cb40fa755e39e1ec51b0322283b73cebee6",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2003-09-16: 2003 birthday-dinner comparison of generations and optimism about recovery; future progress is an expectation.",
+          "topics": [
+            "resilience",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2003 birthday-dinner comparison of generations and optimism about recovery; future progress is an expectation.",
+          "parts": [
+            {
+              "paragraph": 17,
+              "start": 0,
+              "end": 761
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "77874728-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "e05dc55736c5d5177fecfd1b4c8561154613244ef5cd2c169791f62ed6d7fa5e",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2004-01-30: January 2004 aircraft-height analogy expresses optimism about future cultural and economic development, not a quantified forecast of GDP.",
+          "topics": [
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. January 2004 aircraft-height analogy expresses optimism about future cultural and economic development, not a quantified forecast of GDP.",
+          "parts": [
+            {
+              "paragraph": 46,
+              "start": 0,
+              "end": 765
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "778fb346-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "4753f75b5ec19f58a07784b8b95a9f088833629d0861d8311f99c25839818fa9",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2003-05-30: May 2003 interpretation of American counterterrorism and Iraq policy; the New York Times editorial quotation retains explicit third-party attribution.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. May 2003 interpretation of American counterterrorism and Iraq policy; the New York Times editorial quotation retains explicit third-party attribution.",
+          "parts": [
+            {
+              "paragraph": 9,
+              "start": 0,
+              "end": 670
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7793da9d-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "ecbea7c50fc53f8958ef18d67abfdf6207a7a3ee4275b1e6778b7971a9889bae",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-06-27: June 1997 fifty-year projections about China and Hong Kong; cannot be represented as verified future conditions.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 1997 fifty-year projections about China and Hong Kong; cannot be represented as verified future conditions.",
+          "parts": [
+            {
+              "paragraph": 18,
+              "start": 0,
+              "end": 660
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7794faf9-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "8059736eeeaab52a7aeedf4344fa302d988ec78c578fcfa5d259332ab3117b2a",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1996-10-08: October 1996 account of different East Asian development stages and technology transfer; comparative productivity numbers are historical speech claims.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. October 1996 account of different East Asian development stages and technology transfer; comparative productivity numbers are historical speech claims.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 857
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "779f1f8f-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "ec3e96247c420f8d073aff168225b3a27c4cb1718a1f0c06fd3f34331cc77306",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1997-09-12: September 1997 argument for Chinese participation in international institutions, quoting Madeleine Albright with attribution; predates China's WTO membership.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 1997 argument for Chinese participation in international institutions, quoting Madeleine Albright with attribution; predates China's WTO membership.",
+          "parts": [
+            {
+              "paragraph": 22,
+              "start": 0,
+              "end": 1066
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "77ad7202-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "188859b8ec2375d353b911cef8553f005520cc4e676a6f8326cc59502f58034a",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2004-01-08: January 2004 interpretation of British welfare, taxation and enterprise; causal judgements are Lee's recorded political views.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. January 2004 interpretation of British welfare, taxation and enterprise; causal judgements are Lee's recorded political views.",
+          "parts": [
+            {
+              "paragraph": 26,
+              "start": 0,
+              "end": 970
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "77cfc611-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "d5c452f57eac6071a27474546160c5b30950ddbff9f042aca466e5107605dc75",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2003-09-27: September 2003 account of Malay Singaporeans' adaptation, education and community leadership; government self-assessment remains attributed.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 2003 account of Malay Singaporeans' adaptation, education and community leadership; government self-assessment remains attributed.",
+          "parts": [
+            {
+              "paragraph": 15,
+              "start": 0,
+              "end": 1083
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "783b4d4c-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "79321e6c6f7c8a358a30afa570cd39cecc92bed5b945f89b89d9dc4ebf9294c7",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-02-17: February 2005 leadership-renewal argument drawing on disaster relief in Aceh and other tsunami-affected locations; retrospective operational claims are historical.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2005 leadership-renewal argument drawing on disaster relief in Aceh and other tsunami-affected locations; retrospective operational claims are historical.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 878
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "784ae26c-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "5f25e44e3e4de4088d5eb90bb178393d8de03c2babedabc13be9ff6cc4e7e2cd",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2004-06-10: June 2004 retrospective on Suzhou Industrial Park (SIP), implementation differences and the 2001 ownership transfer.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2004 retrospective on Suzhou Industrial Park (SIP), implementation differences and the 2001 ownership transfer.",
+          "parts": [
+            {
+              "paragraph": 16,
+              "start": 0,
+              "end": 877
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7862f038-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "57076f4fbd0592c9d1bdef11795195263277ccdde2650e25bbe12f04c5c1635e",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2002-05-31: May 2002 interpretation of changes in Southeast Asian Islam and external influences; causal religious/political generalisations remain attributed historical views.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. May 2002 interpretation of changes in Southeast Asian Islam and external influences; causal religious/political generalisations remain attributed historical views.",
+          "parts": [
+            {
+              "paragraph": 15,
+              "start": 0,
+              "end": 768
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "786f2253-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "f9a8f7e66897ae53c35d77aa11f3f53c20fe7f5f8b53be6bed69b1e3ef3fd6f3",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2004-02-22: February 2004 aviation liberalisation account; ASEAN's 2008 and 2015 milestones are plans at the time, not certified outcomes.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2004 aviation liberalisation account; ASEAN's 2008 and 2015 milestones are plans at the time, not certified outcomes.",
+          "parts": [
+            {
+              "paragraph": 18,
+              "start": 0,
+              "end": 747
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "787158da-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "2d23d8ce5c0f34699380ebb144f2a764e57e3b7e8572f96b5765c636e9fa142c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2004-08-20: August 2004 description of Singapore's response to competition and external changes; CPF/tax measures are historical policy descriptions.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2004 description of Singapore's response to competition and external changes; CPF/tax measures are historical policy descriptions.",
+          "parts": [
+            {
+              "paragraph": 7,
+              "start": 0,
+              "end": 790
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7875a809-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "9ac140c3335505e205eaed94b07785d12e5fbf949ab3b06348626fe0a416e1c6",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2004-06-23: June 2004 projection about China/India and bicultural intermediaries; retained [2] footnote marker is not a chatbot source citation or independent corroboration.",
+          "topics": [
+            "education",
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2004 projection about China/India and bicultural intermediaries; retained [2] footnote marker is not a chatbot source citation or independent corroboration.",
+          "parts": [
+            {
+              "paragraph": 36,
+              "start": 0,
+              "end": 901
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7882c8c1-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "538e931ee5fd424d5c0410ef300b1a0c0171bcda02a2f91302f83fef1fc01f6c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2004-04-21: April 2004 recollection of Chinese social values; hierarchy between society, family and individual is Lee's interpretation, not a universal fact.",
+          "topics": [
+            "family",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. April 2004 recollection of Chinese social values; hierarchy between society, family and individual is Lee's interpretation, not a universal fact.",
+          "parts": [
+            {
+              "paragraph": 12,
+              "start": 0,
+              "end": 389
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7892fcca-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "940a8485dbdb714d9b1db64462ad36873ff8d0908853897e080dea1a93ad0804",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1999-11-25: November 1999 proposal that Enterprise 50 criteria measure intellectual capital and innovation as well as financial performance.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. November 1999 proposal that Enterprise 50 criteria measure intellectual capital and innovation as well as financial performance.",
+          "parts": [
+            {
+              "paragraph": 22,
+              "start": 0,
+              "end": 693
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7893f241-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "020dbc394f263957366a006b5c053ae5d9d9a344d3340f2ebd211f4837a1184e",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2000-02-15: February 2000 case for cosmopolitan talent recruitment and international competition, with a retrospective on inviting MNCs.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2000 case for cosmopolitan talent recruitment and international competition, with a retrospective on inviting MNCs.",
+          "parts": [
+            {
+              "paragraph": 21,
+              "start": 0,
+              "end": 603
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "78acaa9c-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "e2da3cb50bce453c574e7f625b7172920392acce2e8c59573481e9107d16f0c6",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-04-23: April 2005 assessment of China's rise and predicted shift in global economic gravity over twenty to thirty years.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. April 2005 assessment of China's rise and predicted shift in global economic gravity over twenty to thirty years.",
+          "parts": [
+            {
+              "paragraph": 8,
+              "start": 0,
+              "end": 668
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "78e3ae21-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "7767e7f1031367136b2a92cf22e1bc2dcb4a24d111acfc60a486301501db2e05",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-03-22: March 2005 recollection of Singapore River pollution and a ten-year cleanup challenge; the clerk's experience is a reported anecdote.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. March 2005 recollection of Singapore River pollution and a ten-year cleanup challenge; the clerk's experience is a reported anecdote.",
+          "parts": [
+            {
+              "paragraph": 8,
+              "start": 0,
+              "end": 571
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "78fcf831-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "f7c1e5faf8be70bf64f31bae7be32fd51f9f37e87252249e6e7775c0ee83346f",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2004-11-25: November 2004 parliamentary recollection of learning Mandarin, including the teacher's political intentions as Lee recounts them.",
+          "topics": [
+            "education",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. November 2004 parliamentary recollection of learning Mandarin, including the teacher's political intentions as Lee recounts them.",
+          "parts": [
+            {
+              "paragraph": 9,
+              "start": 0,
+              "end": 677
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "791aae1a-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "0ad906c8519bcaa65f08c933044b286c10829130c8c39d284395067b8fbc721b",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2004-11-07: November 2004 expectations for elections and recovery in Iraq and Afghanistan by 2009; forecast, not proof of those outcomes.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. November 2004 expectations for elections and recovery in Iraq and Afghanistan by 2009; forecast, not proof of those outcomes.",
+          "parts": [
+            {
+              "paragraph": 8,
+              "start": 0,
+              "end": 544
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "79d487bc-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "8bb985163f075c55996881a116ef209f93e0893b3e29e1bf2689987fa19ad99d",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-05-17: May 2005 projection of globalisation and the rise of China/India over thirty years; retain occasion/date.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. May 2005 projection of globalisation and the rise of China/India over thirty years; retain occasion/date.",
+          "parts": [
+            {
+              "paragraph": 6,
+              "start": 0,
+              "end": 496
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7c86527d-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "a154be0dd8cbaf4a207a1695c3d69771c80df28bb46dd345b125c7075346064b",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-06-24: June 2005 retrospective on the February 2003 port-worker retrenchment and Lee's union relationship; no general claim about today's worker housing.",
+          "topics": [
+            "governance",
+            "economics",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2005 retrospective on the February 2003 port-worker retrenchment and Lee's union relationship; no general claim about today's worker housing.",
+          "parts": [
+            {
+              "paragraph": 17,
+              "start": 0,
+              "end": 601
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7c93b20f-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "b6604b30476707010e150a4a58919fd349d70e59d16400cb16b8854933af07df",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-07-03: July 2005 retrospective on colonial medical education; comparative qualification difficulty remains Lee's reported assessment.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. July 2005 retrospective on colonial medical education; comparative qualification difficulty remains Lee's reported assessment.",
+          "parts": [
+            {
+              "paragraph": 10,
+              "start": 0,
+              "end": 763
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7d0aeec6-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "b106134ce7b3fbc89bfdf8307558b6da7277d32a13c734cfc396689cde5cc02e",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-03-13: March 2006 JSEPA account and recommendation to update the agreement; claims refer to its development then.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. March 2006 JSEPA account and recommendation to update the agreement; claims refer to its development then.",
+          "parts": [
+            {
+              "paragraph": 22,
+              "start": 0,
+              "end": 744
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7d424d34-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "d3558e7e98fefa347e37d52bc1f0f59b484eb6b6c1a5e2ef332a3bb6cd8bf5df",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-08-12: August 2005 security-policy prediction and prescription addressed to Muslim communities; generalisations and projected outcomes remain attributed historical opinions.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2005 security-policy prediction and prescription addressed to Muslim communities; generalisations and projected outcomes remain attributed historical opinions.",
+          "parts": [
+            {
+              "paragraph": 20,
+              "start": 0,
+              "end": 718
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7d764d46-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "c5ddbeb7e7dae32c74dde0bef3e77751e5d0113281c7aaf0aeda0a73cebc7c44",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-07-22: July 2005 Chinese Heritage Centre exhibition discussion; Chinese diaspora identity is interpreted in the context of that exhibition.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. July 2005 Chinese Heritage Centre exhibition discussion; Chinese diaspora identity is interpreted in the context of that exhibition.",
+          "parts": [
+            {
+              "paragraph": 15,
+              "start": 0,
+              "end": 663
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7d8e9a77-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "bb6137586e7fe5a8e253ba1aae443b794ac063b16bb24821f4afbb85ed8f1029",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-02-25: 2006 eulogy for S. Rajaratnam; personal recollection of friendship and complementary strengths, not Lee's own biography narrated by Rajaratnam.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2006 eulogy for S. Rajaratnam; personal recollection of friendship and complementary strengths, not Lee's own biography narrated by Rajaratnam.",
+          "parts": [
+            {
+              "paragraph": 14,
+              "start": 0,
+              "end": 534
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7dadbb1f-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "02f29b216227ef14c3ca2d8c6c1d70b0a0be3f39294d991ba96ea49b2788cbc8",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-09-14: September 2005 retrospective on stages of Singapore's industrial and economic policies, leading to knowledge, innovation and enterprise.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 2005 retrospective on stages of Singapore's industrial and economic policies, leading to knowledge, innovation and enterprise.",
+          "parts": [
+            {
+              "paragraph": 19,
+              "start": 0,
+              "end": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7dadd091-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "b31ecc13f46c7399fda95d3d9163ee57d253a57543f5aaac3f4528f880a97dcd",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2005-09-13: September 2005 account of Singapore's globalisation and FTA strategy; hoped-for EU/China agreements are not described as already signed.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 2005 account of Singapore's globalisation and FTA strategy; hoped-for EU/China agreements are not described as already signed.",
+          "parts": [
+            {
+              "paragraph": 27,
+              "start": 0,
+              "end": 664
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7dbeca53-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "30dc8c5746923ee3d2ba39b8c0b3081cd5c944de357a62682b9d96cf31c8b70c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-02-10: February 2006 case for bilingual/bicultural students preparing for international work; 5-10 percent estimate is Lee's expectation.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2006 case for bilingual/bicultural students preparing for international work; 5-10 percent estimate is Lee's expectation.",
+          "parts": [
+            {
+              "paragraph": 8,
+              "start": 0,
+              "end": 702
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7dbfe4e1-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "8ecb4b11d31653c8b590e49f44065d121ae52bc124f87795b721a65b25649a23",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-07-11: July 2006 GIC anniversary acknowledgement of board members and Tony Tan; roles described are historical, not current appointments.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. July 2006 GIC anniversary acknowledgement of board members and Tony Tan; roles described are historical, not current appointments.",
+          "parts": [
+            {
+              "paragraph": 14,
+              "start": 0,
+              "end": 1022
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7ddc5838-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "81e154a3e0655900d0dba1c280950d588927a1083b91e16daaea39f2d266eabf",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-03-28: March 2007 Singapore-Australia strategic assessment and support for a US regional role; future predominance remains a forecast.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. March 2007 Singapore-Australia strategic assessment and support for a US regional role; future predominance remains a forecast.",
+          "parts": [
+            {
+              "paragraph": 6,
+              "start": 0,
+              "end": 860
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7df78cd4-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "eca531ad1a704602b99b53c41caeeb723f8304e2a50ff20398dc6e626355dd75",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-04-11: April 2006 Singapore American School history and enrolment figures; counts and location statements are date-bound.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. April 2006 Singapore American School history and enrolment figures; counts and location statements are date-bound.",
+          "parts": [
+            {
+              "paragraph": 10,
+              "start": 0,
+              "end": 457
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7df7cf2b-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "6147f94c52da2f724b3cde08cb7f236f1643540a2ddbf4eab832908b5f93776c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-04-16: April 2006 argument for retaining senior medical talent, clinical capability and teaching in public hospitals; not current clinical advice.",
+          "topics": [
+            "governance",
+            "education"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. April 2006 argument for retaining senior medical talent, clinical capability and teaching in public hospitals; not current clinical advice.",
+          "parts": [
+            {
+              "paragraph": 19,
+              "start": 0,
+              "end": 779
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7e21d285-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "2a1b9b29cb2737855ce01080b785ccd0af298cc939afa862d8380b754391de92",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-03-20: March 2006 argument that Singapore's special economic zone experience can help Russia; proposal and claimed expertise are historical.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. March 2006 argument that Singapore's special economic zone experience can help Russia; proposal and claimed expertise are historical.",
+          "parts": [
+            {
+              "paragraph": 15,
+              "start": 0,
+              "end": 711
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7e3434d6-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "52ec18e6728f2c3101114584eaaa79689c1e34516b744b185bdc250518ebf0f5",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-02-24: February 2006 appeal for philanthropy in education using Li Ka Shing as an example; donation amounts remain speech claims.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2006 appeal for philanthropy in education using Li Ka Shing as an example; donation amounts remain speech claims.",
+          "parts": [
+            {
+              "paragraph": 14,
+              "start": 0,
+              "end": 869
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7e5473e2-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "305e3a54a404ab69cdd71902a9e1a5ca68386618e3570f8f007cf595362e712e",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-04-22: April 2006 election-period case for PAP leadership renewal; upcoming May election and claims about party performance remain historical political advocacy.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. April 2006 election-period case for PAP leadership renewal; upcoming May election and claims about party performance remain historical political advocacy.",
+          "parts": [
+            {
+              "paragraph": 2,
+              "start": 0,
+              "end": 1031
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7e729892-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "2701b6ff5e4ffb7af0e639a8836d6300a14a5f85e7fc0c14bf0af62c032b696a",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-07-07: July 2007 account of CPF and tax changes with compensatory packages; rates and timing are historical, not present financial guidance.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. July 2007 account of CPF and tax changes with compensatory packages; rates and timing are historical, not present financial guidance.",
+          "parts": [
+            {
+              "paragraph": 4,
+              "start": 0,
+              "end": 709
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7e8e4f2b-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "a64a2a6442f491a42655a4aa7b113c05d407a5c31c54214e11113c4b83029235",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-08-18: August 2006 account of airport and SEZ collaboration with Russia and Gulf states; trial duration and prospects refer to that date.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2006 account of airport and SEZ collaboration with Russia and Gulf states; trial duration and prospects refer to that date.",
+          "parts": [
+            {
+              "paragraph": 10,
+              "start": 0,
+              "end": 758
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7eb0900f-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "07718f392e6f46c316ec62ff86ac666617d9e77bd440f6c86cda28c3892372f8",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-02-23: February 2007 argument for international expansion of firms using US, European, Japanese and Indian examples.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2007 argument for international expansion of firms using US, European, Japanese and Indian examples.",
+          "parts": [
+            {
+              "paragraph": 4,
+              "start": 0,
+              "end": 687
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7eb9a264-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "604437b6dd456eacd4195f7fd81523f061eb10eba8dea031544efd283dfdf754",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-05-19: May 2006 argument for open regionalism rather than inward-looking Asian integration; future US predominance is a prediction.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. May 2006 argument for open regionalism rather than inward-looking Asian integration; future US predominance is a prediction.",
+          "parts": [
+            {
+              "paragraph": 23,
+              "start": 0,
+              "end": 856
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7ebfb5e3-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "2b0d667fbc8cdc509c25ee3685ad4baf7a78f0a8b0aa3b9c06cfea9708bb075c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2006-07-03: July 2006 reflection on English as common language and preserving mother tongues/cultures, including unresolved difficulties.",
+          "topics": [
+            "education",
+            "family"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. July 2006 reflection on English as common language and preserving mother tongues/cultures, including unresolved difficulties.",
+          "parts": [
+            {
+              "paragraph": 7,
+              "start": 0,
+              "end": 879
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7ef3b31c-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "ddfd6b85e8ed592ec6e4ed46b6aeba9916813cbb8266a97e8fa1a6720180ea16",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-06-19: June 2007 criticism of limits on earlier China watchers' understanding; named events and dates retained as Lee's recorded account.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. June 2007 criticism of limits on earlier China watchers' understanding; named events and dates retained as Lee's recorded account.",
+          "parts": [
+            {
+              "paragraph": 9,
+              "start": 0,
+              "end": 615
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7f016c84-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "3a06726bbb3ea6c28f9cf57042c67b8dcae6260b7549bdd4d2ba2478fe447248",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-09-25: September 2007 maritime-hub strategy; commitments to future growth remain intentions rather than measured results.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. September 2007 maritime-hub strategy; commitments to future growth remain intentions rather than measured results.",
+          "parts": [
+            {
+              "paragraph": 24,
+              "start": 0,
+              "end": 636
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7f116be5-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "7a5663b4999f7f9e970e918f398d77991255921af2986cc0cebab9bee970cc1e",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-10-14: October 2007 retrospective on post-independence Singapore's differentiation, law and investment; counterfactual decline is an argument, not observed history.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. October 2007 retrospective on post-independence Singapore's differentiation, law and investment; counterfactual decline is an argument, not observed history.",
+          "parts": [
+            {
+              "paragraph": 4,
+              "start": 0,
+              "end": 912
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7f5e4e22-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "df5b51e36f62fa00e6771f2fec214589ed629843db4df4380e45d7b5e651e85c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-10-02: October 2007 discussion of overseas Raffles City developments; ten-development expansion is a plan, not completed inventory.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. October 2007 discussion of overseas Raffles City developments; ten-development expansion is a plan, not completed inventory.",
+          "parts": [
+            {
+              "paragraph": 11,
+              "start": 0,
+              "end": 643
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7f5f4b8c-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "3b90c6a33cdfc5bf0eabf62ded7c017137662f2d41cb418e0ddd4e9da037132b",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-08-11: 2007 speech re-quotes Lee's own 1979 response to Goh Keng Swee's education report. These words are presented as a 1979 written response repeated in 2007, not newly spoken for the first time or a memoir/periodical excerpt.",
+          "topics": [
+            "education",
+            "family",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. 2007 speech re-quotes Lee's own 1979 response to Goh Keng Swee's education report. These words are presented as a 1979 written response repeated in 2007, not newly spoken for the first time or a memoir/periodical excerpt.",
+          "parts": [
+            {
+              "paragraph": 11,
+              "start": 0,
+              "end": 884
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7f71fab7-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "606c67d0c119c9ee511e19542a75d29d9a44eb2eed111a892cdb02df966eb818",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-07-14: July 2007 case for differentiated Chinese-language instruction and reviewing teaching approaches; proficiency claims are historical.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. July 2007 case for differentiated Chinese-language instruction and reviewing teaching approaches; proficiency claims are historical.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 593
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7f7b81d8-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "b0dfb5ad049b753f5a779d2f07a2b9df2ae7dcd2efb982e38963ab40ac3410aa",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-08-17: August 2007 case for long-term leadership and earlier tax/CPF adjustments; political praise and tax rates belong to that speech.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2007 case for long-term leadership and earlier tax/CPF adjustments; political praise and tax rates belong to that speech.",
+          "parts": [
+            {
+              "paragraph": 11,
+              "start": 0,
+              "end": 599
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7f93c20a-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "b1a181b259d4f44d7ef6391732e60ffef51192d5662d9b8f66e8e2ea51878c0d",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2008-02-11: February 2008 warning against overextending during property booms; historical market interpretation, not a current property forecast.",
+          "topics": [
+            "economics",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2008 warning against overextending during property booms; historical market interpretation, not a current property forecast.",
+          "parts": [
+            {
+              "paragraph": 12,
+              "start": 0,
+              "end": 694
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7fa63bde-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "43ad3fb0b99ddc7494220e423d3854b021e73fcc6178738fcc57e75617287574",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2007-07-03: July 2007 account of Japan's investment and JSEPA links with Singapore; rankings and ten-year investment total are historical.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. July 2007 account of Japan's investment and JSEPA links with Singapore; rankings and ten-year investment total are historical.",
+          "parts": [
+            {
+              "paragraph": 12,
+              "start": 0,
+              "end": 572
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7fa88526-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "ef305f37cef0def02ed705a59354bcb9dd837fa08d02cb9d170744e4a30ff6dc",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2008-08-13: August 2008 account of cost-of-living support and Workfare wage supplements; stated eligibility/rates are historical and require current verification before practical use.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2008 account of cost-of-living support and Workfare wage supplements; stated eligibility/rates are historical and require current verification before practical use.",
+          "parts": [
+            {
+              "paragraph": 11,
+              "start": 0,
+              "end": 643
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7fff30cc-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "6ebddad16bb6ff0231fb1ea8073caf04121989db54d25f3b3ff1024ee0e651cd",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-03-07: March 2009 welcome to new citizens and aspiration for equal opportunities; not independent proof that all stated opportunities were equal in practice.",
+          "topics": [
+            "governance",
+            "family"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. March 2009 welcome to new citizens and aspiration for equal opportunities; not independent proof that all stated opportunities were equal in practice.",
+          "parts": [
+            {
+              "paragraph": 2,
+              "start": 0,
+              "end": 368
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80069dfa-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "7ccd527b2685df818786af8e2eb742b372b33a72fe32debf7e76d9f21ae81882",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2008-11-19: November 2008 recollection of China visits and Suzhou development, quoting Deng Xiaoping with attribution; Tianjin Eco City is a prospective project.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. November 2008 recollection of China visits and Suzhou development, quoting Deng Xiaoping with attribution; Tianjin Eco City is a prospective project.",
+          "parts": [
+            {
+              "paragraph": 1,
+              "start": 0,
+              "end": 855
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "800f3409-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "2fe13d7a9d97fe12a21b8498ca44f39e25dc06d82e40924406a086a824f3de72",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-04-09: April 2009 argument that Singapore must differentiate itself to create political and economic space; retrospective counterfactual retained as opinion.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. April 2009 argument that Singapore must differentiate itself to create political and economic space; retrospective counterfactual retained as opinion.",
+          "parts": [
+            {
+              "paragraph": 5,
+              "start": 0,
+              "end": 808
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "800fa808-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "308a2f1d6336f1e74bc77b0dd714247746f1e40c03f385693b461e719c39953b",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-04-12: April 2009 integration argument about meritocracy, school experiences and National Service; national-identity effects are Lee's stated expectations.",
+          "topics": [
+            "governance",
+            "education",
+            "family"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. April 2009 integration argument about meritocracy, school experiences and National Service; national-identity effects are Lee's stated expectations.",
+          "parts": [
+            {
+              "paragraph": 5,
+              "start": 0,
+              "end": 806
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "805400c0-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "c103efe0275ca8726c13e478341d18234480bec2d18a460f5c627c8e5a2cf784",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-08-13: August 2009 rationale for bilingual and bicultural Singaporeans working with China; work-style comparisons are attributed interpretations.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2009 rationale for bilingual and bicultural Singaporeans working with China; work-style comparisons are attributed interpretations.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 865
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80731b8b-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "29654e13eec07e26650b2d2c622008999ddf5cd4a3e27284d19660b3a9ba81cb",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-10-27: October 2009 assessment of China's PLA modernisation after its 1 October 2009 sixtieth-anniversary weapons parade; future fleet capabilities are predictions. The display referent was checked in the preceding paragraph.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. October 2009 assessment of China's PLA modernisation after its 1 October 2009 sixtieth-anniversary weapons parade; future fleet capabilities are predictions. The display referent was checked in the preceding paragraph.",
+          "parts": [
+            {
+              "paragraph": 31,
+              "start": 0,
+              "end": 522
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80780135-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "519d485b8e8896d4e8b199f635fbc464d90c09a76f679c45bdf85ebe6b9afa6c",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-11-08: November 2009 recollection of failed early tree planting, building expertise and persisting with island-wide greening.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. November 2009 recollection of failed early tree planting, building expertise and persisting with island-wide greening.",
+          "parts": [
+            {
+              "paragraph": 1,
+              "start": 0,
+              "end": 685
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80861d71-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "4593eed29f859625971333426e28653a03e8ba98eb987fb67000ae98c8a25d93",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2009-12-13: December 2009 retrospective on HDB market-based pricing and resale; financial interpretation is historical, not a present guarantee of flat value.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. December 2009 retrospective on HDB market-based pricing and resale; financial interpretation is historical, not a present guarantee of flat value.",
+          "parts": [
+            {
+              "paragraph": 13,
+              "start": 0,
+              "end": 576
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80979d08-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "e4d93a1032e49ed8b191c9292c9e570a06c75b1dafdf36ef59e8673d578e22a1",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2010-02-18: February 2010 argument for foreign workers while differentiating citizen/PR benefits; resort opening dates are prospective at the time.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. February 2010 argument for foreign workers while differentiating citizen/PR benefits; resort opening dates are prospective at the time.",
+          "parts": [
+            {
+              "paragraph": 5,
+              "start": 0,
+              "end": 907
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80ac71c8-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "f1f3b418939b0ace8770051368519011ec9b443aec230950f44d6dfac175ce26",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2010-04-17: April 2010 growth forecasts and anticipated resort jobs; predicted growth is not substituted for actual outcomes.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. April 2010 growth forecasts and anticipated resort jobs; predicted growth is not substituted for actual outcomes.",
+          "parts": [
+            {
+              "paragraph": 3,
+              "start": 0,
+              "end": 656
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80b9775d-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "1f0e50452ea3839dc3a5350bc631e93830a29e62603b106e3752a0144ea2cf52",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2010-05-23: May 2010 eulogy for Goh Keng Swee; Lee recalls their friendship and political organising, with political characterisations remaining his retrospective account.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. May 2010 eulogy for Goh Keng Swee; Lee recalls their friendship and political organising, with political characterisations remaining his retrospective account.",
+          "parts": [
+            {
+              "paragraph": 10,
+              "start": 0,
+              "end": 983
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80cd53ab-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "bd1d2a125f85d8102c298a2278ea81befb98f5429c82a6841e51a732f166f23e",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2010-07-03: July 2010 case for immigration alongside citizen priority; projected stagnation without immigration is an argument, not measured counterfactual evidence.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. July 2010 case for immigration alongside citizen priority; projected stagnation without immigration is an argument, not measured counterfactual evidence.",
+          "parts": [
+            {
+              "paragraph": 16,
+              "start": 0,
+              "end": 771
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "80dc164e-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "497bd17c6f3964f59bb586ab87d987446a1390f29178b4ae2f11d14dec28faf0",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2010-08-15: August 2010 explanation of reversing earlier opposition to Formula 1; stated success is Lee's assessment, and the policy-change chronology is explicit.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. August 2010 explanation of reversing earlier opposition to Formula 1; stated success is Lee's assessment, and the policy-change chronology is explicit.",
+          "parts": [
+            {
+              "paragraph": 15,
+              "start": 0,
+              "end": 647
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "810d49df-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "02b6e28a5ecfc884fecf8e8fbdb968ef030126b23de2b13b695d0234417547c1",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2011-01-13: January 2011 comparison of meritocratic government schools with schools favouring alumni or wealthy families; evaluations remain Lee's recorded views.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. January 2011 comparison of meritocratic government schools with schools favouring alumni or wealthy families; evaluations remain Lee's recorded views.",
+          "parts": [
+            {
+              "paragraph": 19,
+              "start": 0,
+              "end": 597
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "810d6b91-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "9c256d117375bff3ab671267c242fedf042b38296f8c6fde63606dcaee17df2d",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2011-01-18: January 2011 call for clan associations to use business networks with China; company/trade counts and rankings are historical.",
+          "topics": [
+            "economics",
+            "education"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. January 2011 call for clan associations to use business networks with China; company/trade counts and rankings are historical.",
+          "parts": [
+            {
+              "paragraph": 7,
+              "start": 0,
+              "end": 872
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "811c4c79-115d-11e3-83d5-0050568939ad",
+      "source_format": "html",
+      "paragraphs_sha256": "df44dc8546a127a0dc449efcb5b0474df00c0d00ea2d968545eb67864490a1bb",
+      "author": "Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-html-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2011-03-22: March 2011 town-council upgrading plans, including accessibility and amenities; planned work and projected home values are not certified completed outcomes.",
+          "topics": [
+            "governance",
+            "family"
+          ],
+          "review_notes": "Complete selected English paragraph and adjacent excerpts inspected; referents and embedded quotations checked. March 2011 town-council upgrading plans, including accessibility and amenities; planned work and projected home values are not certified completed outcomes.",
+          "parts": [
+            {
+              "paragraph": 26,
+              "start": 0,
+              "end": 516
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

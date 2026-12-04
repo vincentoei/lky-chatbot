@@ -1,0 +1,16 @@
+{
+  "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+  "evidence_type": "owner-attestation",
+  "reported_date": "2026-12-04",
+  "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4",
+  "owner_confirmation": "Yes, it covers additional NAS sources",
+  "scope_basis": "Owner confirmed that the previously reported NAS permission extends beyond the first21 to additionalNASsources in response to the expansion-scope question. Same reported uses: local processing, OpenRouter/provider processing, excerpt display and redistribution. Existing admitted source only; derivative for a pre-PR context clarification, with no newly acquired text.",
+  "ingestion": true,
+  "display": true,
+  "redistribution": true,
+  "written_terms_inspected": false,
+  "limits": "Additional NAS material only. This does not establish permission for memoirs or articles owned by other publishers. Source-specific conflicting notices and attribution mismatches require review.",
+  "record_ids": [
+    "764a3c29-115d-11e3-83d5-0050568939ad"
+  ]
+}

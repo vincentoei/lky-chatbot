@@ -1,0 +1,78 @@
+{
+  "scope": "Browser-exported positions 1–1140, pages 1–57 of the supplied keyword query; not a speaker-filtered archive inventory",
+  "observed_keyword_total": 1989,
+  "catalogued": 1140,
+  "captured_page_ranges": [
+    [
+      1,
+      57
+    ]
+  ],
+  "uncollected_keyword_matches": 849,
+  "metadata_speaker_matches": 1109,
+  "other_or_uncertain_attribution": 31,
+  "repeated_record_appearances": 0,
+  "duplicate_candidate_pairs": 1,
+  "duplicate_candidate_records": 2,
+  "private_pdfs_downloaded": 23,
+  "private_pdf_bytes": 2237946,
+  "private_pdf_pages": 364,
+  "representative_content_inspected": 22,
+  "reserve_candidates": 1,
+  "excluded_pending_explicit_clearance": 1,
+  "sources_added_to_serving_corpus": 267,
+  "full_catalogue_complete": false,
+  "first_20_to_25_candidate_proposal_finalized": true,
+  "first_20_to_25_sources_approved": true,
+  "user_export_sha256": "387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c54278ab7f5efe24",
+  "browser_run": {
+    "started_at": "2026-12-04T03:55:59.427Z",
+    "query_url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num=1&search-type=advanced&keywords=Lee+Kuan+Yew&sort-by=&thesaurus=Off&keywords-type=all&max-display=20",
+    "completed": false,
+    "stop_reason": "Incomplete record metadata. Stopping.",
+    "delay_ms": 3000,
+    "finished_at": "2026-12-04T03:59:01.778Z"
+  },
+  "diagnosis": {
+    "verified": "The exporter stopped at its strict title/day-date guard when attempting the next page. Missing dates reproduce this exact stop message in an offline regression.",
+    "unverified": "The offending page-58 record was not saved, so its exact missing field is unknown; no live page-58 rerun is claimed.",
+    "fix": "Structured export v2 retains missing/non-day metadata, and importer flags it for review. Start-page prompt supports resuming at 58; existing visible page is also retained.",
+    "latest_resume": "The supplied from-58 fragment saved page 1 only, then stopped because the response had no expected result counts. It cannot establish that verification was the cause. No new pages collected."
+  },
+  "remaining": [
+    "Optional evidence pool: 766 readable PDF candidates remain unadmitted and 31 HTML records deferred. No further bulk acquisition or review is required to meet the revised issue #4 corpus scope; any future admissions still require contextual review.",
+    "The browser handoff is complete. No new owner input is required. Additional discovery is optional if later validation reveals a gap the existing sources cannot fill.",
+    "Memoir excerpts and periodical articles remain absent; speeches at a memoir launch or quoting earlier writings do not fill those categories.",
+    "Production cold starts/memory/latency and broad held-out evaluation are unverified."
+  ],
+  "next_input": null,
+  "selected_first_batch": 21,
+  "permission_status": "NAS permission for additional sources reported by owner; written terms not inspected",
+  "permission_evidence_type": "owner-attestation",
+  "selected_passages": 287,
+  "total_serving_sources": 272,
+  "total_serving_passages": 302,
+  "first_batch_selected_text_characters": 41553,
+  "full_pdf_transcripts_in_corpus": false,
+  "catalogue_collection_required_for_phase_one": false,
+  "all_nas_selected_text_characters": 216943,
+  "expansion_batch_candidates": 150,
+  "expansion_batch_sources_accepted": 107,
+  "expansion_batch_candidates_deferred": 43,
+  "thousand_source_target_complete": false,
+  "html_export_records": 170,
+  "html_sources_accepted": 139,
+  "html_sources_deferred": 31,
+  "first_batch_download_inventory_note": "private_pdfs_downloaded, private_pdf_bytes, private_pdf_pages and representative_content_inspected above describe only the original23-PDF screening; all-PDF inventory is expansion-inventory.json.",
+  "thousand_source_target_required": false,
+  "corpus_scope_decision": {
+    "date": "2026-12-04",
+    "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4",
+    "decision": "Owner accepts current 272 sources / 302 passages as sufficient. Mandatory 1,000+ expansion retired; future additions should address observed gaps.",
+    "accepted_sources": 272,
+    "accepted_passages": 302,
+    "numerical_target_claimed_achieved": false
+  },
+  "pre_pr_evidence": "pre-pr.md",
+  "current_index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347"
+}

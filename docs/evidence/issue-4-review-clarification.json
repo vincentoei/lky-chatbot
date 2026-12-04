@@ -1,0 +1,164 @@
+{
+  "at": "2026-12-04T02:56:21.957817+00:00",
+  "kind": "development; human support review required; not held-out evaluation",
+  "budget_before": {
+    "limit": 10,
+    "limit_remaining": 8.77230851,
+    "usage": 1.22769149
+  },
+  "max_incremental_cost_usd": 0.25,
+  "corpus_sha256": "7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f",
+  "results": [
+    {
+      "id": "clarification",
+      "question": "What should I do about it?",
+      "expected": "Ask a focused clarification; no earlier conversation or identifiable problem was supplied.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f",
+          "bytes": 541165,
+          "passages": 15,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "What problem do you mean by “it” — a historical question about Lee’s recorded views, or a present-day situation you want advice on?",
+      "events": [
+        {
+          "type": "delta",
+          "text": "What"
+        },
+        {
+          "type": "delta",
+          "text": " problem"
+        },
+        {
+          "type": "delta",
+          "text": " do"
+        },
+        {
+          "type": "delta",
+          "text": " you"
+        },
+        {
+          "type": "delta",
+          "text": " mean"
+        },
+        {
+          "type": "delta",
+          "text": " by"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "it"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " —"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " historical"
+        },
+        {
+          "type": "delta",
+          "text": " question"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " recorded"
+        },
+        {
+          "type": "delta",
+          "text": " views"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " present"
+        },
+        {
+          "type": "delta",
+          "text": "-day"
+        },
+        {
+          "type": "delta",
+          "text": " situation"
+        },
+        {
+          "type": "delta",
+          "text": " you"
+        },
+        {
+          "type": "delta",
+          "text": " want"
+        },
+        {
+          "type": "delta",
+          "text": " advice"
+        },
+        {
+          "type": "delta",
+          "text": " on"
+        },
+        {
+          "type": "delta",
+          "text": "?"
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    }
+  ],
+  "budget_after": {
+    "limit": 10,
+    "limit_remaining": 8.77230851,
+    "usage": 1.22769149
+  },
+  "incremental_cost_usd": 0.0
+}

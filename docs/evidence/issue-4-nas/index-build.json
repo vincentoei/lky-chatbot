@@ -1,0 +1,30 @@
+{
+  "kind": "NAS phase-1 local index build",
+  "budget_before": {
+    "limit": 10,
+    "limit_remaining": 8.73037763,
+    "usage": 1.26962237
+  },
+  "pricing_checked_date": "2026-12-04",
+  "embedding_pricing_url": "https://openrouter.ai/openai/text-embedding-3-small",
+  "embedding_price_usd_per_million_tokens": 0.02,
+  "previous_index_sha256": "7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f",
+  "build": {
+    "passages": 56,
+    "embedded": 41,
+    "reused": 15,
+    "bytes": 1996557,
+    "sha256": "fdb75a98bb89edd06efacd5e76646699d6e5872d49a2818e2a7cca1223ec7121",
+    "embedding": {
+      "model": "openai/text-embedding-3-small",
+      "dimensions": 1536
+    }
+  },
+  "budget_after": {
+    "limit": 10,
+    "limit_remaining": 8.73037763,
+    "usage": 1.26962237
+  },
+  "observed_usage_difference_usd": 0.0,
+  "billing_note": "Provider usage may lag; unchanged usage is not evidence of free requests."
+}

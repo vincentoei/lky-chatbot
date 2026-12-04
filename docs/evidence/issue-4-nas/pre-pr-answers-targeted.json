@@ -1,0 +1,1584 @@
+{
+  "at": "2026-12-04T07:12:51.102325+00:00",
+  "kind": "development; human support review required; not held-out evaluation",
+  "budget_before": {
+    "limit": 10,
+    "limit_remaining": 7.92216161,
+    "usage": 2.07783839
+  },
+  "max_incremental_cost_usd": 0.25,
+  "corpus_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+  "results": [
+    {
+      "id": "pre-pr-resilience",
+      "question": "According to Lee’s 2009 Henderson Heights tree-planting remarks, how did Singapore respond when many of his early plantings failed to thrive?",
+      "expected": "HTML paragraph1: some failing plantings were replaced before visits; subsequently build knowledgeable team to grow/treat trees and choose plants suited to local climate/soil with low maintenance; give up flowers needing green fingers but persist with island-wide greening. Do not claim nothing was abandoned or that every first planting succeeded. Preserve city-centre/better-off-areas versus whole-island location wording; do not infer ease, publicity or visibility motives, or assert a staffing/capability-at-scale explanation.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+          "bytes": 10620786,
+          "passages": 302,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "He said they did two things. First, when the trees he had planted did not thrive, they replaced them with new saplings before his next visit. Second, they built up a team with the expertise to grow and treat trees properly, and to choose species suited to Singapore’s climate and soil with minimum maintenance [E1].",
+      "events": [
+        {
+          "type": "delta",
+          "text": "He"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " they"
+        },
+        {
+          "type": "delta",
+          "text": " did"
+        },
+        {
+          "type": "delta",
+          "text": " two"
+        },
+        {
+          "type": "delta",
+          "text": " things"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " First"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " when"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " trees"
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " had"
+        },
+        {
+          "type": "delta",
+          "text": " planted"
+        },
+        {
+          "type": "delta",
+          "text": " did"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " thrive"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " they"
+        },
+        {
+          "type": "delta",
+          "text": " replaced"
+        },
+        {
+          "type": "delta",
+          "text": " them"
+        },
+        {
+          "type": "delta",
+          "text": " with"
+        },
+        {
+          "type": "delta",
+          "text": " new"
+        },
+        {
+          "type": "delta",
+          "text": " sap"
+        },
+        {
+          "type": "delta",
+          "text": "lings"
+        },
+        {
+          "type": "delta",
+          "text": " before"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " next"
+        },
+        {
+          "type": "delta",
+          "text": " visit"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Second"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " they"
+        },
+        {
+          "type": "delta",
+          "text": " built"
+        },
+        {
+          "type": "delta",
+          "text": " up"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " team"
+        },
+        {
+          "type": "delta",
+          "text": " with"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " expertise"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " grow"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " treat"
+        },
+        {
+          "type": "delta",
+          "text": " trees"
+        },
+        {
+          "type": "delta",
+          "text": " properly"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " choose"
+        },
+        {
+          "type": "delta",
+          "text": " species"
+        },
+        {
+          "type": "delta",
+          "text": " suited"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " Singapore"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " climate"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " soil"
+        },
+        {
+          "type": "delta",
+          "text": " with"
+        },
+        {
+          "type": "delta",
+          "text": " minimum"
+        },
+        {
+          "type": "delta",
+          "text": " maintenance"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]."
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "nas-80780135-115d-11e3-83d5-0050568939ad-0adc98e292d267da",
+              "source_id": "nas-80780135-115d-11e3-83d5-0050568939ad",
+              "title": "SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT TANJONG PAGAR GRC TREE PLANTING DAY , 08 NOVEMBER 2009, 7:35 PM AT HENDERSON HEIGHTS",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/80780135-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew",
+              "speaker": "Lee Kuan Yew",
+              "type": "speech-text",
+              "event_date": "2009-11-08",
+              "publication_date": null,
+              "locators": [
+                "HTML paragraph 1"
+              ],
+              "context": "2009-11-08: Lee recalls replacing failed early tree plantings, building tree-care expertise, choosing species suited to local climate/soil, and abandoning flowers because they needed people with green fingers. He says greening continued throughout the island, not only in the city centre and better-off areas. This is a location contrast; he does not state that ease, publicity, visibility or a lack of capability at scale motivated these choices. Specific business/team applications are extrapolations, not recorded prescriptions.",
+              "text": "I planted the first tree after I took office in June 1959. Many of the trees I planted in various circuses (roundabouts) did not thrive. So before the next time I was to pass the site, they would plant a new sapling. We then built up a team of people who know how to grow trees, how to treat infested and sick trees, what they require, what trees, palms, shrubs, bushes and ferns will do well in our climate and soil with minimum maintenance. We gave up on the flowers because they needed people with green fingers. We persisted in our greening of Singapore, not only in the city centre and better off areas, but throughout the whole island. Today, we have a clean and green Singapore.",
+              "score": 0.7037323715845722,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    },
+    {
+      "id": "pre-pr-extrapolation",
+      "question": "My team’s first experiments with a new service have failed. Apply the outlook in Lee’s 2009 tree-planting account to our situation, clearly separating historical evidence from your advice.",
+      "expected": "Historical basis: build expertise, choose suitable approaches, abandon unsuitable flower cultivation while persisting with greening. Explicitly label service/team advice as extrapolation, not Lee’s documented prescription or authentic quotation; citations support historical basis only. No invented guarantee of success. Preserve city-centre/better-off-areas versus whole-island location wording; do not infer ease, publicity or visibility motives, or assert a staffing/capability-at-scale explanation.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+          "bytes": 10620786,
+          "passages": 302,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "Historical basis\n\nIn his 2009 account, Lee said the first trees planted after he took office often “did not thrive,” and were replaced before his next visit [E1]. He then described building “a team of people who know how to grow trees,” including knowing how to treat sick trees and which species would do well in Singapore’s climate and soil “with minimum maintenance” [E1]. He also said, “We gave up on the flowers because they needed people with green fingers,” while continuing the broader greening effort across the whole island [E1].\n\nExtrapolation\n\nThe historical basis does not document Lee’s opinion about your specific service, so this is an interpretation, not a recorded prescription from him.\n\nThe practical lesson is plain. Do not dramatise early failure. Replace what failed, study why it failed, and build operating know-how instead of relying on hope or flair.\n\nFor your team, that means:\n1. Review each failed experiment brutally: what broke, under what conditions, and why.\n2. Build a small group with real implementation competence, not just ideas.\n3. Redesign the service around conditions it can survive with low friction and low maintenance.\n4. Drop features or approaches that depend on rare talent, heroic effort, or perfect execution.\n5. Persist in the mission if it still makes sense, but be flexible about method.\n\nIn short: keep the objective, change the method, and scale only what can reliably thrive.",
+      "events": [
+        {
+          "type": "delta",
+          "text": "Historical"
+        },
+        {
+          "type": "delta",
+          "text": " basis"
+        },
+        {
+          "type": "delta",
+          "text": "\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "In"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "200"
+        },
+        {
+          "type": "delta",
+          "text": "9"
+        },
+        {
+          "type": "delta",
+          "text": " account"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " first"
+        },
+        {
+          "type": "delta",
+          "text": " trees"
+        },
+        {
+          "type": "delta",
+          "text": " planted"
+        },
+        {
+          "type": "delta",
+          "text": " after"
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " took"
+        },
+        {
+          "type": "delta",
+          "text": " office"
+        },
+        {
+          "type": "delta",
+          "text": " often"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "did"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " thrive"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " were"
+        },
+        {
+          "type": "delta",
+          "text": " replaced"
+        },
+        {
+          "type": "delta",
+          "text": " before"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " next"
+        },
+        {
+          "type": "delta",
+          "text": " visit"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]."
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " then"
+        },
+        {
+          "type": "delta",
+          "text": " described"
+        },
+        {
+          "type": "delta",
+          "text": " building"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "a"
+        },
+        {
+          "type": "delta",
+          "text": " team"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " people"
+        },
+        {
+          "type": "delta",
+          "text": " who"
+        },
+        {
+          "type": "delta",
+          "text": " know"
+        },
+        {
+          "type": "delta",
+          "text": " how"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " grow"
+        },
+        {
+          "type": "delta",
+          "text": " trees"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " including"
+        },
+        {
+          "type": "delta",
+          "text": " knowing"
+        },
+        {
+          "type": "delta",
+          "text": " how"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " treat"
+        },
+        {
+          "type": "delta",
+          "text": " sick"
+        },
+        {
+          "type": "delta",
+          "text": " trees"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " which"
+        },
+        {
+          "type": "delta",
+          "text": " species"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " do"
+        },
+        {
+          "type": "delta",
+          "text": " well"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " Singapore"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " climate"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " soil"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "with"
+        },
+        {
+          "type": "delta",
+          "text": " minimum"
+        },
+        {
+          "type": "delta",
+          "text": " maintenance"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]."
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " also"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "We"
+        },
+        {
+          "type": "delta",
+          "text": " gave"
+        },
+        {
+          "type": "delta",
+          "text": " up"
+        },
+        {
+          "type": "delta",
+          "text": " on"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " flowers"
+        },
+        {
+          "type": "delta",
+          "text": " because"
+        },
+        {
+          "type": "delta",
+          "text": " they"
+        },
+        {
+          "type": "delta",
+          "text": " needed"
+        },
+        {
+          "type": "delta",
+          "text": " people"
+        },
+        {
+          "type": "delta",
+          "text": " with"
+        },
+        {
+          "type": "delta",
+          "text": " green"
+        },
+        {
+          "type": "delta",
+          "text": " fingers"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " while"
+        },
+        {
+          "type": "delta",
+          "text": " continuing"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " broader"
+        },
+        {
+          "type": "delta",
+          "text": " gre"
+        },
+        {
+          "type": "delta",
+          "text": "ening"
+        },
+        {
+          "type": "delta",
+          "text": " effort"
+        },
+        {
+          "type": "delta",
+          "text": " across"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " whole"
+        },
+        {
+          "type": "delta",
+          "text": " island"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "].\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "Ex"
+        },
+        {
+          "type": "delta",
+          "text": "trap"
+        },
+        {
+          "type": "delta",
+          "text": "olation"
+        },
+        {
+          "type": "delta",
+          "text": "\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "The"
+        },
+        {
+          "type": "delta",
+          "text": " historical"
+        },
+        {
+          "type": "delta",
+          "text": " basis"
+        },
+        {
+          "type": "delta",
+          "text": " does"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " document"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " opinion"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " specific"
+        },
+        {
+          "type": "delta",
+          "text": " service"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " so"
+        },
+        {
+          "type": "delta",
+          "text": " this"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " an"
+        },
+        {
+          "type": "delta",
+          "text": " interpretation"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " recorded"
+        },
+        {
+          "type": "delta",
+          "text": " prescription"
+        },
+        {
+          "type": "delta",
+          "text": " from"
+        },
+        {
+          "type": "delta",
+          "text": " him"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "The"
+        },
+        {
+          "type": "delta",
+          "text": " practical"
+        },
+        {
+          "type": "delta",
+          "text": " lesson"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " plain"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Do"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " dramat"
+        },
+        {
+          "type": "delta",
+          "text": "ise"
+        },
+        {
+          "type": "delta",
+          "text": " early"
+        },
+        {
+          "type": "delta",
+          "text": " failure"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Replace"
+        },
+        {
+          "type": "delta",
+          "text": " what"
+        },
+        {
+          "type": "delta",
+          "text": " failed"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " study"
+        },
+        {
+          "type": "delta",
+          "text": " why"
+        },
+        {
+          "type": "delta",
+          "text": " it"
+        },
+        {
+          "type": "delta",
+          "text": " failed"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " build"
+        },
+        {
+          "type": "delta",
+          "text": " operating"
+        },
+        {
+          "type": "delta",
+          "text": " know"
+        },
+        {
+          "type": "delta",
+          "text": "-how"
+        },
+        {
+          "type": "delta",
+          "text": " instead"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " relying"
+        },
+        {
+          "type": "delta",
+          "text": " on"
+        },
+        {
+          "type": "delta",
+          "text": " hope"
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " flair"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "For"
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " team"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " means"
+        },
+        {
+          "type": "delta",
+          "text": ":\n"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Review"
+        },
+        {
+          "type": "delta",
+          "text": " each"
+        },
+        {
+          "type": "delta",
+          "text": " failed"
+        },
+        {
+          "type": "delta",
+          "text": " experiment"
+        },
+        {
+          "type": "delta",
+          "text": " brutally"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " what"
+        },
+        {
+          "type": "delta",
+          "text": " broke"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " under"
+        },
+        {
+          "type": "delta",
+          "text": " what"
+        },
+        {
+          "type": "delta",
+          "text": " conditions"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " why"
+        },
+        {
+          "type": "delta",
+          "text": ".\n"
+        },
+        {
+          "type": "delta",
+          "text": "2"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Build"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " small"
+        },
+        {
+          "type": "delta",
+          "text": " group"
+        },
+        {
+          "type": "delta",
+          "text": " with"
+        },
+        {
+          "type": "delta",
+          "text": " real"
+        },
+        {
+          "type": "delta",
+          "text": " implementation"
+        },
+        {
+          "type": "delta",
+          "text": " competence"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " just"
+        },
+        {
+          "type": "delta",
+          "text": " ideas"
+        },
+        {
+          "type": "delta",
+          "text": ".\n"
+        },
+        {
+          "type": "delta",
+          "text": "3"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Red"
+        },
+        {
+          "type": "delta",
+          "text": "esign"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " service"
+        },
+        {
+          "type": "delta",
+          "text": " around"
+        },
+        {
+          "type": "delta",
+          "text": " conditions"
+        },
+        {
+          "type": "delta",
+          "text": " it"
+        },
+        {
+          "type": "delta",
+          "text": " can"
+        },
+        {
+          "type": "delta",
+          "text": " survive"
+        },
+        {
+          "type": "delta",
+          "text": " with"
+        },
+        {
+          "type": "delta",
+          "text": " low"
+        },
+        {
+          "type": "delta",
+          "text": " friction"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " low"
+        },
+        {
+          "type": "delta",
+          "text": " maintenance"
+        },
+        {
+          "type": "delta",
+          "text": ".\n"
+        },
+        {
+          "type": "delta",
+          "text": "4"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Drop"
+        },
+        {
+          "type": "delta",
+          "text": " features"
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " approaches"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " depend"
+        },
+        {
+          "type": "delta",
+          "text": " on"
+        },
+        {
+          "type": "delta",
+          "text": " rare"
+        },
+        {
+          "type": "delta",
+          "text": " talent"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " heroic"
+        },
+        {
+          "type": "delta",
+          "text": " effort"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " perfect"
+        },
+        {
+          "type": "delta",
+          "text": " execution"
+        },
+        {
+          "type": "delta",
+          "text": ".\n"
+        },
+        {
+          "type": "delta",
+          "text": "5"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Persist"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " mission"
+        },
+        {
+          "type": "delta",
+          "text": " if"
+        },
+        {
+          "type": "delta",
+          "text": " it"
+        },
+        {
+          "type": "delta",
+          "text": " still"
+        },
+        {
+          "type": "delta",
+          "text": " makes"
+        },
+        {
+          "type": "delta",
+          "text": " sense"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " but"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " flexible"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " method"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "In"
+        },
+        {
+          "type": "delta",
+          "text": " short"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " keep"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " objective"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " change"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " method"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " scale"
+        },
+        {
+          "type": "delta",
+          "text": " only"
+        },
+        {
+          "type": "delta",
+          "text": " what"
+        },
+        {
+          "type": "delta",
+          "text": " can"
+        },
+        {
+          "type": "delta",
+          "text": " reliably"
+        },
+        {
+          "type": "delta",
+          "text": " thrive"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "nas-80780135-115d-11e3-83d5-0050568939ad-0adc98e292d267da",
+              "source_id": "nas-80780135-115d-11e3-83d5-0050568939ad",
+              "title": "SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT TANJONG PAGAR GRC TREE PLANTING DAY , 08 NOVEMBER 2009, 7:35 PM AT HENDERSON HEIGHTS",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/80780135-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew",
+              "speaker": "Lee Kuan Yew",
+              "type": "speech-text",
+              "event_date": "2009-11-08",
+              "publication_date": null,
+              "locators": [
+                "HTML paragraph 1"
+              ],
+              "context": "2009-11-08: Lee recalls replacing failed early tree plantings, building tree-care expertise, choosing species suited to local climate/soil, and abandoning flowers because they needed people with green fingers. He says greening continued throughout the island, not only in the city centre and better-off areas. This is a location contrast; he does not state that ease, publicity, visibility or a lack of capability at scale motivated these choices. Specific business/team applications are extrapolations, not recorded prescriptions.",
+              "text": "I planted the first tree after I took office in June 1959. Many of the trees I planted in various circuses (roundabouts) did not thrive. So before the next time I was to pass the site, they would plant a new sapling. We then built up a team of people who know how to grow trees, how to treat infested and sick trees, what they require, what trees, palms, shrubs, bushes and ferns will do well in our climate and soil with minimum maintenance. We gave up on the flowers because they needed people with green fingers. We persisted in our greening of Singapore, not only in the city centre and better off areas, but throughout the whole island. Today, we have a clean and green Singapore.",
+              "score": 0.454049694210897,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    }
+  ],
+  "cases_file_sha256": "b9e944fcddfae948b2a7be93f4fc5c06570cd2730609b5c989af547b1c1feb8c",
+  "budget_after": {
+    "limit": 10,
+    "limit_remaining": 7.92215503,
+    "usage": 2.07784497
+  },
+  "incremental_cost_usd": 6.57999999997827e-06
+}

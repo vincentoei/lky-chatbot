@@ -1,0 +1,3633 @@
+{
+  "kind": "offline review queue; metadata hints are not verified topic coverage",
+  "catalogue_sha256": "79fb4efb7d43a7f5e4b47c5a7410269e1e4be16e19d3085404ab26ccecf1b87c",
+  "selected": 150,
+  "existing_sources_skipped": 26,
+  "completed": true,
+  "records": [
+    {
+      "record_id": "73ce4867-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR.LEE KUAN YEW, AT THE END OF THE 1ST COURSE FOR ASSEMBLYMEN ON THE WORK OF GOVERNMENT MINISTRIES & DEPARTMENTS AT THE STAFF TRAINING SCHOOL ON THURSDAY, OCTOBER, 29, 1959 (ALL INSTRUCTORS FROM THE VARIOUS MINISTRIES WHERE PRESENT)",
+      "event_date": "1959-10-29",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73ce4867-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591029.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "governance",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "86b513c7785ab0f188a7f42f00fa3da508ae0834f96b1098828a68e2147709d7",
+      "pdf_bytes": 35521,
+      "pdf_pages": 5,
+      "pages_sha256": "4c345293113c8360b4b4311d4e4db13636642025edcc6fa4cd4a91c2d6e3e1c2",
+      "extracted_characters": 4932,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-10-29"
+      ]
+    },
+    {
+      "record_id": "74361ca6-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT A MEETING OF THE CONSULTATION ON YOUTH AND LEADERSHIP TRAINING, SPONSORED BY THE EAST ASIA CHRISTIAN CONFERENCE HELD AT THE QUEEN STREET METHODIST CHURCH, APRIL, 10, 1967",
+      "event_date": "1967-04-10",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/74361ca6-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19670410.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "64a7c5775ff733adff565c20d0b972a56713e54524010aeb2651306e50caf259",
+      "pdf_bytes": 60597,
+      "pdf_pages": 15,
+      "pages_sha256": "45853535758299c94930da9b73928feafa21d95e557a80cdc46669f720bff988",
+      "extracted_characters": 16660,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1967-04-10"
+      ]
+    },
+    {
+      "record_id": "72f74d1b-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF AN INTERVIEW WITH THE PRIME MINISTER, MR. LEE KUAN YEW, BY PROFESSOR W.D. MCINTYRE, PROFESSOR OF COMMONWEALTH HISTORY, UNIVERSITY OF CANTERBURY, MR. FRED COCKRAM, CHIEF PARLIAMENTARY REPORTER, TV ONE, AND MR. LINDSAY PERIGO, CURRENT AFFAIRS OFFICER OF TV ONE, NEW ZEALAND, AT CHRISTCHURCH ON 15TH APRIL, 1975.",
+      "event_date": "1975-04-15",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/72f74d1b-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19750415.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "cdded937022ac3a9edaf42dc4600926f604638443402ebd2b2dfc06a7aa8a668",
+      "pdf_bytes": 85952,
+      "pdf_pages": 25,
+      "pages_sha256": "0a5cfc8fcc254d4a00a044e0f4b645f56a07fd0092814797db8cbb05d4f52dd2",
+      "extracted_characters": 27497,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1975-04-15"
+      ]
+    },
+    {
+      "record_id": "7415b6a8-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE OPENING OF THE NINTH MEETING OF THE ASEAN ECONOMIC MINISTERS ON MONDAY, 21 APRIL 1980",
+      "event_date": "1980-04-21",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7415b6a8-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800421.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "e1939d294df5b494a63f94c6eccfb859ef45a3e34ce2de41f27a3613b3d46bdc",
+      "pdf_bytes": 38006,
+      "pdf_pages": 6,
+      "pages_sha256": "97da9289fe3d128926bdf106d75eeac75d856b72bfa011e4c1bf67f5fe23973b",
+      "extracted_characters": 6087,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1980-04-21"
+      ]
+    },
+    {
+      "record_id": "785eb1c4-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LUNCH HOSTED BY FOREIGN ECONOMIC RELATIONS COUNCIL OF TURKEY ON FRIDAY, 18 MAY 1990, IN ISTANBUL",
+      "event_date": "1990-05-18",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/785eb1c4-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19900518.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "c7888439f46ba23cf48dc34033334b3f83f281050a4dbaf37a149474a1668829",
+      "pdf_bytes": 44151,
+      "pdf_pages": 5,
+      "pages_sha256": "b399c26f47b4f8c83c7e94f80caabfaeedce86b545573cd708a9b6de5a3b2d84",
+      "extracted_characters": 5936,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1990-05-18"
+      ]
+    },
+    {
+      "record_id": "7628d917-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SENIOR MINISTER LEE KUAN YEW, AT THE ASEAN BUSINESS FORUM'S CONFERMENT OF THE ASEAN ACHIEVEMENT MILLENNIUM AWARDS, 10 SEPTEMBER 2001.",
+      "event_date": "2001-09-10",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7628d917-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/2001091003/20010906__QnA.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "attachment-date-conflict-review-required",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "a042d6c14ab63eb8df8807c7fa5ccf758a25096692188010f1aea1c4806c0178",
+      "pdf_bytes": 63160,
+      "pdf_pages": 6,
+      "pages_sha256": "232304823d3d6f561c38c0f72eeb372349abba301ffa86da52bc7d86bc8e4462",
+      "extracted_characters": 17364,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "2001-09-06"
+      ]
+    },
+    {
+      "record_id": "80dc548a-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT CLOSE OF THE SINGAPORE LEG OF THE JOURNEY OF THE YOUTH OLYMPIC FLAME AND OPENING OF THE SINGAPORE 2010 CITY CELEBRATION SITE, 13 AUGUST 2010, 7:30 PM AT MARINA BAY PROMENADE",
+      "event_date": "2010-08-13",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/80dc548a-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20100823002/speech_by_mm_lee_13_aug_2010_730pm.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "745835bad9f4d42db637846dca397c303b690e6c75f6bf60d5c3c76e6c15baf7",
+      "pdf_bytes": 119702,
+      "pdf_pages": 5,
+      "pages_sha256": "ca762432ceeff0bea3e0f53a41a1baa73b10ef122c94b897e2410a993e8bb738",
+      "extracted_characters": 2473,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "2010-08-13"
+      ]
+    },
+    {
+      "record_id": "73ce85ee-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO ASSEMBLYMEN AND CIVIL SERVANTS ON THE CONCLUSION OF THE SECOND COURSE FOR LEGISLATIVE ASSEMBLYMEN AT THE STAFF TRAINING SCHOOL, NOVEMBER, 16, 1959",
+      "event_date": "1959-11-16",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73ce85ee-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591116.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "e390d8c133dedb2ff6cd55420f66b4db9c95e92e17ca62a3f7ca9c5347a0a2d4",
+      "pdf_bytes": 34367,
+      "pdf_pages": 4,
+      "pages_sha256": "d608bef8f93b5771ca4625d375efc72852fbcc1d88f06323ce7a818daf3ba753",
+      "extracted_characters": 4631,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-11-16"
+      ]
+    },
+    {
+      "record_id": "73a54656-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE REVIEW OF THE COMBINED CADET CORPS ANNUAL INSPECTION AND PRESENTATION PARADE AT THE POLICE TRAINING SCHOOL, JULY, 26, 1967",
+      "event_date": "1967-07-26",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73a54656-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19670726.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "governance",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "04eba8cc25ac520ed468ea66929e71cd39f5a7d9b764feaca1ee5126b459df48",
+      "pdf_bytes": 42767,
+      "pdf_pages": 5,
+      "pages_sha256": "de0fbd72665680d3fb8ab4af4c689cbff66a6d3853dbf2390a30001d55e1d725",
+      "extracted_characters": 5150,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1967-07-26"
+      ]
+    },
+    {
+      "record_id": "73341fe6-115d-11e3-83d5-0050568939ad",
+      "title": "COMMONWEALTH HEADS OF GOVERNMENT MEETING 1971 ADDRESS OF WELCOME BY MR. LEE KUAN YEW, PRIME MINISTER OF SINGAPORE - THURSDAY, 14TH JANUARY, 1971.",
+      "event_date": "1971-01-14",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73341fe6-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710114.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "0017a999ef47d867b57fff29478e3965a3ec6e8819bdf14b44e9633d9a944164",
+      "pdf_bytes": 60145,
+      "pdf_pages": 15,
+      "pages_sha256": "2a23b28e1d8517b891cf2e03470b13f118cf66671fed613906811fe436fd8289",
+      "extracted_characters": 15054,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1971-01-14"
+      ]
+    },
+    {
+      "record_id": "7415d065-115d-11e3-83d5-0050568939ad",
+      "title": "EDITED EXTRACTS OF A SPEECH MADE BY PRIME MINISTER LEE KUAN YEW AT THE NTUC MAY DAY CAMPFIRE HELD AT THE NATIONAL YOUTH LEADERSHIP TRAINING INSTITUTE ON 30 APRIL 1980",
+      "event_date": "1980-04-30",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7415d065-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800430.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "1b8296509a5f218c52bae6e73bf54c70558aba4d801e023df8d8ed94e81c9c92",
+      "pdf_bytes": 51904,
+      "pdf_pages": 10,
+      "pages_sha256": "c9078de1d86371399a4b4abed82e29aae3ade30502d79060aae33527bb01e6f0",
+      "extracted_characters": 11825,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1980-04-30"
+      ]
+    },
+    {
+      "record_id": "7430618e-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SENIOR MINISTER, MR LEE KUAN YEW, AT THE 75TH ANNIVERSARY DINNER OF CHIN KANG HUAY KUAN AT WORLD TRADE CENTRE ON WEDNESDAY, 15 DECEMBER 1993 AT 9.00 PM",
+      "event_date": "1993-12-15",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7430618e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19931215.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "15ebd5bd31707f9694e9e9283486781b91e1497e790b4f5279d2129beeab3e57",
+      "pdf_bytes": 31926,
+      "pdf_pages": 3,
+      "pages_sha256": "db9fe080188f6b43345d2c28f8f7a8e4dc3e51e34b7ed5014a47a0cd0a76f122",
+      "extracted_characters": 2183,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1993-12-15"
+      ]
+    },
+    {
+      "record_id": "77d5c6c4-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY SENIOR MINISTER LEE KUAN YEW AT THE EAST ASIAN INSTITUTE'S 5TH ANNIVERSARY, WEDNESDAY, 17 JULY 2002, MANDARIN HOTEL",
+      "event_date": "2002-07-17",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/77d5c6c4-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20020717-SM.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "9e7266c3a61314df074f2baf3c934079a8d099ec56107a4d0eadca8f2d9e8527",
+      "pdf_bytes": 152823,
+      "pdf_pages": 4,
+      "pages_sha256": "9529cc5b16109509f4f9db6a627d0f28950543f3ffbdec85d73e99e7c354b968",
+      "extracted_characters": 6959,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "2002-07-17"
+      ]
+    },
+    {
+      "record_id": "739c5d76-115d-11e3-83d5-0050568939ad",
+      "title": "TALK ON \"THE RETURNED STUDENT\" GIVEN TO THE MALAYAN FORUM AT MALAYA HALL LONDON BY MR LEE KUAN YEW, JANUARY, 28, 1950",
+      "event_date": "1950-01-28",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/739c5d76-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19500128.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "1b910524f1100b92d462101d4a713d19ab04cb0f5a2207b1a244faefe973cb2d",
+      "pdf_bytes": 63220,
+      "pdf_pages": 15,
+      "pages_sha256": "d46a2adb516b820bee43c8d6637eda7c9a432da5e2e2ed613d27d588eab39ec7",
+      "extracted_characters": 20421,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1950-01-28"
+      ]
+    },
+    {
+      "record_id": "73d9b2df-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE OPENING OF THE SEMINAR ON ECONOMIC AND POLITICAL CO-OPERATION BETWEEN SOUTH AND SOUTHEAST ASIAN NATIONS AT THE UNIVERSITY OF SINGAPORE ON THURSDAY, FEBRUARY, 15, 1968",
+      "event_date": "1968-02-15",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73d9b2df-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19680215.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "7080280837bc1610fa9b2d5483ba0e83d5b13f8f513a541bc5e95aab04e5a801",
+      "pdf_bytes": 66350,
+      "pdf_pages": 14,
+      "pages_sha256": "77e1970155aa21fe77ef3530a381691294a863151c7e024222eebceb578674da",
+      "extracted_characters": 18950,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1968-02-15"
+      ]
+    },
+    {
+      "record_id": "7334382f-115d-11e3-83d5-0050568939ad",
+      "title": "COMMONWEALTH HEADS OF GOVERNMENT MEETING 1971 ADDRESS AT THE CLOSURE OF THE CONFERENCE BY THE CHAIRMAN, MR. LEE KUAN YEW, ON 22ND JANUARY, 1971",
+      "event_date": "1971-01-22",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7334382f-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710122.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "108e610c9899c6eb38da2d28cd57380f133cadb9a4fd10be4478bbfddd31b9ac",
+      "pdf_bytes": 51965,
+      "pdf_pages": 10,
+      "pages_sha256": "3d8904c28f509ad22f0a02d185ebdb044525b850344eef7e40bfec28d56f1433",
+      "extracted_characters": 12407,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1971-01-22"
+      ]
+    },
+    {
+      "record_id": "73adfa4e-115d-11e3-83d5-0050568939ad",
+      "title": "STATEMENT BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE OPENING OF THE SECOND COMMONWEALTH HEADS OF GOVERNMENT REGIONAL MEETING (CHOGRM) IN NEW DELHI ON 4 SEP 80",
+      "event_date": "1980-09-04",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73adfa4e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800904.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "f3a5895c8f5462065074cecba6fabe5fa384f6ccae3a009e3663a6df7b671eef",
+      "pdf_bytes": 48921,
+      "pdf_pages": 7,
+      "pages_sha256": "4d5422ea2918a5e0539fa9109e38e24616c2370ada41d976edbed8aa267e7d6b",
+      "extracted_characters": 7845,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1980-09-04"
+      ]
+    },
+    {
+      "record_id": "743092fa-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, AT THE LUNCHEON HOSTED BY THE NEW ZEALAND BUSINESS AND PARLIAMENT TRUST ON 14 APRIL 1994 IN WELLINGTON",
+      "event_date": "1994-04-14",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/743092fa-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19940414.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "49caf4aeb6a9f68a7dbcfccef24b79bf1c58eb0f4023642a43498a03e834effb",
+      "pdf_bytes": 71389,
+      "pdf_pages": 13,
+      "pages_sha256": "cc43f99a23c3eaf17cebb4ce074040cad8c54f08c00f5b5333aeea08e26a0775",
+      "extracted_characters": 14801,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1994-04-14"
+      ]
+    },
+    {
+      "record_id": "78dd740b-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MINISTER MENTOR LEE KUAN YEW IN PARLIAMENT ON THE PROPOSAL TO DEVELOP INTEGRATED RESORTS ON 19 APRIL 2005, 4.30 PM",
+      "event_date": "2005-04-19",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/78dd740b-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/2005041902.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "9847fccbb107e8f07482ae0c728c99c42e3a9c0b858dc48acc87a3a94fc173e3",
+      "pdf_bytes": 157321,
+      "pdf_pages": 4,
+      "pages_sha256": "75d8db122a80effa2d519fcf99c4856ca55db8d028c8f0b4421db0c972a4c257",
+      "extracted_characters": 15909,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "2005-04-19"
+      ]
+    },
+    {
+      "record_id": "73cc3d6a-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW ON THE PRESERVATION OF PUBLIC SECURITY ORDINANCE (P.P.S.O.)",
+      "event_date": "1958-10-08",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cc3d6a-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19581008.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "a0505056468dfc3cf6cb4d66a95bba90a8a1c80801a4a1aed5c275ab9bd4a797",
+      "pdf_bytes": 52851,
+      "pdf_pages": 11,
+      "pages_sha256": "5b2c71c1fe7a87e235968e8ca2c203d44070d78c93e9d26a5836d707b7bc2c82",
+      "extracted_characters": 12143,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1958-10-08"
+      ]
+    },
+    {
+      "record_id": "740726b8-115d-11e3-83d5-0050568939ad",
+      "title": "EXCERPTS OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE SEMINAR ON \"STUDENT LEADERSHIP IN A DEVELOPING SOUTH EAST ASIA\", APRIL, 24, 1968",
+      "event_date": "1968-04-24",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/740726b8-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19680424.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "b8dac807d86e5892a0b27b00a156a347febd965cb1718a61d46ea3f7be6c6adb",
+      "pdf_bytes": 34149,
+      "pdf_pages": 4,
+      "pages_sha256": "46ba564c35782c2f13cd0a384ccb597b951935b94d14375bada6362028762093",
+      "extracted_characters": 4054,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1968-04-24"
+      ]
+    },
+    {
+      "record_id": "73379c07-115d-11e3-83d5-0050568939ad",
+      "title": "JACOB BLAUSTEIN LECTURES LECTURE II - DECOLONISATION AND THE NON-ECONOMIC FACTORS OF DEVELOPMENT IN NEW COUNTRIES IN SOUTHEAST ASIA BY LEE KUAN YEW",
+      "event_date": "1973-04-01",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73379c07-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730401.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "262b405baa0912c9661df0203543e203c21a59f6fdc203409616e4a178925875",
+      "pdf_bytes": 55748,
+      "pdf_pages": 13,
+      "pages_sha256": "f1af9cf69de6dcb9840fbf9b9ca12329f833a3ea6036ee1e8583fc40f3d2ed36",
+      "extracted_characters": 17335,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "73ae68e5-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE OPENING OF THE 3RD HORTICULTURE AND AQUARIUM FISH SHOW ON 17 SEP 80 AT WORLD TRADE CENTRE",
+      "event_date": "1980-09-17",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73ae68e5-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800917.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "c8ee2b26b192fb4a991210b63577739fe4e622af7673570cd2bbdf3727f0c076",
+      "pdf_bytes": 39560,
+      "pdf_pages": 4,
+      "pages_sha256": "7f7e40482efc14ce3845be51322bc1db45ae29709e7b661ff0654b91559c6586",
+      "extracted_characters": 4094,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1980-09-17"
+      ]
+    },
+    {
+      "record_id": "7430ad90-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, AT THE LUNCHEON HOSTED BY AMDAHL, AUSTRALIAN FINANCIAL REVIEW AND ASIA- PACIFIC ECONOMICS GROUP OF HE ANU ON MONDAY, 18 APRIL IN SYDNEY",
+      "event_date": "1994-04-18",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7430ad90-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19940418.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "be9a60549b56dfbf28fc38f1e728d5b561e1ed76c331c698f94032d1195ef222",
+      "pdf_bytes": 84286,
+      "pdf_pages": 16,
+      "pages_sha256": "8fa263a5f6ad1c5dec02c6e8b18f17d100e5e16962484ceb5bb2915844bcfdc3",
+      "extracted_characters": 18883,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "7e633a9f-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW,MINISTER MENTOR, AT THE WOODROW WILSON INTERNATIONAL CENTER FOR SCHOLARS AWARD, 11 OCTOBER 2006, 8.00 PM AT MANDARIN ORIENTAL HOTEL BALLROOM, NEW YORK",
+      "event_date": "2006-10-11",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7e633a9f-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20061011973.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "65c1df3b75885648351a146650d9f95b32cf576a73668779df5437cb591ab2ae",
+      "pdf_bytes": 382783,
+      "pdf_pages": 5,
+      "pages_sha256": "9974e87a8f0163eed1e89b76a7ffb704c780849630882c64560d478051691566",
+      "extracted_characters": 2617,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "2006-10-11"
+      ]
+    },
+    {
+      "record_id": "73cce757-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE 13TH ANNUAL GENERAL CONFERENCE OF THE SINGAPORE POSTAL AND TELECOMMUNICATIONS WORKERS' UNION ON SUNDAY, JUNE, 21, 1959",
+      "event_date": "1959-06-21",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cce757-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590621.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "483016ea82419d73de8253ce976cbaf2904ebbf37c8b4122415677bf0a0c20c0",
+      "pdf_bytes": 32399,
+      "pdf_pages": 3,
+      "pages_sha256": "c0096b793c50f031fd35ee06edc02d18abc80c15057b4be83bc27a08cf37f1f6",
+      "extracted_characters": 3260,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-06-21"
+      ]
+    },
+    {
+      "record_id": "742fcef9-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO THE UNIVERSITY OF SINGAPORE DEMOCRATIC SOCIALIST CLUB ON \"AN EXERCISE IN POLITICAL AND ECONOMIC MODERNISATION\", SEPTEMBER, 23, 1968",
+      "event_date": "1968-09-23",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/742fcef9-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19680923.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "economics",
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "c398fdb6b59b735b875c6de58e3c3a3813feb99d208b1bcd6d9bc631e1a3a36a",
+      "pdf_bytes": 54175,
+      "pdf_pages": 11,
+      "pages_sha256": "b2852ab42824e4256b04f09f65b04717940173e4e2038402e803b7591ed1df40",
+      "extracted_characters": 13632,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1968-09-23"
+      ]
+    },
+    {
+      "record_id": "735a50b6-115d-11e3-83d5-0050568939ad",
+      "title": "EXCEPTS OF ADDRESS BY SINGAPORE'S PRIME MINISTER, MR. LEE KUAN YEW, ON THE CHANGE IN GREAT POWER RELATIONS AT THE COMMONWEALTH HEADS OF GOVERNMENT MEETING IN OTTAWA ON FRIDAY, AUGUST 3, 1973",
+      "event_date": "1973-08-03",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/735a50b6-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730803.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "876bcb6cd3dc63a4c436d82141e1cb27b16073bb749ce7ba22279bd0a7e5f890",
+      "pdf_bytes": 45383,
+      "pdf_pages": 9,
+      "pages_sha256": "61522fab06e2af4112d47b6a6e2a2c12bf191f9faf716f3da0ad9fde0e1199fe",
+      "extracted_characters": 11627,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1973-08-03"
+      ]
+    },
+    {
+      "record_id": "7380ba4c-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW, AT THE COMMONWEALTH HEADS OF GOVERNMENT MEETING (CHOGM) IN MELBOURNE, AUSTRALIA, ON THURSDAY, 1 OCT 81",
+      "event_date": "1981-10-01",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7380ba4c-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19811001a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "d370c88d969a6d9a7ada4828dac24b954c3f8d8ca1b6803adeeb5fd6ca67db4d",
+      "pdf_bytes": 63031,
+      "pdf_pages": 13,
+      "pages_sha256": "9db34b60b97b59ef1ec814e6d326d659e7cf8a792cf877e5e9b586b5b2cb2a49",
+      "extracted_characters": 16834,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1981-10-01"
+      ]
+    },
+    {
+      "record_id": "74314c29-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE SENIOR MINISTER, MR LEE KUAN YEW - WORLD ECONOMIC FORECAST FOR THE REMAINING YEARS OF THE 20TH CENTURY CITIC INTERNATIONAL ECONOMIC FORUM II, BEIJING, 5 OCTOBER 1994",
+      "event_date": "1994-10-05",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/74314c29-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19941005a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "b2a29815f2c3fec4d0023cbb07cace0f2edaccccd3c942d90f0cf2dc29ebbd87",
+      "pdf_bytes": 66888,
+      "pdf_pages": 14,
+      "pages_sha256": "e1b8e99894bc1c92940f2df8135d9eab0dd9390138c808aafd7fef5009f06ff2",
+      "extracted_characters": 16222,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1994-10-05"
+      ]
+    },
+    {
+      "record_id": "7ea6687b-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW,MINISTER MENTOR, AT SOUTHERN METHODIST UNIVERSITY (SMU) - TATE LECTURE SERIES BY MINISTER MENTOR LEE KUAN YEW, 19 OCTOBER 2006, 8.00 PM AT SOUTHERN METHODIST UNIVERSITY IN DALLAS, TEXAS",
+      "event_date": "2006-10-19",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7ea6687b-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20061019990.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "c2df2234966a302db3394aebdfc87157f276bad158719e7ffb5f03b8d973d3bc",
+      "pdf_bytes": 345257,
+      "pdf_pages": 5,
+      "pages_sha256": "38b0758d8d3bc60d050df489c74dd3f3d19dfff71ba6961ffce3e1e145ce6800",
+      "extracted_characters": 7362,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "2006-10-19"
+      ]
+    },
+    {
+      "record_id": "782bf66e-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT A TRADE UNION RALLY IN THE BADMINTON HALL THIS EVENING, SUNDAY, JUNE, 28, 1959",
+      "event_date": "1959-06-28",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/782bf66e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590628.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "405ccef4a2fa78384e4b84318cfa236913e9b641a8f39eaeb9581972172eeb73",
+      "pdf_bytes": 39349,
+      "pdf_pages": 4,
+      "pages_sha256": "d756edfec4a989745cadecf472d527eada1c5f3d4ca6f7be27889ab5d29f609b",
+      "extracted_characters": 4009,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-06-28"
+      ]
+    },
+    {
+      "record_id": "7404f24e-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, WHEN HE OPENED THE FIRST LEADERSHIP TRAINING AND ORIENTATION COURSE AT THE NATIONAL RECREATION CENTRE ON MONDAY, APRIL 25, 1960.",
+      "event_date": "1960-04-25",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7404f24e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19600425.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "6d17392f76b40f2428ea3407686a91f8ce7756bf6a82cb823ef78dc579a2442b",
+      "pdf_bytes": 32406,
+      "pdf_pages": 3,
+      "pages_sha256": "fb87e75adfd68317cb2d44f541a8847a5d9c954990477829b0e8153f3496a712",
+      "extracted_characters": 3396,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1960-04-25"
+      ]
+    },
+    {
+      "record_id": "73b18fb2-115d-11e3-83d5-0050568939ad",
+      "title": "EXCERPTS OF SPEECH BY MR. LEE KUAN YEW AT THE COMMONWEALTH HEADS OF GOVERNMENT MEETING IN KINGSTON ON 30TH APRIL, 1975",
+      "event_date": "1975-04-30",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73b18fb2-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19750430.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "8e16cb418c833aafba634149ffab3844167008873e70d9fde1d1f597edb40f5e",
+      "pdf_bytes": 55992,
+      "pdf_pages": 12,
+      "pages_sha256": "1e86b4043a9a708e78570c6d11345a27522a05dc257b1a3c3b75146a02e0cd99",
+      "extracted_characters": 14422,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1975-04-30"
+      ]
+    },
+    {
+      "record_id": "7380dad8-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF THE EXTEMPORE REMARKS MADE BY PRIME MINISTER LEE KUAN YEW AT THE COMMONWEALTH HEAD OF GOVERNMENT MEETING (CHOGM) IN MELBOURNE, AUSTRALIA ON 1 OCTOBER 1981",
+      "event_date": "1981-10-01",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7380dad8-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19811001b.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "11167801e79413011a8adb691bd1d1071ac295300b05ee058b836ff056a969eb",
+      "pdf_bytes": 96243,
+      "pdf_pages": 19,
+      "pages_sha256": "e3eedbcce37b9156ad27e04b8c358a914dfcf15a47a26dbc6c9c17da07306311",
+      "extracted_characters": 25971,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1981-10-01"
+      ]
+    },
+    {
+      "record_id": "743178fa-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR. LEE KUAN YEW, SENIOR MINISTER AT THE EUROPE / EAST ASIAN ECONOMIC SUMMIT AT SHANGRI-LA HOTEL ON THURSDAY, 13 OCTOBER 1994 AT 5.00 PM",
+      "event_date": "1994-10-13",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/743178fa-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19941013.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "fcf139eb602b4bf79197b4bfd564a7585d42a82e955a94f762f91df6b728dd9a",
+      "pdf_bytes": 74311,
+      "pdf_pages": 16,
+      "pages_sha256": "4713666b4055ec566b432bf6655c63fea6570ba4d232a45f0e63abb787c2429a",
+      "extracted_characters": 22008,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1994-10-13"
+      ]
+    },
+    {
+      "record_id": "774cc363-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SENIOR MINISTER LEE KUAN YEW AT THE STANDARD CHARTERED 150TH ANNIVERSARY CHARITY GALA DINNER, 25 APRIL 2003, RITZ CARLTON HOTEL",
+      "event_date": "2003-04-25",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/774cc363-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20030425-SM.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "0d0f6a0d9830e1031900708452f5f94badd4437c66fb1910b6a8d965de7c3798",
+      "pdf_bytes": 156892,
+      "pdf_pages": 9,
+      "pages_sha256": "5f91a60582025e5d1f11a3593094563c4a2d0792acadf180e9839c38865e9e43",
+      "extracted_characters": 12199,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "2003-04-25"
+      ]
+    },
+    {
+      "record_id": "73cd0502-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW AT A DINNER GIVEN BY THE UNIVERSITY OF MALAYA SOCIETY IN HONOUR OF THEIR GRADUATES ELECTED TO THE LEGISLATIVE ASSEMBLY ON SATURDAY, JULY, 25, 1959",
+      "event_date": "1959-07-25",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cd0502-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590725.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "bc3960adc9ded85e364729722d77eaf4d84b8f446620188b0c33f0757ffd638f",
+      "pdf_bytes": 34181,
+      "pdf_pages": 4,
+      "pages_sha256": "050019b14d80000317374076817d6a170e82b0be3cb9cbd1d61b671bc19a8f10",
+      "extracted_characters": 4259,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-07-25"
+      ]
+    },
+    {
+      "record_id": "7405883f-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF A SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE OPENING OF THE NATIONAL ECONOMIC DEVELOPMENT FAIR, GREAT WORLD PARK, ON JUNE 3, 1960.",
+      "event_date": "1960-06-03",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7405883f-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19600603b.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "d4968e0a8bff56b8a267d42f626d0618116ae85447d5665f510d946b6bdc80df",
+      "pdf_bytes": 31478,
+      "pdf_pages": 3,
+      "pages_sha256": "5e6cbb972726d4d49f1a955d1953e14e848220b8c8248bd0cb739a1dbc4780a5",
+      "extracted_characters": 2104,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1960-06-03"
+      ]
+    },
+    {
+      "record_id": "73b1a5b2-115d-11e3-83d5-0050568939ad",
+      "title": "MR. LEE KUAN YEW'S MAY 5TH SPEECH AT THE COMMONWEALTH HEADS OF GOVERNMENT MEETING IN KINGSTON, JAMAICA",
+      "event_date": "1975-05-05",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73b1a5b2-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19750505.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "50369c8331587c7178924bd88ce884350b2296601009b8cb760683a60db7594b",
+      "pdf_bytes": 58197,
+      "pdf_pages": 10,
+      "pages_sha256": "1ca25b7e05b2f17c012e5fda6620d7fef1a8d355258abe67b6af8aa3b998fa7f",
+      "extracted_characters": 11988,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "7856bca8-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE NATIONAL RESIDENTS' COMMITTEE PRESENTATION AT THE WORLD TRADE CENTRE AUDITORIUM ON SUNDAY 27 OCTOBER 1994",
+      "event_date": "1984-10-27",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7856bca8-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19841027.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "attachment-date-conflict-review-required",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "533050cded0837ac4899b02fc33d18ee93c45e06ecb065257a8502b2c0853f53",
+      "pdf_bytes": 85266,
+      "pdf_pages": 18,
+      "pages_sha256": "377f0b53b46c80cb9f945dcaab691ce98b6616e4ef0efc9808220663af902250",
+      "extracted_characters": 16962,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1994-10-27"
+      ]
+    },
+    {
+      "record_id": "7431bbde-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SENIOR MINISTER, MR. LEE KUAN YEW AT THE FORTUNE GLOBAL FORUM ON \"ONE WORLD OF BUSINESS\", SINGAPORE, 8 MARCH 1995",
+      "event_date": "1995-03-08",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7431bbde-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19950308.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "6cd408de97f9cc9609dc236ea8883034c873b042eb58e3489a906961803655bf",
+      "pdf_bytes": 73067,
+      "pdf_pages": 15,
+      "pages_sha256": "adde8e5315d9c12770cf31c6e571b5209dd09fe1063775d27dc98f2c78a86496",
+      "extracted_characters": 18479,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1995-03-08"
+      ]
+    },
+    {
+      "record_id": "78c5a092-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MINISTER MENTOR LEE KUAN YEW AT THE SPEAK MANDARIN CAMPAIGN AT THE NTUC CENTRE, MONDAY, 13 DECEMBER 2004",
+      "event_date": "2004-12-13",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/78c5a092-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20041213-MM.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "3aeac58d17c9e908236a6a0351c9853b6f6de42e0e057d1b8c099eeca8dc6831",
+      "pdf_bytes": 185646,
+      "pdf_pages": 5,
+      "pages_sha256": "e40830a06afc79906351e42a7f81d017e7a2889fd3541366bbaa74ac74792096",
+      "extracted_characters": 8781,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "2004-12-13"
+      ]
+    },
+    {
+      "record_id": "73cdb436-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW FOR FOREIGN CORRESPONDENTS' ASSOCIATION AT 8.00 P.M. ON SEPTEMBER, 16, 1959",
+      "event_date": "1959-09-16",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cdb436-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590916.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "05c84d1ddda2c688f245f13fc00c1f3599a1f5f85fb2f6578a8c89640675c837",
+      "pdf_bytes": 50712,
+      "pdf_pages": 9,
+      "pages_sha256": "3b93ed6cc025359141be357b65d0c8ad4b4c5f8b1185c0e8d029e41661bce99e",
+      "extracted_characters": 12138,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-09-16"
+      ]
+    },
+    {
+      "record_id": "742deb99-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE OPENING OF THE COMMONWEALTH PARLIAMENTARY ASSOCIATION REGIONAL CONFERENCE AT THE VICTORIA MEMORIAL HALL ON FRIDAY, JULY 21, 1961, AT 2.15 P.M.",
+      "event_date": "1961-07-21",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/742deb99-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19610721.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "df267ac06b2160ced62d8a55023a5b6c63f6c66fa53bd77e8492cdc0b4bb8d1b",
+      "pdf_bytes": 38777,
+      "pdf_pages": 4,
+      "pages_sha256": "0ee49e2dacd74bbe9ef731647644a04d54faf59f76f2ce5d4ff2a85b59342f6a",
+      "extracted_characters": 5025,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1961-07-21"
+      ]
+    },
+    {
+      "record_id": "73c3c946-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE OPENING OF PHILIPS GOVERNMENT TRAINING CENTRE, JURONG, ON SATURDAY, 2 OCTOBER 1976",
+      "event_date": "1976-10-02",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73c3c946-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19761002.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "b5ce0a26ca38aca0d55d23493a12f10ca168e457cad1a06cf55e97d362b210ea",
+      "pdf_bytes": 39088,
+      "pdf_pages": 3,
+      "pages_sha256": "c28574230bc640f37cbac8161971bec20ca82f930868832b72a157b25ec04725",
+      "extracted_characters": 2748,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1976-10-02"
+      ]
+    },
+    {
+      "record_id": "74230feb-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY PRIME MINISTER LEE KUAN YEW AT THE OPENING OF THE NATIONAL EXHIBITION ON THURSDAY, 15 NOV 84, AT 8.45 PM AT THE WORLD TRADE CENTRE",
+      "event_date": "1984-11-15",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/74230feb-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19841115.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "dcc7e90c9a635ad0fda308fbf9b7d0b2b1f8ec01478508cead37d73a44d1f7d1",
+      "pdf_bytes": 41270,
+      "pdf_pages": 3,
+      "pages_sha256": "94601c27b977470cb2317e8e0ef37748e05bd576a46320ba5fd9f234302ba75d",
+      "extracted_characters": 3439,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1984-11-15"
+      ]
+    },
+    {
+      "record_id": "785ee7bc-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SENIOR MINISTER LEE KUAN YEW AT THE NIKKEI'S FUTURE OF ASIA CONFERENCE ON 19 MAY 1995, TOKYO",
+      "event_date": "1995-05-19",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/785ee7bc-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19950519.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "ed1c47bf8247eee84ecb2157e078f7a87f87254efd1fe4301b68fed71a9d23c2",
+      "pdf_bytes": 77980,
+      "pdf_pages": 18,
+      "pages_sha256": "59731c0ad020056b162fce71a1db513b62de4c206ed80db844570312504dcc28",
+      "extracted_characters": 23328,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1995-05-19"
+      ]
+    },
+    {
+      "record_id": "800148b7-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT SPEAK MANDARIN CAMPAIGN’S 30TH ANNIVERSARY LAUNCH, 17 MARCH 2009, 5:00 PM AT THE NTUC AUDITORIUM",
+      "event_date": "2009-03-17",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/800148b7-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20090324003/mm_mandarin.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "69b4d9f6895be1f8a19001247b74f84b25fdda5bb116c40df8e8505870f32f56",
+      "pdf_bytes": 140937,
+      "pdf_pages": 8,
+      "pages_sha256": "88ccf23082b93241a9c8d1b346f87d8c2acaab0973a18f8747ce5752d7e962e4",
+      "extracted_characters": 1361,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "73ce0d1b-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, ON THE PRESERVATION OF PUBLIC SECURITY (AMENDMENT) BILL IN THE LEGISLATIVE ASSEMBLY ON WEDNESDAY, OCTOBER, 14, 1959",
+      "event_date": "1959-10-14",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73ce0d1b-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591014.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "451c9be0b02ae178fa6ac209764adfe93624f7a0397cb8836c04d606ea0dad5f",
+      "pdf_bytes": 54806,
+      "pdf_pages": 12,
+      "pages_sha256": "af0b0f7982fd553f02d2445f3ada08996b48abe28a71c715b237280076164bef",
+      "extracted_characters": 13525,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "742e17d3-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, ON THE OCCASION OF TEACHERS' DAY HELD AT THE HAPPY WORLD STADIUM ON SATURDAY, AUGUST 5, 1961.",
+      "event_date": "1961-08-05",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/742e17d3-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19610805a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "8d478c327cfcc5609c369598798e72addc946a292b73442aa3e7510212bea404",
+      "pdf_bytes": 36306,
+      "pdf_pages": 5,
+      "pages_sha256": "2ffd3d229293475a507afdb093d58b6b619b16d8ee4ba75a79451d537534f415",
+      "extracted_characters": 5800,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1961-08-05"
+      ]
+    },
+    {
+      "record_id": "73fb7e1f-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE ASIAN LABOUR SUMMIT, HELD AT THE HYATT HOTEL, ON THURSDAY, 5TH MAY, 1977",
+      "event_date": "1977-05-05",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fb7e1f-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19770505.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "2bb37fe7be701843b52c0ae68f109032d3ce41ae34c1f9672e9010f6d4e48e08",
+      "pdf_bytes": 59558,
+      "pdf_pages": 8,
+      "pages_sha256": "899c82cd6210e422887fa213d0bcfae151048138f0b72b57f90d90a96d9a25c2",
+      "extracted_characters": 10708,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1977-05-05"
+      ]
+    },
+    {
+      "record_id": "741c4bc2-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, PRIME MINISTER OF SINGAPORE, OPENING THE DISCUSSION ON \"WORLD POLITICAL SCENE: GLOBAL TRENDS AND PROSPECTS\" HELD ON 13 OCT 87 AT THE COMMONWEALTH HEADS OF GOVERNMENT MEETING IN VANCOUVER, CANADA",
+      "event_date": "1987-10-13",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/741c4bc2-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19871013.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "b9b66ec9f9c74c7dcad21223bd1ab3775fd2287e49f5cca4c0331f35ce5293d1",
+      "pdf_bytes": 80472,
+      "pdf_pages": 20,
+      "pages_sha256": "222ef4a47c44b14289052f08cb7ddb1e548fcae93cfdf84cb3998ca547c7a545",
+      "extracted_characters": 21550,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1987-10-13"
+      ]
+    },
+    {
+      "record_id": "73cfb348-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE DINNER HOSTED BY TURKISH PRIME MINISTER HIS EXCELLENCY MR YILDIRIM AKBULUT ON 16 MAY 1990 AT ANKARA PALAS GOVERNMENT GUEST HOUSE",
+      "event_date": "1990-05-16",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cfb348-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19900516.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "345bdc63443277cc3e9f4fc4ef17229f144d51d36eac07b1d121a11204d660fb",
+      "pdf_bytes": 38200,
+      "pdf_pages": 3,
+      "pages_sha256": "8a50821c2ea443ed7717fb0c7f86511db25c9828985fa82e5fc7bc7b15d93ac6",
+      "extracted_characters": 2959,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1990-05-16"
+      ]
+    },
+    {
+      "record_id": "73ce27d1-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO MEMBERS OF THE NANYANG UNIVERSITY, AT 7.30 P.M. ON WEDNESDAY, OCTOBER, 28, 1959",
+      "event_date": "1959-10-28",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73ce27d1-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591028.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "5a517122f2931d11fb23c6bdcb38525f7bd4f8436d1413828d406c73ea41b7f1",
+      "pdf_bytes": 85833,
+      "pdf_pages": 11,
+      "pages_sha256": "9257750484ba1cc5ab6808f36b23fdcccb31c64d317524f6c4bcd57f3571481a",
+      "extracted_characters": 13360,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-10-28"
+      ]
+    },
+    {
+      "record_id": "742e2df0-115d-11e3-83d5-0050568939ad",
+      "title": "ADDITION TO PRIME MINISTER, MR LEE KUAN YEW'S SPEECH ON THE OCCASION OF TEACHER'S DAY HELD AT THE HAPPY WORLD STADIUM ON SATURDAY, AUGUST 5, 1961.",
+      "event_date": "1961-08-05",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/742e2df0-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19610805b.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "dd00f9288bc1e93dfab860021fc9d910d0f9b4898d912aa64bdbc47edca6de74",
+      "pdf_bytes": 40228,
+      "pdf_pages": 4,
+      "pages_sha256": "69b7d24d9c9d3af8b355fdb1cf875e1c5929e42d495581465bdcdd2df859b7ec",
+      "extracted_characters": 5155,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1961-08-05"
+      ]
+    },
+    {
+      "record_id": "73fc3e07-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE COMMONWEALTH HEADS OF GOVERNMENT MEETING IN LONDON ON WEDNESDAY, 8 JUNE 1977",
+      "event_date": "1977-06-08",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fc3e07-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19770608.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "54bbdfa3f2d62a344a1228f146d03c9327d0ba88f6a369014e4a287e9e65ef16",
+      "pdf_bytes": 110125,
+      "pdf_pages": 24,
+      "pages_sha256": "d752fe509d15dcc5bb5c712308876a9f7299e7e166c29397f021b0f5302d8668",
+      "extracted_characters": 29109,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1977-06-08"
+      ]
+    },
+    {
+      "record_id": "741cab38-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE INTERNATIONAL HERALD TRIBUNE CENTENNIAL CONFERENCE PACIFIC 2000: GLOBAL CHALLENGE HELD AT THE WESTIN PLAZA HOTEL ON 11 NOV 87",
+      "event_date": "1987-11-11",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/741cab38-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19871111.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "ee810cffb69258d0fc2d7d80b2d17bda9e1981a7d2bc0e258f5cb48296d089ab",
+      "pdf_bytes": 71726,
+      "pdf_pages": 12,
+      "pages_sha256": "7d2b3b06757f13adce4cea7d50df5659c812473122eec29cf435887d294ad84b",
+      "extracted_characters": 13692,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1987-11-11"
+      ]
+    },
+    {
+      "record_id": "73cff4cd-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE DINNER HOSTED BY THE CHAMBER OF COMMERCE AND INDUSTRY OF PARIS (CCIP) ON 21 MAY 1990 IN FRANCE",
+      "event_date": "1990-05-21",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cff4cd-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19900521b.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "190bb20f8c46e5f29b4d0ebc805d8b896f5b3a31c5a00576fab001006da39eb2",
+      "pdf_bytes": 59620,
+      "pdf_pages": 9,
+      "pages_sha256": "eb7f8e0f42232f6391a5f523d0f6f06d933956fdda0a55bcb18bee33d70be7ef",
+      "extracted_characters": 11344,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1990-05-21"
+      ]
+    },
+    {
+      "record_id": "73ce6571-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE UNIVERSITY OF MALAYA LAW SOCIETY DINNER AT 9 P.M. ON SATURDAY, NOVEMBER, 14, 1959",
+      "event_date": "1959-11-14",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73ce6571-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591114.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "4980f69440848e2af4220b6ad0815cc7c31ca587e901ffebd29bbd98ef314e50",
+      "pdf_bytes": 39822,
+      "pdf_pages": 7,
+      "pages_sha256": "168181d42fb651bb63e3c6cb454b3576e8d7bffaece00169da54708dc34317d9",
+      "extracted_characters": 7843,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-11-14"
+      ]
+    },
+    {
+      "record_id": "73a9a706-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF PRIME MINISTER, MR. LEE KUAN YEW'S SPEECH AT THE FORUM ON THE \"THE POLITICAL FUTURE OF SINGAPORE\" HELD AT THE UNIVERSITY OF SINGAPORE ON 19.6.1962.",
+      "event_date": "1962-06-19",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73a9a706-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19620619.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "bfbc753a5ec49804ab7ae6b078391d0737b694bc44e565b29da4c620bfda4dfb",
+      "pdf_bytes": 52828,
+      "pdf_pages": 8,
+      "pages_sha256": "e5c45139dbc98c1b0657eaacc81cfbef48ae5e7bee4fea6dbb204e7a5bb680e3",
+      "extracted_characters": 11059,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "73fc5a9e-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE OFFICIAL OPENING OF THE FOURTH MEETING OF THE ASEAN ECONOMIC MINISTERS, AT THE SINGAPORE HILTON HOTEL, ON MONDAY, 27 JUNE 1977",
+      "event_date": "1977-06-27",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fc5a9e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19770627.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "a36d71450413538cf6c7090eadcad70291d65b4ab1be5e205d80f29d268da913",
+      "pdf_bytes": 62840,
+      "pdf_pages": 9,
+      "pages_sha256": "b0b699b1a64a2e9079e4456f221a665be77b9c9dc77350dd430dfc6e6d7001e4",
+      "extracted_characters": 8561,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1977-06-27"
+      ]
+    },
+    {
+      "record_id": "7426319f-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE FORUM ON 'THE FUTURE OF SINGAPORE AS AN INTERNATIONAL CITY AND HOKKAIDO' IN SAPPORO, HOKKAIDO, ON 11 JULY 1988",
+      "event_date": "1988-07-11",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7426319f-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19880711.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "8b1b2ef86ec47e9c8d4a5c3783bc65587aa44da73e5fc183b25dbd5c19c34431",
+      "pdf_bytes": 61475,
+      "pdf_pages": 11,
+      "pages_sha256": "32f3dc3314e2371af620e144bc9b441da01a9e6e40b3edb24fbd46db51d06b30",
+      "extracted_characters": 11674,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1988-07-11"
+      ]
+    },
+    {
+      "record_id": "73d037b5-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE BUSINESSMEN ROUND-TABLE DISCUSSION IN STUTTGART, BADEN-WUERTTEMBERG, ON FRIDAY, 1 JUNE 1990, AT 11.30 A.M.",
+      "event_date": "1990-06-01",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73d037b5-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19900601a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "e4fbb5da2020f7be4620e8e8543cd2d78d2d06a8600c3d7a227951de4996cc59",
+      "pdf_bytes": 57171,
+      "pdf_pages": 10,
+      "pages_sha256": "e703747eb08edd07f4df97531b59b83ea9086f5a47b27694b3b8ed0753a41bc8",
+      "extracted_characters": 9619,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1990-06-01"
+      ]
+    },
+    {
+      "record_id": "73cc7702-115d-11e3-83d5-0050568939ad",
+      "title": "THE TEXT OF THE INTERVIEW WITH MR. LEE KUAN YEW BY INCHE BAHARUDDIN OF THE UTUSAN MELAYU ON THE CONFERENCE OF THE INTERNATIONAL COMMISSION OF JURISTS HELD AT NEW DELHI",
+      "event_date": "1959-01-13",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cc7702-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590113.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "7ec9532a7601b48abf69d5e34ad0b98f8ff5673a7deb3e5bd5830623f047d480",
+      "pdf_bytes": 29911,
+      "pdf_pages": 2,
+      "pages_sha256": "be144b80fb3a8726d82fa8b6dae05935a2bd3c856473a14cf3510ab780aa4a78",
+      "extracted_characters": 1550,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-01-13"
+      ]
+    },
+    {
+      "record_id": "73dbbcc3-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW AT THE OPENING OF THE SEVENTH INTERNATIONAL CONFERENCE ON PLANNED PARENTHOOD ON SUNDAY, FEBRUARY 10, 1963, AT THE VICTORIA THEATRE.",
+      "event_date": "1963-02-10",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73dbbcc3-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19630210.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics",
+        "family"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "72507a0892a7a4ad72c837b0fc4ef2cefe3d695df2a27ccec9aa774d40b069b7",
+      "pdf_bytes": 43583,
+      "pdf_pages": 6,
+      "pages_sha256": "e7650fa3951855b02ac37962e0e04c2e03eedd1a10e4b80154045d8ce4279075",
+      "extracted_characters": 6505,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1963-02-10"
+      ]
+    },
+    {
+      "record_id": "73fce83e-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE OPENING OF THE ASEAN HEADS OF GOVERNMENT MEETING IN KUALA LUMPUR, ON THURSDAY, 4 AUGUST 1977",
+      "event_date": "1977-08-04",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fce83e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19770804.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "9aa5b63710cc0473b7ae48122b31895304272101b24221f4ea1d813d51f03145",
+      "pdf_bytes": 47955,
+      "pdf_pages": 6,
+      "pages_sha256": "a104256612979e10e1782cfe0b8600180afffb6dfaa01dc4ced7de09f9e866ae",
+      "extracted_characters": 6535,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1977-08-04"
+      ]
+    },
+    {
+      "record_id": "73a02ad4-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE NTUC WORKSHOP: \"THE FUTURE DIRECTION OF THE LABOUR MOVEMENT\", ON 12 OCTOBER 1989 AT THE SINGAPORE CONFERENCE HALL AUDITORIUM",
+      "event_date": "1989-10-12",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73a02ad4-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19891012.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "c9a179de43de39334e321925bd6f478d4a3dce517665e10005b1e01f308a2479",
+      "pdf_bytes": 72664,
+      "pdf_pages": 10,
+      "pages_sha256": "c4214ad4e21e99e5c67e0530d10c6f7e1cd416e1bd14e6a099422adad80d5a9b",
+      "extracted_characters": 12136,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1989-10-12"
+      ]
+    },
+    {
+      "record_id": "73d08796-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LUNCHEON HOSTED BY GOVERNOR MAYOR OF (WEST) BERLIN, MR WALTER MOMPER, ON 2 JUNE 1990 AT SCHOENEGERG CITY HALL, BERLIN",
+      "event_date": "1990-06-02",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73d08796-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19900602.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "8460417e69c896da86dde6a3e6d0f698a3f69f715346ad308c813f42bedbd8b7",
+      "pdf_bytes": 34402,
+      "pdf_pages": 2,
+      "pages_sha256": "bdfb01d352c1f500aae6958a981951394565c2c13c01beb94a22a73faa9a222d",
+      "extracted_characters": 1635,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1990-06-02"
+      ]
+    },
+    {
+      "record_id": "73cc9519-115d-11e3-83d5-0050568939ad",
+      "title": "LEE KUAN YEW'S COMMENTS ON MR. LYLE'S REPORT",
+      "event_date": "1959-01-17",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cc9519-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590117.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "6df01bd61f520d09bec654277551f49fc361f8fb57c58cf7481409d64fbf086d",
+      "pdf_bytes": 28101,
+      "pdf_pages": 1,
+      "pages_sha256": "6f0d5fe2ee01cb3c8f9d94c084cb8699dbd632ca55d1434d538d4b3f525b7045",
+      "extracted_characters": 482,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-01-17"
+      ]
+    },
+    {
+      "record_id": "737e6267-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SINGAPORE'S PRIME MINISTER MR. LEE KUAN YEW, ON THE SECOND READING OF THE INTERNAL SECURITY (AMENDMENT) BILL IN THE FEDERAL PARLIAMENT ON MONDAY, 13TH JULY, 1964.",
+      "event_date": "1964-07-13",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/737e6267-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19640713.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "6b8ad27ab13e8040af2f6270c07a2957e1421da947599235e13bcf0c96b6b0ff",
+      "pdf_bytes": 63396,
+      "pdf_pages": 15,
+      "pages_sha256": "98969bc9706888dfcb40e2aabccf723bc66c065d0528b4463dd8b52865eab351",
+      "extracted_characters": 20691,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1964-07-13"
+      ]
+    },
+    {
+      "record_id": "73fd02eb-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE CLOSING SESSION OF THE ASEAN HEADS OF GOVERNMENT MEETING IN KUALA LUMPUR ON FRIDAY, 5 AUGUST 1977",
+      "event_date": "1977-08-05",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fd02eb-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19770805a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "42633f22116e972aaf28efab3302d941da5d020e0829a41f517f0e7ea7708f9c",
+      "pdf_bytes": 33333,
+      "pdf_pages": 3,
+      "pages_sha256": "227921c1dcc0ee0e7851f70e5f570c7ec5b4a4dcf897fb39d6e5f515a4bcff6f",
+      "extracted_characters": 2630,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1977-08-05"
+      ]
+    },
+    {
+      "record_id": "73c61339-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE INTERNATIONAL SEMINAR ON CHINESE LANGUAGE AND ITS TEACHING IN THE WORLD, HELD AT THE WESTIN STAMFORD HOTEL ON 26 DEC 1989",
+      "event_date": "1989-12-26",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73c61339-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19891226.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "4d7aa73c98d03ba59ae6922e931cc3a16fc57f121a11f041adeba2cf3a090d29",
+      "pdf_bytes": 55237,
+      "pdf_pages": 7,
+      "pages_sha256": "f7e63351dc516e337559526c26c98ff50d69cfe72892410c4e9cc5817bc5d763",
+      "extracted_characters": 7904,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1989-12-26"
+      ]
+    },
+    {
+      "record_id": "73fe3862-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW TO THE COMMONWEALTH PRESS UNION CONFERENCE ON 15 OCTOBER 1990 AT HILTON HOTEL, HONG KONG",
+      "event_date": "1990-10-15",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fe3862-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19901015.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "21db57619db6a1ed5b054237495124a250605366bbfc5c57c5d8a2abfe1e4862",
+      "pdf_bytes": 58469,
+      "pdf_pages": 12,
+      "pages_sha256": "f4ac7024277481bc832b152d4f94bb28c31f0fb5c7084fc9eb61b3b9215a5564",
+      "extracted_characters": 15172,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1990-10-15"
+      ]
+    },
+    {
+      "record_id": "73cccb35-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF BROADCAST OVER RADIO SINGAPORE BY THE PRIME MINISTER, MR. LEE KUAN YEW, ON FRIDAY, JUNE 5, 1959.",
+      "event_date": "1959-06-05",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cccb35-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590605.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "1e8b9764214bcb6e4f29dd3b690ab6482d4e6f15a7a471148f905341496e7b73",
+      "pdf_bytes": 32003,
+      "pdf_pages": 3,
+      "pages_sha256": "0d5bf9dc537a6061aa4d465e78f3b7071a77db669404996798f69445166dfb28",
+      "extracted_characters": 2820,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-06-05"
+      ]
+    },
+    {
+      "record_id": "72ff5f89-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW AT THE DEMOCRATIC SOCIALIST CLUB, UNIVERSITY OF SINGAPORE ON 20TH NOVEMBER, 1964.",
+      "event_date": "1964-11-20",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/72ff5f89-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19641120.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "4129cef5f8b3f7c60f723e92d1bc330e720efb25599aa802acbde1f61d41ebbb",
+      "pdf_bytes": 80149,
+      "pdf_pages": 24,
+      "pages_sha256": "8edd6898678785aef604e0010c1ee8e79c741b757fc964e2f2548a1694ea403e",
+      "extracted_characters": 33797,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1964-11-20"
+      ]
+    },
+    {
+      "record_id": "74271594-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO MEMBERS OF THE POLITICAL ASSOCIATION OF THE UNIVERSITY OF SINGAPORE ON \"HIGHER EDUCATION AND SINGAPORE'S FUTURE\" ON 23 DECEMBER 1977",
+      "event_date": "1977-12-23",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/74271594-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19771223a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "2606ff8dd0e1be470c03c4dc4416e28db6c6010b4ea36e7005b0ac25e1001f83",
+      "pdf_bytes": 92925,
+      "pdf_pages": 16,
+      "pages_sha256": "939ae4dfae6d025708ff83e05abd9ed0d25ab332c267f47c51af8a2d343867f4",
+      "extracted_characters": 19035,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1977-12-23"
+      ]
+    },
+    {
+      "record_id": "7415ff2b-115d-11e3-83d5-0050568939ad",
+      "title": "EDITED EXCERPTS OF AN ADDRESS BY PRIME MINISTER LEE KUAN YEW TO UNIVERSITY STAFF AT THE SINGAPORE CONFERENCE HALL ON TUESDAY 20 MAY 1980",
+      "event_date": "1980-05-20",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7415ff2b-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19800520a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "18a67afc86fba9b47d7785ff0d1c85b86a43ed55b8dddd20eebf169ec9de4e37",
+      "pdf_bytes": 118997,
+      "pdf_pages": 28,
+      "pages_sha256": "9f88d773a6eefb389370e799bd891dc3da0e7c215286726f17c5b65ba577975c",
+      "extracted_characters": 37707,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1980-05-20"
+      ]
+    },
+    {
+      "record_id": "73fe558e-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW TO THE FOREIGN CORRESPONDENTS' CLUB, HONG KONG, ON 26 OCTOBER 1990 IN HONG KONG",
+      "event_date": "1990-10-26",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fe558e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19901026.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "40d95c079d6766c79a99f47d50b6e52bc93012732dfa348875740581cad1e86e",
+      "pdf_bytes": 41769,
+      "pdf_pages": 4,
+      "pages_sha256": "0ce1120c0551e3beb03d0d7d3e048de8ac6ee3133932a0c9f9d6b33cfe9a1696",
+      "extracted_characters": 4641,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1990-10-26"
+      ]
+    },
+    {
+      "record_id": "739bd11d-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF A FILM SCRIPT READ OUT BY THE PRIME MINISTER, MR. LEE KUAN YEW, JUNE 14, 1959, ON SINGAPORE'S MINISTERS",
+      "event_date": "1959-06-14",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/739bd11d-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590614.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "a6030e0de3a43b504bdb2ea81b8132685c361af13703a333e4c64092c2608f9a",
+      "pdf_bytes": 36235,
+      "pdf_pages": 5,
+      "pages_sha256": "ba2866cc6be3a2c2cbc68018da3d34fd9a40a246501db2e73ca5567966442191",
+      "extracted_characters": 5566,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "72ff777c-115d-11e3-83d5-0050568939ad",
+      "title": "MR. LEE KUAN YEW'S SPEECH ON THE FINANCIAL POLICY OF THE CENTRAL GOVERNMENT.",
+      "event_date": "1964-12-30",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/72ff777c-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19641200.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "f3bf703cf437bc694d471873f9e312279724587ca389cb7596f592e819839f93",
+      "pdf_bytes": 75816,
+      "pdf_pages": 16,
+      "pages_sha256": "7b5bf48ad216c038e2bb23bc3f2316210a32e6c2ea852a82d5f06f7a386d85c1",
+      "extracted_characters": 18463,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "73e957bf-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE MALAY TEACHERS' UNION SEMINAR ON \"FACING EDUCATIONAL CHALLENGES IN THE 1980's\" AT DBS AUDITORIUM ON 31 MAY 1978",
+      "event_date": "1978-05-31",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73e957bf-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19780531a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "ca3be2004b75ce5be823d000b85061c62af28d5a37de353090b7a517c935edda",
+      "pdf_bytes": 55725,
+      "pdf_pages": 10,
+      "pages_sha256": "94f79eae1cb1188d50ec07f175509a4ca3dfe8303ab37e47d379bbba9ec0b7a7",
+      "extracted_characters": 12265,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1978-05-31"
+      ]
+    },
+    {
+      "record_id": "73afde15-115d-11e3-83d5-0050568939ad",
+      "title": "MINISTERIAL STATEMENT BY THE PRIME MINISTER, MR LEE KUAN YEW, IN PARLIAMENT ON 17 MARCH 1981",
+      "event_date": "1981-03-17",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73afde15-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19810317.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "0e811f0adc227d003cb773670a274be62c7e9243edbd7e70e491ffb9a7ab5a3e",
+      "pdf_bytes": 76903,
+      "pdf_pages": 14,
+      "pages_sha256": "2082763d9097d8b4da2c48b55839d48fa3b230e4a60df1f5f7b9ee0fb9261a2a",
+      "extracted_characters": 15956,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1981-03-17"
+      ]
+    },
+    {
+      "record_id": "73fea952-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, AT THE SINGAPORE FEDERATION OF CHINESE CLAN ASSOCIATIONS AND THE SINGAPORE CHINESE CHAMBER OF COMMERCE AND INDUSTRY DINNER ON SUNDAY, 17 FEBRUARY 1991",
+      "event_date": "1991-02-17",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fea952-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19910217.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "62fb1776fc95b6346fec441235af36f682e21db8c5465158e66183677d937c39",
+      "pdf_bytes": 43802,
+      "pdf_pages": 5,
+      "pages_sha256": "6f20bad188f151820c449220e70dadcf630b8e4915a72d18638b9262180cc8ee",
+      "extracted_characters": 5762,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1991-02-17"
+      ]
+    },
+    {
+      "record_id": "73cd25d9-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW FOR THE CHINESE CHAMBER OF COMMERCE RECEPTION, AUGUST, 8, 1959",
+      "event_date": "1959-08-08",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cd25d9-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590808.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "f9aad155a1578b2571177a4325ce46370692bdaea97eb7c111e484f0d1242e0e",
+      "pdf_bytes": 41973,
+      "pdf_pages": 6,
+      "pages_sha256": "a085b041080c3dfef27b74652a7c06195737bb4573f80f15e1a458e5472f41d0",
+      "extracted_characters": 6942,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-08-08"
+      ]
+    },
+    {
+      "record_id": "731e5432-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, ON 'THE FUTURE OF MALAYSIA', TO THE INSTITUTE OF INTERNATIONAL AFFAIRS AT ASSEMBLY HALL, MELBOURNE, AUSTRALIA, MARCH, 24, 1965",
+      "event_date": "1965-03-24",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/731e5432-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650324a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "35fc8ed767e84438f95578db735dc342d835542f7af4755dd2bc320d482a5d07",
+      "pdf_bytes": 109442,
+      "pdf_pages": 11,
+      "pages_sha256": "e6a7d5e6211d988a1facc7a5761ee2654e31f50d2f033741c9aee5778fcb9578",
+      "extracted_characters": 28424,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1965-03-24"
+      ]
+    },
+    {
+      "record_id": "732a11b8-115d-11e3-83d5-0050568939ad",
+      "title": "KEYNOTE SPEECH BY THE PRIME MINISTER, MR LEE KUAN YEW, ON THE AGENDA ITEM \"WORLD POLITICAL SCENE\" AT THE COMMONWEALTH HEADS OF GOVERNMENT MEETING AT LUSAKA ON WEDNESDAY, 1 AUG 79",
+      "event_date": "1979-08-01",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/732a11b8-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19790801.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "c8172f9ff11c770c49185b4e6e17ccf76ccb384b499284f635eca60064cdf643",
+      "pdf_bytes": 60439,
+      "pdf_pages": 13,
+      "pages_sha256": "bd839e457230289f52867ee6c17a41f539dd76d426d9c4b8425ca894c794a6de",
+      "extracted_characters": 16938,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1979-08-01"
+      ]
+    },
+    {
+      "record_id": "7381388e-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW MOVING THE MOTION ON THE ELECTION OF MR CHENGARA VEETIL DEVAN NAIR AS PRESIDENT OF THE REPUBLIC OF SINGAPORE ON 23 OCTOBER 1981 AT PARLIAMENT",
+      "event_date": "1981-10-23",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7381388e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19811023.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "eecc6cf8c6879d390bcce2e2b424e377c34d068f0d4d0c5b464c06160d892d9c",
+      "pdf_bytes": 50485,
+      "pdf_pages": 9,
+      "pages_sha256": "5d34d54bf271a2b5710364e00abbc1f4d0945aa18f2fe0ac4cecb1f15a779078",
+      "extracted_characters": 11612,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1951-01-08",
+        "1952-10-27",
+        "1981-10-23"
+      ]
+    },
+    {
+      "record_id": "73fec66c-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER AT THE LAUNCHING OF FRIDAY WEEKLY STUDENT NEWSPAPER AT THE MANDARIN SINGAPORE ON THURSDAY, 21 FEBRUARY 1991",
+      "event_date": "1991-02-21",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fec66c-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19910221.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "77afe85c3b42df0f4bb563cd932ce17474ccc365750c3e4dd782b126c56c97c7",
+      "pdf_bytes": 36668,
+      "pdf_pages": 3,
+      "pages_sha256": "14147dcfed4ef8ddbee1235af19d20efa20368c61c466d3a5fc71ab90719378f",
+      "extracted_characters": 2810,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1991-02-21"
+      ]
+    },
+    {
+      "record_id": "73cd5c87-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE SINGAPORE UNION OF JOURNALISTS LUNCH AT THE CATHAY DRAGON ROOM, SUNDAY, AUGUST 16, 1959",
+      "event_date": "1959-08-16",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cd5c87-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590816.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "06f976ea245488b8572205ca317d426974014f0075bf85ad3a46f451bf192db9",
+      "pdf_bytes": 55116,
+      "pdf_pages": 12,
+      "pages_sha256": "aae2d94eb07ced8f8894640dd5acbd84d6509f467f259e3728a13b060fc47330",
+      "extracted_characters": 14142,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-08-16"
+      ]
+    },
+    {
+      "record_id": "73a472e5-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE OPENING OF THE SEMINAR ON THE ROLE OF UNIVERSITIES IN ECONOMIC AND SOCIAL DEVELOPMENT AT THE UNIVERSITY OF SINGAPORE, FEBRUARY, 7, 1966",
+      "event_date": "1966-02-07",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73a472e5-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19660207.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "8ec59ad27ae7974cd00abe7f386b6161eae130dd957315101866a92d7cc756b2",
+      "pdf_bytes": 71415,
+      "pdf_pages": 14,
+      "pages_sha256": "9c09a33fa23bcc635c8ba2300c6065ada9482b59a2b1c87e9080ce37b4367d35",
+      "extracted_characters": 17840,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1966-02-07"
+      ]
+    },
+    {
+      "record_id": "73ecfe69-115d-11e3-83d5-0050568939ad",
+      "title": "INTERVIEW WITH PRIME MINISTER LEE KUAN YEW BY MICHAEL RICHARDSON, SOUTHEAST ASIAN CORRESPONDENT FOR \"THE AGE\", \"SYDNEY MORNING HERALD\" & \"THE AUSTRALIAN FINANCIAL REVIEW\" ON 8TH NOVEMBER, 1975",
+      "event_date": "1975-11-08",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73ecfe69-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19751108.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "e26e293014f525b8c5b504ee2fb2e0ad169d1e6277ea71632c82b0945131ced1",
+      "pdf_bytes": 56010,
+      "pdf_pages": 11,
+      "pages_sha256": "c313b145d7d57c8e354f5159fbc5a09a32646fa7cc182a30a5d2e7e63af892a1",
+      "extracted_characters": 9599,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1975-11-08"
+      ]
+    },
+    {
+      "record_id": "73eae9bf-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE OPENING OF THE 15TH ASEAN MINISTERIAL MEETING ON 14 JUNE 1982 AT DBS AUDITORIUM",
+      "event_date": "1982-06-14",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73eae9bf-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19820614.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "a9906580da844558f750296771389d45fd592ca96860793b2795b13a7faaed28",
+      "pdf_bytes": 69287,
+      "pdf_pages": 10,
+      "pages_sha256": "000e0e56b5375b2d2eea81e77eccb79183641e72ffe8ca0c15ae7572da5258c8",
+      "extracted_characters": 10093,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1982-06-14"
+      ]
+    },
+    {
+      "record_id": "740793fb-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, TO THE WORLD CHINESE ENTREPRENEURS CONVENTION, ON 10 AUGUST 1991 AT MANDARIN BALLROOM AT 12.45 PM",
+      "event_date": "1991-08-10",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/740793fb-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19910810.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "64c74bb3c1ad19650b06f03994c4f5bad5ea937fc0a80a1583b70b116044459e",
+      "pdf_bytes": 76507,
+      "pdf_pages": 14,
+      "pages_sha256": "01ff129d4d1735ce910110a888198038d2a50716d22af73e9bd49d7df516de9b",
+      "extracted_characters": 15953,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1991-08-10"
+      ]
+    },
+    {
+      "record_id": "73cd79c1-115d-11e3-83d5-0050568939ad",
+      "title": "PRECIS OF THE SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO THE CHINESE UNION OF JOURNALISTS ON TUESDAY, SEPTEMBER, 1, 1959",
+      "event_date": "1959-09-01",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cd79c1-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590901.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "38a180a1cf6002923e9de48453620be722b55f434a454a91ffdbf25ac9073ecc",
+      "pdf_bytes": 43316,
+      "pdf_pages": 6,
+      "pages_sha256": "065f18dead0cae9ef335521d8703f811540f24484950db3450403a44ab90eb7e",
+      "extracted_characters": 6820,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-09-01"
+      ]
+    },
+    {
+      "record_id": "73cc0284-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH MADE BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT A GATHERING OF SINGAPORE AND MALAYSIAN STUDENTS AT THE INTERNATIONAL STUDENTS HOUSE IN LONDON, APRIL, 22, 1966",
+      "event_date": "1966-04-22",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cc0284-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19660422.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "813f240616033ed4b638361d054d48d93f1e94249629a8cd236e07c59d8a2ea3",
+      "pdf_bytes": 63812,
+      "pdf_pages": 13,
+      "pages_sha256": "61274dd2d2b68cc9db227c5d14ad81c7f8b70fd8c8a96393bb001049f4e64c3e",
+      "extracted_characters": 15989,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1966-04-22"
+      ]
+    },
+    {
+      "record_id": "73c3e014-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF AN INTERVIEW WITH THE PRIME MINISTER, MR. LEE KUAN YEW, BY MICHAEL RICHARDSON, SOUTHEAST ASIAN CORRESPONDENT FOR \"THE MELBOURNE AGE\", \"SYDNEY MORNING HERALD\" AND \"THE AUSTRALIAN' FINANCIAL REVIEW\", ON 6 OCTOBER 1976",
+      "event_date": "1976-10-06",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73c3e014-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19761006.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "1d34e5152742a10ae266b69e9a4e7a79812aeba826649b45731d70f279bbd481",
+      "pdf_bytes": 123555,
+      "pdf_pages": 20,
+      "pages_sha256": "d7c71c3d751bc9b5e34a93165581afae5ac3af84f53816533a02b43fa45f804e",
+      "extracted_characters": 24122,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1976-10-06"
+      ]
+    },
+    {
+      "record_id": "73eb9163-115d-11e3-83d5-0050568939ad",
+      "title": "THE SEARCH FOR TALENT BY LEE KUAN YEW, PRIME MINISTER",
+      "event_date": "1982-08-12",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73eb9163-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19820812.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "ae1ae76d699d8ebdda259eafa6c5040f849a121c406bf8069baa1bace53ea42c",
+      "pdf_bytes": 120171,
+      "pdf_pages": 30,
+      "pages_sha256": "d3908157448d53033f1b57f9018f86b34f587b86dec8b9a1a63a7e0d9a886efc",
+      "extracted_characters": 39130,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "7407d83d-115d-11e3-83d5-0050568939ad",
+      "title": "EDITED AND COMBINED SPEECHES BY SENIOR MINISTER LEE KUAN YEW AT THE SINGAPORE PORT WORKERS' UNION'S 45TH ANNIVERSARY DINNER ON FRIDAY, 11 OCTOBER 1991 AND AT TANJONG PAGAR DAY CELEBRATIONS AT SILAT CC ON SUNDAY, 13 OCTOBER 1991",
+      "event_date": "1991-10-11",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7407d83d-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19911011.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "417c19540fda21efeb804910da018f4621291b2c119883901f68d88a06632a68",
+      "pdf_bytes": 64846,
+      "pdf_pages": 11,
+      "pages_sha256": "556928c47750a409ca260d4398f015b2d95d66abdd2bab9317ab1180d7779aa4",
+      "extracted_characters": 11851,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1991-10-11",
+        "1991-10-13"
+      ]
+    },
+    {
+      "record_id": "73cd99aa-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW AT THE OPENING OF THE EXHIBITION OF INDIAN ART ON SUNDAY, SEPTEMBER, 6, 1959",
+      "event_date": "1959-09-06",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cd99aa-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590906.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "39bf118431371e0d17ff078c7e748d0a3bd4b164157371727ced7ae4e2153d82",
+      "pdf_bytes": 33298,
+      "pdf_pages": 4,
+      "pages_sha256": "8aae82ba3782151be361197dfba41ff8e90ce41b3ec679ce92502153d35444b5",
+      "extracted_characters": 3251,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-09-06"
+      ]
+    },
+    {
+      "record_id": "73d5131e-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE SPECIAL CONFERENCE OF THE SOCIALIST INTERNATIONAL CONGRESS, AT GOTEBORG'S NATION, UPPSALA UNIVERSITY, ON WEDNESDAY, APRIL, 27, 1966",
+      "event_date": "1966-04-27",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73d5131e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19660427.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "3453b9ea3e15aa21be8ffa22359f6f29fbc9cbbd3bb7adf74ec3a944e96f3593",
+      "pdf_bytes": 60381,
+      "pdf_pages": 13,
+      "pages_sha256": "ac28fe636f72424466a4d694b0e2d270be690ffccd73abf8c68f9106ea05b211",
+      "extracted_characters": 17536,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1966-04-27"
+      ]
+    },
+    {
+      "record_id": "73fba01d-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF AN INTERVIEW WITH THE PRIME MINISTER, MR. LEE KUAN YEW, BY MICHAEL RICHARDSON, SOUTHEAST ASIA CORRESPONDENT FOR \"THE MELBOURNE AGE\" \"SYDNEY MORNING HERALD\" AND \"THE AUSTRALIAN FINANCIAL REVIEW\", ON 6TH MAY, 1977",
+      "event_date": "1977-05-06",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fba01d-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19770506.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "149e91be3bf5850de93710b1545a7d932b0fc6d70fd750087357907ae10089d2",
+      "pdf_bytes": 94214,
+      "pdf_pages": 16,
+      "pages_sha256": "4c9cb5e2051d86cf3890afe42b259db3bd438d21e5574b8aaa589b983447f9ee",
+      "extracted_characters": 20366,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1977-05-06"
+      ]
+    },
+    {
+      "record_id": "73f41b93-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE LAUNCHING OF PRODUCTIVITY MONTH IN SINGAPORE CONFERENCE HALL ON 1 NOV 82",
+      "event_date": "1982-11-01",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73f41b93-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19821101.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "33764d80d9088b636b42fc502f9100b2fc36838252200af0d69271f9d7204682",
+      "pdf_bytes": 46519,
+      "pdf_pages": 6,
+      "pages_sha256": "dc7616b78cfd600a590af5c8fe220bc00130da5a2cc3c243eca4bacb81fe9cc0",
+      "extracted_characters": 6761,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1982-11-01"
+      ]
+    },
+    {
+      "record_id": "7408070c-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SENIOR MINISTER MR. LEE KUAN YEW FOR THE METHODIST GIRLS' SCHOOL FUND RAISING DINNER ON 4 NOVEMBER 1991 AT THE SHANGRI-LA HOTEL",
+      "event_date": "1991-11-04",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7408070c-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19911104.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "99201f982d03e81115bc20a77aea50a91bfb526381128aa8557a166103639e30",
+      "pdf_bytes": 49616,
+      "pdf_pages": 5,
+      "pages_sha256": "6d570874eeea1339222c009c4a45512387b3e9948f70a891974c410cd8738505",
+      "extracted_characters": 5601,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1991-11-04"
+      ]
+    },
+    {
+      "record_id": "73cdd08e-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT A MEETING GIVEN BY THE MUSLIM COMMUNITY OF SINGAPORE TO CELEBRATE PROPHET MOHAMED'S BIRTHDAY AT RAFFLES HOTEL AT 4.45 P.M. TODAY",
+      "event_date": "1959-09-17",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cdd08e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590917.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "56f9ca3a13f04fe6f012e408666b9175a912b7f6659ffeeff1f89578f92e34fd",
+      "pdf_bytes": 36137,
+      "pdf_pages": 2,
+      "pages_sha256": "d55d65998b8c80f3bc806038fcb26da29ff4017f57a4fc64625c8a8f3134a82e",
+      "extracted_characters": 2053,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "73d6fe34-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE INAUGURAL DINNER ORGANISED BY THE UNIVERSITY OF SINGAPORE BUSINESS ADMINISTRATION SOCIETY AT THE MANDARIN ROOM, AUGUST, 27, 1966",
+      "event_date": "1966-08-27",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73d6fe34-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19660827.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "fedeeaf04f4021ef279459c37661e91c1868de9cbe15325bd0b5db9aa372cb4f",
+      "pdf_bytes": 44548,
+      "pdf_pages": 9,
+      "pages_sha256": "7a3b0ddeea966992cbcb607063d23d810a172caea619cfb8b5c05b8592f6149a",
+      "extracted_characters": 10393,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1966-08-27"
+      ]
+    },
+    {
+      "record_id": "74278339-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF AN INTERVIEW WITH THE PRIME MINISTER, MR. LEE KUAN YEW, BY MICHAEL RICHARDSON, SOUTHEAST ASIA CORRESPONDENT FOR \"THE AGE\", \"SYDNEY MORNING HERALD\" & \"THE AUSTRALIAN FINANCIAL REVIEW\", AT THE ISTANA, ON 3RD FEBRUARY 1978",
+      "event_date": "1978-02-03",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/74278339-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19780203.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "c8e29154d8fde75b05b5c9cd2038700ec2a5c0106c4fae466412e3a791105d41",
+      "pdf_bytes": 69746,
+      "pdf_pages": 14,
+      "pages_sha256": "788d75cbd53baa9c41cda917516d856ceb2660211d023d99f722b1c0aab298aa",
+      "extracted_characters": 16177,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1978-02-03"
+      ]
+    },
+    {
+      "record_id": "78567737-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE INAUGURATION OF THE PRODUCTIVITY MONTH ' 83 AT THE SINGAPORE CONFERENCE HALL ON 1 NOV 83",
+      "event_date": "1983-11-01",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/78567737-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19831101.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "cad36d0629a5feff4977bdd302814997d7282182cc38d765c6c92e12dc53a2f3",
+      "pdf_bytes": 87095,
+      "pdf_pages": 12,
+      "pages_sha256": "379c6ee8a4210b89adcf95afb8bd5ddec7067407b1c2b69c3285a7d1275f7fe2",
+      "extracted_characters": 17193,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1983-11-01"
+      ]
+    },
+    {
+      "record_id": "74087676-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER OF SINGAPORE, AT THE HARVARD-FAIRBANK CENTER CONFERENCE IN NEW YORK: \"EAST ASIA IN THE NEW ERA: THE PROSPECTS OF CO-OPERATION\" ON 11 MAY 1992",
+      "event_date": "1992-05-11",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/74087676-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19920511.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "43aa62b8242664a32e965f81bd11052992e8db49a00654036161f12e49ea9eb9",
+      "pdf_bytes": 74368,
+      "pdf_pages": 15,
+      "pages_sha256": "619d68ba5adb3ba4270b62767eb5174a419c3685d18a9125b5c8b34f74c85e87",
+      "extracted_characters": 17517,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1992-05-11"
+      ]
+    },
+    {
+      "record_id": "73cdf11b-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW AT THE OPENING CEREMONY OF THE NEW TELECOMMUNICATIONS MICROWAVE SYSTEM, SEPTEMBER, 26, 1959",
+      "event_date": "1959-09-26",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cdf11b-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19590926.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "146b5be898c46464ca8a60f31a11a07788fd4f5c68170862088d922d1def9f20",
+      "pdf_bytes": 30016,
+      "pdf_pages": 2,
+      "pages_sha256": "9642cb8b195bec8c7226d8deb3b83b7f739acaf7e4747358d16fdf6d1b1ee473",
+      "extracted_characters": 1636,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-09-26"
+      ]
+    },
+    {
+      "record_id": "740cdb2d-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT A VIP DINNER ORGANISED BY THE NTUC TO LAUNCH THE DEVAN NAIR RESEARCH AND TRAINING ENDOWMENT FUND, HELD AT THE TRADE UNION HOUSE, SHENTON WAY, SEPTEMBER, 24, 1966",
+      "event_date": "1966-09-24",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/740cdb2d-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19660924.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "65da92705b23868529f2581498ed712c254eee6e2ae094f10a3a2e42175c8a8a",
+      "pdf_bytes": 52302,
+      "pdf_pages": 10,
+      "pages_sha256": "00f498f2b73f74ec2a0529a6862e79994a0989e76d462e89c790a2aeb2c6e3ed",
+      "extracted_characters": 10183,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1966-09-24"
+      ]
+    },
+    {
+      "record_id": "737976d5-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF THE QUESTION AND ANSWER SESSION FOLLOWING THE ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO THE FOREIGN CORRESPONDENTS' CLUB, HONG KONG, ON 19TH FEBRUARY, 1970",
+      "event_date": "1970-02-19",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/737976d5-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19700219b.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "d9c28f7c09a2cf67f83449ae2c3b034a76d691378bb1ff4560a52000e2a01346",
+      "pdf_bytes": 72610,
+      "pdf_pages": 20,
+      "pages_sha256": "c5500c9240ed829fdc633fd1bede83e50e41de7a37e9d5b3c24015a303bc4f17",
+      "extracted_characters": 21771,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1970-02-19"
+      ]
+    },
+    {
+      "record_id": "7417fbea-115d-11e3-83d5-0050568939ad",
+      "title": "PRIME MINISTER LEE KUAN YEW'S TRIBUTE TO THE LATE MR HON SUI SEN IN PARLIAMENT ON 20 DECEMBER 1983",
+      "event_date": "1983-12-20",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7417fbea-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19831220.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "7c37772082908ce453bbb7c1db1233c037f2f8aa7346b81797755e6d856638a1",
+      "pdf_bytes": 69233,
+      "pdf_pages": 13,
+      "pages_sha256": "38da218785ca937d5feeee5d10ea5915b4d609651d58f219d65717a06d6e76b3",
+      "extracted_characters": 15345,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1983-12-20"
+      ]
+    },
+    {
+      "record_id": "7408cfe1-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER OF SINGAPORE, AT THE PHILIPPINE BUSINESS CONFERENCE ON 18 NOV 92 IN MANILA AT 7.20 PM.",
+      "event_date": "1992-11-18",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7408cfe1-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19921118.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "3e9c65a07968af177f0c2776f38dcc04c2b88d03071d111ab3e58facac5d30ee",
+      "pdf_bytes": 88414,
+      "pdf_pages": 17,
+      "pages_sha256": "48d5ba48a96bbfc23a9f843bef3197e86bd802e02c52b0c205493395a21174dd",
+      "extracted_characters": 21089,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1992-11-18"
+      ]
+    },
+    {
+      "record_id": "73cea121-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF A SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE CITY HALL ON 3 DEC 1959.",
+      "event_date": "1959-12-03",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cea121-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591203a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "609d7ae5f11d45582275c0e8b7b802cf4ea299f3236c3b54dc5e310435763346",
+      "pdf_bytes": 38067,
+      "pdf_pages": 6,
+      "pages_sha256": "4b8ae3656f9f2b76920946df8738cc6a73f4ecfa8359cf914dbfd55b787069fa",
+      "extracted_characters": 6960,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "740d2959-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT A SEMINAR ON INTERNATIONAL RELATIONS, HELD AT THE UNIVERSITY OF SINGAPORE, OCTOBER, 9, 1966",
+      "event_date": "1966-10-09",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/740d2959-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19661009a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "d5eaa5a99137d854bec0c0e7cf4d36f7102db6e1b73027171f810b871ef8da4f",
+      "pdf_bytes": 75090,
+      "pdf_pages": 18,
+      "pages_sha256": "90a23dbf1bed86aebe4f7858157d61cc57a989629e1110338411d7fc6641d6f9",
+      "extracted_characters": 20887,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1966-10-09"
+      ]
+    },
+    {
+      "record_id": "727b90e0-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE UNIVERSITY OF DAR-ES-SALAAM ON 6TH SEPTEMBER, 1970",
+      "event_date": "1970-09-06",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/727b90e0-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19700906b.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "d789a34f2568ef389d462862d4893c020255eb4fd341ad2b7d81fca8a25cfa75",
+      "pdf_bytes": 52898,
+      "pdf_pages": 9,
+      "pages_sha256": "eff82f0d3381ce07e06edacf8def06b33174760364ed6d6b73387eda5a146006",
+      "extracted_characters": 12009,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1970-09-06"
+      ]
+    },
+    {
+      "record_id": "7422b2ea-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF THE PRIME MINISTER, MR. LEE KUAN YEW'S DISCUSSION WITH FIVE FOREIGN CORRESPONDENTS, RECORDED AT SBC ON 9 OCTOBER 1984",
+      "event_date": "1984-10-09",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7422b2ea-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19841009a.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "3a828f91ed31fabd5513afbfffdba11fff50c9e81308d8172abbf51d95bec319",
+      "pdf_bytes": 137470,
+      "pdf_pages": 44,
+      "pages_sha256": "5cd487aa815ee0e899270d3d5a0a4e11c2e46a100838e0dbb817e32650e9b729",
+      "extracted_characters": 41675,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1984-10-09"
+      ]
+    },
+    {
+      "record_id": "7429141f-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, FOR AFRICA LEADERSHIP FORUM AT THE REGENT HOTEL ON MONDAY, 8 NOVEMBER 1993",
+      "event_date": "1993-11-08",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7429141f-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19931108.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "b977ec1bf25e68414ee2da2e762cbc9a37acf87886cbe03ea9b2183234614fcb",
+      "pdf_bytes": 112434,
+      "pdf_pages": 23,
+      "pages_sha256": "475ad5c1d611c47908efe0806d17b936d4d0a727bf90f815572bfaabed7aa0a4",
+      "extracted_characters": 25778,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1993-11-08"
+      ]
+    },
+    {
+      "record_id": "73cec0bb-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF RADIO SINGAPORE TALK BY THE PRIME MINISTER, MR. LEE KUAN YEW, ON THURSDAY NIGHT, DECEMBER, 3, 1959",
+      "event_date": "1959-12-03",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cec0bb-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591203b.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "c8c28758ba10121c42538348002519e334d95b4246a9585fe6c53138934b0779",
+      "pdf_bytes": 33853,
+      "pdf_pages": 4,
+      "pages_sha256": "99e5389ce2da69f9b296eff5de9e514376b38663e678929dc6dab2bb90cb2ce6",
+      "extracted_characters": 3972,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-12-03"
+      ]
+    },
+    {
+      "record_id": "740d9806-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE OPENING OF THIRD ASIAN TEACHERS' SEMINAR AT THE SINGAPORE CONFERENCE HALL, NOVEMBER, 20, 1966",
+      "event_date": "1966-11-20",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/740d9806-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19661120.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "684905192f23b0044eca044408cef46e9fd289a19972be6fef205d62253398d5",
+      "pdf_bytes": 67923,
+      "pdf_pages": 16,
+      "pages_sha256": "80619a62965d6be37503c03a79a7fee253c0bccd4da04a0a4708e73b3247f472",
+      "extracted_characters": 20962,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1966-11-20"
+      ]
+    },
+    {
+      "record_id": "7332aa57-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO REPRESENTATIVES OF LEADING ORGANISATIONS OF GERMAN INDUSTRY AND COMMERCE AT HOTEL KONIGSHOF, BONN, ON 28TH SEPTEMBER, 1970",
+      "event_date": "1970-09-28",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7332aa57-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19700928e.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "e45819768767363d3e5cff4f0894365aad23ee1ffced20ea299a468d66540ccd",
+      "pdf_bytes": 45508,
+      "pdf_pages": 9,
+      "pages_sha256": "20205df7a4db099f434f2c47cec809da21c5b4725ac6357e8183608d700d63a9",
+      "extracted_characters": 12008,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1970-09-28"
+      ]
+    },
+    {
+      "record_id": "7422f81f-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE LAUNCHING OF PRODUCTIVITY MONTH AT THE SINGAPORE CONFERENCE HALL ON 1 NOVEMBER 1984",
+      "event_date": "1984-11-01",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7422f81f-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19841101.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "d8d0345650c2b96d07d875a0cc11e4a17a06a424c003b0635945c63cab6d28e9",
+      "pdf_bytes": 115874,
+      "pdf_pages": 13,
+      "pages_sha256": "021470e4e3ae852895815ded1cc17f63dc218dd52761eff4a0782cb2926ca4e8",
+      "extracted_characters": 10243,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1984-11-01"
+      ]
+    },
+    {
+      "record_id": "74295712-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SENIOR MINISTER MR LEE KUAN YEW AT THE SECOND WORLD ENTREPRENEURS CONVENTION ON 22 NOVEMBER 1993 IN HONG KONG",
+      "event_date": "1993-11-22",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/74295712-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19931122.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "5e24a8b93d54fd4d0c2b93c7c61f0aac38af9b8e2cc3a96a8e92d52be2b4944b",
+      "pdf_bytes": 81800,
+      "pdf_pages": 17,
+      "pages_sha256": "5dae6d425e3a4a8d9205a8eed855970ed06bf99d44cc1f89d4c107a652e96a7f",
+      "extracted_characters": 20104,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1993-11-22"
+      ]
+    },
+    {
+      "record_id": "73ceddc5-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER. MR. LEE KUAN YEW, AT RADIO SINGAPORE'S \"PUSPAWARNA SINGAPURA\" AT THE SINGAPORE BADMINTON HALL ON MONDAY, DECEMBER, 7, 1959",
+      "event_date": "1959-12-07",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73ceddc5-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591207.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "7782311a2758998907f580ac1ba0ee6725999a6abcd1344653cdb5220c608b0c",
+      "pdf_bytes": 30345,
+      "pdf_pages": 2,
+      "pages_sha256": "7f4aae04b8a41488f9bbcd4d78a3d0b7f9b7a134e18fe2284efffc715e498852",
+      "extracted_characters": 1738,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-12-07",
+        "1959-12-08"
+      ]
+    },
+    {
+      "record_id": "740dc3e1-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE INTERNATIONAL LABOUR ORGANIZATION 13TH SESSION AT THE SINGAPORE CONFERENCE HALL ON MONDAY, NOVEMBER, 28, 1966",
+      "event_date": "1966-11-28",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/740dc3e1-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19661128.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "0ff3432c7919540913f3a0fae86b72f48fe9fcbea14ce812ef0b04c691dce4fb",
+      "pdf_bytes": 55942,
+      "pdf_pages": 11,
+      "pages_sha256": "a920d6f8ddc40fea5c78f2be8be70f2b7f71018041630c93e2dbdb9910d9ba1b",
+      "extracted_characters": 13633,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1966-11-28"
+      ]
+    },
+    {
+      "record_id": "7332cccb-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF QUESTION-AND-ANSWER SESSION FOLLOWING THE ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO THE MEMBERS OF THE LEADING ORGANISATIONS OF GERMAN INDUSTRY AND COMMERCE, HELD AT HOTEL KONIGSHOF, BONN, ON 28TH SEPTEMBER, 1970",
+      "event_date": "1970-09-28",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7332cccb-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19700928f.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "525d02ecda4c01a3c784547c349db6c9aa88c9fa5ea8b654942cca2e3a5c56e1",
+      "pdf_bytes": 65801,
+      "pdf_pages": 11,
+      "pages_sha256": "d03c8566677719231ac67df81099bb33d70e4efcf75b654951b2040c08c94877",
+      "extracted_characters": 13118,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1970-09-28"
+      ]
+    },
+    {
+      "record_id": "738fd26a-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW IN MOVING THE MOTION ON THE ELECTION OF MR WEE KIM WEE AS PRESIDENT OF THE REPUBLIC OF SINGAPORE ON 30 AUG 85 IN PARLIAMENT",
+      "event_date": "1985-08-30",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/738fd26a-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19850830.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "governance"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "94bc9182dedd9e086382f6ba7388490ff451ccf3439554f20e9e34a86df54d8f",
+      "pdf_bytes": 53722,
+      "pdf_pages": 10,
+      "pages_sha256": "d6f30a32f46d464175e285b7daf6cff83e86acda411f4e1ac202928120b532df",
+      "extracted_characters": 9954,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1985-08-30"
+      ]
+    },
+    {
+      "record_id": "7430e021-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR LEE KUAN YEW, SENIOR MINISTER, AT THE CEREMONY OF ADMISSION TO THE DEGREE OF DOCTOR OF LAWS AT MELBOURNE UNIVERSITY, ON 21 APRIL 1994",
+      "event_date": "1994-04-21",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7430e021-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19940421.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "36b4488c421788e772a074ab44d8017c75a8988f2cc60454d5fc23a3d434ed67",
+      "pdf_bytes": 51240,
+      "pdf_pages": 7,
+      "pages_sha256": "64af620e9c2926388a2dc0d291a3f621b25f22a2069ebc913470efdd7a96baac",
+      "extracted_characters": 8568,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1994-04-21"
+      ]
+    },
+    {
+      "record_id": "73fab5fb-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT \"ANEKA RAGAM RA'AYAT\" AT THE CITY HALL STEPS AT 7 P.M. ON WEDNESDAY, DECEMBER 9, 1959",
+      "event_date": "1959-12-09",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fab5fb-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591209.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "21f884dce835b6cc9aaf952cb5dcdf86098f909ccef0061deca81d1295a10c16",
+      "pdf_bytes": 30492,
+      "pdf_pages": 2,
+      "pages_sha256": "bd570fd783924ffa7ffe4d3b6f9e08eacc23a23fe5298bf521b6f20ba09664bc",
+      "extracted_characters": 2136,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-12-09"
+      ]
+    },
+    {
+      "record_id": "b1a95b8f-ed85-11e4-a0fd-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW, TITLED \"THE FUTURE OF SINGAPORE DEPENDS HEAVILY UPON ITS CLEANLINESS\" AT AN ADDRESS DURING A MEETING WITH CLEANSING STAFF (MONTHLY RATED) AT SINGAPORE CONFERENCE HALL, TRADE UNION HOUSE ON 11 MAY 1967",
+      "event_date": "1967-05-11",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/b1a95b8f-ed85-11e4-a0fd-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19670511.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "resilience"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "21d7e7a29699a10fb4c984f655cb13cee0486f4eea29df4e5848f3d1acfeb751",
+      "pdf_bytes": 112445,
+      "pdf_pages": 10,
+      "pages_sha256": "ea9a972406a9928f862bcd75f2da08d1f9a7bb0814aab3a1d38fad057f5f6546",
+      "extracted_characters": 33874,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1967-05-11"
+      ]
+    },
+    {
+      "record_id": "732d0466-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, TITLED \"LIFE IS BETTER WHEN IT IS SHORT, HEALTHY AND FULL\" AT THE FIFTH ASIAN-PACIFIC CONGRESS OF CARDIOLOGY DELEGATES DINNER HELD AT SHANGRI-LA HOTEL (13TH OCTOBER, 1972)",
+      "event_date": "1972-10-13",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/732d0466-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19721013A.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "6d0ea5e4a33f133226ce74485980079949174574ecb4b615dc5024416ba87294",
+      "pdf_bytes": 93815,
+      "pdf_pages": 6,
+      "pages_sha256": "ed8a55fdf465c18f4ccfc065169d717f8678d5fd2c53d926252763b3e460c5ff",
+      "extracted_characters": 9465,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1972-10-13"
+      ]
+    },
+    {
+      "record_id": "7390ba93-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE OPENING OF PRODUCTIVITY MONTH ON 8 NOV 85 AT THE SINGAPORE CONFERENCE HALL",
+      "event_date": "1985-11-08",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7390ba93-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19851108.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "873276b538b27eb036b6f7ebcf94819b30e474658bed3e2683210a77106bb7be",
+      "pdf_bytes": 54771,
+      "pdf_pages": 9,
+      "pages_sha256": "a94aff3b898f6fd0fe110658e8d82d9eb97dbd633451f024d02542f96702132a",
+      "extracted_characters": 9244,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1985-11-08"
+      ]
+    },
+    {
+      "record_id": "7430faef-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SENIOR MINISTER MR LEE KUAN YEW AT THE ASIA SOCIETY CONFERENCE ON 19 MAY 94",
+      "event_date": "1994-05-19",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7430faef-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19940519.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "5aeca93f17b52804244609519c9030a8c45410d30caca59bd9004d5a1c6c7b8d",
+      "pdf_bytes": 75069,
+      "pdf_pages": 11,
+      "pages_sha256": "1140703f22776831d44510465de924489d3847d88f11faa7c27008dd06a6cbff",
+      "extracted_characters": 14202,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1994-05-19"
+      ]
+    },
+    {
+      "record_id": "739d978b-115d-11e3-83d5-0050568939ad",
+      "title": "LEE KUAN YEW REPLY TO C.H. KOH, THE HUNTER",
+      "event_date": "1957-05-21",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/739d978b-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19570521.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "53e5a6fc4ebc586dbfe9c6d8a823e61cbcadb053f95fa7bab2a11a8fc9fa2867",
+      "pdf_bytes": 28393,
+      "pdf_pages": 1,
+      "pages_sha256": "0ee857cd15f2a14572e6552fab3a8731eab9a0d58485ebdce35b6768d2c2bf9e",
+      "extracted_characters": 679,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1957-05-21"
+      ]
+    },
+    {
+      "record_id": "740f107b-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE SOUTHEAST ASIA BUSINESS COMMITTEE MEETING DINNER, HELD AT HOTEL SINGAPURA, MAY, 12, 1968",
+      "event_date": "1968-05-12",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/740f107b-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19680512.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "8c10908980210bb61a0ddd9b49251282ab71b1d85484a2c73b9d9a77a95f6346",
+      "pdf_bytes": 67929,
+      "pdf_pages": 15,
+      "pages_sha256": "64889e79fa010701a1a4ad7cf98d18e41dd4ac0708dcf908edd5ea5f10f8ab72",
+      "extracted_characters": 18042,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1968-05-12"
+      ]
+    },
+    {
+      "record_id": "7337b83e-115d-11e3-83d5-0050568939ad",
+      "title": "JACOB BLAUSTEIN LECTURES LECTURE III - SECURITY AND STABILITY ESSENTIAL FOR DEVELOPMENT OF NEW COUNTRIES IN SOUTHEAST ASIA BY LEE KUAN YEW",
+      "event_date": "1973-04-02",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7337b83e-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730402.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "8ff19a3df4c1cd296b6166e450162bb6e81d8e121fc9c16e29b5457c063a85df",
+      "pdf_bytes": 190059,
+      "pdf_pages": 34,
+      "pages_sha256": "064a8a26ef12f139215cb76367a3eee449943b6aa72c5cd13e41c983596e55b1",
+      "extracted_characters": 44648,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": []
+    },
+    {
+      "record_id": "73c1f5f9-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER LEE KUAN YEW AT THE LUNCH HOSTED BY THE FOUR MAJOR KOREAN BUSINESS ASSOCIATIONS IN SEOUL ON 27 JUN 86",
+      "event_date": "1986-06-27",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73c1f5f9-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19860627.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "91c60b66e4e1a4893812b1508cf4cbc9284b8f390324265cf3035456f0ea8756",
+      "pdf_bytes": 58786,
+      "pdf_pages": 11,
+      "pages_sha256": "1925a145c7415b4869a7bd1f998f95722d6e07249e353b419eec37ac869bb8ed",
+      "extracted_characters": 12577,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1986-06-27"
+      ]
+    },
+    {
+      "record_id": "74312eb0-115d-11e3-83d5-0050568939ad",
+      "title": "KEYNOTE ADDRESS BY SENIOR MINISTER, MR LEE KUAN YEW AT THE 10TH ANNIVERSARY DINNER OF THE SINGAPORE INTERNATIONAL MONETARY EXCHANGE (SIMEX) AT THE WESTIN PLAZA ON SATURDAY, 24 SEPTEMBER 1994",
+      "event_date": "1994-09-24",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/74312eb0-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19940924.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "418a47fd17ac37847c6ff715e96d56a1701dd4a451bd1ffc1e9c8bfa1db910e6",
+      "pdf_bytes": 72695,
+      "pdf_pages": 15,
+      "pages_sha256": "acbb518284eea66421c55a2996b36d20d3fa9d123dd6685e95bfd936aa43bf90",
+      "extracted_characters": 16363,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1994-09-24"
+      ]
+    },
+    {
+      "record_id": "73fad747-115d-11e3-83d5-0050568939ad",
+      "title": "MESSAGE FROM THE PRIME MINISTER, MR. LEE KUAN YEW TO THE SINGAPORE TRACTION COMPANY EMPLOYEES' UNION AT ITS GENERAL MEETING AT 7 P.M. ON DECEMBER, 15, 1959",
+      "event_date": "1959-12-15",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73fad747-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19591215.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "253d3f65624d46e655a33e27a6ffcc8a43e67061fa1caaac5ca526566c70e3a4",
+      "pdf_bytes": 34052,
+      "pdf_pages": 4,
+      "pages_sha256": "b01b95eaabe5a552883430ede58959bdd169ff9885ba6ba24c40953a9554a91d",
+      "extracted_characters": 4472,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1959-12-15"
+      ]
+    },
+    {
+      "record_id": "73aa4acf-115d-11e3-83d5-0050568939ad",
+      "title": "TEXT OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE COMMONWEALTH PRIME MINISTERS' CONFERENCE, 9TH PLENARY MEETING, AT 12.35 P.M., MONDAY, JANUARY 13, 1969, ON WORLD ECONOMIC SITUATION AND TRENDS",
+      "event_date": "1969-01-13",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73aa4acf-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19690113.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "fc85c5146a1ef5da12be9e05a54c976891c1aa8b5f978e22ae58f85fe418a3e9",
+      "pdf_bytes": 66964,
+      "pdf_pages": 17,
+      "pages_sha256": "499a7d3abe3c0619e79ab1b8e4347d8f301ceb60c0b920a1f6b1749d3f86a580",
+      "extracted_characters": 20431,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1969-01-13"
+      ]
+    },
+    {
+      "record_id": "735a821a-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF A DISCUSSION, CHAIRED BY ROBIN DAY, WITH 4 COMMONWEALTH LEADERS (PRESIDENT OF BOTSWANA SIR SERETSE KHAMA, PRIME MINISTER OF SINGAPORE LEE KUAN YEW, PRIME MINISTER OF NEW ZEALAND NORMAN KIRK,, PRIME MINISTER OF JAMAICA MICHAEL MANLEY), RECORDED IN OTTAWA ON 8TH AUGUST, 1973, AND BROADCAST IN BBC \"MIDWEEK\" PROGRAMME",
+      "event_date": "1973-08-08",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/735a821a-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730808b.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "2dd0a969c524750da716ce2969989cdd93aee70bda91f574e01631a257a8c2f6",
+      "pdf_bytes": 77946,
+      "pdf_pages": 24,
+      "pages_sha256": "a83126deac5a52d7551e850555f02a56f2cd963862755cb8d11deda013150eeb",
+      "extracted_characters": 20574,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1973-08-08"
+      ]
+    },
+    {
+      "record_id": "73edea40-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER, MR LEE KUAN YEW AT A DINNER HOSTED BY THE MINISTER OF FOREIGN AFFAIRS OF BRUNEI DARUSSALAM ON WEDNESDAY, 20 AUGUST 1986",
+      "event_date": "1986-08-20",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73edea40-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19860820.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "cb201e0c9f1b7d0b3a719fcfcdbc8d56fbf1aefc382123aefef98f47db608d8a",
+      "pdf_bytes": 36260,
+      "pdf_pages": 2,
+      "pages_sha256": "79b2aa4f3e4cc55ca7bc67b34fb21b218dab394e5bc2373ff7f909c46b2bf4e0",
+      "extracted_characters": 2007,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1986-08-20"
+      ]
+    },
+    {
+      "record_id": "743163cd-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY SENIOR MINISTER LEE KUAN YEW, AT THE INAUGURATION OF THE INTERNATIONAL CONFUCIANISM ASSOCIATION, AT BEIJING ON 5 OCTOBER 1994",
+      "event_date": "1994-10-05",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/743163cd-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19941005b.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "a310dc7f44762533fe62b6193eeded4f8340f5f746f798d3e9f2c9c59ba8b345",
+      "pdf_bytes": 45931,
+      "pdf_pages": 7,
+      "pages_sha256": "49ce7cb955b5f4aa5a2745fd9360407641e80edffbff4d3dc60308190595fd73",
+      "extracted_characters": 7832,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1994-10-05"
+      ]
+    },
+    {
+      "record_id": "73b74856-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR LEE KUAN YEW AT THE ECONOMICS SOCIETY OF NANYANG UNIVERSITY ON DECEMBER 12, 1969",
+      "event_date": "1969-12-12",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73b74856-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19691212.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "education",
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "bd0677b2633e81553f870594585d8e4f9558cb88fb7ec8128b3fef3a4b5cae41",
+      "pdf_bytes": 48712,
+      "pdf_pages": 10,
+      "pages_sha256": "aee9161fc4fa05c99bfb76997f517070191a10f39376422752bc6adc1474e07f",
+      "extracted_characters": 11286,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1969-12-12"
+      ]
+    },
+    {
+      "record_id": "735b3a96-115d-11e3-83d5-0050568939ad",
+      "title": "CLOSING ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE FINANCIAL TIMES CONFERENCE \"BUSINESS OPPORTUNITIES IN THE PACIFIC BASIN\" -- SHANGRI-LA HOTEL, THURSDAY 4 OCTOBER 1973",
+      "event_date": "1973-10-04",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/735b3a96-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19731004.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "b462b266fe5aa678c9b0330e184d6702c8afb53f5a32b0b0d5fd58bddc778b00",
+      "pdf_bytes": 103920,
+      "pdf_pages": 25,
+      "pages_sha256": "5aa13696d8847319fd03eae9375b28d3df210c1b59512d3db62779c3c7a33b89",
+      "extracted_characters": 22548,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1973-10-04"
+      ]
+    },
+    {
+      "record_id": "73f7b89d-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE LUNCHEON HOSTED BY MAJOR JAPANESE ECONOMIC ORGANISATIONS IN TOKYO ON 17 OCTOBER 1986",
+      "event_date": "1986-10-17",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73f7b89d-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19861017.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "5fefd2e4bc0a3d75e5e946bf03f46c1ac745e8c84bace8fb2323166ea6d72289",
+      "pdf_bytes": 41248,
+      "pdf_pages": 4,
+      "pages_sha256": "a697b571928a1ac12e28741283dc669f2ee72820a2a7fc7bf93bdb23869c2901",
+      "extracted_characters": 4048,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1986-10-17"
+      ]
+    },
+    {
+      "record_id": "743213b6-115d-11e3-83d5-0050568939ad",
+      "title": "SPEECH BY MR. LEE KUAN YEW, SENIOR MINISTER AT GRAND OPENING OF THE SINGAPORE INTERNATIONAL CONVENTION AND EXHIBITION CENTRE ON 30 AUGUST 1995",
+      "event_date": "1995-08-30",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/743213b6-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19950830.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "cb0e311f470040ff49a4b2ff280dd4aae177559635db3faef3821f1cd17056c2",
+      "pdf_bytes": 40029,
+      "pdf_pages": 4,
+      "pages_sha256": "5fef555a4778e665752cde7ab2283950d7cbd2d259a53f250dde1797c4901831",
+      "extracted_characters": 3985,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1995-08-30"
+      ]
+    },
+    {
+      "record_id": "74333263-115d-11e3-83d5-0050568939ad",
+      "title": "TRANSCRIPT OF SPEECHES MADE AT A RECEPTION GIVEN BY THE PRIME MINISTER, MR. LEE KUAN YEW, IN HONOUR OF THE TRADE UNION DELEGATES FROM AFRO-ASIA, YUGOSLAVIA AND MALTA, AT SRI TEMASEK, OCTOBER, 21, 1965",
+      "event_date": "1965-10-21",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/74333263-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651021.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "economics",
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "2a11d5d57564585596f57d8d4f155cd5b92b921f11e3d9a7f95d99a01ae22e08",
+      "pdf_bytes": 62145,
+      "pdf_pages": 15,
+      "pages_sha256": "45ccc072fa04fe7008765d41b79e5554e8469238a94ed72ceaef785847051ef9",
+      "extracted_characters": 16291,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1965-10-21"
+      ]
+    },
+    {
+      "record_id": "7383ee46-115d-11e3-83d5-0050568939ad",
+      "title": "ADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE ANNUAL SCIENTIFIC MEETING OF THE ROYAL AUSTRALASIAN COLLEGE OF PHYSICIANS AT SHANGRI-LA HOTEL, SUNDAY 3 MARCH, 1974",
+      "event_date": "1974-03-03",
+      "publication_date": null,
+      "record_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7383ee46-115d-11e3-83d5-0050568939ad",
+      "pdf_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19740303.pdf",
+      "access_date": "2026-12-04",
+      "title_topic_hints": [
+        "geopolitics"
+      ],
+      "status": "extracted-awaiting-review",
+      "approved_for_serving": false,
+      "download": "cached",
+      "pdf_sha256": "efd4824514b69629176a6dc63910e957b4325350472e9eb3d6a4dd9350e41f5b",
+      "pdf_bytes": 48157,
+      "pdf_pages": 8,
+      "pages_sha256": "2a074cca95ee56d00dc61913e9320dbc6644ffa0b1e123947143359857d12346",
+      "extracted_characters": 10389,
+      "extraction_method": "pypdf 7.2.0; no OCR or wording correction",
+      "observed_header_dates": [
+        "1974-03-03"
+      ]
+    }
+  ]
+}

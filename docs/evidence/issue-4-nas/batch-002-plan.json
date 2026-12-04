@@ -1,0 +1,2648 @@
+{
+  "access_date": "2026-12-04",
+  "sources": [
+    {
+      "record_id": "73ce4867-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "4c345293113c8360b4b4311d4e4db13636642025edcc6fa4cd4a91c2d6e3e1c2",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-10-29 historical speech-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 230,
+              "end": 796
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74361ca6-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "45853535758299c94930da9b73928feafa21d95e557a80cdc46669f720bff988",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1967-04-10 historical speech-transcript as archived by NAS. 1967 leadership-selection argument. Rhodes scholar statements are dated claims, not assertions about later leaders. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "education"
+          ],
+          "review_notes": "1967 leadership-selection argument. Rhodes scholar statements are dated claims, not assertions about later leaders.",
+          "parts": [
+            {
+              "page": 6,
+              "start": 224,
+              "end": 815
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7415b6a8-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "97da9289fe3d128926bdf106d75eeac75d856b72bfa011e4c1bf67f5fe23973b",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1980-04-21 historical speech-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 589,
+              "end": 1101
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "785eb1c4-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "b399c26f47b4f8c83c7e94f80caabfaeedce86b545573cd708a9b6de5a3b2d84",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1990-05-18 historical speech-text as archived by NAS. 1990 response to the 1989 Eastern European/Soviet changes; the introductory referent is explicit in context. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "1990 response to the 1989 Eastern European/Soviet changes; the introductory referent is explicit in context.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 414,
+              "end": 864
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73ce85ee-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "d608bef8f93b5771ca4625d375efc72852fbcc1d88f06323ce7a818daf3ba753",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-11-16 historical speech-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 23,
+              "end": 1558
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73a54656-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "de0fbd72665680d3fb8ab4af4c689cbff66a6d3853dbf2390a30001d55e1d725",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1967-07-26 historical speech-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 972
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73341fe6-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "2a23b28e1d8517b891cf2e03470b13f118cf66671fed613906811fe436fd8289",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1971-01-14 historical speech-text as archived by NAS. 1971 Commonwealth aid/interests and cooperation; conditional donor-country argument retained. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "1971 Commonwealth aid/interests and cooperation; conditional donor-country argument retained.",
+          "parts": [
+            {
+              "page": 8,
+              "start": 247,
+              "end": 982
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7415d065-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "c9078de1d86371399a4b4abed82e29aae3ade30502d79060aae33527bb01e6f0",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1980-04-30 historical speech-excerpts as archived by NAS. 1980 edited extracts; agricultural comparisons are historical claims, not current statistics. Source type is speech-excerpts; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "1980 edited extracts; agricultural comparisons are historical claims, not current statistics. Source type is speech-excerpts; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 439,
+              "end": 1416
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7430618e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "db9fe080188f6b43345d2c28f8f7a8e4dc3e51e34b7ed5014a47a0cd0a76f122",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1993-12-15 historical speech-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 218,
+              "end": 472
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "77d5c6c4-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "9529cc5b16109509f4f9db6a627d0f28950543f3ffbdec85d73e99e7c354b968",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2002-07-17 historical speech-text as archived by NAS. 2002 China competitor/partner argument and conditional future roles; all figures remain dated. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "2002 China competitor/partner argument and conditional future roles; all figures remain dated.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 37,
+              "end": 1981
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73d9b2df-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "77e1970155aa21fe77ef3530a381691294a863151c7e024222eebceb578674da",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1968-02-15 historical speech-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 7,
+              "start": 445,
+              "end": 1340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7334382f-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "3d8904c28f509ad22f0a02d185ebdb044525b850344eef7e40bfec28d56f1433",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1971-01-22 historical speech-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "education"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 9,
+              "start": 429,
+              "end": 1171
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73adfa4e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "4d5422ea2918a5e0539fa9109e38e24616c2370ada41d976edbed8aa267e7d6b",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1980-09-04 historical speech-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 356,
+              "end": 1184
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "743092fa-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "cc43f99a23c3eaf17cebb4ce074040cad8c54f08c00f5b5333aeea08e26a0775",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1994-04-14 historical speech-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 7,
+              "start": 266,
+              "end": 769
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "740726b8-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "46ba564c35782c2f13cd0a384ccb597b951935b94d14375bada6362028762093",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1968-04-24 historical speech-excerpts as archived by NAS. 1968 excerpted speech; preserve his proposed classifications and quoted-excerpt status. Source type is speech-excerpts; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "1968 excerpted speech; preserve his proposed classifications and quoted-excerpt status. Source type is speech-excerpts; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 209,
+              "end": 790
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73379c07-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "f1af9cf69de6dcb9840fbf9b9ca12329f833a3ea6036ee1e8583fc40f3d2ed36",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1973-04-01 historical lecture-text as archived by NAS. English passage, source heading, event context, attribution and complete boundaries inspected. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "governance"
+          ],
+          "review_notes": "English passage, source heading, event context, attribution and complete boundaries inspected.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 488
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7430ad90-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "8fa263a5f6ad1c5dec02c6e8b18f17d100e5e16962484ceb5bb2915844bcfdc3",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1994-04-18 historical speech-text as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions.",
+          "parts": [
+            {
+              "page": 16,
+              "start": 24,
+              "end": 837
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cce757-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "c0096b793c50f031fd35ee06edc02d18abc80c15057b4be83bc27a08cf37f1f6",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-06-21 historical speech-text as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 302,
+              "end": 764
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "742fcef9-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "b2852ab42824e4256b04f09f65b04717940173e4e2038402e803b7591ed1df40",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1968-09-23 historical speech-text as archived by NAS. 1968 historical comparisons of transitions of power; not a timeless statement or a policy endorsement. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "1968 historical comparisons of transitions of power; not a timeless statement or a policy endorsement.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 227,
+              "end": 920
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "735a50b6-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "61522fab06e2af4112d47b6a6e2a2c12bf191f9faf716f3da0ad9fde0e1199fe",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1973-08-03 historical speech-excerpts as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. Source type is speech-excerpts; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "geopolitics",
+            "resilience"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. Source type is speech-excerpts; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article.",
+          "parts": [
+            {
+              "page": 8,
+              "start": 529,
+              "end": 1288
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7380ba4c-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "9db34b60b97b59ef1ec814e6d326d659e7cf8a792cf877e5e9b586b5b2cb2a49",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1981-10-01 historical speech-text as archived by NAS. 1981 counterfactual argument on Vietnam, Kampuchea and Soviet commitments; preserve conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "1981 counterfactual argument on Vietnam, Kampuchea and Soviet commitments; preserve conditions.",
+          "parts": [
+            {
+              "page": 4,
+              "start": 24,
+              "end": 696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7404f24e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "fb87e75adfd68317cb2d44f541a8847a5d9c954990477829b0e8153f3496a712",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1960-04-25 historical speech-text as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "education"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 368,
+              "end": 636
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7380dad8-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "e3eedbcce37b9156ad27e04b8c358a914dfcf15a47a26dbc6c9c17da07306311",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1981-10-01 historical extempore-remarks as archived by NAS. 1981 extempore retrospective about changing views; a speech, not a memoir excerpt. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "1981 extempore retrospective about changing views; a speech, not a memoir excerpt.",
+          "parts": [
+            {
+              "page": 4,
+              "start": 403,
+              "end": 1189
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "743178fa-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "4713666b4055ec566b432bf6655c63fea6570ba4d232a45f0e63abb787c2429a",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1994-10-13 historical speech-text as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 494
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "774cc363-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "5f91a60582025e5d1f11a3593094563c4a2d0792acadf180e9839c38865e9e43",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "2003-04-25 historical speech-text as archived by NAS. April 2003 account of SARS, recession and geopolitical shocks; all figures and future assertions are historical. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "resilience",
+            "economics"
+          ],
+          "review_notes": "April 2003 account of SARS, recession and geopolitical shocks; all figures and future assertions are historical.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 151,
+              "end": 1233
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cd0502-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "050019b14d80000317374076817d6a170e82b0be3cb9cbd1d61b671bc19a8f10",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-07-25 historical speech-text as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "education"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 629,
+              "end": 1208
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7405883f-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "5e6cbb972726d4d49f1a955d1953e14e848220b8c8248bd0cb739a1dbc4780a5",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1960-06-03 historical speech-text as archived by NAS. 1960 exhibition cooperation is the example; the following paragraph qualifies harmony when sharing the proceeds. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "1960 exhibition cooperation is the example; the following paragraph qualifies harmony when sharing the proceeds.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 574,
+              "end": 914
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73b1a5b2-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "1ca25b7e05b2f17c012e5fda6620d7fef1a8d355258abe67b6af8aa3b998fa7f",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1975-05-05 historical speech-text as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 315,
+              "end": 749
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7431bbde-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "adde8e5315d9c12770cf31c6e571b5209dd09fe1063775d27dc98f2c78a86496",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1995-03-08 historical speech-text as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 247,
+              "end": 1021
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cdb436-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "3b93ed6cc025359141be357b65d0c8ad4b4c5f8b1185c0e8d029e41661bce99e",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-09-16 historical speech-text as archived by NAS. 1959 conditional political analysis; retain its dated racial/political categories and uncertainty. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "1959 conditional political analysis; retain its dated racial/political categories and uncertainty.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 320,
+              "end": 1160
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "742deb99-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "0ee49e2dacd74bbe9ef731647644a04d54faf59f76f2ce5d4ff2a85b59342f6a",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1961-07-21 historical speech-text as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 282,
+              "end": 1118
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73c3c946-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "c28574230bc640f37cbac8161971bec20ca82f930868832b72a157b25ec04725",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1976-10-02 historical speech-text as archived by NAS. Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 516,
+              "end": 833
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74230feb-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "94601c27b977470cb2317e8e0ef37748e05bd576a46320ba5fd9f234302ba75d",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1984-11-15 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "resilience"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 154,
+              "end": 774
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "785ee7bc-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "59731c0ad020056b162fce71a1db513b62de4c206ed80db844570312504dcc28",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1995-05-19 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 17,
+              "start": 24,
+              "end": 762
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73ce0d1b-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "af0b0f7982fd553f02d2445f3ada08996b48abe28a71c715b237280076164bef",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-10-14 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 245,
+              "end": 897
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "742e17d3-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "2ffd3d229293475a507afdb093d58b6b619b16d8ee4ba75a79451d537534f415",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1961-08-05 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "family"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 188,
+              "end": 625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fb7e1f-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "899c82cd6210e422887fa213d0bcfae151048138f0b72b57f90d90a96d9a25c2",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1977-05-05 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 148,
+              "end": 958
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "741c4bc2-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "222ef4a47c44b14289052f08cb7ddb1e548fcae93cfdf84cb3998ca547c7a545",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1987-10-13 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 10,
+              "start": 59,
+              "end": 986
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cfb348-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "8a50821c2ea443ed7717fb0c7f86511db25c9828985fa82e5fc7bc7b15d93ac6",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1990-05-16 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 638,
+              "end": 1227
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73ce27d1-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "9257750484ba1cc5ab6808f36b23fdcccb31c64d317524f6c4bcd57f3571481a",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-10-28 historical speech-text as archived by NAS. 1959 comparison of established-university reputation with Nanyang recognition; not a current ranking. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "1959 comparison of established-university reputation with Nanyang recognition; not a current ranking.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 371,
+              "end": 1359
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fc3e07-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "d752fe509d15dcc5bb5c712308876a9f7299e7e166c29397f021b0f5302d8668",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1977-06-08 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 180,
+              "end": 1253
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "741cab38-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "7d2b3b06757f13adce4cea7d50df5659c812473122eec29cf435887d294ad84b",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1987-11-11 historical speech-text as archived by NAS. 1987 expectation about 21st-century development, not a later measured outcome; table data not independently used. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "education"
+          ],
+          "review_notes": "1987 expectation about 21st-century development, not a later measured outcome; table data not independently used.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 126,
+              "end": 777
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cff4cd-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "eb7f8e0f42232f6391a5f523d0f6f06d933956fdda0a55bcb18bee33d70be7ef",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1990-05-21 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 487,
+              "end": 1047
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73ce6571-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "168181d42fb651bb63e3c6cb454b3576e8d7bffaece00169da54708dc34317d9",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-11-14 historical speech-text as archived by NAS. Prepared 1959 law-society speech marked check against delivery; historical interpretation remains attributed. The prepared text is marked check against delivery, not a certified as-delivered transcript. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "Prepared 1959 law-society speech marked check against delivery; historical interpretation remains attributed. The prepared text is marked check against delivery, not a certified as-delivered transcript.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 257,
+              "end": 648
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73a9a706-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "e5c45139dbc98c1b0657eaacc81cfbef48ae5e7bee4fea6dbb204e7a5bb680e3",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1962-06-19 historical speech-text as archived by NAS. 1962 political merger metaphor responding to David Marshall; not literal marriage/family advice. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "1962 political merger metaphor responding to David Marshall; not literal marriage/family advice.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 23,
+              "end": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fc5a9e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "b0b699b1a64a2e9079e4456f221a665be77b9c9dc77350dd430dfc6e6d7001e4",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1977-06-27 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 247,
+              "end": 760
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7426319f-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "32f3dc3314e2371af620e144bc9b441da01a9e6e40b3edb24fbd46db51d06b30",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1988-07-11 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "economics",
+            "resilience"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 7,
+              "start": 343,
+              "end": 913
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73d037b5-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "e703747eb08edd07f4df97531b59b83ea9086f5a47b27694b3b8ed0753a41bc8",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1990-06-01 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 7,
+              "start": 24,
+              "end": 678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73dbbcc3-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "e7650fa3951855b02ac37962e0e04c2e03eedd1a10e4b80154045d8ce4279075",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1963-02-10 historical speech-text as archived by NAS. 1963 population-policy speech marked check against delivery; dated gender/cultural generalisations remain attributed views, not universal facts or personal advice. The prepared text is marked check against delivery, not a certified as-delivered transcript. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "family",
+            "economics"
+          ],
+          "review_notes": "1963 population-policy speech marked check against delivery; dated gender/cultural generalisations remain attributed views, not universal facts or personal advice. The prepared text is marked check against delivery, not a certified as-delivered transcript.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 136,
+              "end": 863
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fce83e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "a104256612979e10e1782cfe0b8600180afffb6dfaa01dc4ced7de09f9e866ae",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1977-08-04 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 172,
+              "end": 589
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73a02ad4-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "c4214ad4e21e99e5c67e0530d10c6f7e1cd416e1bd14e6a099422adad80d5a9b",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1989-10-12 historical speech-text as archived by NAS. 1989 retrospective union/political argument; not an independently established general verdict on every system. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "1989 retrospective union/political argument; not an independently established general verdict on every system.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 341
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73d08796-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "bdfb01d352c1f500aae6958a981951394565c2c13c01beb94a22a73faa9a222d",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1990-06-02 historical speech-text as archived by NAS. June 1990 expectations for German reunification, not a later factual measurement. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "June 1990 expectations for German reunification, not a later factual measurement.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 572
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cc9519-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "6f0d5fe2ee01cb3c8f9d94c084cb8699dbd632ca55d1434d538d4b3f525b7045",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-01-17 historical comments-on-report as archived by NAS. Comments on Mr Lyle’s report, not relabelled as a speech/interview or authored periodical article. Source type is comments-on-report; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Comments on Mr Lyle’s report, not relabelled as a speech/interview or authored periodical article. Source type is comments-on-report; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 86,
+              "end": 463
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "737e6267-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "98969bc9706888dfcb40e2aabccf723bc66c065d0528b4463dd8b52865eab351",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1964-07-13 historical speech-text as archived by NAS. 1964 forecasts and conditional security argument, not established later events. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "1964 forecasts and conditional security argument, not established later events.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 860,
+              "end": 1397
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fd02eb-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "227921c1dcc0ee0e7851f70e5f570c7ec5b4a4dcf897fb39d6e5f515a4bcff6f",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1977-08-05 historical speech-text as archived by NAS. Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 182,
+              "end": 585
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73c61339-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "f7e63351dc516e337559526c26c98ff50d69cfe72892410c4e9cc5817bc5d763",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1989-12-26 historical speech-text as archived by NAS. 1989 bilingualism/cultural-identity argument with explicit exemptions; not universal advice to every family. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "1989 bilingualism/cultural-identity argument with explicit exemptions; not universal advice to every family.",
+          "parts": [
+            {
+              "page": 6,
+              "start": 307,
+              "end": 913
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fe3862-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "f4ac7024277481bc832b152d4f94bb28c31f0fb5c7084fc9eb61b3b9215a5564",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1990-10-15 historical speech-text as archived by NAS. 1990 media/Tiananmen interpretation, attributed to Lee rather than asserted as independently proven causality. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "1990 media/Tiananmen interpretation, attributed to Lee rather than asserted as independently proven causality.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 727,
+              "end": 1534
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cccb35-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "0d5bf9dc537a6061aa4d465e78f3b7071a77db669404996798f69445166dfb28",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-06-05 historical speech-text as archived by NAS. Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 160,
+              "end": 799
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "72ff5f89-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "8edd6898678785aef604e0010c1ee8e79c741b757fc964e2f2548a1694ea403e",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1964-11-20 historical speech-text as archived by NAS. Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions.",
+          "parts": [
+            {
+              "page": 6,
+              "start": 163,
+              "end": 820
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74271594-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "939ae4dfae6d025708ff83e05abd9ed0d25ab332c267f47c51af8a2d343867f4",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1977-12-23 historical speech-text as archived by NAS. Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 24,
+              "end": 899
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7415ff2b-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "9f88d773a6eefb389370e799bd891dc3da0e7c215286726f17c5b65ba577975c",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1980-05-20 historical speech-excerpts as archived by NAS. Edited excerpts about the 1980 university merger and manpower priorities; not current course advice. Source type is speech-excerpts; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Edited excerpts about the 1980 university merger and manpower priorities; not current course advice. Source type is speech-excerpts; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 721,
+              "end": 1116
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fe558e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "0ce1120c0551e3beb03d0d7d3e048de8ac6ee3133932a0c9f9d6b33cfe9a1696",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1990-10-26 historical speech-text as archived by NAS. 1990 conditional predictions for Eastern Europe; no claim that subsequent events proved them. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "1990 conditional predictions for Eastern Europe; no claim that subsequent events proved them.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 579,
+              "end": 1270
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "739bd11d-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "ba2866cc6be3a2c2cbc68018da3d34fd9a40a246501db2e73ca5567966442191",
+      "author": "Scriptwriter not identified; script read by Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew (reader of a script about his ministers)",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew (reader of a script about his ministers)",
+          "context": "1959-06-14 historical film-script-read-out as archived by NAS. Film script read by Lee about his ministers; scriptwriter not identified. Do not relabel it as a Lee-authored article. Source type is film-script-read-out; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Film script read by Lee about his ministers; scriptwriter not identified. Do not relabel it as a Lee-authored article. Source type is film-script-read-out; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 23,
+              "end": 608
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "72ff777c-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "7b5bf48ad216c038e2bb23bc3f2316210a32e6c2ea852a82d5f06f7a386d85c1",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1964-12-30 historical speech-text as archived by NAS. Tax capacity-to-pay argument. Event date is NAS metadata; the inspected heading does not print a full day/month/year. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Tax capacity-to-pay argument. Event date is NAS metadata; the inspected heading does not print a full day/month/year.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 546,
+              "end": 1159
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73e957bf-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "94f79eae1cb1188d50ec07f175509a4ca3dfe8303ab37e47d379bbba9ec0b7a7",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1978-05-31 historical speech-text as archived by NAS. Hypothetical Japanese working-language comparison is an illustration, not an actual Singapore policy. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "Hypothetical Japanese working-language comparison is an illustration, not an actual Singapore policy.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 24,
+              "end": 953
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fea952-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "6f20bad188f151820c449220e70dadcf630b8e4915a72d18638b9262180cc8ee",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1991-02-17 historical speech-text as archived by NAS. 1991 reflection on generations and change after 1965; do not treat cultural characterisations as timeless facts. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "1991 reflection on generations and change after 1965; do not treat cultural characterisations as timeless facts.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 509,
+              "end": 1050
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cd25d9-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "a085b041080c3dfef27b74652a7c06195737bb4573f80f15e1a458e5472f41d0",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-08-08 historical speech-text as archived by NAS. The Chamber president’s proposals remain reported remarks; Lee’s scheduling condition and intergovernmental cooperation are distinct. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "The Chamber president’s proposals remain reported remarks; Lee’s scheduling condition and intergovernmental cooperation are distinct.",
+          "parts": [
+            {
+              "page": 4,
+              "start": 23,
+              "end": 1062
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "731e5432-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "e6a7d5e6211d988a1facc7a5761ee2654e31f50d2f033741c9aee5778fcb9578",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1965-03-24 historical speech-text as archived by NAS. Closing of Lee’s 1965 speech, preserving the uncertainty of future peace; chairman introduction is outside the selection. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "resilience"
+          ],
+          "review_notes": "Closing of Lee’s 1965 speech, preserving the uncertainty of future peace; chairman introduction is outside the selection.",
+          "parts": [
+            {
+              "page": 11,
+              "start": 25,
+              "end": 1719
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "732a11b8-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "bd839e457230289f52867ee6c17a41f539dd76d426d9c4b8425ca894c794a6de",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1979-08-01 historical speech-text as archived by NAS. 1979 nuclear-balance argument includes a reported unnamed American’s answer; retain that attribution. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "1979 nuclear-balance argument includes a reported unnamed American’s answer; retain that attribution.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 119,
+              "end": 1349
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7381388e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "5d34d54bf271a2b5710364e00abbc1f4d0945aa18f2fe0ac4cecb1f15a779078",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1981-10-23 historical speech-text as archived by NAS. 1981 parliamentary speech recalls 1951–52 events; not a memoir excerpt, and historical arrest/political descriptions remain attributed. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "1981 parliamentary speech recalls 1951–52 events; not a memoir excerpt, and historical arrest/political descriptions remain attributed.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 224,
+              "end": 848
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fec66c-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "14147dcfed4ef8ddbee1235af19d20efa20368c61c466d3a5fc71ab90719378f",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1991-02-21 historical speech-text as archived by NAS. 1991 reported readership research and a conditional newspaper proposal; not current readership data. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "1991 reported readership research and a conditional newspaper proposal; not current readership data.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 403,
+              "end": 945
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73a472e5-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "9c09a33fa23bcc635c8ba2300c6065ada9482b59a2b1c87e9080ce37b4367d35",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-02-07 historical speech-text as archived by NAS. 1966 teacher/student figures are attributed to the named 1964–65 yearbook, not independently verified current figures. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education"
+          ],
+          "review_notes": "1966 teacher/student figures are attributed to the named 1964–65 yearbook, not independently verified current figures.",
+          "parts": [
+            {
+              "page": 7,
+              "start": 855,
+              "end": 1239
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73eae9bf-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "000e0e56b5375b2d2eea81e77eccb79183641e72ffe8ca0c15ae7572da5258c8",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1982-06-14 historical speech-text as archived by NAS. Source heading and full English paragraph inspected with adjoining extraction context; retain dated attribution and qualifications. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "resilience"
+          ],
+          "review_notes": "Source heading and full English paragraph inspected with adjoining extraction context; retain dated attribution and qualifications.",
+          "parts": [
+            {
+              "page": 8,
+              "start": 220,
+              "end": 509
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "740793fb-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "01ff129d4d1735ce910110a888198038d2a50716d22af73e9bd49d7df516de9b",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1991-08-10 historical speech-text as archived by NAS. 1991 interpretation of information flows into China; visitors and technological claims remain dated. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "1991 interpretation of information flows into China; visitors and technological claims remain dated.",
+          "parts": [
+            {
+              "page": 4,
+              "start": 337,
+              "end": 880
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cd79c1-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "065f18dead0cae9ef335521d8703f811540f24484950db3450403a44ab90eb7e",
+      "author": "Archive precis writer not identified; attributed speech by Lee Kuan Yew",
+      "speaker": "Lee Kuan Yew as represented in an archival speech precis",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew as represented in an archival speech precis",
+          "context": "1959-09-01 historical speech-precis as archived by NAS. Archive explicitly labels this a precis of a speech; recorder unspecified. Do not present its wording as a certified verbatim transcript. Source type is speech-precis; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Archive explicitly labels this a precis of a speech; recorder unspecified. Do not present its wording as a certified verbatim transcript. Source type is speech-precis; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 130,
+              "end": 765
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73d5131e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "ac28fe636f72424466a4d694b0e2d270be690ffccd73abf8c68f9106ea05b211",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-04-27 historical speech-text as archived by NAS. 1966 education/human-resources argument includes family environment; training-age claims remain historical. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "family"
+          ],
+          "review_notes": "1966 education/human-resources argument includes family environment; training-age claims remain historical.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 23,
+              "end": 820
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73f41b93-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "dc7616b78cfd600a590af5c8fe220bc00130da5a2cc3c243eca4bacb81fe9cc0",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1982-11-01 historical speech-text as archived by NAS. Source heading and full English paragraph inspected with adjoining extraction context; retain dated attribution and qualifications. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Source heading and full English paragraph inspected with adjoining extraction context; retain dated attribution and qualifications.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 692,
+              "end": 962
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7408070c-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "6d570874eeea1339222c009c4a45512387b3e9948f70a891974c410cd8738505",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1991-11-04 historical speech-text as archived by NAS. 1991 explains a change from earlier school-control policy; preserve the earlier period versus the new approach. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "1991 explains a change from earlier school-control policy; preserve the earlier period versus the new approach.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 440,
+              "end": 1422
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cdd08e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "d55d65998b8c80f3bc806038fcb26da29ff4017f57a4fc64625c8a8f3134a82e",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-09-17 historical speech-text as archived by NAS. 1959 statement of religious coexistence; next paragraph makes continuation conditional. Do not treat it as a timeless factual guarantee. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "1959 statement of religious coexistence; next paragraph makes continuation conditional. Do not treat it as a timeless factual guarantee.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 266,
+              "end": 582
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73d6fe34-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "7a3b0ddeea966992cbcb607063d23d810a172caea619cfb8b5c05b8592f6149a",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-08-27 historical speech-text as archived by NAS. 1966 discussion of professional/administrative leadership; avoid detaching the colloquial gynaecologist example as biographical advice. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "governance"
+          ],
+          "review_notes": "1966 discussion of professional/administrative leadership; avoid detaching the colloquial gynaecologist example as biographical advice.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 23,
+              "end": 422
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "78567737-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "379c6ee8a4210b89adcf95afb8bd5ddec7067407b1c2b69c3285a7d1275f7fe2",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1983-11-01 historical speech-text as archived by NAS. 1983 productivity programme names and management recommendations are historical, not current scheme availability. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "education"
+          ],
+          "review_notes": "1983 productivity programme names and management recommendations are historical, not current scheme availability.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 264,
+              "end": 1169
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cdf11b-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "9642cb8b195bec8c7226d8deb3b83b7f739acaf7e4747358d16fdf6d1b1ee473",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-09-26 historical speech-text as archived by NAS. Source heading and full English paragraph inspected with adjoining extraction context; retain dated attribution and qualifications. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Source heading and full English paragraph inspected with adjoining extraction context; retain dated attribution and qualifications.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 429
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "740cdb2d-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "00f498f2b73f74ec2a0529a6862e79994a0989e76d462e89c790a2aeb2c6e3ed",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-09-24 historical speech-text as archived by NAS. 1966 concern about renewing political/union leadership, not an endorsement of every person in the movement. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "1966 concern about renewing political/union leadership, not an endorsement of every person in the movement.",
+          "parts": [
+            {
+              "page": 4,
+              "start": 216,
+              "end": 615
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7417fbea-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "38da218785ca937d5feeee5d10ea5915b4d609651d58f219d65717a06d6e76b3",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1983-12-20 historical parliamentary-tribute as archived by NAS. 1983 tribute is about Hon Sui Sen. All degrees, birthplace and career details in this passage belong to Hon, not Lee; not a memoir excerpt. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "education"
+          ],
+          "review_notes": "1983 tribute is about Hon Sui Sen. All degrees, birthplace and career details in this passage belong to Hon, not Lee; not a memoir excerpt.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 412,
+              "end": 1543
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7408cfe1-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "48d5ba48a96bbfc23a9f843bef3197e86bd802e02c52b0c205493395a21174dd",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1992-11-18 historical speech-text as archived by NAS. 1992 assessment of Philippine institutions contains clearly attributed Economist/JETRO/Nomura material; not current national-economic advice. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "1992 assessment of Philippine institutions contains clearly attributed Economist/JETRO/Nomura material; not current national-economic advice.",
+          "parts": [
+            {
+              "page": 14,
+              "start": 24,
+              "end": 750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cea121-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "4b8ae3656f9f2b76920946df8738cc6a73f4ecfa8359cf914dbfd55b787069fa",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-12-03 historical speech-text as archived by NAS. Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions. The prepared text is marked check against delivery, not a certified as-delivered transcript. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions. The prepared text is marked check against delivery, not a certified as-delivered transcript.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 230,
+              "end": 739
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "740d2959-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "90a23dbf1bed86aebe4f7858157d61cc57a989629e1110338411d7fc6641d6f9",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-10-09 historical speech-text as archived by NAS. Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics"
+          ],
+          "review_notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions.",
+          "parts": [
+            {
+              "page": 14,
+              "start": 1063,
+              "end": 1447
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7429141f-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "475ad5c1d611c47908efe0806d17b936d4d0a727bf90f815572bfaabed7aa0a4",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1993-11-08 historical speech-text as archived by NAS. 1993 population-policy views and historical medical proposals/statistics are recorded statements, not present-day medical advice or verified current guidance. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "family",
+            "education",
+            "economics"
+          ],
+          "review_notes": "1993 population-policy views and historical medical proposals/statistics are recorded statements, not present-day medical advice or verified current guidance.",
+          "parts": [
+            {
+              "page": 12,
+              "start": 500,
+              "end": 1361
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73cec0bb-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "99e5389ce2da69f9b296eff5de9e514376b38663e678929dc6dab2bb90cb2ce6",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-12-03 historical speech-text as archived by NAS. Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 24,
+              "end": 553
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "740d9806-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "80619a62965d6be37503c03a79a7fee253c0bccd4da04a0a4708e73b3247f472",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-11-20 historical speech-text as archived by NAS. Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "family"
+          ],
+          "review_notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 23,
+              "end": 897
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7332aa57-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "20205df7a4db099f434f2c47cec809da21c5b4725ac6357e8183608d700d63a9",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1970-09-28 historical speech-transcript as archived by NAS. Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "education",
+            "economics"
+          ],
+          "review_notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 631,
+              "end": 984
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "740dc3e1-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "a920d6f8ddc40fea5c78f2be8be70f2b7f71018041630c93e2dbdb9910d9ba1b",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1966-11-28 historical speech-text as archived by NAS. Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 176,
+              "end": 586
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "738fd26a-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "d6f30a32f46d464175e285b7daf6cff83e86acda411f4e1ac202928120b532df",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1985-08-30 historical speech-text as archived by NAS. Lee’s 1985 recollections are about Wee Kim Wee; career and personality descriptions belong to Wee, not Lee. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "Lee’s 1985 recollections are about Wee Kim Wee; career and personality descriptions belong to Wee, not Lee.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 863
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7430e021-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "64af620e9c2926388a2dc0d291a3f621b25f22a2069ebc913470efdd7a96baac",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1994-04-21 historical speech-text as archived by NAS. Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 491
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fab5fb-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "bd570fd783924ffa7ffe4d3b6f9e08eacc23a23fe5298bf521b6f20ba09664bc",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-12-09 historical speech-text as archived by NAS. 1959 aspiration toward Malayan culture and consciousness, not a timeless statement about current national identity. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "1959 aspiration toward Malayan culture and consciousness, not a timeless statement about current national identity.",
+          "parts": [
+            {
+              "page": 1,
+              "start": 225,
+              "end": 1101
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7390ba93-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "a94aff3b898f6fd0fe110658e8d82d9eb97dbd633451f024d02542f96702132a",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1985-11-08 historical speech-text as archived by NAS. Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics"
+          ],
+          "review_notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions.",
+          "parts": [
+            {
+              "page": 8,
+              "start": 252,
+              "end": 707
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7430faef-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "1140703f22776831d44510465de924489d3847d88f11faa7c27008dd06a6cbff",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1994-05-19 historical speech-text as archived by NAS. 1994 interpretation of US/China MFN policy and conditional liberalisation argument, not live foreign-policy reporting. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "1994 interpretation of US/China MFN policy and conditional liberalisation argument, not live foreign-policy reporting.",
+          "parts": [
+            {
+              "page": 5,
+              "start": 23,
+              "end": 535
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7337b83e-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "064a8a26ef12f139215cb76367a3eee449943b6aa72c5cd13e41c983596e55b1",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1973-04-02 historical lecture-text as archived by NAS. 1973 interpretation of Middle-East instability and a conditional Aswan-Dam counterfactual, not independently proved causality. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "1973 interpretation of Middle-East instability and a conditional Aswan-Dam counterfactual, not independently proved causality.",
+          "parts": [
+            {
+              "page": 4,
+              "start": 23,
+              "end": 1008
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "74312eb0-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "acbb518284eea66421c55a2996b36d20d3fa9d123dd6685e95bfd936aa43bf90",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1994-09-24 historical speech-text as archived by NAS. 1994 CPF/fund-management policy and training aspirations, not current investment or scheme advice. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "education"
+          ],
+          "review_notes": "1994 CPF/fund-management policy and training aspirations, not current investment or scheme advice.",
+          "parts": [
+            {
+              "page": 14,
+              "start": 541,
+              "end": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73fad747-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "b01b95eaabe5a552883430ede58959bdd169ff9885ba6ba24c40953a9554a91d",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1959-12-15 historical written-message as archived by NAS. 1959 message to the traction employees’ union; distinguish a written message from a delivered verbatim speech. Source type is written-message; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance"
+          ],
+          "review_notes": "1959 message to the traction employees’ union; distinguish a written message from a delivered verbatim speech. Source type is written-message; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 698,
+              "end": 1554
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73aa4acf-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "499a7d3abe3c0619e79ab1b8e4347d8f301ceb60c0b920a1f6b1749d3f86a580",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1969-01-13 historical speech-text as archived by NAS. Source heading and full English paragraph inspected with neighboring excerpts; retain historical attribution and qualifications. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "geopolitics"
+          ],
+          "review_notes": "Source heading and full English paragraph inspected with neighboring excerpts; retain historical attribution and qualifications.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 382,
+              "end": 1007
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "743163cd-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "49ce7cb955b5f4aa5a2745fd9360407641e80edffbff4d3dc60308190595fd73",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1994-10-05 historical speech-text as archived by NAS. 1994 Confucian-reciprocity argument and dated cultural generalisations; not a timeless empirical statement about all Chinese people. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "family",
+            "education"
+          ],
+          "review_notes": "1994 Confucian-reciprocity argument and dated cultural generalisations; not a timeless empirical statement about all Chinese people.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 618,
+              "end": 1329
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73b74856-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "aee9161fc4fa05c99bfb76997f517070191a10f39376422752bc6adc1474e07f",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1969-12-12 historical speech-text as archived by NAS. 1969 historical explanation of industrial development; comparisons and causality remain Lee’s dated argument. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "education"
+          ],
+          "review_notes": "1969 historical explanation of industrial development; comparisons and causality remain Lee’s dated argument.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 476,
+              "end": 1172
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "735b3a96-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "5aa13696d8847319fd03eae9375b28d3df210c1b59512d3db62779c3c7a33b89",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1973-10-04 historical speech-text as archived by NAS. Retains the American ambassador’s reported 13 September statement and Lee’s conditional inference. Event date is the October speech, not the ambassador’s remark. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "geopolitics",
+            "economics"
+          ],
+          "review_notes": "Retains the American ambassador’s reported 13 September statement and Lee’s conditional inference. Event date is the October speech, not the ambassador’s remark.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 641,
+              "end": 1262
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "73f7b89d-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "a697b571928a1ac12e28741283dc669f2ee72820a2a7fc7bf93bdb23869c2901",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1986-10-17 historical speech-text as archived by NAS. 1986 expectation of Japanese adjustment and ASEAN cooperation, not a verified later outcome. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "geopolitics"
+          ],
+          "review_notes": "1986 expectation of Japanese adjustment and ASEAN cooperation, not a verified later outcome.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 376,
+              "end": 710
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "743213b6-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "5fef555a4778e665752cde7ab2283950d7cbd2d259a53f250dde1797c4901831",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1995-08-30 historical speech-text as archived by NAS. 1995 report of Suntec investors’ reasons is attributed to them; the passage does not establish present investment conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "economics",
+            "governance"
+          ],
+          "review_notes": "1995 report of Suntec investors’ reasons is attributed to them; the passage does not establish present investment conditions.",
+          "parts": [
+            {
+              "page": 2,
+              "start": 23,
+              "end": 1048
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "7383ee46-115d-11e3-83d5-0050568939ad",
+      "pages_sha256": "2a074cca95ee56d00dc61913e9320dbc6644ffa0b1e123947143359857d12346",
+      "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+      "speaker": "Lee Kuan Yew",
+      "selections": [
+        {
+          "id": "reviewed-paragraph",
+          "speaker": "Lee Kuan Yew",
+          "context": "1974-03-03 historical speech-text as archived by NAS. 1974 conditional counterfactual about aid, education, food and population, not a verified effect or present humanitarian-policy advice. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+          "topics": [
+            "governance",
+            "economics"
+          ],
+          "review_notes": "1974 conditional counterfactual about aid, education, food and population, not a verified effect or present humanitarian-policy advice.",
+          "parts": [
+            {
+              "page": 3,
+              "start": 484,
+              "end": 1435
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

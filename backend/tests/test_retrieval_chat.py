@@ -22,7 +22,7 @@ def test_chat_ranks_real_cosine_evidence_and_maps_only_known_citations(monkeypat
             if request.url.path.endswith("/embeddings"):
                 assert payload["input"] == [question]
                 return httpx.Response(200, json={"data": [{"index": 0, "embedding": [2, 0, 0]}]})
-            evidence = json.loads(payload["messages"][1]["content"])
+            evidence = json.loads(payload["messages"][1]["content"].split("\n", 1)[1])
             assert evidence[0]["passage_id"] == "defence"
             assert evidence[0]["citation_id"] == "E1"
             assert "embolden an insurgency" in evidence[0]["text"]

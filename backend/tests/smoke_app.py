@@ -1,11 +1,16 @@
 """Local browser smoke provider. Never use as a deployment entrypoint."""
 import asyncio
 import json
+from pathlib import Path
 
 import httpx
 from fastapi.responses import JSONResponse
 
 from app import create_app
+
+artifact = json.loads((Path(__file__).resolve().parents[1] / "data/index.json").read_text())
+withdrawal_vector = next(vector for passage, vector in zip(artifact["passages"], artifact["vectors"], strict=True)
+                         if passage["source"]["id"] == "frus1964-68v26-d285" and "section 1" in passage["locators"][0])
 
 
 class SlowAnswer(httpx.AsyncByteStream):
@@ -18,8 +23,9 @@ class SlowAnswer(httpx.AsyncByteStream):
 
 def provider(request: httpx.Request) -> httpx.Response:
     if request.url.path.endswith("/embeddings"):
-        # Uses the actual initial artifact, but deliberately stubs query semantics for UI smoke.
-        return httpx.Response(200, json={"data": [{"index": 0, "embedding": [1.0] + [0.0] * 1535}]})
+        # Select the reviewed seed via its actual vector, independent of corpus
+        # size/embedding rebuilds. This stubs query semantics, not historical accuracy.
+        return httpx.Response(200, json={"data": [{"index": 0, "embedding": withdrawal_vector}]})
     question = json.loads(request.content)["messages"][-1]["content"]
     if question == "Trigger provider failure":
         return httpx.Response(402)

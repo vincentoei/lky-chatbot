@@ -1,0 +1,1171 @@
+[
+  {
+    "record_id": "73ce4867-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "74361ca6-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "education"
+    ],
+    "notes": "1967 leadership-selection argument. Rhodes scholar statements are dated claims, not assertions about later leaders."
+  },
+  {
+    "record_id": "7415b6a8-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "785eb1c4-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "1990 response to the 1989 Eastern European/Soviet changes; the introductory referent is explicit in context."
+  },
+  {
+    "record_id": "80dc548a-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "notes": "Ceremonial reserve; low substantive coverage."
+  },
+  {
+    "record_id": "73ce85ee-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "economics"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "73a54656-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "73341fe6-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "1971 Commonwealth aid/interests and cooperation; conditional donor-country argument retained."
+  },
+  {
+    "record_id": "7415d065-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "economics"
+    ],
+    "notes": "1980 edited extracts; agricultural comparisons are historical claims, not current statistics."
+  },
+  {
+    "record_id": "7430618e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "77d5c6c4-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "2002 China competitor/partner argument and conditional future roles; all figures remain dated."
+  },
+  {
+    "record_id": "739c5d76-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "notes": "Chosen text starts mid-quotation and is not safely attributable in isolation."
+  },
+  {
+    "record_id": "73d9b2df-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "7334382f-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "education"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "73adfa4e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "743092fa-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "economics"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "73cc3d6a-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "notes": "Selected rhetorical questions need the following substantive answer or a different span."
+  },
+  {
+    "record_id": "740726b8-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education"
+    ],
+    "notes": "1968 excerpted speech; preserve his proposed classifications and quoted-excerpt status."
+  },
+  {
+    "record_id": "73379c07-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "governance"
+    ],
+    "notes": "English passage, source heading, event context, attribution and complete boundaries inspected."
+  },
+  {
+    "record_id": "73ae68e5-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "notes": "Selected text begins mid-sentence across a page boundary."
+  },
+  {
+    "record_id": "7430ad90-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "73cce757-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "742fcef9-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "1968 historical comparisons of transitions of power; not a timeless statement or a policy endorsement."
+  },
+  {
+    "record_id": "735a50b6-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "geopolitics",
+      "resilience"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "7380ba4c-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics"
+    ],
+    "notes": "1981 counterfactual argument on Vietnam, Kampuchea and Soviet commitments; preserve conditions."
+  },
+  {
+    "record_id": "74314c29-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Footnotes/table references, not a suitable standalone passage of Lee speech."
+  },
+  {
+    "record_id": "782bf66e-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Anaphoric reference to another document lacks enough context in this selected span."
+  },
+  {
+    "record_id": "7404f24e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "education"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "73b18fb2-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Unclear extracted phrase in a material qualification; defer rather than silently correct."
+  },
+  {
+    "record_id": "7380dad8-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "geopolitics"
+    ],
+    "notes": "1981 extempore retrospective about changing views; a speech, not a memoir excerpt."
+  },
+  {
+    "record_id": "743178fa-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "774cc363-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "resilience",
+      "economics"
+    ],
+    "notes": "April 2003 account of SARS, recession and geopolitical shocks; all figures and future assertions are historical."
+  },
+  {
+    "record_id": "73cd0502-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "education"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "7405883f-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "governance"
+    ],
+    "notes": "1960 exhibition cooperation is the example; the following paragraph qualifies harmony when sharing the proceeds."
+  },
+  {
+    "record_id": "73b1a5b2-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "7431bbde-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "governance"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "78c5a092-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Selected text is an MOE survey appendix, not the speech body."
+  },
+  {
+    "record_id": "73cdb436-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "geopolitics"
+    ],
+    "notes": "1959 conditional political analysis; retain its dated racial/political categories and uncertainty."
+  },
+  {
+    "record_id": "742deb99-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "geopolitics"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "73c3c946-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "economics"
+    ],
+    "notes": "Source heading and full mapped English paragraph inspected; preserve the event date and source-specific conditions."
+  },
+  {
+    "record_id": "74230feb-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "resilience"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "785ee7bc-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "73ce0d1b-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "742e17d3-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "family"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "73fb7e1f-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "governance"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "741c4bc2-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "73cfb348-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "geopolitics"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "73ce27d1-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education"
+    ],
+    "notes": "1959 comparison of established-university reputation with Nanyang recognition; not a current ranking."
+  },
+  {
+    "record_id": "742e2df0-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Supplementary same-event record with generic opening only; deferred to avoid inflating distinct useful evidence."
+  },
+  {
+    "record_id": "73fc3e07-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "741cab38-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "education"
+    ],
+    "notes": "1987 expectation about 21st-century development, not a later measured outcome; table data not independently used."
+  },
+  {
+    "record_id": "73cff4cd-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "geopolitics"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "73ce6571-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "governance"
+    ],
+    "notes": "Prepared 1959 law-society speech marked check against delivery; historical interpretation remains attributed."
+  },
+  {
+    "record_id": "73a9a706-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "1962 political merger metaphor responding to David Marshall; not literal marriage/family advice."
+  },
+  {
+    "record_id": "73fc5a9e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "7426319f-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "economics",
+      "resilience"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "73d037b5-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "73dbbcc3-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "family",
+      "economics"
+    ],
+    "notes": "1963 population-policy speech marked check against delivery; dated gender/cultural generalisations remain attributed views, not universal facts or personal advice."
+  },
+  {
+    "record_id": "73fce83e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions."
+  },
+  {
+    "record_id": "73a02ad4-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "governance"
+    ],
+    "notes": "1989 retrospective union/political argument; not an independently established general verdict on every system."
+  },
+  {
+    "record_id": "73d08796-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics"
+    ],
+    "notes": "June 1990 expectations for German reunification, not a later factual measurement."
+  },
+  {
+    "record_id": "73cc9519-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "geopolitics"
+    ],
+    "notes": "Comments on Mr Lyle’s report, not relabelled as a speech/interview or authored periodical article."
+  },
+  {
+    "record_id": "737e6267-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "geopolitics"
+    ],
+    "notes": "1964 forecasts and conditional security argument, not established later events."
+  },
+  {
+    "record_id": "73fd02eb-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "geopolitics"
+    ],
+    "notes": "Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions."
+  },
+  {
+    "record_id": "73c61339-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education"
+    ],
+    "notes": "1989 bilingualism/cultural-identity argument with explicit exemptions; not universal advice to every family."
+  },
+  {
+    "record_id": "73fe3862-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "geopolitics"
+    ],
+    "notes": "1990 media/Tiananmen interpretation, attributed to Lee rather than asserted as independently proven causality."
+  },
+  {
+    "record_id": "73cccb35-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions."
+  },
+  {
+    "record_id": "72ff5f89-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions."
+  },
+  {
+    "record_id": "74271594-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "economics"
+    ],
+    "notes": "Source heading and complete English passage inspected with neighboring extraction context; preserve historical qualifications and attributions."
+  },
+  {
+    "record_id": "7415ff2b-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "economics"
+    ],
+    "notes": "Edited excerpts about the 1980 university merger and manpower priorities; not current course advice."
+  },
+  {
+    "record_id": "73fe558e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "economics"
+    ],
+    "notes": "1990 conditional predictions for Eastern Europe; no claim that subsequent events proved them."
+  },
+  {
+    "record_id": "739bd11d-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "Film script read by Lee about his ministers; scriptwriter not identified. Do not relabel it as a Lee-authored article."
+  },
+  {
+    "record_id": "72ff777c-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "governance"
+    ],
+    "notes": "Tax capacity-to-pay argument. Event date is NAS metadata; the inspected heading does not print a full day/month/year."
+  },
+  {
+    "record_id": "73e957bf-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education"
+    ],
+    "notes": "Hypothetical Japanese working-language comparison is an illustration, not an actual Singapore policy."
+  },
+  {
+    "record_id": "73afde15-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Selected salary-grade/annex detail requires table/context review and is not a suitable standalone policy passage."
+  },
+  {
+    "record_id": "73fea952-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "1991 reflection on generations and change after 1965; do not treat cultural characterisations as timeless facts."
+  },
+  {
+    "record_id": "73cd25d9-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "geopolitics"
+    ],
+    "notes": "The Chamber president’s proposals remain reported remarks; Lee’s scheduling condition and intergovernmental cooperation are distinct."
+  },
+  {
+    "record_id": "731e5432-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "resilience"
+    ],
+    "notes": "Closing of Lee’s 1965 speech, preserving the uncertainty of future peace; chairman introduction is outside the selection."
+  },
+  {
+    "record_id": "732a11b8-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics"
+    ],
+    "notes": "1979 nuclear-balance argument includes a reported unnamed American’s answer; retain that attribution."
+  },
+  {
+    "record_id": "7381388e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "1981 parliamentary speech recalls 1951–52 events; not a memoir excerpt, and historical arrest/political descriptions remain attributed."
+  },
+  {
+    "record_id": "73fec66c-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education"
+    ],
+    "notes": "1991 reported readership research and a conditional newspaper proposal; not current readership data."
+  },
+  {
+    "record_id": "73cd5c87-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Selected lunch/roast-duck opening lacks substantive topic evidence; a different span is needed."
+  },
+  {
+    "record_id": "73a472e5-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education"
+    ],
+    "notes": "1966 teacher/student figures are attributed to the named 1964–65 yearbook, not independently verified current figures."
+  },
+  {
+    "record_id": "73eae9bf-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "resilience"
+    ],
+    "notes": "Source heading and full English paragraph inspected with adjoining extraction context; retain dated attribution and qualifications."
+  },
+  {
+    "record_id": "740793fb-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "1991 interpretation of information flows into China; visitors and technological claims remain dated."
+  },
+  {
+    "record_id": "73cd79c1-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "Archive explicitly labels this a precis of a speech; recorder unspecified. Do not present its wording as a certified verbatim transcript."
+  },
+  {
+    "record_id": "73cc0284-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Selected introductory remark lacks substantive topic evidence; a different span is needed."
+  },
+  {
+    "record_id": "73eb9163-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Attribution to Lee appears in the heading, but genre/publication venue is unresolved; investigate before labelling it an authored article."
+  },
+  {
+    "record_id": "7407d83d-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Edited combination of speeches from 11 and 13 October1991; cannot assign the selected paragraph to a single event from this record."
+  },
+  {
+    "record_id": "73cd99aa-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Generic cultural introduction adds little distinct topic evidence; defer to a more substantive selection."
+  },
+  {
+    "record_id": "73d5131e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "family"
+    ],
+    "notes": "1966 education/human-resources argument includes family environment; training-age claims remain historical."
+  },
+  {
+    "record_id": "73f41b93-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "governance"
+    ],
+    "notes": "Source heading and full English paragraph inspected with adjoining extraction context; retain dated attribution and qualifications."
+  },
+  {
+    "record_id": "7408070c-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "governance"
+    ],
+    "notes": "1991 explains a change from earlier school-control policy; preserve the earlier period versus the new approach."
+  },
+  {
+    "record_id": "73cdd08e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "1959 statement of religious coexistence; next paragraph makes continuation conditional. Do not treat it as a timeless factual guarantee."
+  },
+  {
+    "record_id": "73d6fe34-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "governance"
+    ],
+    "notes": "1966 discussion of professional/administrative leadership; avoid detaching the colloquial gynaecologist example as biographical advice."
+  },
+  {
+    "record_id": "78567737-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "education"
+    ],
+    "notes": "1983 productivity programme names and management recommendations are historical, not current scheme availability."
+  },
+  {
+    "record_id": "74087676-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Forecast assumptions are separated from the quoted forecast and its Japanese attribution; needs a joined selection."
+  },
+  {
+    "record_id": "73cdf11b-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics"
+    ],
+    "notes": "Source heading and full English paragraph inspected with adjoining extraction context; retain dated attribution and qualifications."
+  },
+  {
+    "record_id": "740cdb2d-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "1966 concern about renewing political/union leadership, not an endorsement of every person in the movement."
+  },
+  {
+    "record_id": "7417fbea-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "education"
+    ],
+    "notes": "1983 tribute is about Hon Sui Sen. All degrees, birthplace and career details in this passage belong to Hon, not Lee; not a memoir excerpt."
+  },
+  {
+    "record_id": "7408cfe1-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "economics"
+    ],
+    "notes": "1992 assessment of Philippine institutions contains clearly attributed Economist/JETRO/Nomura material; not current national-economic advice."
+  },
+  {
+    "record_id": "73cea121-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions."
+  },
+  {
+    "record_id": "740d2959-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics"
+    ],
+    "notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions."
+  },
+  {
+    "record_id": "727b90e0-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Paragraph starts mid-sentence at a page boundary; needs a joined span."
+  },
+  {
+    "record_id": "7422b2ea-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Selected passage is Sherwell’s question, not Lee’s answer; dedicated Q/A selection required."
+  },
+  {
+    "record_id": "7429141f-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "family",
+      "education",
+      "economics"
+    ],
+    "notes": "1993 population-policy views and historical medical proposals/statistics are recorded statements, not present-day medical advice or verified current guidance."
+  },
+  {
+    "record_id": "73cec0bb-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions."
+  },
+  {
+    "record_id": "740d9806-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "family"
+    ],
+    "notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions."
+  },
+  {
+    "record_id": "7332aa57-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "education",
+      "economics"
+    ],
+    "notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions."
+  },
+  {
+    "record_id": "7422f81f-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Reported American executive’s earlier opinion is separated from the later comparison; the selection needs both parts and clear attribution."
+  },
+  {
+    "record_id": "74295712-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Paragraph quotes another writer on Asian tribes without its introduction; cannot attribute that wording to Lee."
+  },
+  {
+    "record_id": "73ceddc5-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Ceremonial thanks with insufficient distinct policy content; defer to a substantive selection."
+  },
+  {
+    "record_id": "740dc3e1-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "governance"
+    ],
+    "notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions."
+  },
+  {
+    "record_id": "738fd26a-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "Lee’s 1985 recollections are about Wee Kim Wee; career and personality descriptions belong to Wee, not Lee."
+  },
+  {
+    "record_id": "7430e021-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions."
+  },
+  {
+    "record_id": "73fab5fb-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "1959 aspiration toward Malayan culture and consciousness, not a timeless statement about current national identity."
+  },
+  {
+    "record_id": "732d0466-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Offhand joke selected without the substantive health/life discussion; unsuitable as standalone advice evidence."
+  },
+  {
+    "record_id": "7390ba93-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics"
+    ],
+    "notes": "Archive heading, full English paragraph and surrounding extraction context inspected; retain historical attribution and conditions."
+  },
+  {
+    "record_id": "7430faef-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "1994 interpretation of US/China MFN policy and conditional liberalisation argument, not live foreign-policy reporting."
+  },
+  {
+    "record_id": "739d978b-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Selected personal political jab adds little distinct topic evidence; defer rather than inflate the corpus."
+  },
+  {
+    "record_id": "740f107b-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Fragment begins after a missing sentence across a page boundary; cultural generalisations also need their full historical argument."
+  },
+  {
+    "record_id": "7337b83e-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "1973 interpretation of Middle-East instability and a conditional Aswan-Dam counterfactual, not independently proved causality."
+  },
+  {
+    "record_id": "73c1f5f9-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Opening announces the subject but does not contain a substantive position; different span required."
+  },
+  {
+    "record_id": "74312eb0-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "education"
+    ],
+    "notes": "1994 CPF/fund-management policy and training aspirations, not current investment or scheme advice."
+  },
+  {
+    "record_id": "73fad747-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance"
+    ],
+    "notes": "1959 message to the traction employees’ union; distinguish a written message from a delivered verbatim speech."
+  },
+  {
+    "record_id": "73aa4acf-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "geopolitics"
+    ],
+    "notes": "Source heading and full English paragraph inspected with neighboring excerpts; retain historical attribution and qualifications."
+  },
+  {
+    "record_id": "735a821a-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Selected paragraph is Robin Day’s introduction to four leaders; not Lee’s words."
+  },
+  {
+    "record_id": "73edea40-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-selection",
+    "topics": null,
+    "notes": "Ceremonial thanks with little distinct substantive coverage; defer."
+  },
+  {
+    "record_id": "743163cd-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "family",
+      "education"
+    ],
+    "notes": "1994 Confucian-reciprocity argument and dated cultural generalisations; not a timeless empirical statement about all Chinese people."
+  },
+  {
+    "record_id": "73b74856-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "education"
+    ],
+    "notes": "1969 historical explanation of industrial development; comparisons and causality remain Lee’s dated argument."
+  },
+  {
+    "record_id": "735b3a96-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "geopolitics",
+      "economics"
+    ],
+    "notes": "Retains the American ambassador’s reported 13 September statement and Lee’s conditional inference. Event date is the October speech, not the ambassador’s remark."
+  },
+  {
+    "record_id": "73f7b89d-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "geopolitics"
+    ],
+    "notes": "1986 expectation of Japanese adjustment and ASEAN cooperation, not a verified later outcome."
+  },
+  {
+    "record_id": "743213b6-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "economics",
+      "governance"
+    ],
+    "notes": "1995 report of Suntec investors’ reasons is attributed to them; the passage does not establish present investment conditions."
+  },
+  {
+    "record_id": "7383ee46-115d-11e3-83d5-0050568939ad",
+    "decision": "accept-selected-passage",
+    "topics": [
+      "governance",
+      "economics"
+    ],
+    "notes": "1974 conditional counterfactual about aid, education, food and population, not a verified effect or present humanitarian-policy advice."
+  },
+  {
+    "record_id": "72f74d1b-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "mixed-speaker/translation source requires a dedicated turn/context selection"
+  },
+  {
+    "record_id": "7628d917-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "attachment-date-conflict-review-required"
+  },
+  {
+    "record_id": "78dd740b-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "no complete, exactly mapped prose paragraph; manual span selection required"
+  },
+  {
+    "record_id": "7e633a9f-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "no complete, exactly mapped prose paragraph; manual span selection required"
+  },
+  {
+    "record_id": "7ea6687b-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "no complete, exactly mapped prose paragraph; manual span selection required"
+  },
+  {
+    "record_id": "7856bca8-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "attachment-date-conflict-review-required"
+  },
+  {
+    "record_id": "800148b7-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "no complete, exactly mapped prose paragraph; manual span selection required"
+  },
+  {
+    "record_id": "73cc7702-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "mixed-speaker/translation source requires a dedicated turn/context selection"
+  },
+  {
+    "record_id": "73ecfe69-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "mixed-speaker/translation source requires a dedicated turn/context selection"
+  },
+  {
+    "record_id": "73c3e014-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "mixed-speaker/translation source requires a dedicated turn/context selection"
+  },
+  {
+    "record_id": "73fba01d-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "mixed-speaker/translation source requires a dedicated turn/context selection"
+  },
+  {
+    "record_id": "74278339-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "mixed-speaker/translation source requires a dedicated turn/context selection"
+  },
+  {
+    "record_id": "737976d5-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "mixed-speaker/translation source requires a dedicated turn/context selection"
+  },
+  {
+    "record_id": "7332cccb-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "mixed-speaker/translation source requires a dedicated turn/context selection"
+  },
+  {
+    "record_id": "b1a95b8f-ed85-11e4-a0fd-0050568939ad",
+    "decision": "defer-source",
+    "notes": "no complete, exactly mapped prose paragraph; manual span selection required"
+  },
+  {
+    "record_id": "74333263-115d-11e3-83d5-0050568939ad",
+    "decision": "defer-source",
+    "notes": "mixed-speaker/translation source requires a dedicated turn/context selection"
+  }
+]

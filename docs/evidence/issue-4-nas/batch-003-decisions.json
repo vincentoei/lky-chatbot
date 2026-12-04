@@ -1,0 +1,1274 @@
+{
+  "scope": "All170 browser-acquired HTML records; source admission is distinct from successful import.",
+  "accepted": 139,
+  "deferred": 31,
+  "records": [
+    {
+      "record_id": "7daf8b9e-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "760dc1d2-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7686bcf8-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7686d766-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "769aa3ca-115d-11e3-83d5-0050568939ad",
+      "reason": "attachment-date-conflict-review-required",
+      "decision": "defer"
+    },
+    {
+      "record_id": "76e48686-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "76ebf990-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "771eeb7a-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "77c290bc-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "781e0532-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "783ce38c-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7864f24a-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7867ae45-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7d41ac64-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7d41c1b1-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7d41d841-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7db400ce-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7e4f10d8-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7f0fe3fc-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7f8c8356-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "800628c9-115d-11e3-83d5-0050568939ad",
+      "reason": "No short standalone English paragraph proposed",
+      "decision": "defer"
+    },
+    {
+      "record_id": "80066eb7-115d-11e3-83d5-0050568939ad",
+      "reason": "attachment-date-conflict-review-required",
+      "decision": "defer"
+    },
+    {
+      "record_id": "8088cce2-115d-11e3-83d5-0050568939ad",
+      "reason": "Mixed speakers require whole-turn selection, not a speech paragraph",
+      "decision": "defer"
+    },
+    {
+      "record_id": "80fb5b18-115d-11e3-83d5-0050568939ad",
+      "reason": "No short standalone English paragraph proposed",
+      "decision": "defer"
+    },
+    {
+      "record_id": "812b9ff3-115d-11e3-83d5-0050568939ad",
+      "reason": "No short standalone English paragraph proposed",
+      "decision": "defer"
+    },
+    {
+      "record_id": "7911cb26-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2005 assessment of India and China; projections about China's political evolution are recorded expectations, not verified later outcomes.",
+      "paragraph": 56,
+      "selected_text_sha256": "7361f963f7106a65fc43260f67c7a13a43c1cc57d3e6d0d0bfcf387e5baa0192"
+    },
+    {
+      "record_id": "7a80add8-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "Lee recounts Tony Ong's language-learning anecdote; the businessman's quoted words and reported experiences remain attributed to him.",
+      "paragraph": 7,
+      "selected_text_sha256": "bd8243c4c6b32de2c8284722922de63c4c389754bab91f723418b065d46abefc"
+    },
+    {
+      "record_id": "7ed8972c-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2007 account of the university and public-policy school's development; no later institutional status inferred.",
+      "paragraph": 13,
+      "selected_text_sha256": "6f70eac01a727a36efc75be3d944638885f3abf1481896c609a566b2bb4c6a9e"
+    },
+    {
+      "record_id": "74cc43de-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1997 recommendation that Chinese clan associations preserve historical records using multimedia and the Internet.",
+      "paragraph": 11,
+      "selected_text_sha256": "d3c1bad3c53cc8daad7b2f809453a7c1a81887f991162195b2a5f3af5cb3f146"
+    },
+    {
+      "record_id": "74471a63-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "Lee's retrospective personal comparison of old boys' associations, including his work with Chinese middle-school students.",
+      "paragraph": 7,
+      "selected_text_sha256": "a3b5898720be57c3accb3e3dba373ab0334908ca1bc066df44fa7d7232ed2d70"
+    },
+    {
+      "record_id": "7468afba-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "Lee's 1997 interpretation of Chinese reform politics and the Tiananmen crackdown; not an independent historical fact audit.",
+      "paragraph": 29,
+      "selected_text_sha256": "1258ceefe5821e6f698bd211ccc436d102dddf2a1d402bdea4ccf809edba7601"
+    },
+    {
+      "record_id": "74c17dda-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1998 opinion on media responsibilities and social institutions; normative comparisons remain Lee's recorded views.",
+      "paragraph": 36,
+      "selected_text_sha256": "4d784aa99fd70ebf742148ccb5956629270fb4d43e152f8390313ec55dcfd2e8"
+    },
+    {
+      "record_id": "74cdbb58-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 1998 Asian financial crisis assessment, including expectations about South Korea; all market observations belong to that date.",
+      "paragraph": 23,
+      "selected_text_sha256": "b60eae95ec29bc1140c87e6cd7d0efc0fa5db5e1859ac69863d80234eecf0217"
+    },
+    {
+      "record_id": "74dcdff1-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "December 1998 account of ship repair and the marine industry; employment and output figures are historical speech claims.",
+      "paragraph": 14,
+      "selected_text_sha256": "fd9020a34838002a48dc9c389d37affd2fb91ac53f5c0552d7fcc964bd2d5e06"
+    },
+    {
+      "record_id": "74df0e0a-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1998 discussion of the National Heart Centre's priorities, quoted WHO projection and healthcare costs; not present medical guidance.",
+      "paragraph": 19,
+      "selected_text_sha256": "59e0d321b32a9cae625a32ec62521b3d0278d705a2c6bc1b8d07e9f5d9211080"
+    },
+    {
+      "record_id": "7503b8dd-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 1998 assessment of regional financial turmoil; currency levels and recession references are date-bound.",
+      "paragraph": 8,
+      "selected_text_sha256": "16d985efcfcf3a6af9252902e529a74e955986f8276c236e3f19e2de96bc7630"
+    },
+    {
+      "record_id": "75210746-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1997 airline competition and partnerships argument; recommendations and airline relationships are historical.",
+      "paragraph": 6,
+      "selected_text_sha256": "d8ed35a15250b82256f60390c369ff2b0438741931cc18efa2b61fa862dc848a"
+    },
+    {
+      "record_id": "752847c5-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "Speech at the 1998 memoir launch describing Lee's writing process and fallibility; this speech is not an excerpt from the memoir.",
+      "paragraph": 15,
+      "selected_text_sha256": "224b5791aa8c0bdcbcd1d74bb890a7e2132c7b7e8353f5527df5581a675b93dc"
+    },
+    {
+      "record_id": "752f685a-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 1998 assessment of Malaysia, Indonesia and food distribution during the regional crisis; preserve political and historical setting.",
+      "paragraph": 17,
+      "selected_text_sha256": "6b442c8a52b829c4a64fa34cae2acd767f2f5ec324d5f26c277ac5bb263f48c2"
+    },
+    {
+      "record_id": "75329562-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1998 appeal for US leadership during the Asian financial crisis; the Clinton statement is attributed within Lee's argument.",
+      "paragraph": 49,
+      "selected_text_sha256": "42ece50a49d6ed8ed1b40b236e9fad71f3dc0b835e18056a6af6ebebe66cfc04"
+    },
+    {
+      "record_id": "754a9a79-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 1998 crisis-leadership argument uses an army analogy; not a description of an actual military battle.",
+      "paragraph": 12,
+      "selected_text_sha256": "e6af3e36f4ffc7f9bd14fdb0030c3ad0323d99da83ada43ff82122c1bdce803a"
+    },
+    {
+      "record_id": "754dc3d1-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "December 2000 opinion on Hong Kong's post-handover domestic politics; not an assertion about Hong Kong today.",
+      "paragraph": 13,
+      "selected_text_sha256": "5068500523dbefc0dcc21fce31c4d8bacbdcc0412c209f3c0a509aff610d0874"
+    },
+    {
+      "record_id": "7550484a-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2000 call for the working population to learn computers and the Internet; the CEO examples are Lee's reported anecdotes.",
+      "paragraph": 13,
+      "selected_text_sha256": "122820477c7f54390641d7417f81fdc14ae246292e8ef497f33e788ff368ac81"
+    },
+    {
+      "record_id": "755c466d-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1999 expectations for East Asian recovery over three to five years, with a quoted 1998 competitiveness survey; not proof the forecast came true.",
+      "paragraph": 35,
+      "selected_text_sha256": "05a9e6d713e0506bbe0c77e342c0364908aac928b6eda28cddfb019204a26285"
+    },
+    {
+      "record_id": "7565f142-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1999 interpretation of Chinese citizens' aspirations and political legitimacy; conditional demand for adjustment retained.",
+      "paragraph": 49,
+      "selected_text_sha256": "904dc3da9a976767370839b25ccd58e039f465b9ee82a6a210bb98ba142c0d7b"
+    },
+    {
+      "record_id": "75671c45-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "March 2000 explanation of advancing Singapore telecom liberalisation in response to Internet competition.",
+      "paragraph": 9,
+      "selected_text_sha256": "cb8715476d72e93bf75553a3ca04871b04a03e2cf83e196f8f50bbd59eb9d859"
+    },
+    {
+      "record_id": "756fb3a5-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2000 account of Japan's industrialisation as a source of East Asian self-confidence; broad cultural interpretation remains attributed.",
+      "paragraph": 29,
+      "selected_text_sha256": "e1bfe07e6773125611812f0a1cb1a171a3dbc75e79e99b8169f40765a433a048"
+    },
+    {
+      "record_id": "75711696-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "April 2000 case for predictable law, administration and corporate governance; ranking claims are historical speech claims.",
+      "paragraph": 14,
+      "selected_text_sha256": "98f0f5ec5c75d3337df5f4727c1e2c239959f9e0a44ed9649fda0cb2630e7f68"
+    },
+    {
+      "record_id": "75728c81-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2000 integrity argument quotes Herman Kahn's God, Glory, Gold phrase with explicit third-party attribution.",
+      "paragraph": 12,
+      "selected_text_sha256": "ee7515fce363da5db884311e4c36ff500796a76d0eee3ccfd4381c74a23cf8e7"
+    },
+    {
+      "record_id": "7572a364-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2000 contrast between earlier overseas scholar training and continuous learning for the whole workforce.",
+      "paragraph": 8,
+      "selected_text_sha256": "2f858250db9cfb0e12a19a8d03834e42696b33d1ab606d5598f8580264e58898"
+    },
+    {
+      "record_id": "757bdf15-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 2001 discussion of Suzhou Industrial Park (SIP); prospective investment confidence is distinct from completed achievements.",
+      "paragraph": 15,
+      "selected_text_sha256": "fc657191e7ddc428c421c4046a117ee09fdf25290969ad617fd688e042dd49e7"
+    },
+    {
+      "record_id": "75844fbd-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1999 concern about parents, children and digital culture; claimed effects on authority remain Lee's interpretation.",
+      "paragraph": 19,
+      "selected_text_sha256": "727fe21f68d9ae641bd648ccf77612604df0eeb7c6e21ea8cd7c7dd37e1949d2"
+    },
+    {
+      "record_id": "7589f17c-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "parliamentary-speech-text",
+      "reason": "1999 parliamentary retrospective about backbench scrutiny, trade unions and 1965-71 legislation; not independent validation of the government's self-assessment.",
+      "paragraph": 21,
+      "selected_text_sha256": "28b89f2968276072dda2f647538bc9e171bc2ec31e792b5054f3584498ab4fca"
+    },
+    {
+      "record_id": "7591bc2f-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 2001 market observations and a hoped-for U-shaped recovery; no investment recommendation or later-outcome claim.",
+      "paragraph": 13,
+      "selected_text_sha256": "1d4d49496d3ba06159c3e6c89649b659c161c67270680935774776cd9edf726e"
+    },
+    {
+      "record_id": "75965c30-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2000 education funding and school technology argument at the Nanyang Girls' campus opening.",
+      "paragraph": 15,
+      "selected_text_sha256": "b029b3119f100c904d76aa4dc6d80aa7b29e4858bd2e61664f4320ac92c2ca45"
+    },
+    {
+      "record_id": "75999797-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 2000 argument for younger Internet-era regulators and a lighter regulatory hand.",
+      "paragraph": 33,
+      "selected_text_sha256": "e5f36827fbc6b0340d1a972cd3cbfd5cd6d1356a4e54d91e3bf59e0864bc6d45"
+    },
+    {
+      "record_id": "759ac688-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2000 retrospective on the Singapore International Chamber of Commerce and colonial political representation.",
+      "paragraph": 6,
+      "selected_text_sha256": "0747c599adf4c5cd3844d0bc3ed65821022a1c4143b7333bc394a4d834fb6d06"
+    },
+    {
+      "record_id": "75a29319-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 1999 differentiated country assessment during Asian crisis recovery; country rankings are date-bound.",
+      "paragraph": 12,
+      "selected_text_sha256": "8b6df9b5b0823ee18110f0376cd4cb8fb997610d23d2d86a2d5a485528cf40d1"
+    },
+    {
+      "record_id": "75a69296-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 1999 account of transparency during the crisis, including Lee's acknowledgement that property overbuilding should have been stopped earlier.",
+      "paragraph": 8,
+      "selected_text_sha256": "041643a8820acb28ca9a3fc64fe3efa101fe8e363e16cd9e81d85318ae720e6f"
+    },
+    {
+      "record_id": "75b27883-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "March 2000 technology-economy optimism and market-growth figures; preserve the dotcom-era setting and uncertainty.",
+      "paragraph": 46,
+      "selected_text_sha256": "9cfa5253dad96f8fd7aa69eaaa08c910ef6c0d8a78160ecaf48e72fb1d6e38f8"
+    },
+    {
+      "record_id": "75c96033-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "parliamentary-speech-text",
+      "reason": "June 2000 ministerial-salary debate uses Robert Rubin's public/private career as a comparative example.",
+      "paragraph": 34,
+      "selected_text_sha256": "f5c0563a749e7914e9c4452c738b66e308716f2836ebabef90d36d6dbde66341"
+    },
+    {
+      "record_id": "75c9a28f-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "November 2000 argument for the US as a regional balancer; Russian and Chinese future roles are historical projections.",
+      "paragraph": 10,
+      "selected_text_sha256": "7eaae3dd7f22d642ce35ee80005b4e200eec503751429bc95076177f7440ddbd"
+    },
+    {
+      "record_id": "75cbaf8a-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2001 argument for honest leadership and generational renewal; the named prospective leaders and political claims are date-bound.",
+      "paragraph": 16,
+      "selected_text_sha256": "af0945ec2b2da5f0bb7df758b6b0daee8e35eed1d3f74a5376efb42fa93380d0"
+    },
+    {
+      "record_id": "75ce7c7b-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1999 argument for social cohesion through housing, schooling and integration; no claim that all integration goals were achieved.",
+      "paragraph": 13,
+      "selected_text_sha256": "eb56247a8b8bbf3e2c430ea322b2535d5b7a9ebadb2f982c450776620463a6ac"
+    },
+    {
+      "record_id": "75d0c182-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "1999 comparison of Hong Kong and Singapore governance priorities; Lee characterises British expectations in his own argument.",
+      "paragraph": 10,
+      "selected_text_sha256": "e2e63ec85ccbc24b31aaf3d302bad142c1634d88d0b18a0e212a931189879266"
+    },
+    {
+      "record_id": "75d3bb41-115d-11e3-83d5-0050568939ad",
+      "decision": "defer",
+      "reason": "The short talent paragraph relies on broad racial generalisations and requires more of the surrounding argument to avoid treating rhetoric as an established population fact."
+    },
+    {
+      "record_id": "75d4dfc2-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "January 2000 assessment of Japanese business restructuring in response to technology, finance and trade changes.",
+      "paragraph": 19,
+      "selected_text_sha256": "3f93e3b311b7eea493a9d012fef9f73f58123088b719f231fad2f83ef5bb7527"
+    },
+    {
+      "record_id": "75dbd969-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2000 retrospective on MNC-led development distinguishes earlier industrialisation from later entrepreneurial needs.",
+      "paragraph": 17,
+      "selected_text_sha256": "04cec360b59bb37a88eada0181252f234e3ba790aa94e5a0d9f978bc94b32c36"
+    },
+    {
+      "record_id": "75de8a0f-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2000 discussion of transboundary forest-fire haze and cooperation with Indonesia; current-at-the-time fire reports are not current conditions.",
+      "paragraph": 15,
+      "selected_text_sha256": "739532b04cf67e7647407b47b399a3b5db5a090d55e83379b97c39d7a62ffb50"
+    },
+    {
+      "record_id": "75e2159c-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 2000 explanation of TradeNet Plus and telecom/financial liberalisation as measures to sustain a trade hub.",
+      "paragraph": 16,
+      "selected_text_sha256": "e4c02e75fd4216f0a865aaacbb3756e615d6dc3066ba21895fdf98c580ffdbf9"
+    },
+    {
+      "record_id": "75e52e5b-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "October 2000 INSEAD opening argument about global networks and Southeast Asian business education.",
+      "paragraph": 8,
+      "selected_text_sha256": "1a2afa1310fcb5d29cc63ed64465f8621770df46d4dceccd25439e653db065c1"
+    },
+    {
+      "record_id": "75f0aff4-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 1997 expectations for Hong Kong after the handover; the fifty-year outlook remains a forecast.",
+      "paragraph": 29,
+      "selected_text_sha256": "6af4986d66b124db28abc3a7af959b2ba3cae506925c9ace37d25a25aed5cd61"
+    },
+    {
+      "record_id": "75f47cff-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2002 policy argument linking migration, talent retention and redistribution; historical comparisons remain attributed opinions.",
+      "paragraph": 22,
+      "selected_text_sha256": "7c6d811639e4959b6a3aafbe2e0bc79d5e542db0505d57179e85b81627d21257"
+    },
+    {
+      "record_id": "76030e30-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "October 2001 service-sector prospects and visitor figures; seven-hour market potential is a historical assessment.",
+      "paragraph": 14,
+      "selected_text_sha256": "377d5c22a06fd1020067325f7adc7140de7ead1a6ddf4348fe951edebf0601dc"
+    },
+    {
+      "record_id": "761daa05-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2001 account of financial news and rapid capital movements during the Asian financial crisis.",
+      "paragraph": 4,
+      "selected_text_sha256": "b657f8d3c2e97f7ebb99ba2ae6a056a3f86c2a009a60cdf5fb8b11667785ed23"
+    },
+    {
+      "record_id": "761f0c43-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 2001 NTUC anniversary argument for cooperative industrial relations; the opening counterfactual remains hypothetical.",
+      "paragraph": 5,
+      "selected_text_sha256": "3442a2f30a84c6eb19605e30d7bce771123e1a6c32d36a6cb8d2a17da8870bc7"
+    },
+    {
+      "record_id": "76389b45-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 1997 speech quotes President Clinton's November 1996 Canberra statement, explicitly attributed; the long quotation must not be presented as Lee's own wording.",
+      "paragraph": 3,
+      "selected_text_sha256": "53cfe1db8824068baec6524d03b952299149840e06d2de8102393b6cd54b2c03"
+    },
+    {
+      "record_id": "763d2db0-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2001 Sun Yat Sen Memorial Hall speech recounting supporters and revolutionary history; historical claims remain sourced to Lee's address.",
+      "paragraph": 9,
+      "selected_text_sha256": "7106b01bc46bb8ab9cc3764f5f009899688ec992fed8ce05b4cab866fb3dc8d3"
+    },
+    {
+      "record_id": "764a3c29-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 2002 projection of East Asian integration over thirty to fifty years; not a verified outcome or contemporary ranking.",
+      "paragraph": 28,
+      "selected_text_sha256": "1848b420da47aadd8508482b8f9a9c850ce15ff8cf8684ca4971715b2769ceca"
+    },
+    {
+      "record_id": "764e85c3-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2001 Duxton Plain plan intended to rejuvenate an ageing Tanjong Pagar population; household numbers and completion dates are announced plans, not built outcomes.",
+      "paragraph": 7,
+      "selected_text_sha256": "167e969f381d88d7ee92706629376cbf1ca457f94a5c3e70c1f5c8e426320b74"
+    },
+    {
+      "record_id": "765172f4-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 2001 argument linking English education, foreign talent and international business networks.",
+      "paragraph": 17,
+      "selected_text_sha256": "3ed0801252a25f594ba542a4ad259c3ff52f50814bc8d888a3e18a639e63fe0a"
+    },
+    {
+      "record_id": "7656c032-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "lecture-text",
+      "reason": "February 2002 interpretation of scholarship and government careers in Confucian-influenced societies; broad generalisations remain attributed historical views.",
+      "paragraph": 20,
+      "selected_text_sha256": "525ea4aee04960aa3aa803f0b9f8045ea90e3937d6330009911c3023ed42fb8f"
+    },
+    {
+      "record_id": "765ff50f-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2002 call for morale and political cohesion; praise for the leadership remains Lee's political assessment.",
+      "paragraph": 18,
+      "selected_text_sha256": "3427b356b42ef5da627e7269f095d4555b0f2604b4ef72224bd1f16f4ee9b968"
+    },
+    {
+      "record_id": "7660aa90-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "November 1996 Everton Park housing values and upgrading argument; prices are historical, not current valuations.",
+      "paragraph": 7,
+      "selected_text_sha256": "f58aea8e2643637f1daabc04275b4faca157259fc64b82602aa9959ee9cf7d6f"
+    },
+    {
+      "record_id": "76661482-115d-11e3-83d5-0050568939ad",
+      "decision": "defer",
+      "reason": "Proposed paragraph is predominantly a Philips executive's anniversary quotation and congratulations; select more substantive Lee-authored argument before admission."
+    },
+    {
+      "record_id": "766b652e-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 2002 Merlion Park address describing changing tourism demands; named attractions and current-at-the-time conditions are historical.",
+      "paragraph": 11,
+      "selected_text_sha256": "bcce5946be5a32e7e4912465627de0e95f0e9ebd6d8367383fccdc82b6a440d2"
+    },
+    {
+      "record_id": "76701950-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "May 1997 expectations for Hong Kong after handover; promises and views about autonomy and leadership are date-bound expectations.",
+      "paragraph": 20,
+      "selected_text_sha256": "cae1cf4511ba8a608dbe9d0119d50653147940f7d832c9674be214d0c03b202d"
+    },
+    {
+      "record_id": "7675faa2-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2001 warning about relocation of manufacturing jobs and advice on retraining or changing to service-sector work.",
+      "paragraph": 11,
+      "selected_text_sha256": "931aac71b8ba3c2f58bf0b0f937bd8e111d88e5ddba91f1794f877b078f8f4e9"
+    },
+    {
+      "record_id": "76846b60-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "May 2001 GIC anniversary assessment; fund-size and country counts refer to that date, not current holdings.",
+      "paragraph": 6,
+      "selected_text_sha256": "28bc26744cc7007e7f35742727f958b53a59f881dda11ad6992b37fa2674cad2"
+    },
+    {
+      "record_id": "7687e471-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 1997 interpretation of political causes of the Thai baht crisis; sweeping causal claim remains Lee's opinion.",
+      "paragraph": 41,
+      "selected_text_sha256": "74da9ef25963fe1cc191bfca2853ef603a60ab031ee23e6b2e746f9a4ac3e5ab"
+    },
+    {
+      "record_id": "76a1949e-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 2003 advice to Japan on creativity and enterprise; the Internet/Web history is Lee's compressed account, not independently verified technical history.",
+      "paragraph": 16,
+      "selected_text_sha256": "a588e39df33cf2554f29fecdc3905ac6c5041145b3c0bf90fc3cf0a6eec13a0c"
+    },
+    {
+      "record_id": "76a57fca-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2003 expectation of an Iraq invasion and argument for economic and educational restructuring; distinguish prediction from outcome.",
+      "paragraph": 7,
+      "selected_text_sha256": "de53b7520dde36333f51cb467d264e627cb766eb54cdf181d6d3d9ae6bd51328"
+    },
+    {
+      "record_id": "76b9bd18-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2003 competitiveness argument; population figures and unemployment target remain historical and conditional.",
+      "paragraph": 24,
+      "selected_text_sha256": "8fef6b92ecd0d7c5071bbfd6d0959f49772aeeed80dbf34e4e7e2633bb9072cc"
+    },
+    {
+      "record_id": "76bf1b8d-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "video-recorded-speech",
+      "reason": "Video-recorded 1999 convention speech distinguishes political loyalty from cultural identity; embassy bombing reactions are Lee's reported observations.",
+      "paragraph": 16,
+      "selected_text_sha256": "bd7af1a0082026eb4ff362feaef224c78efa8f6c1b09b5bfd05c3c0532dc252d"
+    },
+    {
+      "record_id": "76d608e8-115d-11e3-83d5-0050568939ad",
+      "decision": "defer",
+      "reason": "Title Q & A was not caught by initial proposal filter; the answer requires its complete preceding question and response context before admission."
+    },
+    {
+      "record_id": "76dda8b2-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "December 2003 argument for ASEAN economic integration and outward-looking engagement with China and India.",
+      "paragraph": 37,
+      "selected_text_sha256": "05e0347474f1dd2af164d7a21096f4a808dc03581adcab96cb88ab14a11fa8e9"
+    },
+    {
+      "record_id": "7750583f-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 2003 argument for maintaining a Chinese-language newspaper; readership projections remain forecasts.",
+      "paragraph": 24,
+      "selected_text_sha256": "4e6277813e33cbcaf4aa3c9bd5098667e25dae08bc636818caae9a1e8fc5f7f9"
+    },
+    {
+      "record_id": "776a522e-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 1997 distinction between political/national identity and Chinese ethnic affinity; population counts and trade argument are historical.",
+      "paragraph": 21,
+      "selected_text_sha256": "0b7b418f01d458c6c355b6436d8b0e9d0470c48b050bdb7f949b741d779fc6c5"
+    },
+    {
+      "record_id": "77864fa5-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2003 birthday-dinner comparison of generations and optimism about recovery; future progress is an expectation.",
+      "paragraph": 17,
+      "selected_text_sha256": "77ae670099a380e9c4f2e64caf4f40f525a2ce894b0bd9f955c43e65d1e94a2d"
+    },
+    {
+      "record_id": "77874728-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "January 2004 aircraft-height analogy expresses optimism about future cultural and economic development, not a quantified forecast of GDP.",
+      "paragraph": 46,
+      "selected_text_sha256": "14ee6a4063a37ae0aaa65165e0e03044032e1c9061219f898c5c445cfa2abbb7"
+    },
+    {
+      "record_id": "778fb346-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "May 2003 interpretation of American counterterrorism and Iraq policy; the New York Times editorial quotation retains explicit third-party attribution.",
+      "paragraph": 9,
+      "selected_text_sha256": "7ecf01ece45411f7b509110dd37c681106a709e65c7f7a8b0431db9771dfa399"
+    },
+    {
+      "record_id": "7793da9d-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 1997 fifty-year projections about China and Hong Kong; cannot be represented as verified future conditions.",
+      "paragraph": 18,
+      "selected_text_sha256": "c5e453e07faac734ef02281c6b5ea54fff90ecb1605eb91d2e386fecb6701b33"
+    },
+    {
+      "record_id": "7794faf9-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "October 1996 account of different East Asian development stages and technology transfer; comparative productivity numbers are historical speech claims.",
+      "paragraph": 13,
+      "selected_text_sha256": "64862e3c92c03f8eee7f85c900966e50796c49b2a8ec988151ef14904ba85cc4"
+    },
+    {
+      "record_id": "779f1f8f-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 1997 argument for Chinese participation in international institutions, quoting Madeleine Albright with attribution; predates China's WTO membership.",
+      "paragraph": 22,
+      "selected_text_sha256": "3fd6eab78d38747430eec1e5a5b6ab116b5e271214d550995dd4776379ffdccd"
+    },
+    {
+      "record_id": "77ad7202-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "January 2004 interpretation of British welfare, taxation and enterprise; causal judgements are Lee's recorded political views.",
+      "paragraph": 26,
+      "selected_text_sha256": "b1740590570d00ad6a85a8a68566d00eb01844b37d1cb4e1eea9688278fa829e"
+    },
+    {
+      "record_id": "77cfc611-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 2003 account of Malay Singaporeans' adaptation, education and community leadership; government self-assessment remains attributed.",
+      "paragraph": 15,
+      "selected_text_sha256": "82c263b627898275422e9b6bdce946f12669c8f68f2a71a0a4d3e765512a2a09"
+    },
+    {
+      "record_id": "783b4d4c-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2005 leadership-renewal argument drawing on disaster relief in Aceh and other tsunami-affected locations; retrospective operational claims are historical.",
+      "paragraph": 13,
+      "selected_text_sha256": "fc37f974904ccc5ffb434e663eabe10ee0cee3877c6e0cd1b91f83b9c168014d"
+    },
+    {
+      "record_id": "784ae26c-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 2004 retrospective on Suzhou Industrial Park (SIP), implementation differences and the 2001 ownership transfer.",
+      "paragraph": 16,
+      "selected_text_sha256": "2c871333d71ff2cf8da86f2cbe92ada0f3ac8673d343fd5e76e169fe0b69150d"
+    },
+    {
+      "record_id": "7862f038-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "May 2002 interpretation of changes in Southeast Asian Islam and external influences; causal religious/political generalisations remain attributed historical views.",
+      "paragraph": 15,
+      "selected_text_sha256": "d4bf6b633ac16dfb1697644d8548af9575ede0bbb0c51183ff95094f50aa45dc"
+    },
+    {
+      "record_id": "786f2253-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2004 aviation liberalisation account; ASEAN's 2008 and 2015 milestones are plans at the time, not certified outcomes.",
+      "paragraph": 18,
+      "selected_text_sha256": "b59595e54fe45e5fd2b8b54db8e3fbc825219f25a83a9f3a888b6ebf477a6eaa"
+    },
+    {
+      "record_id": "787158da-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2004 description of Singapore's response to competition and external changes; CPF/tax measures are historical policy descriptions.",
+      "paragraph": 7,
+      "selected_text_sha256": "8a48541b7a396d1805de1a6d67b8a60565c2f06ed0e5e3c8ab7afd350051d994"
+    },
+    {
+      "record_id": "7875a809-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 2004 projection about China/India and bicultural intermediaries; retained [2] footnote marker is not a chatbot source citation or independent corroboration.",
+      "paragraph": 36,
+      "selected_text_sha256": "7aaafa6072e34247a204eadd4d6987835d2f91dffe9cf5e921873f4d0426d951"
+    },
+    {
+      "record_id": "7882c8c1-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "April 2004 recollection of Chinese social values; hierarchy between society, family and individual is Lee's interpretation, not a universal fact.",
+      "paragraph": 12,
+      "selected_text_sha256": "f43ac61ecdd8a615ac8d560d3b4b8ddb5516391c03490d7b37cd03326966a224"
+    },
+    {
+      "record_id": "7892fcca-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "November 1999 proposal that Enterprise 50 criteria measure intellectual capital and innovation as well as financial performance.",
+      "paragraph": 22,
+      "selected_text_sha256": "d7553b5058b4efe63c4cfcb70ea94ba982da696d8339e1e563589cb4b7f3a935"
+    },
+    {
+      "record_id": "7893f241-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2000 case for cosmopolitan talent recruitment and international competition, with a retrospective on inviting MNCs.",
+      "paragraph": 21,
+      "selected_text_sha256": "b425d944b8c29d58348b2f0d2699b2b0d8911ecfb6dfb9467a9e0c6d66ed4f69"
+    },
+    {
+      "record_id": "78acaa9c-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "April 2005 assessment of China's rise and predicted shift in global economic gravity over twenty to thirty years.",
+      "paragraph": 8,
+      "selected_text_sha256": "155ffcde4d512279239154dd8e004a5fb23814f6089f4d8bac2b952f5d7f78d5"
+    },
+    {
+      "record_id": "78e3ae21-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "March 2005 recollection of Singapore River pollution and a ten-year cleanup challenge; the clerk's experience is a reported anecdote.",
+      "paragraph": 8,
+      "selected_text_sha256": "e51a82a53f02aed03a13806011228b4d7d7bb32069ca04ed9af5ed8fa3cc541e"
+    },
+    {
+      "record_id": "78fcf831-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "parliamentary-speech-text",
+      "reason": "November 2004 parliamentary recollection of learning Mandarin, including the teacher's political intentions as Lee recounts them.",
+      "paragraph": 9,
+      "selected_text_sha256": "687c404528e5f6b2c1e85d2b2074bdc35f2e09b1bf9758bdabdb6b7a448c9d1c"
+    },
+    {
+      "record_id": "791aae1a-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "November 2004 expectations for elections and recovery in Iraq and Afghanistan by 2009; forecast, not proof of those outcomes.",
+      "paragraph": 8,
+      "selected_text_sha256": "2d3fd3d3ddb1765296d1d2f70af065fa878437338d2adc06ebda5e83c6aeec37"
+    },
+    {
+      "record_id": "79d487bc-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "May 2005 projection of globalisation and the rise of China/India over thirty years; retain occasion/date.",
+      "paragraph": 6,
+      "selected_text_sha256": "d02ccee4bdf69183d307e986f716078f34625bb3cbc211e7e88f3f36588db2de"
+    },
+    {
+      "record_id": "7c86527d-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "June 2005 retrospective on the February 2003 port-worker retrenchment and Lee's union relationship; no general claim about today's worker housing.",
+      "paragraph": 17,
+      "selected_text_sha256": "7f3a4a4f6ec7dbe652fb593e8d5927e04c92c916afeb3278ccae80dd30cb52ca"
+    },
+    {
+      "record_id": "7c93b20f-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "July 2005 retrospective on colonial medical education; comparative qualification difficulty remains Lee's reported assessment.",
+      "paragraph": 10,
+      "selected_text_sha256": "b5078e6b6b955a88bc01bda62f7c9d1a5629b01f6e26b13ea5fc84cafb0b224f"
+    },
+    {
+      "record_id": "7d0aeec6-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "March 2006 JSEPA account and recommendation to update the agreement; claims refer to its development then.",
+      "paragraph": 22,
+      "selected_text_sha256": "d28c5505889aa0912fbb03059dcc26a27e65d1ae2c0534253ca3b848bc2c8e24"
+    },
+    {
+      "record_id": "7d424d34-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2005 security-policy prediction and prescription addressed to Muslim communities; generalisations and projected outcomes remain attributed historical opinions.",
+      "paragraph": 20,
+      "selected_text_sha256": "e1b77212127053ca426ec18ea525e562d575c1301532be34409f839ce2c4ced6"
+    },
+    {
+      "record_id": "7d764d46-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "July 2005 Chinese Heritage Centre exhibition discussion; Chinese diaspora identity is interpreted in the context of that exhibition.",
+      "paragraph": 15,
+      "selected_text_sha256": "a3c890e2c4594f7878aa6eec77403fc15678cf9c8b471549d63a678083f645f0"
+    },
+    {
+      "record_id": "7d8e9a77-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "eulogy-text",
+      "reason": "2006 eulogy for S. Rajaratnam; personal recollection of friendship and complementary strengths, not Lee's own biography narrated by Rajaratnam.",
+      "paragraph": 14,
+      "selected_text_sha256": "dc95b5cd3116eb1b76506ff172bd4511bb2ca5facce010039af54e764e21b7a0"
+    },
+    {
+      "record_id": "7d90d2ab-115d-11e3-83d5-0050568939ad",
+      "decision": "defer",
+      "reason": "Proposed paragraph is predominantly Nehru's independence broadcast. Select Lee's substantive argument rather than count another speaker's long quotation as coverage."
+    },
+    {
+      "record_id": "7dadbb1f-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 2005 retrospective on stages of Singapore's industrial and economic policies, leading to knowledge, innovation and enterprise.",
+      "paragraph": 19,
+      "selected_text_sha256": "38db3403ae0358cf6fb417a17ac4d3b3fdfcdc88ca0b90f1aec238ab5a9a2793"
+    },
+    {
+      "record_id": "7dadd091-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "September 2005 account of Singapore's globalisation and FTA strategy; hoped-for EU/China agreements are not described as already signed.",
+      "paragraph": 27,
+      "selected_text_sha256": "b5e6fe2b9567aefd46aad82ac3f08f139937084f32dbd2810c973e0990e6cefe"
+    },
+    {
+      "record_id": "7db9174d-115d-11e3-83d5-0050568939ad",
+      "decision": "defer",
+      "reason": "Selected paragraph reproduces Yale admissions-letter wording rather than Lee's own speech argument; full quoted-letter boundary/context required."
+    },
+    {
+      "record_id": "7dbeca53-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2006 case for bilingual/bicultural students preparing for international work; 5-10 percent estimate is Lee's expectation.",
+      "paragraph": 8,
+      "selected_text_sha256": "2e233fea6e02fdb7a611281ed8ecef2e453d567c5a029a12a6a1fc6ec73ad4fd"
+    },
+    {
+      "record_id": "7dbfe4e1-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "July 2006 GIC anniversary acknowledgement of board members and Tony Tan; roles described are historical, not current appointments.",
+      "paragraph": 14,
+      "selected_text_sha256": "d559c9d8e958620d2509e87b3269e18febc513818c2f01c293284dbe242b1f06"
+    },
+    {
+      "record_id": "7ddc5838-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "March 2007 Singapore-Australia strategic assessment and support for a US regional role; future predominance remains a forecast.",
+      "paragraph": 6,
+      "selected_text_sha256": "57b122c0394502243c46bb11dbbd14d524e46081637f45e6b4c250251268a813"
+    },
+    {
+      "record_id": "7df78cd4-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "April 2006 Singapore American School history and enrolment figures; counts and location statements are date-bound.",
+      "paragraph": 10,
+      "selected_text_sha256": "5154c591d9daf9a110f8c4fa3356bc443f1cb3f394e09dd4fa879e86fe21e545"
+    },
+    {
+      "record_id": "7df7cf2b-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "April 2006 argument for retaining senior medical talent, clinical capability and teaching in public hospitals; not current clinical advice.",
+      "paragraph": 19,
+      "selected_text_sha256": "ac6f1c1ab80db2effa2dee39032b875e478b22084b97cb6e39f1eee980c159fd"
+    },
+    {
+      "record_id": "7e21d285-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "March 2006 argument that Singapore's special economic zone experience can help Russia; proposal and claimed expertise are historical.",
+      "paragraph": 15,
+      "selected_text_sha256": "059e1e7808b252023c6752241aee2fee2931a6c88792c56ced671609f6c49001"
+    },
+    {
+      "record_id": "7e3434d6-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2006 appeal for philanthropy in education using Li Ka Shing as an example; donation amounts remain speech claims.",
+      "paragraph": 14,
+      "selected_text_sha256": "2bc2778f8851f002365ee92354d989af06ffa692f4a9ead52dc676ea63114c6a"
+    },
+    {
+      "record_id": "7e5473e2-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "April 2006 election-period case for PAP leadership renewal; upcoming May election and claims about party performance remain historical political advocacy.",
+      "paragraph": 2,
+      "selected_text_sha256": "5f0920a757f1eaa9c605f1ab0f110c13d954f5aca5c482e0b99154868f484d16"
+    },
+    {
+      "record_id": "7e729892-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "July 2007 account of CPF and tax changes with compensatory packages; rates and timing are historical, not present financial guidance.",
+      "paragraph": 4,
+      "selected_text_sha256": "712d430ed15646ada471a5d798799718963c9cb2609f9bb6540ef24b30b81d91"
+    },
+    {
+      "record_id": "7e8e4f2b-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2006 account of airport and SEZ collaboration with Russia and Gulf states; trial duration and prospects refer to that date.",
+      "paragraph": 10,
+      "selected_text_sha256": "a901597a3e4e3c15583376a10d17ef9ed74b60486fcd164f818cc3aa747346b7"
+    },
+    {
+      "record_id": "7eb0900f-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2007 argument for international expansion of firms using US, European, Japanese and Indian examples.",
+      "paragraph": 4,
+      "selected_text_sha256": "6abfc59b36971ae0e50358acd180583dc62ca945aa4f69f999f9d5e53e30d1c7"
+    },
+    {
+      "record_id": "7eb69f39-115d-11e3-83d5-0050568939ad",
+      "decision": "defer",
+      "reason": "Airport recollection places an April 1975 message after a fall-of-Saigon reference; chronology requires external checking or a different paragraph before admission."
+    },
+    {
+      "record_id": "7eb9a264-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "lecture-text",
+      "reason": "May 2006 argument for open regionalism rather than inward-looking Asian integration; future US predominance is a prediction.",
+      "paragraph": 23,
+      "selected_text_sha256": "b4cace7242ff95214d0a7f6749ca68afb691b68d6a9ffc48f998bbf7171b9920"
+    },
+    {
+      "record_id": "7ebfb5e3-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "July 2006 reflection on English as common language and preserving mother tongues/cultures, including unresolved difficulties.",
+      "paragraph": 7,
+      "selected_text_sha256": "212d548ebc2a84b84384a6dd6c1a1fe2f20b0c2e41153a8d9c38739e0ca0d82c"
+    },
+    {
+      "record_id": "7ef3b31c-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "lecture-text",
+      "reason": "June 2007 criticism of limits on earlier China watchers' understanding; named events and dates retained as Lee's recorded account.",
+      "paragraph": 9,
+      "selected_text_sha256": "1264a759d38332e0f1c508a6acda939147e2422f73bec50d4d7b253c48e1be47"
+    },
+    {
+      "record_id": "7f016c84-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "lecture-text",
+      "reason": "September 2007 maritime-hub strategy; commitments to future growth remain intentions rather than measured results.",
+      "paragraph": 24,
+      "selected_text_sha256": "c43a2091ae1a5865a19fcd9716367acce9e4dd76369306729564119783df6a47"
+    },
+    {
+      "record_id": "7f116be5-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "October 2007 retrospective on post-independence Singapore's differentiation, law and investment; counterfactual decline is an argument, not observed history.",
+      "paragraph": 4,
+      "selected_text_sha256": "4128d4099e72f2969a0759e8aaf39295010e4531846b7d94994afc38d00167ee"
+    },
+    {
+      "record_id": "7f5e4e22-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "October 2007 discussion of overseas Raffles City developments; ten-development expansion is a plan, not completed inventory.",
+      "paragraph": 11,
+      "selected_text_sha256": "c20716f9292308701d355e0b78c43472cc55ad1327dee6919419198701449116"
+    },
+    {
+      "record_id": "7f5f4b8c-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "2007 speech re-quotes Lee's own 1979 response to Goh Keng Swee's education report. These words are presented as a 1979 written response repeated in 2007, not newly spoken for the first time or a memoir/periodical excerpt.",
+      "paragraph": 11,
+      "selected_text_sha256": "753b7ee6921c909f8140253c2faab7e7204a84f7b329aca331780dbfbf4cd5c6"
+    },
+    {
+      "record_id": "7f71fab7-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "July 2007 case for differentiated Chinese-language instruction and reviewing teaching approaches; proficiency claims are historical.",
+      "paragraph": 13,
+      "selected_text_sha256": "77aa37c2235803b5d2b82d96e983126625f813c020c2e503aa8a873b4921f825"
+    },
+    {
+      "record_id": "7f7b81d8-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2007 case for long-term leadership and earlier tax/CPF adjustments; political praise and tax rates belong to that speech.",
+      "paragraph": 11,
+      "selected_text_sha256": "6916450499c26dd14e26e4c394d0da9fbe39e92b4709155d61b88111205c8d88"
+    },
+    {
+      "record_id": "7f93c20a-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2008 warning against overextending during property booms; historical market interpretation, not a current property forecast.",
+      "paragraph": 12,
+      "selected_text_sha256": "1b9f7de0a4068aa999e123a6156eacdcf441d83084b2385454171599a2361732"
+    },
+    {
+      "record_id": "7fa63bde-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "July 2007 account of Japan's investment and JSEPA links with Singapore; rankings and ten-year investment total are historical.",
+      "paragraph": 12,
+      "selected_text_sha256": "9ae2cde3cb457b1737682d8b26582b321409d19bfd9a9e227c5a7a99660087c7"
+    },
+    {
+      "record_id": "7fa88526-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2008 account of cost-of-living support and Workfare wage supplements; stated eligibility/rates are historical and require current verification before practical use.",
+      "paragraph": 11,
+      "selected_text_sha256": "8d89dd495267c479adec8fe2f621ca63f82eebf7c3b62b4734b685eda5cbb4a3"
+    },
+    {
+      "record_id": "7fff30cc-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "March 2009 welcome to new citizens and aspiration for equal opportunities; not independent proof that all stated opportunities were equal in practice.",
+      "paragraph": 2,
+      "selected_text_sha256": "fb247a397a49af69f31367cf2a23425ac3c754a5a1209134b1713fd5949bacb2"
+    },
+    {
+      "record_id": "80069dfa-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "November 2008 recollection of China visits and Suzhou development, quoting Deng Xiaoping with attribution; Tianjin Eco City is a prospective project.",
+      "paragraph": 1,
+      "selected_text_sha256": "3e0f0b6bb604e33622ad3eefab515c109f4de1868e5a80cfbe8d7d3eb9dac974"
+    },
+    {
+      "record_id": "800f3409-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "lecture-text",
+      "reason": "April 2009 argument that Singapore must differentiate itself to create political and economic space; retrospective counterfactual retained as opinion.",
+      "paragraph": 5,
+      "selected_text_sha256": "665129799bbb4d336b9e4469145939d54f283101c9e64fe8ab93c4b8c846bf96"
+    },
+    {
+      "record_id": "800fa808-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "April 2009 integration argument about meritocracy, school experiences and National Service; national-identity effects are Lee's stated expectations.",
+      "paragraph": 5,
+      "selected_text_sha256": "ca054e681853c7eccc0d4ff894fb1771a4308e9eb0af3ee9c34ed50f48de3a03"
+    },
+    {
+      "record_id": "805400c0-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2009 rationale for bilingual and bicultural Singaporeans working with China; work-style comparisons are attributed interpretations.",
+      "paragraph": 13,
+      "selected_text_sha256": "ca9279d5c9e10a1f498c93e43fcfd944c53da5e33372bf52c1ed0550a677061c"
+    },
+    {
+      "record_id": "80731b8b-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "October 2009 assessment of China's PLA modernisation after its 1 October 2009 sixtieth-anniversary weapons parade; future fleet capabilities are predictions. The display referent was checked in the preceding paragraph.",
+      "paragraph": 31,
+      "selected_text_sha256": "c6d3289983e093939dd1c41eb7bdaf30dd3d41d7d689a5cc58c6c75212a95490"
+    },
+    {
+      "record_id": "80780135-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "November 2009 recollection of failed early tree planting, building expertise and persisting with island-wide greening.",
+      "paragraph": 1,
+      "selected_text_sha256": "9fb147cd27b44462fd02c4e035e64b8be88e6192e6a3fde830f8ae837d215fbc"
+    },
+    {
+      "record_id": "80861d71-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "December 2009 retrospective on HDB market-based pricing and resale; financial interpretation is historical, not a present guarantee of flat value.",
+      "paragraph": 13,
+      "selected_text_sha256": "a01f9ac3fa560fb2f7e581416a5800e82dccfe1e581ee4fad00ab248442ccc03"
+    },
+    {
+      "record_id": "80979d08-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "February 2010 argument for foreign workers while differentiating citizen/PR benefits; resort opening dates are prospective at the time.",
+      "paragraph": 5,
+      "selected_text_sha256": "7eed6cab1360fb1f64611b2b906e9c44b636d0f3a5026aee6d281266985b2650"
+    },
+    {
+      "record_id": "80ac71c8-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "April 2010 growth forecasts and anticipated resort jobs; predicted growth is not substituted for actual outcomes.",
+      "paragraph": 3,
+      "selected_text_sha256": "b65e29bb3e33954157a1303de6f210a085d2d7175d219b2850a51f715a958458"
+    },
+    {
+      "record_id": "80b9775d-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "eulogy-text",
+      "reason": "May 2010 eulogy for Goh Keng Swee; Lee recalls their friendship and political organising, with political characterisations remaining his retrospective account.",
+      "paragraph": 10,
+      "selected_text_sha256": "54179930e852d2c742c4de0f5ae083e13d767b36551d342d2eb31e14d5b57d80"
+    },
+    {
+      "record_id": "80cd53ab-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "July 2010 case for immigration alongside citizen priority; projected stagnation without immigration is an argument, not measured counterfactual evidence.",
+      "paragraph": 16,
+      "selected_text_sha256": "0c1e5684bf84c42671f7685f04ce61e84e7592094928e140c7e4ad04b682888e"
+    },
+    {
+      "record_id": "80dc164e-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "August 2010 explanation of reversing earlier opposition to Formula 1; stated success is Lee's assessment, and the policy-change chronology is explicit.",
+      "paragraph": 15,
+      "selected_text_sha256": "698416a38ea377dd0c8c565228e7c025c2a7f7440af74dd144f6321bea163fad"
+    },
+    {
+      "record_id": "810d49df-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "January 2011 comparison of meritocratic government schools with schools favouring alumni or wealthy families; evaluations remain Lee's recorded views.",
+      "paragraph": 19,
+      "selected_text_sha256": "bb6e6a6b4a8d474c690ee63ef04b5c027c8666011f304359100891e2db20ba6e"
+    },
+    {
+      "record_id": "810d6b91-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "January 2011 call for clan associations to use business networks with China; company/trade counts and rankings are historical.",
+      "paragraph": 7,
+      "selected_text_sha256": "40baaa5e3efca0fb04e3b770ecd765f41d483321ea20193282df433a2a5a0e24"
+    },
+    {
+      "record_id": "811c4c79-115d-11e3-83d5-0050568939ad",
+      "decision": "accept",
+      "source_type": "speech-text",
+      "reason": "March 2011 town-council upgrading plans, including accessibility and amenities; planned work and projected home values are not certified completed outcomes.",
+      "paragraph": 26,
+      "selected_text_sha256": "6b8971ed033707ae6b124b82571b1ba6e9b404ff7db59e844803bd59187d485e"
+    }
+  ]
+}

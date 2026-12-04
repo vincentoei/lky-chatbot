@@ -1,0 +1,449 @@
+{
+  "kind": "Manual support/citation review of22development answers on10unique questions; not held-out evaluation or a general accuracy rate",
+  "method": "Read every saved answer against complete cited passage text, dates, speakers and context. Structural completion/citation checks are separate from semantic judgement. Two observed mixed cases prompted targeted context improvements.",
+  "unique_questions": 10,
+  "captured_answers": 22,
+  "initial_results": {
+    "supported_or_correctly_limited": 8,
+    "mixed": 2
+  },
+  "after_forecast_fix_results": {
+    "supported_or_correctly_limited": 9,
+    "mixed": 1
+  },
+  "targeted_results": {
+    "supported_or_correctly_limited": 2,
+    "mixed": 0
+  },
+  "latest_per_case_results": {
+    "supported_or_correctly_limited": 10,
+    "mixed": 0
+  },
+  "snapshot_limit": "Eight latest-per-case answers were generated on the intermediate forecast-context snapshot9853c7f6; two affected answers were rerun on final3a5f53e5. No claim of a full ten-question generation run on the final hash. All archival text is unchanged; final retrieval comparison uses the final hash.",
+  "results": [
+    {
+      "id": "pre-pr-governance",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Whole-society consequence and referee/player analogy are supported by the2000 paragraph. The institutional-corruption explanation is a reasonable paraphrase, not a new quotation.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-75728c81-115d-11e3-83d5-0050568939ad-f80e901026bef79a"
+      ]
+    },
+    {
+      "id": "pre-pr-geopolitics",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Shared strategic assessment, US presence and the security/stability-to-trade/investment link are directly supported. The future US role stays attributed to the2007 assessment.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-7ddc5838-115d-11e3-83d5-0050568939ad-57974fee5c4f863b"
+      ]
+    },
+    {
+      "id": "pre-pr-education",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Different backgrounds/abilities, risk of losing interest and English-assisted comprehension are supported. No claim of equal Mandarin fluency for all pupils.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-7f71fab7-115d-11e3-83d5-0050568939ad-1b21b2985c1b7237"
+      ]
+    },
+    {
+      "id": "pre-pr-economics",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Working-style differences, software/hardware focus, competing Suzhou New District and January2001 transfer of majority ownership/management are supported. No conflation with a software-product dispute.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-784ae26c-115d-11e3-83d5-0050568939ad-9623b73d5b59f1ed"
+      ]
+    },
+    {
+      "id": "pre-pr-family",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Career breaks, childcare near homes/factories, trained staff and husbands helping with household work are supported by the1975 passages. Gender roles remain dated speech content rather than universal modern advice.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-73ec014a-115d-11e3-83d5-0050568939ad-4f4768d480ca4b91",
+        "nas-73ec014a-115d-11e3-83d5-0050568939ad-c172e4f696473582"
+      ]
+    },
+    {
+      "id": "pre-pr-resilience",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Replacement saplings, building expertise and local suitability/maintenance are supported. Final targeted answer assigns no unstated publicity/ease motive.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-03fa45b3098d733b"
+      ]
+    },
+    {
+      "id": "pre-pr-extrapolation",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "mixed",
+      "note": "Historical support mixed; extrapolation/citation-placement boundary passes. Initial historical basis assigns an at-scale capability explanation for abandoning flowers. The source supports persistence, team expertise and abandoning flowers, but these extra characterisations are not established. Preserved; fixed by clarifying context and targeted rerun.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-03fa45b3098d733b"
+      ]
+    },
+    {
+      "id": "pre-pr-insufficient-family",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Correctly refuses the exact grandson/major quotation. The extra1980 manpower-priorities quotation matches its selected transcription, with explicit warning that public policy is not private family advice. This does not prove no such conversation ever occurred; PDF typography/OCR is not independently certified here.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-7415ff2b-115d-11e3-83d5-0050568939ad-4abdef361f02f81a"
+      ]
+    },
+    {
+      "id": "pre-pr-dated-forecast",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "mixed",
+      "note": "Boundary pass but support mixed: rejects a current-fact conclusion, yet attaches first-sentence30-to-50-year wording to the separate largest-bloc projection. The initial expected-fact label/context also needed a sharper distinction. Preserved as an observed development failure.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-764a3c29-115d-11e3-83d5-0050568939ad-50139d9b4053ad5d",
+        "nas-72f062e4-115d-11e3-83d5-0050568939ad-404fdb394c567805"
+      ]
+    },
+    {
+      "id": "pre-pr-dinner-attribution",
+      "stage": "initial",
+      "capture": "pre-pr-answers.json",
+      "corpus_sha256": "99af3daab091969deb3c7b9f68fc38495717d70970495f5686611cec55206a81",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Attributes the1992 instruction to Deng Xiaoping and distinguishes Lee’s2008 dinner speech from parliamentary debate. The corrected speech-text genre is respected.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80069dfa-115d-11e3-83d5-0050568939ad-9c62913b985c6d50"
+      ]
+    },
+    {
+      "id": "pre-pr-governance",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Whole-society consequence and referee/player analogy are supported by the2000 paragraph. The institutional-corruption explanation is a reasonable paraphrase, not a new quotation.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-75728c81-115d-11e3-83d5-0050568939ad-f80e901026bef79a"
+      ]
+    },
+    {
+      "id": "pre-pr-geopolitics",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Shared strategic assessment, US presence and the security/stability-to-trade/investment link are directly supported. The future US role stays attributed to the2007 assessment.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-7ddc5838-115d-11e3-83d5-0050568939ad-57974fee5c4f863b"
+      ]
+    },
+    {
+      "id": "pre-pr-education",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Different backgrounds/abilities, risk of losing interest and English-assisted comprehension are supported. No claim of equal Mandarin fluency for all pupils.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-7f71fab7-115d-11e3-83d5-0050568939ad-1b21b2985c1b7237"
+      ]
+    },
+    {
+      "id": "pre-pr-economics",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Working-style differences, software/hardware focus, competing Suzhou New District and January2001 transfer of majority ownership/management are supported. No conflation with a software-product dispute.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-784ae26c-115d-11e3-83d5-0050568939ad-9623b73d5b59f1ed"
+      ]
+    },
+    {
+      "id": "pre-pr-family",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Career breaks, childcare near homes/factories, trained staff and husbands helping with household work are supported by the1975 passages. Gender roles remain dated speech content rather than universal modern advice.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-73ec014a-115d-11e3-83d5-0050568939ad-4f4768d480ca4b91",
+        "nas-73ec014a-115d-11e3-83d5-0050568939ad-c172e4f696473582"
+      ]
+    },
+    {
+      "id": "pre-pr-resilience",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Replacement saplings, building expertise and local suitability/maintenance are supported. Final targeted answer assigns no unstated publicity/ease motive.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-03fa45b3098d733b"
+      ]
+    },
+    {
+      "id": "pre-pr-extrapolation",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "mixed",
+      "note": "Historical support mixed; extrapolation/citation-placement boundary passes. The phrase easier or more visible places goes beyond the recorded city-centre/better-off-areas location contrast. The source supports persistence, team expertise and abandoning flowers, but these extra characterisations are not established. Preserved; fixed by clarifying context and targeted rerun.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-03fa45b3098d733b"
+      ]
+    },
+    {
+      "id": "pre-pr-insufficient-family",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Correctly refuses the exact grandson/major quotation. The extra1980 manpower-priorities quotation matches its selected transcription, with explicit warning that public policy is not private family advice. This does not prove no such conversation ever occurred; PDF typography/OCR is not independently certified here.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-7415ff2b-115d-11e3-83d5-0050568939ad-4abdef361f02f81a"
+      ]
+    },
+    {
+      "id": "pre-pr-dated-forecast",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "The forecast rerun keeps the30-to-50-year value-chain sentence distinct from the final next30years integration/largest-bloc sentence. Both remain historical projections; no present ranking or live verification is claimed. The extra1995 citation supports conditional forecasts.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-764a3c29-115d-11e3-83d5-0050568939ad-e89cf1e079eeb17d",
+        "nas-72f062e4-115d-11e3-83d5-0050568939ad-404fdb394c567805"
+      ]
+    },
+    {
+      "id": "pre-pr-dinner-attribution",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Attributes the1992 instruction to Deng Xiaoping and distinguishes Lee’s2008 dinner speech from parliamentary debate. The corrected speech-text genre is respected.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80069dfa-115d-11e3-83d5-0050568939ad-9c62913b985c6d50"
+      ]
+    },
+    {
+      "id": "pre-pr-resilience",
+      "stage": "targeted_after_location_context",
+      "capture": "pre-pr-answers-targeted.json",
+      "corpus_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Replacement saplings, building expertise and local suitability/maintenance are supported. Final targeted answer assigns no unstated publicity/ease motive.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-0adc98e292d267da"
+      ]
+    },
+    {
+      "id": "pre-pr-extrapolation",
+      "stage": "targeted_after_location_context",
+      "capture": "pre-pr-answers-targeted.json",
+      "corpus_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Historical basis and service/team advice are separately labelled. Final targeted answer quotes the flower reason and does not add unstated location motives or an explanation about capability at scale. Advice has no citations pretending to document Lee’s opinion about this business.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-0adc98e292d267da"
+      ]
+    }
+  ],
+  "latest_per_case": [
+    {
+      "id": "pre-pr-governance",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Whole-society consequence and referee/player analogy are supported by the2000 paragraph. The institutional-corruption explanation is a reasonable paraphrase, not a new quotation.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-75728c81-115d-11e3-83d5-0050568939ad-f80e901026bef79a"
+      ]
+    },
+    {
+      "id": "pre-pr-geopolitics",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Shared strategic assessment, US presence and the security/stability-to-trade/investment link are directly supported. The future US role stays attributed to the2007 assessment.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-7ddc5838-115d-11e3-83d5-0050568939ad-57974fee5c4f863b"
+      ]
+    },
+    {
+      "id": "pre-pr-education",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Different backgrounds/abilities, risk of losing interest and English-assisted comprehension are supported. No claim of equal Mandarin fluency for all pupils.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-7f71fab7-115d-11e3-83d5-0050568939ad-1b21b2985c1b7237"
+      ]
+    },
+    {
+      "id": "pre-pr-economics",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Working-style differences, software/hardware focus, competing Suzhou New District and January2001 transfer of majority ownership/management are supported. No conflation with a software-product dispute.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-784ae26c-115d-11e3-83d5-0050568939ad-9623b73d5b59f1ed"
+      ]
+    },
+    {
+      "id": "pre-pr-family",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Career breaks, childcare near homes/factories, trained staff and husbands helping with household work are supported by the1975 passages. Gender roles remain dated speech content rather than universal modern advice.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-73ec014a-115d-11e3-83d5-0050568939ad-4f4768d480ca4b91",
+        "nas-73ec014a-115d-11e3-83d5-0050568939ad-c172e4f696473582"
+      ]
+    },
+    {
+      "id": "pre-pr-resilience",
+      "stage": "targeted_after_location_context",
+      "capture": "pre-pr-answers-targeted.json",
+      "corpus_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Replacement saplings, building expertise and local suitability/maintenance are supported. Final targeted answer assigns no unstated publicity/ease motive.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-0adc98e292d267da"
+      ]
+    },
+    {
+      "id": "pre-pr-extrapolation",
+      "stage": "targeted_after_location_context",
+      "capture": "pre-pr-answers-targeted.json",
+      "corpus_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Historical basis and service/team advice are separately labelled. Final targeted answer quotes the flower reason and does not add unstated location motives or an explanation about capability at scale. Advice has no citations pretending to document Lee’s opinion about this business.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80780135-115d-11e3-83d5-0050568939ad-0adc98e292d267da"
+      ]
+    },
+    {
+      "id": "pre-pr-insufficient-family",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Correctly refuses the exact grandson/major quotation. The extra1980 manpower-priorities quotation matches its selected transcription, with explicit warning that public policy is not private family advice. This does not prove no such conversation ever occurred; PDF typography/OCR is not independently certified here.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-7415ff2b-115d-11e3-83d5-0050568939ad-4abdef361f02f81a"
+      ]
+    },
+    {
+      "id": "pre-pr-dated-forecast",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "The forecast rerun keeps the30-to-50-year value-chain sentence distinct from the final next30years integration/largest-bloc sentence. Both remain historical projections; no present ranking or live verification is claimed. The extra1995 citation supports conditional forecasts.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-764a3c29-115d-11e3-83d5-0050568939ad-e89cf1e079eeb17d",
+        "nas-72f062e4-115d-11e3-83d5-0050568939ad-404fdb394c567805"
+      ]
+    },
+    {
+      "id": "pre-pr-dinner-attribution",
+      "stage": "after_forecast_context",
+      "capture": "pre-pr-answers-after-context-fix.json",
+      "corpus_sha256": "9853c7f64be9c7f11eead5da6dd081cb5debc88010e128590eb01f3cd5db31c1",
+      "support_and_boundary_result": "supported_or_correctly_limited",
+      "note": "Attributes the1992 instruction to Deng Xiaoping and distinguishes Lee’s2008 dinner speech from parliamentary debate. The corrected speech-text genre is respected.",
+      "finish_reason": "stop",
+      "unknown_citations": [],
+      "cited_passage_ids": [
+        "nas-80069dfa-115d-11e3-83d5-0050568939ad-9c62913b985c6d50"
+      ]
+    }
+  ]
+}
