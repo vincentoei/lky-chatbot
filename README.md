@@ -48,7 +48,7 @@ None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`,
 
 ```bash
 uv run --directory backend python -m pytest
-uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py ../scripts/check_cold_chat.py
+uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
 npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npx --prefix frontend playwright install chromium
@@ -59,6 +59,17 @@ SMOKE_MOBILE=1 npm --prefix frontend run smoke
 API tests use a fixed explicitly synthetic corpus, replace only external embedding/generation HTTP calls, and exercise real cosine ranking and citation mapping. Offline checks inspect preparation artifacts/cache and reject restricted, unreviewed or changed input before provider work. Browser checks launch production Next.js and a real FastAPI socket server with delayed provider fixtures and the actual initial index; query semantics are stubbed for UI checks. No OpenRouter credit is consumed. Build before browser tests. Local servers use ports 3122 and 8122. CI runs these checks without credentials on PRs and main, adds mobile coverage, and retains desktop/mobile artifacts for seven days. The build uses webpack because this development environment blocks Turbopack worker ports.
 
 To check a real deployment, set `SMOKE_BASE_URL` and `SMOKE_DEMO_PASSWORD` securely, then run `npm --prefix frontend run smoke`. One short paid generation runs; local provider-failure and Stop fixtures are skipped. The same command with `SMOKE_MOBILE=1` costs another generation. Never point deployment smoke tests at unrestricted reviewer traffic.
+
+For the observed temporal-grounding regression, run the opt-in real-model check against a configured frontend (three questions, twice each):
+
+```bash
+uv run --directory backend --env-file ../.env python ../scripts/check_temporal_grounding.py \
+  --frontend <configured-preview-url> --repeat 2 \
+  --expected-index ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269 \
+  --output ../docs/evidence/issue-3-temporal-after.json
+```
+
+Provide `SMOKE_PROTECTION_BYPASS` securely when Vercel protects the frontend. Review every saved answer against document 285 section 1: holding until April 1971, conditional on the pound, does not establish complete withdrawal by that date. The command checks completion, source mapping, the artifact hash, and the observed bad wording; it explicitly requires a separate semantic-support review. It makes paid calls and is not run by normal CI. `--replay <captured-report.json>` checks saved responses without provider calls.
 
 ## API and limits
 
@@ -91,6 +102,8 @@ Create two projects connected to this Git repository:
 Each directory has its own `vercel.json`. Both functions allow 60 s. Keep the production branch `main`. Put backend variables on the API project and frontend variables on the web project, using identical `API_ACCESS_TOKEN` values. Deploy the API first, then set `API_BASE_URL` to its HTTPS production alias and deploy the frontend. Use Vercel's sensitive environment-variable storage; send values via stdin rather than CLI arguments. Changing the disable switch in Vercel requires redeploying the API. CLI monorepo deployments should upload from the repository root, with the correct linked project/`VERCEL_PROJECT_ID`, so Root Directory is applied once.
 
 The frontend Basic-auth gate and backend bearer token restrict this milestone to controlled testing. This milestone has no shared rate limiter and must not be advertised for unrestricted use. A process-local counter would not protect serverless spending. Verify shared/platform rate limiting and demo controls in the later final-demo ticket before inviting reviewers.
+
+GitHub PR previews require their own branch-scoped **Preview** secrets; Production variables do not configure them. For `feat/issue-3-dense-evidence`, the API has its provider/model, enable switch, embedding configuration and a separate preview access token. The frontend has the matching token, demo password, stable API branch URL and server-only protection-bypass credential. The stable API branch URL follows subsequent backend deployments. Variable changes apply to new deployments, so rebuild both previews after configuring them. Keep the Vercel protection gate enabled and scope these variables to this branch.
 
 Budget: $10 total, including $4 reserved for reviewers. The current conservative allocation is $0.10 for historical testing, a $2.50 dedicated development cap, $0.50 for embeddings, and at most $2.90 for evaluation. Prefer a dedicated development key capped at $2.50 without resets; inspect `/api/v1/key` before and after paid runs. The initial run used a shared $10 key; the follow-up switched this chatbot to a dedicated $2.50 non-resetting development key. Keep a conservative $0.10 historical-testing allowance, $0.50 for embeddings, and at most $2.90 for evaluation, leaving $4 for reviewers within the $10 project budget. These caps do not ring-fence account cash from unrelated projects. See the [budget and cold-chat follow-up](docs/evidence/issue-2-followup.md) for verified settings and reproduction. See [issue #2 evidence](docs/evidence/issue-2.md) for measured usage and remaining verification limits.
 
