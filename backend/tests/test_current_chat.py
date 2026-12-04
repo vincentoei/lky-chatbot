@@ -7,14 +7,16 @@ from fastapi.testclient import TestClient
 from app import create_app
 
 
-def test_referential_followup_resolves_before_real_dense_retrieval(monkeypatch):
+@pytest.mark.parametrize("question", ["Would that work in Indonesia?",
+                                      "Would that have worked in Indonesia?",
+                                      "Could the same approach work in Indonesia?"])
+def test_referential_followup_resolves_before_real_dense_retrieval(monkeypatch, question):
     monkeypatch.setenv("API_ACCESS_TOKEN", "test-access")
     monkeypatch.setenv("OPENROUTER_API_KEY", "test-provider")
     monkeypatch.setenv("DEMO_ENABLED", "true")
     monkeypatch.setenv("RETRIEVAL_MODE", "dense")
     monkeypatch.setenv("RESOLVER_MODEL", "fixture/resolver")
     history = [{"question": "Why was withdrawal worrying?", "answer": "It could embolden insurgency [E1]."}]
-    question = "Would that work in Indonesia?"
     resolved = "Would retaining troops to deter insurgency work in Indonesia?"
     calls = []
 
@@ -46,6 +48,7 @@ def test_referential_followup_resolves_before_real_dense_retrieval(monkeypatch):
 
 
 @pytest.mark.parametrize("question", ["What did Lee say about schools?", "Explain education policy.",
+                                      "What did Lee say about Singapore and its economy?",
                                       "Is it true that Lee promoted bilingual education?",
                                       "New topic: what was Lee's approach to trade?"])
 def test_new_topic_uses_own_query_without_resolver(monkeypatch, question):

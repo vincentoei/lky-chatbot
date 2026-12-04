@@ -11,7 +11,7 @@ type Evidence = {
 };
 
 type Exchange = { question: string; answer: string };
-type PastAnswer = Exchange & { sources: Evidence[]; unknownCitations: boolean };
+type PastAnswer = Exchange & { sources: Evidence[]; unknownCitations: boolean; limited: boolean };
 
 // Same conservative byte-token budget as the API, including JSON framing.
 function boundHistory(history: Exchange[]): Exchange[] {
@@ -54,7 +54,7 @@ export default function Chat() {
     if (busy || !question.trim()) return;
     const currentQuestion = question.trim();
     if (status === "done") {
-      setPrevious(old => [...old, { question: submitted, answer, sources, unknownCitations }].slice(-5));
+      setPrevious(old => [...old, { question: submitted, answer, sources, unknownCitations, limited }].slice(-5));
     }
     setSubmitted(currentQuestion);
     setAnswer("");
@@ -149,6 +149,7 @@ export default function Chat() {
         <summary className="cursor-pointer font-semibold">Earlier in this chat</summary>
         {previous.map((turn, index) => <article key={index} className="mt-6 border-t pt-5">
           <h3 className="mb-4 break-words font-semibold">{turn.question}</h3>
+          <p className="mb-4 text-sm">{turn.limited ? "Complete · Output limit reached" : "Complete"}</p>
           <AnswerEvidence answer={turn.answer} sources={turn.sources} status="done"
             unknownCitations={turn.unknownCitations} prefix={`previous-${index}-`} />
         </article>)}

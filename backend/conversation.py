@@ -50,15 +50,19 @@ def bound_history(history: list[Exchange]) -> list[Exchange]:
 
 def needs_resolution(question: str) -> bool:
     """Cheap English reference gate; the resolver can still return it unchanged."""
-    text = question.lower()
+    # A coordinated possessive can resolve inside this question: e.g.
+    # "Singapore and its economy". Do not charge for that local reference.
+    text = re.sub(r"\b([A-Z][\w'-]*(?:\s+[A-Z][\w'-]*)*)\s+(and|with)\s+(?:its|their)\b",
+                  r"\1 \2", question).lower()
     if re.match(r"^(?:new topic|unrelated question|switching topics)\b", text):
         return False
     if re.match(r"^(?:is|was) it true (?:that|whether)\b", text):
         return False
     return bool(re.search(
         r"\b(?:it|its|they|them|their)\b|"
-        r"\b(?:this|that|these|those|such)\s+(?:work|apply|mean|help|fail|succeed|"
+        r"\b(?:this|that|these|those|such|same)\s+(?:work|apply|mean|help|fail|succeed|"
         r"approach|policy|principle|idea|argument|view|strategy|lesson|proposal|system|model)\b|"
+        r"\b(?:this|that|these|those)\s+(?:have|has|had|be|been|would|could|should|might|can|will|did|does|do|in|to|for)\b|"
         r"\b(?:this|that|these|those)[?!.]?\s*$|"
         r"^(?:what|how) about\b|^(?:why|why not|how so|tell me more|go on)[?!.]?\s*$|"
         r"^(?:explain|expand|elaborate|continue)(?: more| further)?[?!.]?\s*$",

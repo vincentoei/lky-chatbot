@@ -32,6 +32,8 @@ def provider(request: httpx.Request) -> httpx.Response:
         assert context["history"][-1]["question"] == "Why was withdrawal worrying?"
         return httpx.Response(200, json={"choices": [{"message": {"content": "Would retaining troops deter insurgency in Indonesia?"}, "finish_reason": "stop"}]})
     question = payload["messages"][-1]["content"]
+    if question == "Trigger output limit":
+        return httpx.Response(200, text='data: {"choices":[{"delta":{"content":"A limited interpretation."},"finish_reason":"length"}]}\n\ndata: [DONE]\n\n')
     if question == "Trigger provider failure":
         return httpx.Response(402)
     return httpx.Response(200, stream=SlowAnswer())

@@ -115,3 +115,16 @@ test("current chat sends completed exchanges and refresh clears context", async 
   await ask("What did Lee say about schools?");
   expect(sent[8].history).toEqual([]);
 });
+
+test("earlier answers retain their output-limit notice", async ({ page }) => {
+  test.skip(deployed, "Local output-limit fixture is not deployed.");
+  await page.goto("/");
+  await page.getByLabel("Your question in English").fill("Trigger output limit");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toHaveText("Complete · Output limit reached");
+  await page.getByLabel("Your question in English").fill("What did Lee say about schools?");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toHaveText("Complete");
+  await page.getByText("Earlier in this chat", { exact: true }).click();
+  await expect(page.locator("article").getByText("Complete · Output limit reached", { exact: true })).toBeVisible();
+});

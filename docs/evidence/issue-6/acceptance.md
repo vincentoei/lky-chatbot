@@ -12,17 +12,17 @@ planning/domain documents and metadata were not added to this work.
 | Browser sends recent user/assistant exchanges from memory; refresh resets | `frontend/tests/smoke.spec.ts`: “current chat sends completed exchanges and refresh clears context” observes outgoing requests through Next.js and the real FastAPI server. The second request includes the first completed question/answer; a request after reload sends `history: []`. React state/refs only; no browser storage or API conversation store. | Local production build with a deterministic provider, not a deployed check. |
 | Token budget and approximately six turns; original question and recent context preserved | `test_history_is_bounded_before_both_provider_calls` submits nine turns, multi-byte text, and an 8,000-character answer; observes the same bounded recent context at resolver/generator and the unchanged current question. Browser test sends nine questions, observes six prior exchanges at the eighth request and checks the serialized byte budget. | Conservative 6,000 UTF-8-byte/token ceiling includes JSON framing. Large answers reduce retained turns; newest answer can be explicitly truncated. A prior question that cannot fit is dropped, never rewritten into a fragment. |
 | Standalone retrieval query for referential follow-ups; configurable bounded provider use | `test_referential_followup_resolves_before_real_dense_retrieval` checks configured resolver model, resolved embedding input, real cosine ranking, and returned defence passage/citation. Resolver has one attempt, 256 output tokens, six-second total deadline, no fallback providers. Five failure cases verify no retries or downstream paid calls. Live trace records the actual resolution. | The gate is an English heuristic, not a general reference detector; implicit references can be missed and some pronouns can cause unnecessary calls. Ambiguous referents are not guaranteed to be resolved correctly. |
-| Self-contained questions avoid rewrites; new topic retrieves on its own | Four new-topic API cases cover schools, “Explain education policy,” an “Is it true that” question, and explicit “New topic.” Stubs reject rewrite calls and require the exact current query at embeddings. Actual dense retrieval returns the education fixture instead of the preceding defence topic. | Deterministic embedding semantics; this proves routing/query isolation, not general retrieval accuracy. Recent history remains available to generation, under instructions to follow the new question. |
-| Deterministic API behavior with actual retrieval | `backend/tests/test_current_chat.py`: 14 cases cover follow-up resolution, new topics, both history bounds, invalid history, and resolver errors. Only OpenRouter HTTP is stubbed; FastAPI validation, history selection, orchestration, dense index search, source mapping and streaming run for real. | Synthetic fixed corpus checks plumbing, not historical quality. |
+| Self-contained questions avoid rewrites; new topic retrieves on its own | Five new-topic API cases cover schools, “Explain education policy,” an “Is it true that” question, explicit “New topic,” and the self-contained “Singapore and its economy.” Stubs reject rewrite calls and require the exact current query at embeddings. Actual dense retrieval returns the education fixture instead of the preceding defence topic. | Deterministic embedding semantics; this proves routing/query isolation, not general retrieval accuracy. Recent history remains available to generation, under instructions to follow the new question. |
+| Deterministic API behavior with actual retrieval | `backend/tests/test_current_chat.py`: 17 cases cover follow-up resolution, new topics, both history bounds, invalid history, and resolver errors. Only OpenRouter HTTP is stubbed; FastAPI validation, history selection, orchestration, dense index search, source mapping and streaming run for real. | Synthetic fixed corpus checks plumbing, not historical quality. |
 | Browser multi-turn/reset; inspect one real follow-up | Desktop/mobile smoke results and screenshots below. [Live record](live-followup.json) contains two real-model turns, original/resolved queries, selected passages, cited evidence, completion events, model/index configuration and provider budget snapshots. Human-style source inspection is recorded below. | One local development conversation, not held-out evaluation, broad accuracy evidence or a deployed test. |
 | Preserve evidence/citations; works with dense retrieval | Follow-up API test explicitly selects dense retrieval and checks returned passage identity/citation. Existing citation/error/evidence-boundary tests pass. Browser checks open the earlier answer’s own evidence and verify distinct DOM identities; existing tests still check unknown references remain unlinked. Live example uses dense retrieval alone. | Server-owned citation identity proves structure, not semantic entailment. No changes to the corpus or retrieval algorithm. |
 
 ## Verification
 
-- Backend: `cd backend && .venv/bin/python -m pytest -q` — **86 passed**, one existing Starlette/httpx deprecation warning.
+- Backend: `cd backend && .venv/bin/python -m pytest -q` — **89 passed**, one existing Starlette/httpx deprecation warning.
 - Mypy: all 16 Python modules from CI, including `conversation.py` — **passed**.
 - Frontend: `npm --prefix frontend run typecheck` and `npm --prefix frontend run build` — **passed**.
-- Browser: production Next.js plus real FastAPI socket server and delayed HTTP provider fixture; matching Playwright Chromium installed under `/tmp/lky-playwright`. **6/6 passed on desktop and 6/6 on mobile**. [Desktop screenshot](current-chat-desktop.png), [mobile screenshot](current-chat-mobile.png). Both renders were inspected: readable controls and answers, earlier-chat disclosure, distinct evidence controls, no horizontal overflow.
+- Browser: production Next.js plus real FastAPI socket server and delayed HTTP provider fixture; matching Playwright Chromium installed under `/tmp/lky-playwright`. **7/7 passed on desktop and 7/7 on mobile**. [Desktop screenshot](current-chat-desktop.png), [mobile screenshot](current-chat-mobile.png). Both renders were inspected: readable controls and answers, earlier-chat disclosure, distinct evidence controls, no horizontal overflow.
 - `git diff --check` — **passed**.
 
 FastAPI's test client stalled under the restricted sandbox; running the same checks
@@ -32,8 +32,11 @@ was unavailable, and the default cached Chromium version did not match Playwrigh
 the matching Chromium installation was used. These were environment failures,
 not claimed application-test successes. The backend follow-up test was first red
 with HTTP 422; the standalone “Explain education policy” case exposed an overly
-broad rewrite gate and passed after narrowing it. Browser red/green evidence is
-not claimed: browser setup failed before the initial assertion could execute.
+broad rewrite gate and passed after narrowing it. Initial browser red/green evidence is
+not claimed: browser setup failed before the initial assertion could execute. The
+later archived-limit regression did execute and fail before its fix, then passed.
+Final browser runs logged a Next.js `ECONNRESET` during aborted/rejected requests;
+all assertions passed and the server continued serving subsequent requests.
 
 ## One real follow-up, manually inspected
 
@@ -80,3 +83,39 @@ reference-resolution accuracy, real-model topic switching over long conversation
 and general citation support remain unevaluated. The deterministic cases and one
 source-inspected development example satisfy the narrow checks without claiming
 those wider results.
+
+## Standards review
+
+One P2 finding: earlier answers discarded the output-limit state, removing the
+only truncation warning after the next question. This violated README's visible
+`length` finish contract and DESIGN.md's recognizable status requirement. Fixed
+by retaining `limited` in each archived answer and rendering its status. The new
+browser regression failed before the fix because the notice was absent.
+
+No additional actionable baseline smell or documented violation was reported.
+Cross-language history bounding duplication was judged appropriate at the browser
+and API trust boundaries.
+
+## Spec review
+
+Two P2 findings:
+
+1. “Resolve ambiguous referential follow-ups … when necessary”: ordinary variants
+   “Would that have worked in Indonesia?” and “Could the same approach work in
+   Indonesia?” bypassed resolution. Added auxiliary/demonstrative and same-approach
+   recognition, with both variants exercising actual dense retrieval in API tests.
+2. “Self-contained questions do not incur unnecessary rewrite calls”: “What did
+   Lee say about Singapore and its economy?” unnecessarily invoked the resolver.
+   The gate now recognizes a possessive coordinated with a named antecedent in
+   the current question. The API regression rejects any rewrite call for this case.
+
+All three API regressions failed before the fix and passed afterward. No material
+scope creep was reported. The remaining criteria were supported by implementation
+and recorded evidence. These fixes do not turn the heuristic into a universal
+reference detector; the limitations above still apply.
+
+Review totals: Standards **1 finding, addressed** (lost limit warning); Spec **2
+findings, addressed** (missed follow-ups and unnecessary rewrite).
+
+Both independent reviewers rechecked their specific findings after the fixes and
+confirmed them addressed, with no further findings in that targeted recheck.
