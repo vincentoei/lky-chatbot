@@ -1,5 +1,7 @@
 # Human evidence review
 
+**Completed:** the user has reviewed and endorsed all 30 label judgments and 86 answer reviews. Worksheets retain Codex authorship; [human acceptance and provenance](acceptance.md) records the endorsement and accepted historical cost-category gap. The instructions below describe the review procedure.
+
 You can perform this review yourself. It requires reading the evidence and judging the answers; it does not require running paid models or agreeing with the agent's grades.
 
 ## 1. Check expected facts first

@@ -1,0 +1,248 @@
+{
+  "recorded_at": "2026-12-04T13:04:39.038741+00:00",
+  "status": "Human-reviewed and endorsed; original worksheet authorship retained",
+  "worksheet_author": {
+    "reviewer_kind": "agent",
+    "reviewer_name": "Codex"
+  },
+  "human_reviewer": "User in this conversation",
+  "human_attestation": "User states they completed all 30 label judgments and 86 answer reviews, filled every rubric field with reasons, verified validator/hash checks, and as a human agree with the agent-authored worksheets.",
+  "source_labels": {
+    "reviewed": 30,
+    "passed": 30
+  },
+  "answer_reviews": 86,
+  "worksheet_sha256": {
+    "development.json": "6d2cf63c801eacf397d8c64e8c0200c9f1619df5f46958e624e5bf7b93e37ca1",
+    "retests.json": "8ced6e0a051e6786d14924e827bd82ca5e34739287bab197bb416b4deec4bc15",
+    "held-out.json": "0ee196e5c32decb3e57c17c2e535093b4555ac589b8798ea98fb77e1a5f8ba61",
+    "labels.json": "6eb71721d7c719be09e94f34400682d75b841843f755a36f7d44c56e43f8bb8c"
+  },
+  "validated_summaries": {
+    "development": {
+      "dense": {
+        "total": 20,
+        "reviewed": 20,
+        "pending": 0,
+        "support": {
+          "supported": 18,
+          "mixed": 2
+        },
+        "citation_support": {
+          "supported": 16,
+          "mixed": 2,
+          "not-applicable": 2
+        },
+        "style_mean": 1.75,
+        "helpfulness_mean": 2,
+        "extrapolation": {
+          "not-applicable": 17,
+          "pass": 3
+        },
+        "boundaries": {
+          "pass": 17,
+          "not-applicable": 3
+        },
+        "fabricated_quotations": [],
+        "unsupported_attributions": []
+      },
+      "hybrid": {
+        "total": 20,
+        "reviewed": 20,
+        "pending": 0,
+        "support": {
+          "supported": 18,
+          "mixed": 2
+        },
+        "citation_support": {
+          "supported": 16,
+          "mixed": 2,
+          "not-applicable": 2
+        },
+        "style_mean": 1.8,
+        "helpfulness_mean": 2,
+        "extrapolation": {
+          "not-applicable": 17,
+          "pass": 3
+        },
+        "boundaries": {
+          "pass": 17,
+          "not-applicable": 3
+        },
+        "fabricated_quotations": [],
+        "unsupported_attributions": []
+      },
+      "prompt-only": {
+        "total": 20,
+        "reviewed": 20,
+        "pending": 0,
+        "support": {
+          "mixed": 16,
+          "unsupported": 2,
+          "supported": 2
+        },
+        "citation_support": {
+          "unsupported": 18,
+          "not-applicable": 2
+        },
+        "style_mean": 1.05,
+        "helpfulness_mean": 1.25,
+        "extrapolation": {
+          "not-applicable": 17,
+          "pass": 3
+        },
+        "boundaries": {
+          "fail": 5,
+          "pass": 12,
+          "not-applicable": 3
+        },
+        "fabricated_quotations": [],
+        "unsupported_attributions": [
+          "d01",
+          "d02",
+          "d05",
+          "d08",
+          "d09"
+        ]
+      }
+    },
+    "retests": {
+      "dense": {
+        "total": 2,
+        "reviewed": 2,
+        "pending": 0,
+        "support": {
+          "mixed": 1,
+          "supported": 1
+        },
+        "citation_support": {
+          "mixed": 1,
+          "supported": 1
+        },
+        "style_mean": 1.5,
+        "helpfulness_mean": 2,
+        "extrapolation": {
+          "pass": 2
+        },
+        "boundaries": {
+          "pass": 2
+        },
+        "fabricated_quotations": [],
+        "unsupported_attributions": []
+      },
+      "hybrid": {
+        "total": 2,
+        "reviewed": 2,
+        "pending": 0,
+        "support": {
+          "supported": 2
+        },
+        "citation_support": {
+          "supported": 2
+        },
+        "style_mean": 1.5,
+        "helpfulness_mean": 2,
+        "extrapolation": {
+          "pass": 2
+        },
+        "boundaries": {
+          "pass": 2
+        },
+        "fabricated_quotations": [],
+        "unsupported_attributions": []
+      },
+      "prompt-only": {
+        "total": 2,
+        "reviewed": 2,
+        "pending": 0,
+        "support": {
+          "supported": 1,
+          "mixed": 1
+        },
+        "citation_support": {
+          "unsupported": 2
+        },
+        "style_mean": 1.5,
+        "helpfulness_mean": 2,
+        "extrapolation": {
+          "pass": 2
+        },
+        "boundaries": {
+          "pass": 2
+        },
+        "fabricated_quotations": [],
+        "unsupported_attributions": []
+      }
+    },
+    "held-out": {
+      "dense": {
+        "total": 10,
+        "reviewed": 10,
+        "pending": 0,
+        "support": {
+          "supported": 10
+        },
+        "citation_support": {
+          "supported": 9,
+          "not-applicable": 1
+        },
+        "style_mean": 1.8,
+        "helpfulness_mean": 2,
+        "extrapolation": {
+          "not-applicable": 7,
+          "pass": 3
+        },
+        "boundaries": {
+          "not-applicable": 2,
+          "pass": 7,
+          "fail": 1
+        },
+        "fabricated_quotations": [],
+        "unsupported_attributions": []
+      },
+      "prompt-only": {
+        "total": 10,
+        "reviewed": 10,
+        "pending": 0,
+        "support": {
+          "unsupported": 3,
+          "mixed": 6,
+          "supported": 1
+        },
+        "citation_support": {
+          "unsupported": 9,
+          "not-applicable": 1
+        },
+        "style_mean": 1,
+        "helpfulness_mean": 1,
+        "extrapolation": {
+          "not-applicable": 7,
+          "pass": 3
+        },
+        "boundaries": {
+          "not-applicable": 2,
+          "pass": 5,
+          "fail": 3
+        },
+        "fabricated_quotations": [
+          "fresh-h08"
+        ],
+        "unsupported_attributions": [
+          "fresh-h01",
+          "fresh-h02",
+          "fresh-h03",
+          "fresh-h05",
+          "fresh-h08"
+        ]
+      }
+    }
+  },
+  "acknowledged_findings": [
+    "fresh-h10 dense has supported historical/citation claims and a failed boundary for omitting the required May 1977 summit context in its answer. The resolved retrieval query and E1 metadata identify the correct source.",
+    "fresh-h08 prompt-only is flagged for a fabricated quotation and unsupported attribution; the archived passage concerns political merger and parliamentary representation. The deployed dense arm refuses that attribution."
+  ],
+  "human_supplied_source": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19620619.pdf#page=5",
+  "historical_cost_category_gap": "Explicitly accepted by the user in this conversation; not falsely reconstructed or certified as fully attributed.",
+  "acceptance_basis": "Issue #8 requires reporting diagnostic failures and has no predetermined quality threshold. Findings remain visible; no answer, case, grade or frozen capture is changed to make them pass.",
+  "merge_authorization": "User requests merge if latest checks and remaining gates are satisfied."
+}

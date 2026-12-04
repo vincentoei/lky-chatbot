@@ -1,5 +1,7 @@
 # Issue #8 evaluation evidence
 
+**Human gate completed:** [human review and acceptance](human-review/acceptance.md) records the user's endorsement of all 30 labels and 86 answer reviews, with agent authorship preserved and diagnostic failures retained. The user explicitly accepts the historical cost-category gap. The original stage records below retain their historical pending statuses.
+
 **Current follow-up:** [risk correction and confirmation](postfix.md) records the h10 resolver fix, funded-account/combined-project budget guards and fresh confirmation protocol. [Human-review instructions](human-review/README.md) provide readable evidence packets and blank worksheets. The experiment below remains the original historical record; its pre-fix failures and frozen hashes are preserved, not relabeled as current-code results.
 
 Scope: [Evaluate retrieval and answers and select the deployed configuration](https://github.com/vincentoei/lky-chatbot/issues/8). Branch `feat/issue-8-evaluation` starts from updated `main`, `5586f64`. Corpus is unchanged: **272 sources / 302 passages**, SHA256 `3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347`.

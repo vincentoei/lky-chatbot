@@ -1,5 +1,7 @@
 # Post-evaluation risk correction
 
+**Acceptance update:** the user has completed and endorsed 30 label judgments and 86 answer reviews and accepted the historical category-accounting gap. [Human acceptance](human-review/acceptance.md) retains the actual agent authorship, validated hashes and known diagnostic failures. Earlier pending statements below are historical to their capture/review stage.
+
 This follow-up fixes the observed h10 source-context failure and the evaluation reserve check. Original captures, their configuration freeze and all agent-only quality judgments remain historical. **Human review has not been supplied.** The old h10 is now development case `fix-d20`; it must not be described as untouched held-out evidence after this fix.
 
 ## Diagnosis and correction
