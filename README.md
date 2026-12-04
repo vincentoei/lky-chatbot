@@ -2,7 +2,7 @@
 
 The Next.js → FastAPI → OpenRouter chatbot uses dense retrieval over **272 sources / 302 passages**: 267 NAS historical texts (1959–2011) and five CC0 U.S. diplomatic records (1967–1978). The NAS texts include speeches/interviews and explicitly labelled messages, comments, a film script and a speech précis. The corpus contains selected reviewed excerpts, not full source transcripts. NAS use proceeds on the owner’s confirmation of permission, including additional sources; written terms were not independently inspected.
 
-Answers use an LKY persona interpretation, cite historical claims, label extrapolations and acknowledge evidence limits. Memoir excerpts and periodical articles remain absent. The first expansion milestone is integrated locally; the enlarged index has not been pushed or deployed. The owner accepts the current corpus as sufficient; expansion to 1,000+ is optional future work. Of the 170 HTML files supplied through the owner’s browser session, 139 were admitted after passage review. Hybrid retrieval, current-chat follow-ups and full held-out evaluation remain in their existing tickets.
+Answers use an LKY persona interpretation, cite historical claims, label extrapolations and acknowledge evidence limits. Memoir excerpts and periodical articles remain absent. The first expansion milestone is integrated locally; the enlarged index has not been pushed or deployed. The owner accepts the current corpus as sufficient; expansion to 1,000+ is optional future work. Of the 170 HTML files supplied through the owner’s browser session, 139 were admitted after passage review. Dense, BM25 and hybrid retrieval are selectable on the server; dense remains the default pending final evaluation. Current-chat follow-ups and full held-out evaluation remain in their existing tickets.
 
 Try: “What economic priorities did Lee emphasize to Carter in October 1977?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [issue #4 current acceptance evidence](docs/evidence/issue-4-nas/pre-pr.md). The real index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
 
@@ -33,6 +33,12 @@ Open `http://localhost:3000` and authenticate as `demo` using `DEMO_PASSWORD`. T
 | `EMBEDDING_MODEL` | Backend only | Query model, must match index; default `openai/text-embedding-3-small` |
 | `EMBEDDING_DIMENSIONS` | Backend only | Query dimensions, must match index; default `1536` |
 | `INDEX_PATH` | Backend only, optional | Read-only artifact; defaults to `data/index.json` beside `app.py` |
+| `RETRIEVAL_MODE` | Backend/evaluation | `dense` (default), `bm25`, or `hybrid`; restart the API after changes |
+| `RETRIEVAL_CANDIDATES` | Backend/evaluation | Per-retriever candidate limit, default `20` (range 1–100) |
+| `RETRIEVAL_RRF_CONSTANT` | Backend/evaluation | Equal-weight RRF rank constant, default `60` (range 1–1,000) |
+| `RETRIEVAL_CONTEXT_PASSAGES` | Backend/evaluation | Maximum selected passages, default `5` (range 1–20) |
+| `RETRIEVAL_CONTEXT_TOKENS` | Backend/evaluation | Approximate evidence JSON budget, default `4000` (range 100–16,000) |
+| `RETRIEVAL_OVERLAP_THRESHOLD` | Backend/evaluation | Five-word shingle overlap divided by the smaller set; default `0.8` (range greater than 0 through 1) |
 | `API_ACCESS_TOKEN` | Both servers | Matching random server-to-server credential |
 | `API_PROTECTION_BYPASS` | Frontend server only, optional | Temporary Vercel automation authentication for a protected API preview; leave empty for normal production |
 | `DEMO_ENABLED` | Backend only | Explicit `true` enables generation; missing/other values pause it |
@@ -50,7 +56,7 @@ None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`,
 
 ```bash
 uv run --directory backend python -m pytest
-uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py acquire_topics.py catalogue_nas.py stage_nas.py acquire_nas.py import_nas_html.py benchmark_corpus.py check_boundaries.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
+uv run --directory backend mypy app.py corpus.py retrieval.py evaluate_retrieval.py prepare.py acquire_frus.py acquire_topics.py catalogue_nas.py stage_nas.py acquire_nas.py import_nas_html.py benchmark_corpus.py check_boundaries.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
 npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npx --prefix frontend playwright install chromium
@@ -59,6 +65,38 @@ SMOKE_MOBILE=1 npm --prefix frontend run smoke
 ```
 
 API tests use a fixed explicitly synthetic corpus, replace only external embedding/generation HTTP calls, and exercise real cosine ranking and citation mapping. Offline checks inspect preparation artifacts/cache and reject restricted, unreviewed, unattributed or changed input before provider work. Browser checks launch production Next.js and a real FastAPI socket server with delayed provider fixtures and the actual index; query semantics are stubbed for UI checks. No OpenRouter credit is consumed. Build before browser tests. Local servers use ports 3122 and 8122. CI runs these checks without credentials on PRs and main, adds mobile coverage, and retains desktop/mobile artifacts for seven days. The build uses webpack because this development environment blocks Turbopack worker ports.
+
+## Retrieval comparisons and local diagnostics
+
+The committed index supplies both the vectors and the lexical corpus: BM25 is built in memory once at startup from exactly the same passage texts/identities. No new index format, document downloads or document embeddings are required. Lexical matching uses case-folded Unicode word tokens without stemming or stop-word removal, BM25 `k1=1.5`, `b=0.75`, and positive smoothed IDF. BM25 excludes zero-match candidates and skips query embedding calls. Dense and hybrid each make one query-embedding call. Hybrid merges by passage ID using equal-weight reciprocal rank fusion, one-based ranks and constant 60; raw BM25/cosine magnitudes do not determine the fusion. No ranking score is an evidence-confidence estimate or relevance threshold.
+
+Each mode removes heavily overlapping text before selecting up to five whole passages within an approximate 4,000-token evidence budget. The estimate is serialized evidence JSON characters divided by four, rounded up, including metadata; it is not a model-tokenizer guarantee. The budget applies to retrieved evidence, with the existing question, system prompt and output limits separate. An oversized passage is skipped rather than cut away from its qualifications. Fewer than four passages is expected for sparse lexical matches, duplicates or limited budget. All retrieval settings above are tunable development defaults, reported by `/health`, rather than a final mode/quality decision. Invalid configuration fails readiness before provider calls.
+
+Reproduce the same 23 existing development questions against all modes, using the committed index, known-source labels and cached real query embeddings (no credentials or paid calls):
+
+```bash
+uv run --no-env-file --directory backend python evaluate_retrieval.py \
+  --cases ../docs/evidence/issue-4-nas/batch-003-retrieval-cases.json \
+  --query-vectors ../docs/evidence/issue-5/query-vectors.json \
+  --output /tmp/retrieval-comparison.json
+```
+
+Use `--modes dense` for dense alone, or `--modes bm25 hybrid` for a subset. The command applies the same environment settings and context selection as the chat API, overriding only mode for each comparison. The cached query file records model/dimensions and exact question order; changed questions require compatible new vectors. The report identifies the index and input hashes, selected passages, candidate identities/ranks, ranking scores, misses, known-source hit/MRR at five and local warm timings. It deliberately records evaluation questions in the output. These source labels are not exhaustive passage relevance, held-out results or answer-support judgments. The [issue #5 evidence record](docs/evidence/issue-5/acceptance.md) includes measured results and limitations. Final mode selection and held-out evaluation remain in issue #8.
+
+For local inspection of the full chat path, explicitly install a diagnostics callback while starting a loopback server:
+
+```bash
+uv run --directory backend --env-file .env python - <<'PY'
+import json
+import uvicorn
+from app import create_app
+
+local_app = create_app(diagnostics_sink=lambda trace: print(json.dumps(trace), flush=True))
+uvicorn.run(local_app, host="127.0.0.1", port=8000)
+PY
+```
+
+This opt-in prints original/resolved query, mode/configuration, index hash, candidates/ranks, selected/skipped passages and embedding/retrieval timings before generation. Query resolution is currently the identity operation; current-chat follow-up rewriting belongs to issue #6. Treat this console output as local chat data. The default deployed `app` installs no callback, persists no diagnostics, and returns no trace/query text or ranking scores in the stream. Source citations keep their existing metadata/identity contract in all modes.
 
 For a bounded group of issue #4 opt-in development examples (seven HTML cases, separate from CI):
 
@@ -101,7 +139,7 @@ A provider failure yields `{"type":"error","message":"The answer could not finis
 
 The `sources` event is sent just before `done` when the answer contains `[E<number>]` markers; it includes only cited IDs that resolve to the retrieved passages. Unknown IDs are listed without source metadata and stay unlinked. The example omits most metadata for brevity; actual entries include event/publication dates, locators, speaker/context and permission status. The frontend renders answer text as text, never model-authored HTML/Markdown links. `X-Evidence-Index-SHA256` on the actual response identifies the loaded artifact through the frontend proxy.
 
-Output is capped at 1,024 combined provider reasoning/output tokens and 8,000 received answer characters. The generator uses low reasoning; reasoning content is excluded from the response and never rendered. Each accepted question makes one query-embedding request (15 s HTTP timeout), then at most two generation attempts, with a single 250 ms retry delay before any text. Partial answers are never retried. Fallback routing is disabled. Generation has a 40 s overall deadline; the frontend/browser allow 50/55 s for the combined path, so a slow embedding can reduce the remaining generation time. Client cancellation closes the stream. Provider bodies and credentials are excluded from public errors.
+Output is capped at 1,024 combined provider reasoning/output tokens and 8,000 received answer characters. The generator uses low reasoning; reasoning content is excluded from the response and never rendered. Dense/hybrid questions make one query-embedding request (15 s HTTP timeout); BM25 skips embedding. Each accepted question then makes at most two generation attempts, with a single 250 ms retry delay before any text. Partial answers are never retried. Fallback routing is disabled. Generation has a 40 s overall deadline; the frontend/browser allow 50/55 s for the combined path, so a slow embedding can reduce the remaining generation time. Client cancellation closes the stream. Provider bodies and credentials are excluded from public errors.
 
 ## Two-project Vercel deployment
 

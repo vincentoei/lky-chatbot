@@ -4,7 +4,8 @@ import os
 from pathlib import Path
 import re
 import secrets
-from collections.abc import AsyncIterator
+import time
+from collections.abc import AsyncIterator, Callable
 from contextlib import asynccontextmanager
 from typing import Annotated, Any
 
@@ -15,6 +16,7 @@ from pydantic import BaseModel, ConfigDict, StringConstraints
 from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from corpus import DenseIndex, EmbeddingConfig, embed
+from retrieval import EvidenceRetriever, RetrievalConfig, evidence_item
 
 MAX_BODY_BYTES = 12_000
 MAX_OUTPUT_CHARS = 8_000
@@ -193,18 +195,24 @@ async def generate(question: str, key: str, model: str,
         yield event("error", message="The answer could not finish. Please try again.")
 
 
-def create_app(transport: httpx.AsyncBaseTransport | None = None) -> FastAPI:
+def create_app(transport: httpx.AsyncBaseTransport | None = None, *,
+               diagnostics_sink: Callable[[dict[str, Any]], None] | None = None) -> FastAPI:
     index: DenseIndex | None = None
+    retriever: EvidenceRetriever | None = None
+    retrieval_config = RetrievalConfig()
     index_error = "Evidence index has not loaded."
 
     @asynccontextmanager
     async def lifespan(app: FastAPI) -> AsyncIterator[None]:
-        nonlocal index, index_error
+        nonlocal index, index_error, retriever, retrieval_config
         try:
+            retrieval_config = RetrievalConfig.from_env()
             config = EmbeddingConfig(model=os.getenv("EMBEDDING_MODEL", EmbeddingConfig().model),
                                      dimensions=int(os.getenv("EMBEDDING_DIMENSIONS", "1536")))
             index = DenseIndex(Path(os.getenv("INDEX_PATH", str(Path(__file__).parent / "data/index.json"))), config)
+            retriever = EvidenceRetriever(index, retrieval_config)
         except (ValueError, OSError, KeyError, TypeError) as error:
+            index = None
             index_error = (str(error) if isinstance(error, ValueError) else "Evidence index missing or unreadable; build it offline.")
         yield
 
@@ -213,7 +221,8 @@ def create_app(transport: httpx.AsyncBaseTransport | None = None) -> FastAPI:
 
     @app.get("/health")
     async def health() -> JSONResponse:
-        return JSONResponse({"status": "ok" if index else "unavailable", "mode": "dense",
+        return JSONResponse({"status": "ok" if index else "unavailable", "mode": retrieval_config.mode,
+                             "retrieval": retrieval_config.model_dump(),
                              "generator": os.getenv("OPENROUTER_MODEL", DEFAULT_GENERATOR_MODEL),
                              "prompt_version": PROMPT_VERSION,
                              "environment": os.getenv("VERCEL_ENV", "development"),
@@ -230,23 +239,24 @@ def create_app(transport: httpx.AsyncBaseTransport | None = None) -> FastAPI:
         key = os.getenv("OPENROUTER_API_KEY", "")
         if not key:
             raise HTTPException(503, "The generator is not configured. Contact the demo owner.")
-        if index is None:
+        if index is None or retriever is None:
             raise HTTPException(503, index_error)
+        started = time.perf_counter()
         try:
-            query = (await embed([body.question], index.config, key, transport))[0]
-            matches = index.search(query)
+            query = None
+            if retrieval_config.mode != "bm25":
+                query = (await embed([body.question], index.config, key, transport))[0]
+            embedding_ms = (time.perf_counter() - started) * 1000 if query is not None else 0.0
+            result = retriever.search(body.question, query)
         except (httpx.HTTPError, ValueError, KeyError, TypeError, IndexError):
             raise HTTPException(503, "Query embedding failed or is incompatible with the evidence index.") from None
-        evidence = []
-        for position, (passage, score) in enumerate(matches, 1):
-            source = passage.source
-            evidence.append({"citation_id": f"E{position}", "passage_id": passage.id,
-                             "source_id": source.id, "title": source.title, "url": source.url,
-                             "author": source.author, "speaker": passage.speaker, "type": source.type,
-                             "event_date": source.event_date, "publication_date": source.publication_date,
-                             "locators": passage.locators, "context": passage.context,
-                             "text": passage.text, "score": score,
-                             "permitted_use": source.permitted_use.model_dump()})
+        evidence = [evidence_item(passage, position) for position, passage in enumerate(result.passages, 1)]
+        # Only a local caller can opt into capturing query text. The deployed
+        # entrypoint installs no sink and sends no diagnostics to visitors.
+        if diagnostics_sink is not None:
+            result.diagnostics["timings_ms"].update(
+                embedding=embedding_ms, before_generation=(time.perf_counter() - started) * 1000)
+            diagnostics_sink(result.diagnostics)
         model = os.getenv("OPENROUTER_MODEL", DEFAULT_GENERATOR_MODEL)
         return StreamingResponse(generate(body.question, key, model, transport, evidence),
                                  media_type="application/x-ndjson",
