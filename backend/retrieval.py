@@ -59,6 +59,11 @@ class RetrievalResult:
     diagnostics: dict[str, Any]
 
 
+def ranked_diagnostics(matches: list[tuple[Passage, float]]) -> list[dict[str, Any]]:
+    return [{"passage_id": passage.id, "rank": rank, "ranking_score": score}
+            for rank, (passage, score) in enumerate(matches, 1)]
+
+
 class EvidenceRetriever:
     def __init__(self, index: DenseIndex, config: RetrievalConfig):
         self.index = index
@@ -145,11 +150,9 @@ class EvidenceRetriever:
             "original_query": question, "resolved_query": question,
             "mode": self.config.mode, "config": self.config.model_dump(), "index_sha256": self.index.sha256,
             "score_meaning": "ranking only; not evidence confidence or a relevance guarantee",
-            "candidates": {method: [{"passage_id": passage.id, "rank": rank, "ranking_score": score}
-                                    for rank, (passage, score) in enumerate(candidates, 1)]
+            "candidates": {method: ranked_diagnostics(candidates)
                            for method, candidates in ranked.items()},
-            "ranking": [{"passage_id": passage.id, "rank": rank, "ranking_score": score}
-                        for rank, (passage, score) in enumerate(matches, 1)],
+            "ranking": ranked_diagnostics(matches),
             "selected_passage_ids": [passage.id for passage in selected],
             "estimated_context_tokens": used_tokens, "skipped": skipped, "timings_ms": timings,
         })
