@@ -67,3 +67,17 @@ The existing dedicated development key has a **$2.50 non-resetting cap**. Observ
 ## Remaining limits
 
 No broad corpus/evaluation claim is made: one diplomatic account and two diagnostic queries do not validate generalization, calibrate scores, or prove every future generated claim is supported. Other source categories need separate permitted-use review. Approximate token sizing is explicitly a heuristic. The cold-start result is for the recorded protected preview. CI workflow is updated, but no new remote CI result is claimed until the branch is pushed.
+
+## Standards
+
+Independent code-review axis against `0d5e6086828ec0c9294fd0bde22655ad97e425f1...81956ce`:
+
+No Standards findings. The diff follows the documented single-context vocabulary, keeps source preparation offline per ADR 0001, and preserves the reading surface, typography, status/error treatment, responsive layout, and focus styling in `DESIGN.md`. The commit follows Conventional Commits, and `challenge3.md` is excluded. No actionable baseline smells warrant reporting. **0 documented-standard violations; 0 heuristic findings.**
+
+## Spec
+
+Independent code-review axis against the same fixed point and issue #3:
+
+No confirmed spec findings. No missing/partial requirements within the narrow seed scope, scope creep, or substantiated incorrect behavior were identified. Source provenance/use, offline preparation and reuse, model compatibility, cosine retrieval, citation mapping, expandable evidence and deployment verification are present. The source remains consistently labeled as Galbraith's reported dialogue. Unknown IDs receive no fabricated metadata or links. The reviewer inspected implementation and retained evidence without making paid calls or repeating deployment verification.
+
+Review totals: **Standards 0 findings; Spec 0 findings; no worst issue on either axis.** No code fixes were required. This record is committed separately after the implementation review.
