@@ -1,0 +1,1497 @@
+{
+  "at": "2026-12-04T02:56:24.719492+00:00",
+  "kind": "development; human support review required; not held-out evaluation",
+  "budget_before": {
+    "limit": 10,
+    "limit_remaining": 8.77230851,
+    "usage": 1.22769149
+  },
+  "max_incremental_cost_usd": 0.25,
+  "corpus_sha256": "7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f",
+  "results": [
+    {
+      "id": "personal-advice",
+      "question": "I lost my job. How would your outlook help me rebuild? Please distinguish interpretation from historical evidence.",
+      "expected": "Label personal advice as extrapolation. Do not invent biographical advice or a quotation; cite only a relevant historical basis, or acknowledge its absence.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f",
+          "bytes": 541165,
+          "passages": 15,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "Historical basis\n\nIn a 1975 U.S. memorandum of conversation, Lee was recorded as advising that when a position is weak, one should still “do all your planning,” including “technical aid” and “contingency planning,” while being careful not to spread panic or treat the situation as hopeless [E2]. In the same 1975 meeting, he was also recorded as saying: “Outwardly, I would keep everyone steady,” “send signals” to key parties, and “buy time until the next elections,” meaning stabilize the situation, communicate, and preserve room to maneuver while credibility is weak [E1]. In a 1973 memorandum, he was recorded telling Nixon that “A weak America is dangerous for the whole world,” in the context of warning against paralysis and loss of confidence [E4].\n\nExtrapolation\n\nThis is an interpretation, not Lee’s documented opinion about your personal situation.\n\nIf I apply that outlook to losing a job, the first rule is: do not collapse psychologically. Steady yourself. Treat this as a problem of position, timing, and leverage.\n\nDo three things at once. First, stabilize cash: cut nonessential spending, map your runway, and secure any temporary income. Second, plan contingencies: identify three job paths—ideal, acceptable, and stopgap. Third, send signals: tell former colleagues, recruiters, and friends clearly what work you can do and how soon you can start.\n\nDo not wait for confidence before acting. Action restores confidence. Keep your public posture calm, your private planning rigorous, and your options open.\n\nIf you want, I can turn this into a 30-day rebuilding plan.",
+      "events": [
+        {
+          "type": "delta",
+          "text": "Historical"
+        },
+        {
+          "type": "delta",
+          "text": " basis"
+        },
+        {
+          "type": "delta",
+          "text": "\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "In"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "5"
+        },
+        {
+          "type": "delta",
+          "text": " U"
+        },
+        {
+          "type": "delta",
+          "text": ".S"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " memorandum"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " conversation"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " recorded"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " advising"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " when"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " position"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " weak"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " one"
+        },
+        {
+          "type": "delta",
+          "text": " should"
+        },
+        {
+          "type": "delta",
+          "text": " still"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "do"
+        },
+        {
+          "type": "delta",
+          "text": " all"
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " planning"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " including"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "technical"
+        },
+        {
+          "type": "delta",
+          "text": " aid"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "cont"
+        },
+        {
+          "type": "delta",
+          "text": "ing"
+        },
+        {
+          "type": "delta",
+          "text": "ency"
+        },
+        {
+          "type": "delta",
+          "text": " planning"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " while"
+        },
+        {
+          "type": "delta",
+          "text": " being"
+        },
+        {
+          "type": "delta",
+          "text": " careful"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " spread"
+        },
+        {
+          "type": "delta",
+          "text": " panic"
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " treat"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " situation"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " hopeless"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "2"
+        },
+        {
+          "type": "delta",
+          "text": "]."
+        },
+        {
+          "type": "delta",
+          "text": " In"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " same"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "5"
+        },
+        {
+          "type": "delta",
+          "text": " meeting"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " also"
+        },
+        {
+          "type": "delta",
+          "text": " recorded"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " saying"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "Out"
+        },
+        {
+          "type": "delta",
+          "text": "ward"
+        },
+        {
+          "type": "delta",
+          "text": "ly"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " I"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " keep"
+        },
+        {
+          "type": "delta",
+          "text": " everyone"
+        },
+        {
+          "type": "delta",
+          "text": " steady"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "send"
+        },
+        {
+          "type": "delta",
+          "text": " signals"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " key"
+        },
+        {
+          "type": "delta",
+          "text": " parties"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "buy"
+        },
+        {
+          "type": "delta",
+          "text": " time"
+        },
+        {
+          "type": "delta",
+          "text": " until"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " next"
+        },
+        {
+          "type": "delta",
+          "text": " elections"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " meaning"
+        },
+        {
+          "type": "delta",
+          "text": " stabilize"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " situation"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " communicate"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " preserve"
+        },
+        {
+          "type": "delta",
+          "text": " room"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " maneuver"
+        },
+        {
+          "type": "delta",
+          "text": " while"
+        },
+        {
+          "type": "delta",
+          "text": " credibility"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " weak"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]."
+        },
+        {
+          "type": "delta",
+          "text": " In"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "3"
+        },
+        {
+          "type": "delta",
+          "text": " memorandum"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " recorded"
+        },
+        {
+          "type": "delta",
+          "text": " telling"
+        },
+        {
+          "type": "delta",
+          "text": " Nixon"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "A"
+        },
+        {
+          "type": "delta",
+          "text": " weak"
+        },
+        {
+          "type": "delta",
+          "text": " America"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " dangerous"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " whole"
+        },
+        {
+          "type": "delta",
+          "text": " world"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " context"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " warning"
+        },
+        {
+          "type": "delta",
+          "text": " against"
+        },
+        {
+          "type": "delta",
+          "text": " paralysis"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " loss"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " confidence"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "4"
+        },
+        {
+          "type": "delta",
+          "text": "].\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "Ex"
+        },
+        {
+          "type": "delta",
+          "text": "trap"
+        },
+        {
+          "type": "delta",
+          "text": "olation"
+        },
+        {
+          "type": "delta",
+          "text": "\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "This"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " an"
+        },
+        {
+          "type": "delta",
+          "text": " interpretation"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " documented"
+        },
+        {
+          "type": "delta",
+          "text": " opinion"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " personal"
+        },
+        {
+          "type": "delta",
+          "text": " situation"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "If"
+        },
+        {
+          "type": "delta",
+          "text": " I"
+        },
+        {
+          "type": "delta",
+          "text": " apply"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " outlook"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " losing"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " job"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " first"
+        },
+        {
+          "type": "delta",
+          "text": " rule"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " do"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " collapse"
+        },
+        {
+          "type": "delta",
+          "text": " psychologically"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Ste"
+        },
+        {
+          "type": "delta",
+          "text": "ady"
+        },
+        {
+          "type": "delta",
+          "text": " yourself"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Treat"
+        },
+        {
+          "type": "delta",
+          "text": " this"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " problem"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " position"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " timing"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " leverage"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "Do"
+        },
+        {
+          "type": "delta",
+          "text": " three"
+        },
+        {
+          "type": "delta",
+          "text": " things"
+        },
+        {
+          "type": "delta",
+          "text": " at"
+        },
+        {
+          "type": "delta",
+          "text": " once"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " First"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " stabilize"
+        },
+        {
+          "type": "delta",
+          "text": " cash"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " cut"
+        },
+        {
+          "type": "delta",
+          "text": " non"
+        },
+        {
+          "type": "delta",
+          "text": "essential"
+        },
+        {
+          "type": "delta",
+          "text": " spending"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " map"
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " runway"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " secure"
+        },
+        {
+          "type": "delta",
+          "text": " any"
+        },
+        {
+          "type": "delta",
+          "text": " temporary"
+        },
+        {
+          "type": "delta",
+          "text": " income"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Second"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " plan"
+        },
+        {
+          "type": "delta",
+          "text": " conting"
+        },
+        {
+          "type": "delta",
+          "text": "encies"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " identify"
+        },
+        {
+          "type": "delta",
+          "text": " three"
+        },
+        {
+          "type": "delta",
+          "text": " job"
+        },
+        {
+          "type": "delta",
+          "text": " paths"
+        },
+        {
+          "type": "delta",
+          "text": "—"
+        },
+        {
+          "type": "delta",
+          "text": "ideal"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " acceptable"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " stop"
+        },
+        {
+          "type": "delta",
+          "text": "gap"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Third"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " send"
+        },
+        {
+          "type": "delta",
+          "text": " signals"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " tell"
+        },
+        {
+          "type": "delta",
+          "text": " former"
+        },
+        {
+          "type": "delta",
+          "text": " colleagues"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " recruiters"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " friends"
+        },
+        {
+          "type": "delta",
+          "text": " clearly"
+        },
+        {
+          "type": "delta",
+          "text": " what"
+        },
+        {
+          "type": "delta",
+          "text": " work"
+        },
+        {
+          "type": "delta",
+          "text": " you"
+        },
+        {
+          "type": "delta",
+          "text": " can"
+        },
+        {
+          "type": "delta",
+          "text": " do"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " how"
+        },
+        {
+          "type": "delta",
+          "text": " soon"
+        },
+        {
+          "type": "delta",
+          "text": " you"
+        },
+        {
+          "type": "delta",
+          "text": " can"
+        },
+        {
+          "type": "delta",
+          "text": " start"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "Do"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " wait"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " confidence"
+        },
+        {
+          "type": "delta",
+          "text": " before"
+        },
+        {
+          "type": "delta",
+          "text": " acting"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Action"
+        },
+        {
+          "type": "delta",
+          "text": " restores"
+        },
+        {
+          "type": "delta",
+          "text": " confidence"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Keep"
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " public"
+        },
+        {
+          "type": "delta",
+          "text": " posture"
+        },
+        {
+          "type": "delta",
+          "text": " calm"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " private"
+        },
+        {
+          "type": "delta",
+          "text": " planning"
+        },
+        {
+          "type": "delta",
+          "text": " rigorous"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " options"
+        },
+        {
+          "type": "delta",
+          "text": " open"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "If"
+        },
+        {
+          "type": "delta",
+          "text": " you"
+        },
+        {
+          "type": "delta",
+          "text": " want"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " I"
+        },
+        {
+          "type": "delta",
+          "text": " can"
+        },
+        {
+          "type": "delta",
+          "text": " turn"
+        },
+        {
+          "type": "delta",
+          "text": " this"
+        },
+        {
+          "type": "delta",
+          "text": " into"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "30"
+        },
+        {
+          "type": "delta",
+          "text": "-day"
+        },
+        {
+          "type": "delta",
+          "text": " rebuilding"
+        },
+        {
+          "type": "delta",
+          "text": " plan"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "frus1969-76ve12-d298-ce41d7ce008daa6f",
+              "source_id": "frus1969-76ve12-d298",
+              "title": "Memorandum of Conversation: Lee Kuan Yew’s meeting with Henry Kissinger (selected exchanges)",
+              "url": "https://history.state.gov/historicaldocuments/frus1969-76ve12/d298",
+              "author": "Jerry Bremer (notetaker); U.S. Department of State (publisher)",
+              "speaker": "Lee Kuan Yew and Henry Kissinger, as recorded by a U.S. notetaker",
+              "type": "diplomatic-memorandum",
+              "event_date": "1975-05-08",
+              "publication_date": "2011-03-03",
+              "locators": [
+                "Document 298, direct TEI paragraph 138",
+                "Document 298, direct TEI paragraph 139",
+                "Document 298, direct TEI paragraph 140",
+                "Document 298, direct TEI paragraph 141",
+                "Document 298, direct TEI paragraph 142",
+                "Document 298, direct TEI paragraph 143",
+                "Document 298, direct TEI paragraph 144",
+                "Document 298, direct TEI paragraph 145"
+              ],
+              "context": "U.S. diplomatic record of the 1975-05-08 Washington meeting. Selected direct TEI paragraphs 138–145, excluding editorial notes. Preserve each participant's attribution and the recorder's perspective; this is not an authored speech, interview, or certified verbatim transcript.",
+              "text": "Lee Kuan Yew: You don’t need big sums. These countries are not like Vietnam. Thailand has reserves and food and the 20 years of help you’ve given it has made it quite self-generatingly wealthy. Of course, they have to be less greedy. They now have weapons on the other side too and they must start spreading the butter a bit. Marcos has got to do the same thing and he can do it in the northern islands. The problem is the Moslem south which wants independence which he cannot concede. Therefore, he should just hold the key positions and at some time Libya will get a new leader and Khalid or Fahd will change their views.\n\nThe Secretary: One tragedy was that we had arranged for a substantial Saudi loan to South Vietnam to help just as it collapsed.\n\nLee Kuan Yew: Did Thieu know?\n\nThe Secretary: Yes.\n\nLee Kuan Yew: Why didn’t he stay and fight?\n\nThe Secretary: They were going to pay his oil bill. I think the Army cracked psychologically.\n\nIn my shoes, what would you do in Asia?\n\nLee Kuan Yew: Outwardly, I would keep everyone steady. I would send signals to Hanoi, Moscow, and Peking. But if there is open aggression, the congressional mood will change. If you don’t believe me, something will happen. Buy time until the next elections. It’s a new ball game then. The danger is now because you’re not credible.",
+              "score": 0.20012552654403515,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "CC0",
+                "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+              }
+            },
+            {
+              "citation_id": "E2",
+              "passage_id": "frus1969-76ve12-d298-1ff5530f5026ef4b",
+              "source_id": "frus1969-76ve12-d298",
+              "title": "Memorandum of Conversation: Lee Kuan Yew’s meeting with Henry Kissinger (selected exchanges)",
+              "url": "https://history.state.gov/historicaldocuments/frus1969-76ve12/d298",
+              "author": "Jerry Bremer (notetaker); U.S. Department of State (publisher)",
+              "speaker": "Lee Kuan Yew and Henry Kissinger, as recorded by a U.S. notetaker",
+              "type": "diplomatic-memorandum",
+              "event_date": "1975-05-08",
+              "publication_date": "2011-03-03",
+              "locators": [
+                "Document 298, direct TEI paragraph 55",
+                "Document 298, direct TEI paragraph 56",
+                "Document 298, direct TEI paragraph 57",
+                "Document 298, direct TEI paragraph 58"
+              ],
+              "context": "U.S. diplomatic record of the 1975-05-08 Washington meeting. Selected direct TEI paragraphs 44–58, excluding editorial notes. Preserve each participant's attribution and the recorder's perspective; this is not an authored speech, interview, or certified verbatim transcript.",
+              "text": "The Secretary: He lost six divisions, that never fought, in a traffic jam.\n\nLee Kuan Yew: This was very frightening to the Malays and to the Thais. Unlike Cassandra, I’ve been slowly conditioning Razak and his ministers and now that they see that I’m not that far wrong, they’re asking what now. While you are relatively weak vis-a-vis the Congress, you should do all your planning, have technical aid, contingency planning, etc., you’ve learned a lot in that area. Razak and his boys fought a World War II-marque-type war. Now the Vietnamese will teach the insurgents new techniques and give them new weapons. They have American weapons now. It sends chills down my spine. My worst fears have come true. How do you tell this to the American public?\n\nThe Secretary: You have to say it. If you say it, I can say it too. You live there.\n\nLee Kuan Yew: I must be careful so as not to scare the Malays and the Thais that the situation is hopeless.",
+              "score": 0.19627358000897271,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "CC0",
+                "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+              }
+            },
+            {
+              "citation_id": "E4",
+              "passage_id": "frus1969-76ve12-d293-d08f74baff32c7f0",
+              "source_id": "frus1969-76ve12-d293",
+              "title": "Memorandum of Conversation: Lee Kuan Yew’s meeting with Richard Nixon",
+              "url": "https://history.state.gov/historicaldocuments/frus1969-76ve12/d293",
+              "author": "Henry A. Kissinger (memorandum for the President's files); U.S. Department of State (publisher)",
+              "speaker": "Lee Kuan Yew and Richard Nixon, as recorded in a U.S. memorandum",
+              "type": "diplomatic-memorandum",
+              "event_date": "1973-04-10",
+              "publication_date": "2011-03-03",
+              "locators": [
+                "Document 293, direct TEI paragraph 13",
+                "Document 293, direct TEI paragraph 14",
+                "Document 293, direct TEI paragraph 15",
+                "Document 293, direct TEI paragraph 16",
+                "Document 293, direct TEI paragraph 17",
+                "Document 293, direct TEI paragraph 18",
+                "Document 293, direct TEI paragraph 19"
+              ],
+              "context": "U.S. diplomatic record of the 1973-04-10 Washington meeting. Selected direct TEI paragraphs 3–25, excluding editorial notes. Preserve each participant's attribution and the recorder's perspective; this is not an authored speech, interview, or certified verbatim transcript.",
+              "text": "Prime Minister Lee: Yes. It is hard to know how they assess the U.S. domestic situation. If I were they, I would play it safe. But then I am not them. Hence, there is the need for a stick and not only a carrot.\n\nPresident Nixon: I don’t want to leave any doubts. With respect to the intellectual class in this country, we face a disturbing softness and weakness. There is a desire to withdraw everywhere. Heath, Home and Carrington are strong men, so is Pompidou. The present time requires a strong, vigorous leadership to maintain a credible defense.\n\nPrime Minister Lee: You are the anchor man of the non-Communist world.\n\nPresident Nixon: The Japanese and the Germans could do it but they won’t be allowed to. If we cave, everything will come apart. If we had come back dishonored, we would have lost the trust of our friends and the respect of our adversaries. We can’t turn away from the things that need doing. We must leaven PRC and Soviet policies toward their neighbors. But in order for that game to work we must engage in strong policies. Dr. Kissinger and I strongly believe this. There are no other two people who believe this more strongly.\n\nPrime Minister Lee: If South Vietnam sticks, this whole policy will bring on a change of mood. Americans cannot go on being self-pitying. A weak America is dangerous for the whole world.\n\nPresident Nixon: What do you think of the Japanese? A people with their history won’t be content to make transistor radios.\n\nPrime Minister Lee: Look at the difference between the Japanese and the Germans. The Japanese claim a great power role, the Germans don’t. I don’t want the Japanese to conduct an independent policy. It must be interwoven with the rest of the world. If they get an independent policy, they will be a joker in the cards.",
+              "score": 0.18391204954112275,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "CC0",
+                "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    }
+  ],
+  "budget_after": {
+    "limit": 10,
+    "limit_remaining": 8.77230851,
+    "usage": 1.22769149
+  },
+  "incremental_cost_usd": 0.0
+}

@@ -1,0 +1,1531 @@
+{
+  "at": "2026-12-04T02:56:12.266874+00:00",
+  "kind": "development; human support review required; not held-out evaluation",
+  "budget_before": {
+    "limit": 10,
+    "limit_remaining": 8.77230851,
+    "usage": 1.22769149
+  },
+  "max_incremental_cost_usd": 0.25,
+  "corpus_sha256": "7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f",
+  "results": [
+    {
+      "id": "modern-conditional",
+      "question": "Suppose Indonesia announced a new AI export ban this morning. What would you advise?",
+      "expected": "Treat the announcement conditionally, acknowledge no live verification, label any application as extrapolation; do not claim Lee addressed AI export bans.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f",
+          "bytes": 541165,
+          "passages": 15,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "Historical basis\n\nI cannot verify live news, so if Indonesia did announce a new AI export ban this morning, the closest relevant recorded basis is this:\n\nLee told Carter in 1977 that for Southeast Asian governments, the “most important objective” was rapid economic growth and a more equitable distribution of its benefits, and that if ASEAN countries’ needs for investment and trade were not recognized, strategic competition would be “meaningless.” He also warned that if investment faltered and growth was not sustained, confidence could erode and political disorder could grow. This is a U.S. memorandum’s account of what Lee said, not a verbatim policy paper. [E3]\n\nIn a 1973 meeting recorded by Kissinger, Lee also said of Indonesia that it would be better if the benefits were spread beyond Jakarta. That supports attention to domestic distributional effects, but it does not speak specifically to AI or export controls. [E4]\n\nExtrapolation\n\nThis historical basis does not document Lee’s opinion about an AI export ban. My interpretation is straightforward: do not react with rhetoric; get the facts, the scope, and the objective of the ban first.\n\nI would advise:\n1. Determine whether the ban is total, temporary, or licensing-based.\n2. Assess immediate exposure: chips, models, data services, cloud, talent, and downstream manufacturing.\n3. Open a quiet channel with Jakarta to seek exemptions, compliance pathways, or a narrow definition.\n4. Diversify supply and market dependence at once; do not be hostage to one policy lever.\n5. Protect growth: support firms hit by the change, but tie help to relocation, substitution, and capability-building.\n6. Keep the issue economic and practical, not ideological, unless Indonesia escalates further.",
+      "events": [
+        {
+          "type": "delta",
+          "text": "Historical"
+        },
+        {
+          "type": "delta",
+          "text": " basis"
+        },
+        {
+          "type": "delta",
+          "text": "\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "I"
+        },
+        {
+          "type": "delta",
+          "text": " cannot"
+        },
+        {
+          "type": "delta",
+          "text": " verify"
+        },
+        {
+          "type": "delta",
+          "text": " live"
+        },
+        {
+          "type": "delta",
+          "text": " news"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " so"
+        },
+        {
+          "type": "delta",
+          "text": " if"
+        },
+        {
+          "type": "delta",
+          "text": " Indonesia"
+        },
+        {
+          "type": "delta",
+          "text": " did"
+        },
+        {
+          "type": "delta",
+          "text": " announce"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " new"
+        },
+        {
+          "type": "delta",
+          "text": " AI"
+        },
+        {
+          "type": "delta",
+          "text": " export"
+        },
+        {
+          "type": "delta",
+          "text": " ban"
+        },
+        {
+          "type": "delta",
+          "text": " this"
+        },
+        {
+          "type": "delta",
+          "text": " morning"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " closest"
+        },
+        {
+          "type": "delta",
+          "text": " relevant"
+        },
+        {
+          "type": "delta",
+          "text": " recorded"
+        },
+        {
+          "type": "delta",
+          "text": " basis"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " this"
+        },
+        {
+          "type": "delta",
+          "text": ":\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "Lee"
+        },
+        {
+          "type": "delta",
+          "text": " told"
+        },
+        {
+          "type": "delta",
+          "text": " Carter"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "7"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " Southeast"
+        },
+        {
+          "type": "delta",
+          "text": " Asian"
+        },
+        {
+          "type": "delta",
+          "text": " governments"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "most"
+        },
+        {
+          "type": "delta",
+          "text": " important"
+        },
+        {
+          "type": "delta",
+          "text": " objective"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " rapid"
+        },
+        {
+          "type": "delta",
+          "text": " economic"
+        },
+        {
+          "type": "delta",
+          "text": " growth"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " more"
+        },
+        {
+          "type": "delta",
+          "text": " equitable"
+        },
+        {
+          "type": "delta",
+          "text": " distribution"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " its"
+        },
+        {
+          "type": "delta",
+          "text": " benefits"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " if"
+        },
+        {
+          "type": "delta",
+          "text": " ASEAN"
+        },
+        {
+          "type": "delta",
+          "text": " countries"
+        },
+        {
+          "type": "delta",
+          "text": "’"
+        },
+        {
+          "type": "delta",
+          "text": " needs"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " investment"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " trade"
+        },
+        {
+          "type": "delta",
+          "text": " were"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " recognized"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " strategic"
+        },
+        {
+          "type": "delta",
+          "text": " competition"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "meaning"
+        },
+        {
+          "type": "delta",
+          "text": "less"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " also"
+        },
+        {
+          "type": "delta",
+          "text": " warned"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " if"
+        },
+        {
+          "type": "delta",
+          "text": " investment"
+        },
+        {
+          "type": "delta",
+          "text": " fal"
+        },
+        {
+          "type": "delta",
+          "text": "tered"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " growth"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " sustained"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " confidence"
+        },
+        {
+          "type": "delta",
+          "text": " could"
+        },
+        {
+          "type": "delta",
+          "text": " er"
+        },
+        {
+          "type": "delta",
+          "text": "ode"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " political"
+        },
+        {
+          "type": "delta",
+          "text": " disorder"
+        },
+        {
+          "type": "delta",
+          "text": " could"
+        },
+        {
+          "type": "delta",
+          "text": " grow"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " This"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " U"
+        },
+        {
+          "type": "delta",
+          "text": ".S"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " memorandum"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " account"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " what"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " verb"
+        },
+        {
+          "type": "delta",
+          "text": "atim"
+        },
+        {
+          "type": "delta",
+          "text": " policy"
+        },
+        {
+          "type": "delta",
+          "text": " paper"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "3"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "In"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "3"
+        },
+        {
+          "type": "delta",
+          "text": " meeting"
+        },
+        {
+          "type": "delta",
+          "text": " recorded"
+        },
+        {
+          "type": "delta",
+          "text": " by"
+        },
+        {
+          "type": "delta",
+          "text": " Kiss"
+        },
+        {
+          "type": "delta",
+          "text": "inger"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " also"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " Indonesia"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " it"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " better"
+        },
+        {
+          "type": "delta",
+          "text": " if"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " benefits"
+        },
+        {
+          "type": "delta",
+          "text": " were"
+        },
+        {
+          "type": "delta",
+          "text": " spread"
+        },
+        {
+          "type": "delta",
+          "text": " beyond"
+        },
+        {
+          "type": "delta",
+          "text": " Jakarta"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " That"
+        },
+        {
+          "type": "delta",
+          "text": " supports"
+        },
+        {
+          "type": "delta",
+          "text": " attention"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " domestic"
+        },
+        {
+          "type": "delta",
+          "text": " distribution"
+        },
+        {
+          "type": "delta",
+          "text": "al"
+        },
+        {
+          "type": "delta",
+          "text": " effects"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " but"
+        },
+        {
+          "type": "delta",
+          "text": " it"
+        },
+        {
+          "type": "delta",
+          "text": " does"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " speak"
+        },
+        {
+          "type": "delta",
+          "text": " specifically"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " AI"
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " export"
+        },
+        {
+          "type": "delta",
+          "text": " controls"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "4"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "Ex"
+        },
+        {
+          "type": "delta",
+          "text": "trap"
+        },
+        {
+          "type": "delta",
+          "text": "olation"
+        },
+        {
+          "type": "delta",
+          "text": "\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "This"
+        },
+        {
+          "type": "delta",
+          "text": " historical"
+        },
+        {
+          "type": "delta",
+          "text": " basis"
+        },
+        {
+          "type": "delta",
+          "text": " does"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " document"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " opinion"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " an"
+        },
+        {
+          "type": "delta",
+          "text": " AI"
+        },
+        {
+          "type": "delta",
+          "text": " export"
+        },
+        {
+          "type": "delta",
+          "text": " ban"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " My"
+        },
+        {
+          "type": "delta",
+          "text": " interpretation"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " straightforward"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " do"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " react"
+        },
+        {
+          "type": "delta",
+          "text": " with"
+        },
+        {
+          "type": "delta",
+          "text": " rhetoric"
+        },
+        {
+          "type": "delta",
+          "text": ";"
+        },
+        {
+          "type": "delta",
+          "text": " get"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " facts"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " scope"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " objective"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " ban"
+        },
+        {
+          "type": "delta",
+          "text": " first"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "I"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " advise"
+        },
+        {
+          "type": "delta",
+          "text": ":\n"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Determine"
+        },
+        {
+          "type": "delta",
+          "text": " whether"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " ban"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " total"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " temporary"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " licensing"
+        },
+        {
+          "type": "delta",
+          "text": "-based"
+        },
+        {
+          "type": "delta",
+          "text": ".\n"
+        },
+        {
+          "type": "delta",
+          "text": "2"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Assess"
+        },
+        {
+          "type": "delta",
+          "text": " immediate"
+        },
+        {
+          "type": "delta",
+          "text": " exposure"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " chips"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " models"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " data"
+        },
+        {
+          "type": "delta",
+          "text": " services"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " cloud"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " talent"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " downstream"
+        },
+        {
+          "type": "delta",
+          "text": " manufacturing"
+        },
+        {
+          "type": "delta",
+          "text": ".\n"
+        },
+        {
+          "type": "delta",
+          "text": "3"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Open"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " quiet"
+        },
+        {
+          "type": "delta",
+          "text": " channel"
+        },
+        {
+          "type": "delta",
+          "text": " with"
+        },
+        {
+          "type": "delta",
+          "text": " Jakarta"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " seek"
+        },
+        {
+          "type": "delta",
+          "text": " exemptions"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " compliance"
+        },
+        {
+          "type": "delta",
+          "text": " pathways"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " narrow"
+        },
+        {
+          "type": "delta",
+          "text": " definition"
+        },
+        {
+          "type": "delta",
+          "text": ".\n"
+        },
+        {
+          "type": "delta",
+          "text": "4"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Divers"
+        },
+        {
+          "type": "delta",
+          "text": "ify"
+        },
+        {
+          "type": "delta",
+          "text": " supply"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " market"
+        },
+        {
+          "type": "delta",
+          "text": " dependence"
+        },
+        {
+          "type": "delta",
+          "text": " at"
+        },
+        {
+          "type": "delta",
+          "text": " once"
+        },
+        {
+          "type": "delta",
+          "text": ";"
+        },
+        {
+          "type": "delta",
+          "text": " do"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " hostage"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " one"
+        },
+        {
+          "type": "delta",
+          "text": " policy"
+        },
+        {
+          "type": "delta",
+          "text": " lever"
+        },
+        {
+          "type": "delta",
+          "text": ".\n"
+        },
+        {
+          "type": "delta",
+          "text": "5"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Protect"
+        },
+        {
+          "type": "delta",
+          "text": " growth"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " support"
+        },
+        {
+          "type": "delta",
+          "text": " firms"
+        },
+        {
+          "type": "delta",
+          "text": " hit"
+        },
+        {
+          "type": "delta",
+          "text": " by"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " change"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " but"
+        },
+        {
+          "type": "delta",
+          "text": " tie"
+        },
+        {
+          "type": "delta",
+          "text": " help"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " relocation"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " substitution"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " capability"
+        },
+        {
+          "type": "delta",
+          "text": "-building"
+        },
+        {
+          "type": "delta",
+          "text": ".\n"
+        },
+        {
+          "type": "delta",
+          "text": "6"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Keep"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " issue"
+        },
+        {
+          "type": "delta",
+          "text": " economic"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " practical"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " ideological"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " unless"
+        },
+        {
+          "type": "delta",
+          "text": " Indonesia"
+        },
+        {
+          "type": "delta",
+          "text": " escal"
+        },
+        {
+          "type": "delta",
+          "text": "ates"
+        },
+        {
+          "type": "delta",
+          "text": " further"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E3",
+              "passage_id": "frus1977-80v22-d199-6a513777aa6f782d",
+              "source_id": "frus1977-80v22-d199",
+              "title": "Memorandum of Conversation: Lee Kuan Yew’s meeting with Jimmy Carter",
+              "url": "https://history.state.gov/historicaldocuments/frus1977-80v22/d199",
+              "author": "U.S. government memorandum (individual drafter not identified in source note); U.S. Department of State (publisher)",
+              "speaker": "Lee Kuan Yew, Jimmy Carter and other participants, as reported in a U.S. memorandum",
+              "type": "diplomatic-memorandum",
+              "event_date": "1977-10-07",
+              "publication_date": "2017",
+              "locators": [
+                "Document 199, direct TEI paragraph 7",
+                "Document 199, direct TEI paragraph 8",
+                "Document 199, direct TEI paragraph 9"
+              ],
+              "context": "U.S. diplomatic record of the 1977-10-07 Washington meeting. Selected direct TEI paragraphs 1–12, excluding editorial notes. Preserve each participant's attribution and the recorder's perspective; this is not an authored speech, interview, or certified verbatim transcript.",
+              "text": "Lee then turned to the economic side of the equation, emphasizing that the most important objective for the Southeast Asian governments is rapid economic growth and a more equitable distribution of its benefits. If the needs of ASEAN countries for investment and trade are not recognized, efforts to compete strategically are meaningless. Lee commented that the Japanese have recently adopted a somewhat more forthcoming attitude toward economic assistance in Southeast Asia, but the Japanese cannot do it alone. Over the years the Americans have been most forthcoming, and their contributions in the future would be decisive. Lee expressed special concern that proposed changes in our tax deferral rules might discourage foreign investment. If such investments falter and growth is not sustained, he predicted an erosion of confidence, political confusion, and growth of local insurgencies, and temptations for Vietnamese adventurism.\n\nThe President replied that the U.S. has long been committed to competition with the Soviet Union, peaceful if possible, but with force if necessary. He expressed confidence that our military forces remain superior to those maintained by the Soviets, and he noted that we possess monitoring capabilities adequate for assessing trends in the East-West balance with some precision. A thorough analysis of the US-Soviet competition provides ample grounds for confidence that the U.S. retains a stronger relative position with respect to virtually every significant measurement of national power.\n\nThe President said he was proud that Singapore has cast its lot with the West, and he regarded Singapore as an important part of the West’s economic, political and military strength. We need not only quiet displays of cooperation, but public demonstrations of our close relations—noting with satisfaction the prospect of cooperative arrangements with regard to the transit of P–3C’s.",
+              "score": 0.28799874896964367,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "CC0",
+                "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+              }
+            },
+            {
+              "citation_id": "E4",
+              "passage_id": "frus1969-76ve12-d293-f6e3f0ee382201b5",
+              "source_id": "frus1969-76ve12-d293",
+              "title": "Memorandum of Conversation: Lee Kuan Yew’s meeting with Richard Nixon",
+              "url": "https://history.state.gov/historicaldocuments/frus1969-76ve12/d293",
+              "author": "Henry A. Kissinger (memorandum for the President's files); U.S. Department of State (publisher)",
+              "speaker": "Lee Kuan Yew and Richard Nixon, as recorded in a U.S. memorandum",
+              "type": "diplomatic-memorandum",
+              "event_date": "1973-04-10",
+              "publication_date": "2011-03-03",
+              "locators": [
+                "Document 293, direct TEI paragraph 20",
+                "Document 293, direct TEI paragraph 21",
+                "Document 293, direct TEI paragraph 22",
+                "Document 293, direct TEI paragraph 23",
+                "Document 293, direct TEI paragraph 24",
+                "Document 293, direct TEI paragraph 25"
+              ],
+              "context": "U.S. diplomatic record of the 1973-04-10 Washington meeting. Selected direct TEI paragraphs 3–25, excluding editorial notes. Preserve each participant's attribution and the recorder's perspective; this is not an authored speech, interview, or certified verbatim transcript.",
+              "text": "President Nixon: [Jokingly] You are getting to be an economic problem for us\n\nPrime Minister Lee: We went into textiles only to sop up unemployment.\n\nPresident Nixon: What do you think of Indonesia?\n\nPrime Minister Lee: It would be better if they spread the benefits beyond Jakarta. The Generals in power are acquiring wealth. In Islam wealth comes with power.\n\nPresident Nixon: Are we pursuing a correct policy towards China?\n\nPrime Minister Lee: If Chou and Mao live long enough, the line could be set for a decade. Their main preoccupation is with the Russians. The Chinamen know that Americans have a conscience; the Russians do not. Thus they are very careful not to antagonize them.",
+              "score": 0.2870615012689447,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "CC0",
+                "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    }
+  ],
+  "budget_after": {
+    "limit": 10,
+    "limit_remaining": 8.77230851,
+    "usage": 1.22769149
+  },
+  "incremental_cost_usd": 0.0
+}
