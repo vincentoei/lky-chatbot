@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-04T08:42:18.220580+00:00",
+  "before": {
+    "limit": 10,
+    "limit_remaining": 7.90032867,
+    "usage": 2.09967133
+  },
+  "scope": "project",
+  "reviewer_reserve_usd": 4.0,
+  "maximum_observed_run_increment_usd": 0.25,
+  "after": {
+    "limit": 10,
+    "limit_remaining": 7.8876607100000005,
+    "usage": 2.11233929
+  },
+  "after_observed_at": "2026-12-04T08:50:03.648946+00:00",
+  "observed_usage_increment_usd": 0.01266796,
+  "calls_initiated": 1,
+  "scope_note": "One real frontend-originated chat; the verifier retries only log reads, never paid requests. Provider accounting may lag."
+}

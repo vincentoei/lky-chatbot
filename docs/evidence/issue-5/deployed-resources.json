@@ -1,0 +1,126 @@
+{
+  "observed_at": "2026-12-04T08:48:09.639270+00:00",
+  "verified_runtime_commit": "7c51ad969171232855bae96b99b79490aaf297b5",
+  "backend_tree": "a313b790d9f5c3047800366f8774ade182190e6c",
+  "frontend_tree": "6cd83dd66e08645aba0684a5b61b0cdb75f3dcfc",
+  "deployments": {
+    "api": {
+      "id": "dpl_Gn6uqYUSHHfht8Pwzin9sbsu2XCc",
+      "url": "lky-chatbot-hp89e0t4q-vincent-oeis-projects.vercel.app",
+      "readyState": "READY",
+      "target": null,
+      "createdAt": 1796373843823,
+      "ready": 1796373853335,
+      "resourceConfig": {
+        "buildMachine": {
+          "defaultPurchaseType": "basic",
+          "machineSelectionType": "fixed",
+          "purchaseType": "basic",
+          "selectionSource": "plan-default",
+          "cores": 2,
+          "memory": 8192
+        }
+      },
+      "functions": {
+        "app.py": {
+          "maxDuration": 60,
+          "includeFiles": "data/**"
+        }
+      },
+      "gitSource": {
+        "ref": "feat/issue-5-bm25-rrf",
+        "repoId": 1482197675,
+        "sha": "7c51ad969171232855bae96b99b79490aaf297b5",
+        "type": "github",
+        "prId": null
+      },
+      "commit": "7c51ad969171232855bae96b99b79490aaf297b5",
+      "branch": "feat/issue-5-bm25-rrf",
+      "builds": []
+    },
+    "web": {
+      "id": "dpl_HSv3vDU9Wkft4ZJS8e8ZUj1uxXot",
+      "url": "lky-chatbot-g8fkrldy4-vincent-oeis-projects.vercel.app",
+      "readyState": "READY",
+      "target": null,
+      "createdAt": 1796373845017,
+      "ready": 1796373893054,
+      "resourceConfig": {
+        "buildMachine": {
+          "defaultPurchaseType": "basic",
+          "machineSelectionType": "fixed",
+          "purchaseType": "basic",
+          "selectionSource": "plan-default",
+          "cores": 2,
+          "memory": 8192
+        }
+      },
+      "functions": null,
+      "gitSource": {
+        "ref": "feat/issue-5-bm25-rrf",
+        "repoId": 1482197675,
+        "sha": "7c51ad969171232855bae96b99b79490aaf297b5",
+        "type": "github",
+        "prId": null
+      },
+      "commit": "7c51ad969171232855bae96b99b79490aaf297b5",
+      "branch": "feat/issue-5-bm25-rrf",
+      "builds": []
+    }
+  },
+  "health": {
+    "status": "ok",
+    "mode": "dense",
+    "retrieval": {
+      "mode": "dense",
+      "candidate_limit": 20,
+      "rrf_constant": 60,
+      "context_passages": 5,
+      "context_tokens": 4000,
+      "overlap_threshold": 0.8
+    },
+    "generator": "openai/gpt-5.4",
+    "prompt_version": "evidence-boundaries-v3",
+    "environment": "preview",
+    "index": {
+      "sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+      "bytes": 10620786,
+      "passages": 302,
+      "embedding": {
+        "model": "openai/text-embedding-3-small",
+        "dimensions": 1536
+      }
+    }
+  },
+  "invocation": {
+    "requestId": "8x4x2-1796373936172-695ae39c818d",
+    "deploymentId": "dpl_Gn6uqYUSHHfht8Pwzin9sbsu2XCc",
+    "environment": "preview",
+    "requestPath": "/chat",
+    "httpStatus": 200,
+    "runtime": "python3.12",
+    "functionRegion": "iad1",
+    "functionStartType": "cold",
+    "errorCode": "",
+    "functionDurationMs": 3568,
+    "functionCpuTimeMs": 237,
+    "peakMemoryMb": 259,
+    "provisionedMemoryMb": 2048,
+    "coldStartDurationMs": 1186
+  },
+  "observed_memory_headroom_mb": 1789,
+  "access_checks": {
+    "api_without_bearer": 401,
+    "frontend_without_demo_password": 401,
+    "frontend_without_platform_auth": 302,
+    "platform_redirect_host": "vercel.com"
+  },
+  "configuration_scope": "Sensitive environment variables scoped only to feat/issue-5-bm25-rrf preview; production variables and routing unchanged. Fluid compute remained enabled.",
+  "limitations": "Single controlled preview invocation; not a concurrency/load test, production latency distribution or answer-quality evaluation.",
+  "cleanup": {
+    "observed_at": "2026-12-04T08:48:35.412389+00:00",
+    "frontend_test_automation_credential_revoked": true,
+    "api_server_automation_credential_retained": "Dedicated issue #5 API access remains in the sensitive frontend branch-preview variable so protected previews continue to work.",
+    "production_variables_or_routing_changed": false
+  }
+}

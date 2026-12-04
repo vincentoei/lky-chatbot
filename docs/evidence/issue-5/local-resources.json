@@ -1,0 +1,59 @@
+{
+  "scope": "fresh local Python processes; index-only baseline versus same index plus BM25 statistics and overlap shingles; /proc/self/status current RSS and resource peak RSS; not deployed peak memory or a quality evaluation",
+  "network_calls": 0,
+  "reproduction_worker": "import json,resource,time\nfrom pathlib import Path\nfrom corpus import DenseIndex,EmbeddingConfig\ndef rss():\n    return next(int(line.split()[1]) for line in Path('/proc/self/status').read_text().splitlines() if line.startswith('VmRSS:'))\nstarted=time.perf_counter()\nindex=DenseIndex(Path('data/index.json'),EmbeddingConfig())\nloaded=time.perf_counter()\nindex_rss=rss()\nif MODE:\n    from retrieval import EvidenceRetriever,RetrievalConfig\n    retriever=EvidenceRetriever(index,RetrievalConfig())\nprint(json.dumps({'index_sha256':index.sha256,'index_load_ms':(loaded-started)*1000,'lexical_init_ms':(time.perf_counter()-loaded)*1000,'index_rss_kib':index_rss,'final_rss_kib':rss(),'peak_rss_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss}))\n",
+  "samples": {
+    "dense_index_only": [
+      {
+        "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+        "index_load_ms": 83.73198299977958,
+        "lexical_init_ms": 0.1497590001235949,
+        "index_rss_kib": 72176,
+        "final_rss_kib": 72176,
+        "peak_rss_kib": 94568
+      },
+      {
+        "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+        "index_load_ms": 65.37535299958108,
+        "lexical_init_ms": 0.13108100029057823,
+        "index_rss_kib": 72172,
+        "final_rss_kib": 72172,
+        "peak_rss_kib": 94564
+      },
+      {
+        "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+        "index_load_ms": 73.09455399990838,
+        "lexical_init_ms": 0.1342979994660709,
+        "index_rss_kib": 73184,
+        "final_rss_kib": 73184,
+        "peak_rss_kib": 94564
+      }
+    ],
+    "lexical_and_overlap": [
+      {
+        "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+        "index_load_ms": 70.38443200053734,
+        "lexical_init_ms": 25.4789439995875,
+        "index_rss_kib": 72176,
+        "final_rss_kib": 76656,
+        "peak_rss_kib": 94564
+      },
+      {
+        "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+        "index_load_ms": 64.71077999958652,
+        "lexical_init_ms": 23.379733000183478,
+        "index_rss_kib": 73180,
+        "final_rss_kib": 76636,
+        "peak_rss_kib": 94560
+      },
+      {
+        "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+        "index_load_ms": 63.854358000753564,
+        "lexical_init_ms": 23.64848599972902,
+        "index_rss_kib": 73312,
+        "final_rss_kib": 76640,
+        "peak_rss_kib": 94692
+      }
+    ]
+  }
+}
