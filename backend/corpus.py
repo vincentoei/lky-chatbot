@@ -43,6 +43,8 @@ class Source(Record):
 
     def require_permitted(self) -> None:
         use = self.permitted_use
+        if not all(value.strip() for value in (self.author, self.speaker, self.title, self.locators)):
+            raise ValueError(f"Source {self.id}: attributable author, speaker, title and locators required")
         if self.review_status != "reviewed" or not all((use.ingestion, use.display, use.redistribution)):
             raise ValueError(f"Source {self.id}: reviewed ingestion, display and redistribution permission required")
         if not self.url.startswith("https://") or not use.basis_url.startswith("https://"):
@@ -50,10 +52,11 @@ class Source(Record):
 
 
 class Block(Record):
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
     text: str
-    locator: str
-    speaker: str
-    context: str
+    locator: str = Field(min_length=1)
+    speaker: str = Field(min_length=1)
+    context: str = Field(min_length=1)
 
 
 class EmbeddingConfig(Record):

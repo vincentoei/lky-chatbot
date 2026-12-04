@@ -1,8 +1,8 @@
 # LKY persona chatbot · historical evidence
 
-Issue [#3](https://github.com/vincentoei/lky-chatbot/issues/3) adds offline-built historical evidence and dense cosine retrieval to the Next.js → FastAPI → OpenRouter streaming path. The initial corpus is one CC0 U.S. diplomatic record of Lee Kuan Yew's October 1967 meeting with Dean Rusk. Answers use an LKY persona interpretation and provide expandable evidence when cited. This record is reported dialogue, not a verbatim Lee speech. Each question remains independent; broader corpus coverage, hybrid retrieval, current-chat follow-ups and quality evaluation belong to later tickets.
+The Next.js → FastAPI → OpenRouter streaming chatbot uses dense retrieval over five CC0 U.S. diplomatic records (1967–1978), comprising 15 evidence passages. Answers use an LKY persona interpretation, cite historical claims, label modern and personal-advice extrapolations, and acknowledge evidence limits. These records contain reported dialogue, not authored Lee speeches or interviews. The 15–25 speech/interview target, education/family coverage, memoirs and authored articles remain unmet because suitable reuse permissions have not been established. Each question remains independent; hybrid retrieval, current-chat follow-ups and the full held-out evaluation belong to separate tickets.
 
-Try: “Why was Lee concerned about British withdrawal from Southeast Asia in 1967?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [acceptance evidence](docs/evidence/issue-3.md). The real initial index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
+Try: “What economic priorities did Lee emphasize to Carter in October 1977?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [issue #4 acceptance evidence](docs/evidence/issue-4.md). The real index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
 
 ## Local setup
 
@@ -48,7 +48,7 @@ None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`,
 
 ```bash
 uv run --directory backend python -m pytest
-uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
+uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py acquire_topics.py check_boundaries.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
 npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npx --prefix frontend playwright install chromium
@@ -56,7 +56,16 @@ npm --prefix frontend run smoke
 SMOKE_MOBILE=1 npm --prefix frontend run smoke
 ```
 
-API tests use a fixed explicitly synthetic corpus, replace only external embedding/generation HTTP calls, and exercise real cosine ranking and citation mapping. Offline checks inspect preparation artifacts/cache and reject restricted, unreviewed or changed input before provider work. Browser checks launch production Next.js and a real FastAPI socket server with delayed provider fixtures and the actual initial index; query semantics are stubbed for UI checks. No OpenRouter credit is consumed. Build before browser tests. Local servers use ports 3122 and 8122. CI runs these checks without credentials on PRs and main, adds mobile coverage, and retains desktop/mobile artifacts for seven days. The build uses webpack because this development environment blocks Turbopack worker ports.
+API tests use a fixed explicitly synthetic corpus, replace only external embedding/generation HTTP calls, and exercise real cosine ranking and citation mapping. Offline checks inspect preparation artifacts/cache and reject restricted, unreviewed, unattributed or changed input before provider work. Browser checks launch production Next.js and a real FastAPI socket server with delayed provider fixtures and the actual index; query semantics are stubbed for UI checks. No OpenRouter credit is consumed. Build before browser tests. Local servers use ports 3122 and 8122. CI runs these checks without credentials on PRs and main, adds mobile coverage, and retains desktop/mobile artifacts for seven days. The build uses webpack because this development environment blocks Turbopack worker ports.
+
+For the issue #4 opt-in development examples (11 real-model calls, separate from CI):
+
+```bash
+uv run --directory backend --env-file ../.env python check_boundaries.py \
+  --output ../docs/evidence/issue-4-development.json
+```
+
+The runner exercises the local API with actual embeddings/generation, records `/health` configuration and stream events, and checks observed usage before/after calls. It stops further calls at an observed $0.25 increment; provider accounting can lag, so this is not a hard spending cap. Use a provider-capped development key. The evidence-injection case modifies only a temporary artifact and labels that mutation in the report. Inspect the expected facts and every generated claim/citation manually; fixtures and completed streams do not establish historical accuracy. The prompt is versioned as `evidence-boundaries-v2`, exposed by `/health`; retrieval and output settings remain unchanged.
 
 To check a real deployment, set `SMOKE_BASE_URL` and `SMOKE_DEMO_PASSWORD` securely, then run `npm --prefix frontend run smoke`. One short paid generation runs; local provider-failure and Stop fixtures are skipped. The same command with `SMOKE_MOBILE=1` costs another generation. Never point deployment smoke tests at unrestricted reviewer traffic.
 

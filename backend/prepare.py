@@ -71,11 +71,15 @@ async def build(manifest: Path, output: Path, cache_path: Path, config: Embeddin
     if not passages:
         raise ValueError("No reviewed permitted evidence passages; no index built")
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
-    keys = [digest(json.dumps([config.model, config.dimensions, passage.text]).encode()) for passage in passages]
+    # Similar diplomatic exchanges need their event/source context to be
+    # retrievable. Publication dates are deliberately not historical context.
+    inputs = [f"{passage.source.title}\nEvent date: {passage.source.event_date or 'unknown'}\n"
+              f"{passage.speaker}\n{passage.context}\n\n{passage.text}" for passage in passages]
+    keys = [digest(json.dumps([config.model, config.dimensions, text]).encode()) for text in inputs]
     missing = [i for i, key in enumerate(keys) if key not in cache]
     for start in range(0, len(missing), 16):
         batch = missing[start:start + 16]
-        vectors = await embed([passages[i].text for i in batch], config,
+        vectors = await embed([inputs[i] for i in batch], config,
                               os.getenv("OPENROUTER_API_KEY", ""), transport)
         for i, vector in zip(batch, vectors, strict=True):
             cache[keys[i]] = vector

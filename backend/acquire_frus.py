@@ -11,10 +11,27 @@ UPSTREAM = f"https://raw.githubusercontent.com/HistoryAtState/frus/{REVISION}/vo
 NS = {"t": "http://www.tei-c.org/ns/1.0", "xml": "http://www.w3.org/XML/1998/namespace"}
 
 
+def without_notes(element: ET.Element) -> str:
+    """Remove editorial notes while preserving inline text and note tails."""
+    for parent in element.iter():
+        for child in list(parent):
+            if child.tag == "{" + NS["t"] + "}note":
+                position = list(parent).index(child)
+                tail = child.tail or ""
+                if position:
+                    previous = list(parent)[position - 1]
+                    previous.tail = (previous.tail or "") + tail
+                else:
+                    parent.text = (parent.text or "") + tail
+                parent.remove(child)
+    return " ".join("".join(element.itertext()).split())
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--xml", type=Path, default=Path(".cache/frus1964-68v26.xml"))
     parser.add_argument("--output", type=Path, default=Path("corpus"))
+    parser.add_argument("--expanded", action="store_true", help="Include the four additional reviewed government records")
     args = parser.parse_args()
     if not args.xml.exists():
         args.xml.parent.mkdir(parents=True, exist_ok=True)
@@ -36,20 +53,7 @@ def main() -> None:
     blocks = []
     for number, item in enumerate(items, 1):
         # Editorial notes contain different dates/conversations; never blend them into the meeting.
-        for note in list(item.iter("{" + NS["t"] + "}note")):
-            for parent in item.iter():
-                if note in list(parent):
-                    children = list(parent)
-                    position = children.index(note)
-                    tail = note.tail or ""
-                    if position:
-                        previous = children[position - 1]
-                        previous.tail = (previous.tail or "") + tail
-                    else:
-                        parent.text = (parent.text or "") + tail
-                    parent.remove(note)
-                    break
-        text = " ".join("".join(item.itertext()).split())
+        text = without_notes(item)
         blocks.append({"text": text, "locator": f"Document 285, section {number}, pp. 634–635",
                        "speaker": "Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith",
                        "context": "U.S. diplomatic memorandum of the 17 October 1967 meeting at Blair House. "
@@ -73,6 +77,9 @@ def main() -> None:
         "file": "frus-d285.json",
     }
     (args.output / "manifest.json").write_text(json.dumps({"sources": [source]}, ensure_ascii=False, indent=2) + "\n")
+    if args.expanded:
+        from acquire_topics import expand
+        expand(args.xml.parent, args.output)
     print(json.dumps({"source": source["id"], "sections": len(blocks), "upstream_url": UPSTREAM,
                       "upstream_sha256": expected, "content_hash": source["content_hash"]}))
 

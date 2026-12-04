@@ -22,6 +22,98 @@
         "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
       },
       "file": "frus-d285.json"
+    },
+    {
+      "id": "frus1969-76ve12-d293",
+      "title": "Memorandum of Conversation: Lee Kuan Yew’s meeting with Richard Nixon",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76ve12/d293",
+      "author": "Henry A. Kissinger (memorandum for the President's files); U.S. Department of State (publisher)",
+      "speaker": "Lee Kuan Yew and Richard Nixon, as recorded in a U.S. memorandum",
+      "type": "diplomatic-memorandum",
+      "event_date": "1973-04-10",
+      "publication_date": "2011-03-03",
+      "access_date": "2026-12-04",
+      "locators": "Document 293, direct TEI paragraphs 3–25",
+      "extraction_method": "ElementTree from official TEI XML revision 07d3b195e27c6ccf52bf142383cc46780fb00764; see acquire_topics.py. Direct paragraph positions include headers; notes excluded with tails retained. Publication date is volume release (2011) or imprint year (2017), not migration.",
+      "content_hash": "4fce5f12c405bd91312cc08f3f297f17784d61c5dbe7488d1bfe9c0ba4dbaaba",
+      "review_status": "reviewed",
+      "permitted_use": {
+        "ingestion": true,
+        "display": true,
+        "redistribution": true,
+        "status": "CC0",
+        "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+      },
+      "file": "frus1969-76ve12-d293.json"
+    },
+    {
+      "id": "frus1969-76ve12-d298",
+      "title": "Memorandum of Conversation: Lee Kuan Yew’s meeting with Henry Kissinger (selected exchanges)",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76ve12/d298",
+      "author": "Jerry Bremer (notetaker); U.S. Department of State (publisher)",
+      "speaker": "Lee Kuan Yew and Henry Kissinger, as recorded by a U.S. notetaker",
+      "type": "diplomatic-memorandum",
+      "event_date": "1975-05-08",
+      "publication_date": "2011-03-03",
+      "access_date": "2026-12-04",
+      "locators": "Document 298, direct TEI paragraphs 44–58; Document 298, direct TEI paragraphs 138–145",
+      "extraction_method": "ElementTree from official TEI XML revision 07d3b195e27c6ccf52bf142383cc46780fb00764; see acquire_topics.py. Direct paragraph positions include headers; notes excluded with tails retained. Publication date is volume release (2011) or imprint year (2017), not migration.",
+      "content_hash": "3cdbf3e4dccb3d701d5230157ad0971d56a6e69b56850981a226baa6f51807a5",
+      "review_status": "reviewed",
+      "permitted_use": {
+        "ingestion": true,
+        "display": true,
+        "redistribution": true,
+        "status": "CC0",
+        "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+      },
+      "file": "frus1969-76ve12-d298.json"
+    },
+    {
+      "id": "frus1977-80v22-d199",
+      "title": "Memorandum of Conversation: Lee Kuan Yew’s meeting with Jimmy Carter",
+      "url": "https://history.state.gov/historicaldocuments/frus1977-80v22/d199",
+      "author": "U.S. government memorandum (individual drafter not identified in source note); U.S. Department of State (publisher)",
+      "speaker": "Lee Kuan Yew, Jimmy Carter and other participants, as reported in a U.S. memorandum",
+      "type": "diplomatic-memorandum",
+      "event_date": "1977-10-07",
+      "publication_date": "2017",
+      "access_date": "2026-12-04",
+      "locators": "Document 199, direct TEI paragraphs 1–12",
+      "extraction_method": "ElementTree from official TEI XML revision 07d3b195e27c6ccf52bf142383cc46780fb00764; see acquire_topics.py. Direct paragraph positions include headers; notes excluded with tails retained. Publication date is volume release (2011) or imprint year (2017), not migration.",
+      "content_hash": "67d4e7559ab9f70e32cd1058fa9f9436f0fcff9b001c14de730f513cc69455fd",
+      "review_status": "reviewed",
+      "permitted_use": {
+        "ingestion": true,
+        "display": true,
+        "redistribution": true,
+        "status": "CC0",
+        "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+      },
+      "file": "frus1977-80v22-d199.json"
+    },
+    {
+      "id": "frus1977-80v22-d209",
+      "title": "Memorandum of Conversation: Lee Kuan Yew’s meeting with Walter Mondale",
+      "url": "https://history.state.gov/historicaldocuments/frus1977-80v22/d209",
+      "author": "Robert Oakley (drafter, 5 October 1978); U.S. Department of State (publisher)",
+      "speaker": "Lee Kuan Yew, Walter Mondale and Jimmy Carter, as reported by Robert Oakley",
+      "type": "diplomatic-memorandum",
+      "event_date": "1978-10-02",
+      "publication_date": "2017",
+      "access_date": "2026-12-04",
+      "locators": "Document 209, direct TEI paragraphs 1–9",
+      "extraction_method": "ElementTree from official TEI XML revision 07d3b195e27c6ccf52bf142383cc46780fb00764; see acquire_topics.py. Direct paragraph positions include headers; notes excluded with tails retained. Publication date is volume release (2011) or imprint year (2017), not migration.",
+      "content_hash": "1a720c076bda19f9f2ee3a0a58a28f50113e79173505ccbc48727e65acbe2e5b",
+      "review_status": "reviewed",
+      "permitted_use": {
+        "ingestion": true,
+        "display": true,
+        "redistribution": true,
+        "status": "CC0",
+        "basis_url": "https://github.com/HistoryAtState/frus/blob/07d3b195e27c6ccf52bf142383cc46780fb00764/LICENSE.md"
+      },
+      "file": "frus1977-80v22-d209.json"
     }
   ]
 }
