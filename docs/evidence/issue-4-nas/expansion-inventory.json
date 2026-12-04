@@ -31,7 +31,7 @@
   },
   "initial_collector_issue": "The collector initially classified HTTP202 as attachment-unavailable, so 113 different HTML URLs were attempted. After identifying the WAF header, the process was terminated (exit143), and the collector was changed to stop on challenge/captcha headers regardless of status. A regression failed before that fix and passed afterward. No challenge was solved or retried.",
   "browser_status": "Owner supplied the complete 170-record export; all original HTML bytes imported offline. Parser div support recovered six initially incomplete extractions. 139 selected paragraphs reviewed/admitted; 31 deferred. Raw export remains ignored.",
-  "thousand_source_limit": "267 NAS sources admitted. The complete known pool has 939 PDF candidates and170 HTML-only candidates before exclusions. Another733 NAS sources would be needed for1000NAS; readable acquisition counts do not establish that this catalogue can yield that many attributable usable sources. Additional review and potentially discovery are required.",
+  "thousand_source_limit": "Historical pool-size observation: 267 NAS sources are admitted from a pool of 939 PDF / 170 HTML-only candidates before exclusions. The owner accepts the current 272 total sources / 302 passages; the former 1,000+ target is retired, not claimed achieved. Further review/discovery is optional and should address observed gaps.",
   "discovery_scope": "Remaining849keyword matches are still uncollected. Raw downloads, review-ready candidates and admitted sources are different counts.",
   "manifest_count_note": "The original PDF report used existing_sources_skipped=26 for all entries in the initial manifest; 21 of these were NAS sources actually excluded from the candidate queue. New collector reports distinguish existing_nas_sources.",
   "unadmitted_pdf_candidates_in_extracted_queue": 766,
@@ -40,5 +40,6 @@
   "html_import_status_counts": {
     "extracted-awaiting-review": 168,
     "attachment-date-conflict-review-required": 2
-  }
+  },
+  "thousand_source_target_required": false
 }

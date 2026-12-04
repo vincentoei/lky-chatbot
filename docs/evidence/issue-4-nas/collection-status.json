@@ -40,8 +40,8 @@
     "latest_resume": "The supplied from-58 fragment saved page 1 only, then stopped because the response had no expected result counts. It cannot establish that verification was the cause. No new pages collected."
   },
   "remaining": [
-    "Expansion toward1000+ distinct usable sources remains incomplete: 267NAS sources admitted, 766readable PDF candidates unadmitted, 31HTML records deferred. Counts overlap with previously reviewed/deferred batches; review is required before admission.",
-    "The browser handoff is complete. No new owner input is currently required. Additional discovery may be needed after excluding unsuitable known candidates.",
+    "Optional evidence pool: 766 readable PDF candidates remain unadmitted and 31 HTML records deferred. No further bulk acquisition or review is required to meet the revised issue #4 corpus scope; any future admissions still require contextual review.",
+    "The browser handoff is complete. No new owner input is required. Additional discovery is optional if later validation reveals a gap the existing sources cannot fill.",
     "Memoir excerpts and periodical articles remain absent; speeches at a memoir launch or quoting earlier writings do not fill those categories.",
     "Production cold starts/memory/latency and broad held-out evaluation are unverified."
   ],
@@ -63,5 +63,14 @@
   "html_export_records": 170,
   "html_sources_accepted": 139,
   "html_sources_deferred": 31,
-  "first_batch_download_inventory_note": "private_pdfs_downloaded, private_pdf_bytes, private_pdf_pages and representative_content_inspected above describe only the original23-PDF screening; all-PDF inventory is expansion-inventory.json."
+  "first_batch_download_inventory_note": "private_pdfs_downloaded, private_pdf_bytes, private_pdf_pages and representative_content_inspected above describe only the original23-PDF screening; all-PDF inventory is expansion-inventory.json.",
+  "thousand_source_target_required": false,
+  "corpus_scope_decision": {
+    "date": "2026-12-04",
+    "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4",
+    "decision": "Owner accepts current 272 sources / 302 passages as sufficient. Mandatory 1,000+ expansion retired; future additions should address observed gaps.",
+    "accepted_sources": 272,
+    "accepted_passages": 302,
+    "numerical_target_claimed_achieved": false
+  }
 }

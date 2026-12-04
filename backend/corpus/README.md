@@ -33,7 +33,7 @@ Initial use research on 4 December 2026 is retained below. The later owner confi
 
 The agent sent no rights-holder communication. The owner reported receiving NAS permission and instructed continuation; exact scope and evidence limitations are in permission-status.json. Memoir/article material remains missing. No broad claim that such sources do not exist is made.
 
-The [NAS sourcing continuation](../../docs/evidence/issue-4-nas/README.md) retains the 1,140-record catalogue. [passage-plan.json](../../docs/evidence/issue-4-nas/passage-plan.json) identifies exact reviewed character spans in hash-pinned page caches; `stage_nas.py` reproduces the 41 selected evidence blocks, joins whitespace across page boundaries, preserves turn labels and merges them into the corpus manifest. All 21 PDFs were re-extracted with pypdf 7.2.0 and compared with their cached pages. Full PDFs/page-text caches stay ignored. The ceremonial reserve and the 1978 NOT FOR GENERAL RELEASE discussion remain outside the serving corpus. Completing catalogue pagination is optional; phase 2 toward 1,000+ remains in issue #4.
+The [NAS sourcing continuation](../../docs/evidence/issue-4-nas/README.md) retains the 1,140-record catalogue. [passage-plan.json](../../docs/evidence/issue-4-nas/passage-plan.json) identifies exact reviewed character spans in hash-pinned page caches; `stage_nas.py` reproduces the 41 selected evidence blocks, joins whitespace across page boundaries, preserves turn labels and merges them into the corpus manifest. All 21 PDFs were re-extracted with pypdf 7.2.0 and compared with their cached pages. Full PDFs/page-text caches stay ignored. The ceremonial reserve and the 1978 NOT FOR GENERAL RELEASE discussion remain outside the serving corpus. Completing catalogue pagination is optional. The owner accepts the current 272-source corpus; expansion to 1,000+ is no longer required by issue #4.
 
 ## Original seed provenance
 
@@ -88,7 +88,7 @@ The local adversarial development check appends an explicitly synthetic injectio
 
 ## Coverage limits
 
-The first NAS batch meets the initial speech/interview count and adds coverage across six topics. Memoir/article inclusion and expansion toward 1,000+ remain incomplete. Only selected passages from each PDF are included, and family coverage is narrow. Hybrid retrieval, follow-up resolution and the full evaluation remain separate tickets. Diplomatic reporting has a recorder's perspective and can contain contested characterizations. Citations establish provenance and identity, not automatic semantic support. Scores are similarities, not calibrated confidence. Prompt instructions and the small development check do not guarantee resistance to every injection or unsupported attribution.
+The first NAS batch meets the initial speech/interview count and adds coverage across six topics. Memoir/article material remains absent and documented. The owner accepts the current corpus; further growth is optional and should address observed evidence gaps. Only selected passages from each PDF are included, and family coverage is narrow. Hybrid retrieval, follow-up resolution and the full evaluation remain separate tickets. Diplomatic reporting has a recorder's perspective and can contain contested characterizations. Citations establish provenance and identity, not automatic semantic support. Scores are similarities, not calibrated confidence. Prompt instructions and the small development check do not guarantee resistance to every injection or unsupported attribution.
 
 ## Reproduce the reviewed HTML batch
 
