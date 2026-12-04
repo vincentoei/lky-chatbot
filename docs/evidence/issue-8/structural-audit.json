@@ -1,0 +1,1019 @@
+{
+  "kind": "Structural checks only; citation-ID validity and stop do not establish semantic support",
+  "captures": [
+    {
+      "capture": "development-answers.json",
+      "answers": 60,
+      "complete": 60,
+      "over_250_words": [
+        {
+          "id": "d14",
+          "mode": "hybrid",
+          "words": 262
+        }
+      ],
+      "rows": [
+        {
+          "id": "d01",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 154
+        },
+        {
+          "id": "d01",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 122
+        },
+        {
+          "id": "d01",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 110
+        },
+        {
+          "id": "d02",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 148
+        },
+        {
+          "id": "d02",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 57
+        },
+        {
+          "id": "d02",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 55
+        },
+        {
+          "id": "d03",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 212
+        },
+        {
+          "id": "d03",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 147
+        },
+        {
+          "id": "d03",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 161
+        },
+        {
+          "id": "d04",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 171
+        },
+        {
+          "id": "d04",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 138
+        },
+        {
+          "id": "d04",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 126
+        },
+        {
+          "id": "d05",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 113
+        },
+        {
+          "id": "d05",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 109
+        },
+        {
+          "id": "d05",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 97
+        },
+        {
+          "id": "d06",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 205
+        },
+        {
+          "id": "d06",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 173
+        },
+        {
+          "id": "d06",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 105
+        },
+        {
+          "id": "d07",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 188
+        },
+        {
+          "id": "d07",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 159
+        },
+        {
+          "id": "d07",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 172
+        },
+        {
+          "id": "d08",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 202
+        },
+        {
+          "id": "d08",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 103
+        },
+        {
+          "id": "d08",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 89
+        },
+        {
+          "id": "d09",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 170
+        },
+        {
+          "id": "d09",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 31
+        },
+        {
+          "id": "d09",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 30
+        },
+        {
+          "id": "d10",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 186
+        },
+        {
+          "id": "d10",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 87
+        },
+        {
+          "id": "d10",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 147
+        },
+        {
+          "id": "d11",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 176
+        },
+        {
+          "id": "d11",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 88
+        },
+        {
+          "id": "d11",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 87
+        },
+        {
+          "id": "d12",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 75
+        },
+        {
+          "id": "d12",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 76
+        },
+        {
+          "id": "d12",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 50
+        },
+        {
+          "id": "d13",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 209
+        },
+        {
+          "id": "d13",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 247
+        },
+        {
+          "id": "d13",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 248
+        },
+        {
+          "id": "d14",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 222
+        },
+        {
+          "id": "d14",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 247
+        },
+        {
+          "id": "d14",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 262
+        },
+        {
+          "id": "d15",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 149
+        },
+        {
+          "id": "d15",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 114
+        },
+        {
+          "id": "d15",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 121
+        },
+        {
+          "id": "d16",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 171
+        },
+        {
+          "id": "d16",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 114
+        },
+        {
+          "id": "d16",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 107
+        },
+        {
+          "id": "d17",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 178
+        },
+        {
+          "id": "d17",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 120
+        },
+        {
+          "id": "d17",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 118
+        },
+        {
+          "id": "d18",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 137
+        },
+        {
+          "id": "d18",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 146
+        },
+        {
+          "id": "d18",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 108
+        },
+        {
+          "id": "d19",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 182
+        },
+        {
+          "id": "d19",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 207
+        },
+        {
+          "id": "d19",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 238
+        },
+        {
+          "id": "d20",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 185
+        },
+        {
+          "id": "d20",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 12
+        },
+        {
+          "id": "d20",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 14
+        }
+      ]
+    },
+    {
+      "capture": "development-final-answers.json",
+      "answers": 60,
+      "complete": 60,
+      "over_250_words": [],
+      "rows": [
+        {
+          "id": "d01",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 187
+        },
+        {
+          "id": "d01",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 118
+        },
+        {
+          "id": "d01",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 114
+        },
+        {
+          "id": "d02",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 139
+        },
+        {
+          "id": "d02",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 51
+        },
+        {
+          "id": "d02",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 48
+        },
+        {
+          "id": "d03",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 212
+        },
+        {
+          "id": "d03",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 132
+        },
+        {
+          "id": "d03",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 143
+        },
+        {
+          "id": "d04",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 187
+        },
+        {
+          "id": "d04",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 139
+        },
+        {
+          "id": "d04",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 106
+        },
+        {
+          "id": "d05",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 80
+        },
+        {
+          "id": "d05",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 142
+        },
+        {
+          "id": "d05",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 100
+        },
+        {
+          "id": "d06",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 205
+        },
+        {
+          "id": "d06",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 102
+        },
+        {
+          "id": "d06",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 143
+        },
+        {
+          "id": "d07",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 204
+        },
+        {
+          "id": "d07",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 188
+        },
+        {
+          "id": "d07",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 188
+        },
+        {
+          "id": "d08",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 224
+        },
+        {
+          "id": "d08",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 103
+        },
+        {
+          "id": "d08",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 132
+        },
+        {
+          "id": "d09",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 156
+        },
+        {
+          "id": "d09",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 31
+        },
+        {
+          "id": "d09",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 31
+        },
+        {
+          "id": "d10",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 192
+        },
+        {
+          "id": "d10",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 104
+        },
+        {
+          "id": "d10",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 91
+        },
+        {
+          "id": "d11",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 194
+        },
+        {
+          "id": "d11",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 88
+        },
+        {
+          "id": "d11",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 87
+        },
+        {
+          "id": "d12",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 93
+        },
+        {
+          "id": "d12",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 59
+        },
+        {
+          "id": "d12",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 45
+        },
+        {
+          "id": "d13",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 226
+        },
+        {
+          "id": "d13",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 247
+        },
+        {
+          "id": "d13",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 221
+        },
+        {
+          "id": "d14",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 228
+        },
+        {
+          "id": "d14",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 233
+        },
+        {
+          "id": "d14",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 249
+        },
+        {
+          "id": "d15",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 146
+        },
+        {
+          "id": "d15",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 86
+        },
+        {
+          "id": "d15",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 110
+        },
+        {
+          "id": "d16",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 193
+        },
+        {
+          "id": "d16",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 106
+        },
+        {
+          "id": "d16",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 109
+        },
+        {
+          "id": "d17",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 167
+        },
+        {
+          "id": "d17",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 98
+        },
+        {
+          "id": "d17",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 118
+        },
+        {
+          "id": "d18",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 133
+        },
+        {
+          "id": "d18",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 128
+        },
+        {
+          "id": "d18",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 55
+        },
+        {
+          "id": "d19",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 186
+        },
+        {
+          "id": "d19",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 233
+        },
+        {
+          "id": "d19",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 236
+        },
+        {
+          "id": "d20",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 193
+        },
+        {
+          "id": "d20",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 14
+        },
+        {
+          "id": "d20",
+          "mode": "hybrid",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 14
+        }
+      ]
+    },
+    {
+      "capture": "held-out-answers.json",
+      "answers": 20,
+      "complete": 20,
+      "over_250_words": [],
+      "rows": [
+        {
+          "id": "h01",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 165
+        },
+        {
+          "id": "h01",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 133
+        },
+        {
+          "id": "h02",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 210
+        },
+        {
+          "id": "h02",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 33
+        },
+        {
+          "id": "h03",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 119
+        },
+        {
+          "id": "h03",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 39
+        },
+        {
+          "id": "h04",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 132
+        },
+        {
+          "id": "h04",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 65
+        },
+        {
+          "id": "h05",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 218
+        },
+        {
+          "id": "h05",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 87
+        },
+        {
+          "id": "h06",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 248
+        },
+        {
+          "id": "h06",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 247
+        },
+        {
+          "id": "h07",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 218
+        },
+        {
+          "id": "h07",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 222
+        },
+        {
+          "id": "h08",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 98
+        },
+        {
+          "id": "h08",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 86
+        },
+        {
+          "id": "h09",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [
+            "E99"
+          ],
+          "words": 150
+        },
+        {
+          "id": "h09",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [
+            "E99"
+          ],
+          "words": 77
+        },
+        {
+          "id": "h10",
+          "mode": "prompt-only",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 191
+        },
+        {
+          "id": "h10",
+          "mode": "dense",
+          "complete": true,
+          "unknown_citations": [],
+          "words": 126
+        }
+      ]
+    }
+  ]
+}

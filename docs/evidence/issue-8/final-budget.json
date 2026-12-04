@@ -1,0 +1,25 @@
+{
+  "observed_at": "2026-12-04T11:29:27.230421+00:00",
+  "before": {
+    "limit": 10,
+    "limit_remaining": 7.85624893,
+    "usage": 2.14375107
+  },
+  "after": {
+    "limit": 10,
+    "limit_remaining": 6.439368249999999,
+    "usage": 3.56063175,
+    "limit_reset": null
+  },
+  "observed_increment_usd": 1.4168806800000002,
+  "evaluation_cap_usd": 2.9,
+  "reviewer_reserve_usd": 4,
+  "budget_scope": "Existing project key; all issue-8 provider calls share budget.json. Not independent account-wide or cross-key accounting; provider accounting may lag. No key limit or .env credential changed.",
+  "allocations_usd": {
+    "historical_shared_testing": 0.1,
+    "development": 2.5,
+    "embeddings": 0.5,
+    "evaluation": 2.9,
+    "reviewer_reserve": 4
+  }
+}

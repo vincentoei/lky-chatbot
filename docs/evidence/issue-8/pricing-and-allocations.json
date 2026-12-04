@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-04T11:12:40.185558+00:00",
+  "prices": [
+    {
+      "model": "openai/gpt-5.4",
+      "input_usd_per_million_tokens": 2.5,
+      "output_usd_per_million_tokens": 15,
+      "source": "https://openrouter.ai/openai/gpt-5.4"
+    },
+    {
+      "model": "openai/text-embedding-3-small",
+      "input_usd_per_million_tokens": 0.02,
+      "source": "https://openrouter.ai/openai/text-embedding-3-small"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "input_usd_per_million_tokens": 0.4,
+      "output_usd_per_million_tokens": 1.6,
+      "source": "https://openrouter.ai/openai/gpt-4.1-mini"
+    }
+  ],
+  "allocations_usd": {
+    "historical_shared_testing": 0.1,
+    "development": 2.5,
+    "embeddings": 0.5,
+    "evaluation": 2.9,
+    "reviewer_reserve": 4
+  },
+  "scope": "Public pricing pages read before paid evaluation. Use existing reduced $2.90 allocation from issue-2; no limit increases. Project-wide reconciliation across earlier keys is not independently verified. All new query embeddings conservatively charged against evaluation allowance as well as the embedding ceiling."
+}

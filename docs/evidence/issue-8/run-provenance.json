@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-04T11:29:27.355551+00:00",
+  "cases_prepared_at": "2026-12-04T11:04:04.124062+00:00",
+  "development_started_at": "2026-12-04T11:06:43.910247+00:00",
+  "configuration_frozen_at": "2026-12-04T11:23:26.786866+00:00",
+  "held_out_started_at": "2026-12-04T11:23:51.332997+00:00",
+  "held_out_finished_at": "2026-12-04T11:26:38.839918+00:00",
+  "minutes_from_case_lock_to_last_answer": 22.578597600000002,
+  "reserved_evaluation_hours": 3,
+  "contingency_hours": 2,
+  "human_review_complete": false,
+  "scope": "Measured timestamps cover case lock through captures; prior evidence reading and later documentation/testing/review are additional work within this session. No claim that a full human-reviewed evaluation was completed in three hours.",
+  "answer_captures": 140,
+  "distinct_cases": 30,
+  "held_out_tuning": "none; no corpus, prompts, serving code, resolver or retrieval settings changed after freeze",
+  "current_serving_code_matches_freeze": true
+}

@@ -56,3 +56,26 @@ def test_report_rejects_cached_vectors_for_different_questions(tmp_path, fixed_c
     with pytest.raises(ValueError, match="questions"):
         main(["--index", str(fixed_corpus), "--cases", str(cases), "--query-vectors", str(queries),
               "--output", str(tmp_path / "invalid.json")])
+
+
+def test_passage_labels_do_not_credit_an_unrelated_passage_from_the_same_source(tmp_path, fixed_corpus):
+    from evaluate_retrieval import main
+
+    cases, queries = inputs(tmp_path, fixed_corpus)
+    artifact = json.loads(fixed_corpus.read_text())
+    for passage in artifact["passages"]:
+        passage["source"]["id"] = "shared-source"
+    fixed_corpus.write_text(json.dumps(artifact))
+    labels = json.loads(cases.read_text())
+    for row in labels:
+        row["relevant_source_ids"] = ["shared-source"]
+        row["relevant_passage_ids"] = ["defence"]
+    cases.write_text(json.dumps(labels))
+    output = tmp_path / "comparison.json"
+    main(["--index", str(fixed_corpus), "--cases", str(cases), "--query-vectors", str(queries),
+          "--output", str(output), "--repeat", "1"])
+    report = json.loads(output.read_text())
+    assert report["relevance_unit"] == "passage"
+    assert report["modes"]["bm25"]["hit_at_5"] == 0
+    assert report["modes"]["bm25"]["misses"] == ["lexical", "paraphrase"]
+    assert report["modes"]["dense"]["mrr_at_5"] == 1

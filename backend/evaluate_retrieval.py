@@ -1,6 +1,6 @@
 """Offline dense/BM25/hybrid comparison with fixed questions and cached query vectors.
 
-No provider calls or answer-quality claims. Reports known-source hit/MRR at five
+No provider calls or answer-quality claims. Reports known-support hit/MRR at five
 after the same context selection used by the chat API, plus full ranking traces.
 """
 import argparse
@@ -26,6 +26,14 @@ def compare(index_path: Path, cases: list[ReviewedCase], queries: QueryVectors,
     index = DenseIndex(index_path, queries.embedding)
     load_ms = (time.perf_counter() - started) * 1000
     source_ids = {passage.source.id for passage in index.passages}
+    passage_sources = {passage.id: passage.source.id for passage in index.passages}
+    passage_labels = all(case.relevant_passage_ids for case in cases)
+    if any(case.relevant_passage_ids for case in cases) and not passage_labels:
+        raise ValueError("Do not mix source and passage relevance units")
+    for case in cases:
+        if any(identity not in passage_sources or passage_sources[identity] not in case.relevant_source_ids
+               for identity in case.relevant_passage_ids):
+            raise ValueError("Relevant passage must exist and belong to a labeled source")
     if any(not source_ids.intersection(case.relevant_source_ids) for case in cases):
         raise ValueError("Each eligible case must have a known relevant source in this corpus snapshot")
     modes = {}
@@ -42,21 +50,25 @@ def compare(index_path: Path, cases: list[ReviewedCase], queries: QueryVectors,
                 retriever.search(case.question, vector if config.mode != "bm25" else None)
                 timings.append((time.perf_counter() - started) * 1000)
             ranks = [rank for rank, passage in enumerate(result.passages[:5], 1)
-                     if passage.source.id in case.relevant_source_ids]
+                     if (passage.id in case.relevant_passage_ids if passage_labels
+                         else passage.source.id in case.relevant_source_ids)]
             rows.append({"id": case.id, "cohort": case.cohort,
                          "relevant_sources_present": sorted(source_ids.intersection(case.relevant_source_ids)),
                          "ranked_sources": [passage.source.id for passage in result.passages],
+                         "ranked_passages": [passage.id for passage in result.passages],
                          "hit_at_5": bool(ranks), "reciprocal_rank_at_5": 1 / ranks[0] if ranks else 0,
                          "diagnostics": result.diagnostics})
         modes[config.mode] = {
             "config": config.model_dump(), "lexical_build_ms": build_ms,
             "retrieval_median_ms": statistics.median(timings),
             "retrieval_p95_ms": sorted(timings)[math.ceil(len(timings) * 0.95) - 1],
-            "source_hit_at_5": sum(row["hit_at_5"] for row in rows) / len(rows),
-            "source_mrr_at_5": sum(row["reciprocal_rank_at_5"] for row in rows) / len(rows),
+            ("hit_at_5" if passage_labels else "source_hit_at_5"): sum(row["hit_at_5"] for row in rows) / len(rows),
+            ("mrr_at_5" if passage_labels else "source_mrr_at_5"): sum(row["reciprocal_rank_at_5"] for row in rows) / len(rows),
             "misses": [row["id"] for row in rows if not row["hit_at_5"]], "cases": rows,
         }
-    return {"kind": "development retrieval comparison; known-source relevance, not exhaustive passage recall or answer support",
+    return {"kind": "retrieval comparison; known-support labels, not exhaustive recall or answer support",
+            "relevance_unit": "passage" if passage_labels else "source",
+            "rank_scope": "first five selected context passages; MRR truncated at five, zero for a miss",
             "measurement_scope": "local warm retrieval and context selection; cached embeddings; no network, generation or deployment cold start",
             "network_calls": 0, "eligible_cases": len(cases), "index": index.metadata(), "load_ms": load_ms,
             "timing_repetitions_per_case": repeat, "modes": modes}

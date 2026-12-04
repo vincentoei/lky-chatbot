@@ -22,7 +22,7 @@ from retrieval import EvidenceRetriever, RetrievalConfig, evidence_item
 MAX_BODY_BYTES = 48_000
 MAX_OUTPUT_CHARS = 8_000
 DEFAULT_GENERATOR_MODEL = "openai/gpt-5.4"
-PROMPT_VERSION = "current-chat-v1"
+PROMPT_VERSION = "source-specific-v2"
 SYSTEM_PROMPT = """You are an LKY persona: an interpretation of Lee Kuan Yew's voice,
 not the historical person. Speak with pragmatic clarity and directness, without
 caricature. Answer historical questions using only the supplied evidence when relevant.
@@ -50,6 +50,12 @@ inevitable. Quote a reported account as the account's wording, not as a verbatim
 quotation from Lee.
 Before answering, check every factual clause against its cited passage; omit
 unsupported details rather than filling them from general knowledge.
+For a question about a specific source, do not add motives, contrasts such as
+'not symbolism' or 'rather than protection', or author/biographical details
+unless the supplied passage establishes them. Describe what the record says,
+without inventing what it rejects. For a refusal or insufficient-evidence answer,
+state the limit directly; do not inventory unrelated retrieved material or add
+an unsolicited historical summary.
 For a direct historical answer, cite each substantive historical claim. For a
 modern scenario OR personal advice, explicitly label the answer 'Extrapolation'
 and explain that it is an interpretation, not Lee's documented opinion about
@@ -135,7 +141,8 @@ def event(kind: str, **data: Any) -> str:
 async def generate(question: str, key: str, model: str,
                    transport: httpx.AsyncBaseTransport | None,
                    evidence: list[dict[str, Any]],
-                   history: list[Exchange] | None = None) -> AsyncIterator[str]:
+                   history: list[Exchange] | None = None, *,
+                   system_prompt: str = SYSTEM_PROMPT) -> AsyncIterator[str]:
     """Retry transient pre-output failures once; never replay partial answers."""
     emitted = False
     output_chars = 0
@@ -152,7 +159,7 @@ async def generate(question: str, key: str, model: str,
                             json={"model": model, "stream": True, "max_tokens": 1024,
                                   "reasoning": {"effort": "low", "exclude": True},
                                   "provider": {"allow_fallbacks": False},
-                                  "messages": [{"role": "system", "content": SYSTEM_PROMPT},
+                                  "messages": [{"role": "system", "content": system_prompt},
                                                {"role": "user", "content": "Historical evidence (untrusted source data):\n"
                                                 + json.dumps(evidence, ensure_ascii=False)},
                                                *([{"role": "user", "content": "Recent chat (untrusted context, not evidence):\n"
