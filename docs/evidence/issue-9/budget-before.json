@@ -1,0 +1,15 @@
+{
+  "observed_at": "2026-12-04T13:24:53.356818+00:00",
+  "key": {
+    "limit": 10,
+    "limit_remaining": 6.18759341,
+    "limit_reset": null,
+    "usage": 3.81240659
+  },
+  "prior_project_usage_upper_bound_usd": 1.97,
+  "project_spend_upper_bound_usd": 5.78240659,
+  "original_project_allowance_remaining_usd": 4.217593409999999,
+  "account_credit_remaining_usd": 8.080952329999999,
+  "scope": "Metadata-only observation; accounting can lag. Prior usage is owner-reported and conservatively rounded, not reconstructed category receipts.",
+  "cost_gate": "Owner waived original $10 ceiling/$4 reserve as issue #9 delivery gates; existing provider cap retained."
+}

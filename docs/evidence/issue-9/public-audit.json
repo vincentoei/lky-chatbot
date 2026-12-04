@@ -1,0 +1,13 @@
+{
+  "observed_at": "2026-12-04T13:28:49.985923+00:00",
+  "head": "423aefa5daabff5d24a84d8da8fa012e521ea35d",
+  "scope": "All locally reachable branches/tags and current tracked files. Literal local credentials and common provider/GitHub/private-key patterns; not a proof that every possible secret is absent. No remote unreachable objects or hosting-provider stored environment values audited.",
+  "blobs_scanned": 811,
+  "forbidden_tracked_or_history_paths": [],
+  "credential_findings": [],
+  "historical_indexes_checked": 6,
+  "historical_manifests_checked": 6,
+  "cleaned_source_objects_seen": 274,
+  "unpermitted_or_unreviewed_source_metadata": [],
+  "rights_basis": "FRUS CC0; NAS owner attestation in issue-4-nas/permission-status.json and expansion-permission.json. Written NAS terms not independently inspected. Excluded memoir/article material not admitted; review metadata is not independent legal verification."
+}

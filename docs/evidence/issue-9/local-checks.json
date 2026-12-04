@@ -1,0 +1,87 @@
+{
+  "index": {
+    "sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+    "bytes": 10620786,
+    "passages": 302,
+    "sources": 272,
+    "cache_rebuild": {
+      "embedded": 0,
+      "reused": 302,
+      "byte_identical": true
+    }
+  },
+  "backend": {
+    "pytest_passed": 116,
+    "warnings": [
+      "Pre-existing Starlette/httpx TestClient deprecation"
+    ],
+    "mypy_sources_passed": 20
+  },
+  "frontend": {
+    "typecheck": "passed",
+    "production_build": "passed",
+    "public_desktop": {
+      "passed": 21,
+      "skipped": 1,
+      "skip_reason": "Basic-auth check belongs to gated mode"
+    },
+    "mobile": "pending"
+  },
+  "tdd": {
+    "red": "Signed-out GET / returned 401 rather than expected 200",
+    "green": "Signed-out access, HTTP 429 safe message/Retry-After=60, subsequent Complete passed"
+  },
+  "scope": "Provider fixtures for deterministic browser/backend tests. Real deployed smoke is separate.",
+  "offline_retrieval_replay": [
+    {
+      "split": "development",
+      "network_calls": 0,
+      "eligible_cases": 12,
+      "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+      "modes": {
+        "bm25": {
+          "hit_at_5": 0.75,
+          "mrr_at_5": 0.6,
+          "misses": [
+            "d02",
+            "d06",
+            "d08"
+          ]
+        },
+        "dense": {
+          "hit_at_5": 1.0,
+          "mrr_at_5": 0.9166666666666666,
+          "misses": []
+        },
+        "hybrid": {
+          "hit_at_5": 1.0,
+          "mrr_at_5": 0.7569444444444445,
+          "misses": []
+        }
+      }
+    },
+    {
+      "split": "held-out",
+      "network_calls": 0,
+      "eligible_cases": 5,
+      "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+      "modes": {
+        "bm25": {
+          "hit_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "misses": []
+        },
+        "dense": {
+          "hit_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "misses": []
+        },
+        "hybrid": {
+          "hit_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "misses": []
+        }
+      }
+    }
+  ]
+}

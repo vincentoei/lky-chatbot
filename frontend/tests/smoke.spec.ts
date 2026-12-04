@@ -209,10 +209,28 @@ test("stopping a partial answer leaves it incomplete", async ({ page }) => {
 });
 
 test("frontend and API routes require demo access", async ({ playwright, baseURL }) => {
+  test.skip(Boolean(process.env.SMOKE_PUBLIC), "Public reviewer mode is checked separately.");
   const anonymous = await playwright.request.newContext({ httpCredentials: undefined });
   try {
     expect((await anonymous.get(baseURL!)).status()).toBe(401);
     expect((await anonymous.post(`${baseURL}/api/chat`, { data: { question: "Hello" } })).status()).toBe(401);
+  } finally {
+    await anonymous.dispose();
+  }
+});
+
+test("a signed-out reviewer can open the public demo and gets recoverable limit guidance", async ({ playwright, baseURL }) => {
+  test.skip(!process.env.SMOKE_PUBLIC || deployed, "Offline public-mode fixture.");
+  const anonymous = await playwright.request.newContext();
+  try {
+    expect((await anonymous.get(baseURL!)).status()).toBe(200);
+    const limited = await anonymous.post(`${baseURL}/api/chat`, { data: { question: "Trigger HTTP 429" } });
+    expect(limited.status()).toBe(429);
+    expect(await limited.json()).toEqual({ detail: "The demo is busy. Please try again later." });
+    expect(limited.headers()["retry-after"]).toBe("60");
+    const recovered = await anonymous.post(`${baseURL}/api/chat`, { data: { question: "How did Lee approach education?" } });
+    expect(recovered.status()).toBe(200);
+    expect(await recovered.text()).toContain('"type": "done"');
   } finally {
     await anonymous.dispose();
   }
