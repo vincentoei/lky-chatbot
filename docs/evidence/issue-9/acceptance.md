@@ -39,3 +39,5 @@ Existing untracked planning/glossary/ADR/catalogue files and the local assessmen
 ## Continuation verification
 
 The two previous gaps are addressed by [cold initialization](cold-initialization.json), [cold real-chat and fallback verification](nas-fallback-live.json), and [desktop](nas-fallback-desktop.png)/[mobile](nas-fallback-mobile.png) screenshots. Original archive access remains externally blocked; the user-authorized permitted fallback satisfies usable references without claiming NAS itself is repaired. Backend code fingerprints and corpus bytes are unchanged; only frontend presentation and its explicit permitted-ID allowlist changed. No held-out tuning or corpus expansion occurred. Final local checks: 116 backend passes, strict mypy 20 modules, frontend typecheck/build, public desktop and gated mobile each 22 passes / one mode-specific skip. The new browser test failed on the absent fallback link before implementation and passed after it.
+
+Separate post-commit [Standards and Spec continuation reviews](review.md#continuation-standards-review) report zero actionable findings on both axes through `2f27e10`. Evidence supports PR review.

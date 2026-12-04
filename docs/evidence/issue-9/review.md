@@ -1,5 +1,7 @@
 # Post-commit two-axis review
 
+The first review below is historical. Its two verification findings are superseded by the continuation review at the end of this file.
+
 Fixed point: `main`, `423aefa5daabff5d24a84d8da8fa012e521ea35d`. Reviewed implementation/evidence head: `7f34e10`; commits `c98ff04` and `7f34e10`. Separate read-only agents reviewed Standards and Spec in parallel, as required by the implement/code-review skills. No paid calls or external mutations were part of review. Existing unrelated untracked files were excluded from the proposed changes.
 
 ## Standards
@@ -28,3 +30,19 @@ The owner’s explicit waiver removes the original financial thresholds and key-
 No implementation fixes were required. Keep issue #9 open with the cold-start and original NAS-link verification items explicitly unmet; neither is relabelled as passed. The owner can review/use the deployed application and all evidence while those external verification limits remain disclosed.
 
 Standards: 0 findings, no worst issue. Spec: 2 partial-verification findings, with deployed cold-start evidence the largest outstanding item within that axis.
+
+## Continuation Standards review
+
+Fixed point remains `423aefa5daabff5d24a84d8da8fa012e521ea35d`; reviewed implementation `c1d2de7` and final evidence/docs `2f27e10`. A separate read-only Standards agent found **0 actionable findings; no worst issue**.
+
+All commits follow Conventional Commits and excluded local files remain excluded. No baseline code smells warrant changes. The reviewer independently verified that all 267 unique fallback IDs exactly match reviewed NAS sources permitting display and redistribution at pinned `c98ff04`; every linked file exists, matches its manifest SHA256 and is byte-identical to the current corpus. The frontend preserves the original URL and labels reviewed selections distinctly. Final docs match the correlated cold invocations and retain the old warm capture and redundant HTTP probe's 429.
+
+## Continuation Spec review and disposition
+
+A separate read-only Spec agent reviewed `2f27e10` against the same fixed point and current issue #9 plus the owner's authorized fallback revision: **0 remaining actionable findings or scope creep; no worst issue**.
+
+Exact production request/deployment correlation establishes cold initialization with the frozen index (839 ms health; 843 ms actual completed NAS chat). Earlier warm streaming evidence remains unchanged. Usable NAS references are satisfied through the permitted fallback: the actual evidence-panel link opens the pinned reviewed selection and independent signed-out browser navigation returned 200. Original NAS 403 and redundant HTTP-client 429 remain disclosed. The reviewer independently verified all 267 permitted fallback IDs and file provenance. Models, backend configuration, corpus and retained operational controls are unchanged.
+
+The two earlier partial-verification findings are resolved by the new evidence and authorized fallback, without claiming original NAS availability is repaired. Proceed to PR review for issue #9. Parent issue #1 remains untouched and open.
+
+Final totals: Standards 0; Spec 0.
