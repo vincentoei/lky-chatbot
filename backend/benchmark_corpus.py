@@ -20,6 +20,7 @@ class ReviewedCase(Record):
     id: str
     question: str
     relevant_source_ids: list[str] = Field(min_length=1)
+    relevant_passage_ids: list[str] = Field(default_factory=list)
     cohort: Literal['retained', 'added', 'unspecified'] = 'unspecified'
 
 

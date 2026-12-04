@@ -1,0 +1,40 @@
+{
+  "recorded_at": "2026-12-04T11:14:55.197243+00:00",
+  "before_prompt_version": "current-chat-v1",
+  "after_prompt_version": "source-specific-v2",
+  "cases_sha256": "e752f8a425996a40a039e0bf07f93f1e23ede9a8af03ab3d5a5c065bb811b1eb",
+  "observations": [
+    {
+      "case": "d05",
+      "mode": "hybrid",
+      "issue": "Adds Kipling author identity not present in supplied reading evidence."
+    },
+    {
+      "case": "d06",
+      "mode": "dense",
+      "issue": "Adds contrast about equality in the abstract and utilitarian framing not stated in the paragraph."
+    },
+    {
+      "case": "d06",
+      "mode": "hybrid",
+      "issue": "Adds contrast about symbolism or charity not stated in the paragraph."
+    },
+    {
+      "case": "d10",
+      "mode": "hybrid",
+      "issue": "Adds practical/not ideological contrast not established by cited paragraph."
+    },
+    {
+      "case": "d14",
+      "mode": "dense",
+      "issue": "Adds rather than rely on protection in historical basis, not stated in cited EAI passage."
+    },
+    {
+      "case": "d15",
+      "mode": "dense",
+      "issue": "Refusal inventories unrelated retrieved topics; correct but unnecessary."
+    }
+  ],
+  "action": "One prompt-only development change: require source-specific detail, omit unsupported motives/contrasts/author details; keep refusals focused. Corpus, retrieval settings, models, baseline prompt and output budget unchanged. Full 60-answer development rerun; preserve original captures.",
+  "held_out_status": "No held-out retrieval or generation run before this correction."
+}

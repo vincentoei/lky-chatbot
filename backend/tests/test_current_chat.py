@@ -1,10 +1,56 @@
 import json
+from pathlib import Path
 
 import httpx
 import pytest
 from fastapi.testclient import TestClient
 
 from app import create_app
+
+
+def test_followup_retains_dated_source_when_captured_resolver_drops_it(monkeypatch, fixed_corpus):
+    root = Path(__file__).resolve().parents[2]
+    cases = json.loads((root / 'docs/evidence/issue-8/cases.json').read_text())['cases']
+    case = next(case for case in cases if case['id'] == 'h10')
+    capture = json.loads((root / 'docs/evidence/issue-8/held-out-answers.json').read_text())
+    failed = next(row for row in capture['results'] if row['id'] == 'h10' and row['mode'] == 'dense')
+    actual = json.loads((root / 'backend/data/index.json').read_text())
+    expected_id = case['evidence'][0]['passage_id']
+    unrelated_id = failed['evidence'][1]['passage_id']
+    # Two real evidence passages; only provider query semantics are synthetic.
+    actual['passages'] = [next(p for p in actual['passages'] if p['id'] == identity)
+                          for identity in (expected_id, unrelated_id)]
+    actual['embedding']['dimensions'] = 3
+    actual['vectors'] = [[1, 0, 0], [0, 1, 0]]
+    fixed_corpus.write_text(json.dumps(actual))
+    monkeypatch.setenv('API_ACCESS_TOKEN', 'test-access')
+    monkeypatch.setenv('OPENROUTER_API_KEY', 'test-provider')
+    monkeypatch.setenv('DEMO_ENABLED', 'true')
+    monkeypatch.setenv('RETRIEVAL_MODE', 'dense')
+    monkeypatch.setenv('RETRIEVAL_CONTEXT_PASSAGES', '1')
+    queries = []
+
+    def provider(request):
+        payload = json.loads(request.content)
+        if request.url.path.endswith('/embeddings'):
+            query = payload['input'][0]
+            queries.append(query)
+            vector = [1, 0, 0] if '1971' in query and 'Commonwealth' in query else [0, 1, 0]
+            return httpx.Response(200, json={'data': [{'index': 0, 'embedding': vector}]})
+        if not payload.get('stream'):
+            return httpx.Response(200, json={'choices': [{'message': {
+                'content': failed['diagnostics']['resolution']['retrieval_question']}, 'finish_reason': 'stop'}]})
+        return httpx.Response(200, text='data: {"choices":[{"delta":{"content":"Historical basis [E1]. Extrapolation: interpretation, not a documented Indonesia view."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n')
+
+    with TestClient(create_app(httpx.MockTransport(provider))) as client:
+        response = client.post('/chat', json={'question': case['question'], 'history': case['history']},
+                               headers={'Authorization': 'Bearer test-access'})
+    assert response.status_code == 200
+    events = [json.loads(line) for line in response.iter_lines()]
+    sources = next(event for event in events if event['type'] == 'sources')['sources']
+    assert sources[0]['passage_id'] == expected_id
+    assert '1971' in queries[0] and 'Commonwealth' in queries[0]
+    assert 'Indonesia' in queries[0]
 
 
 @pytest.mark.parametrize("question", ["Would that work in Indonesia?",
@@ -61,7 +107,7 @@ def test_new_topic_uses_own_query_without_resolver(monkeypatch, question):
     monkeypatch.setenv("API_ACCESS_TOKEN", "test-access")
     monkeypatch.setenv("OPENROUTER_API_KEY", "test-provider")
     monkeypatch.setenv("DEMO_ENABLED", "true")
-    history = [{"question": "Why was withdrawal worrying?", "answer": "Insurgency."}]
+    history = [{"question": "Why was withdrawal worrying in the 1967 account?", "answer": "Insurgency."}]
 
     def provider(request):
         payload = json.loads(request.content)
@@ -79,6 +125,25 @@ def test_new_topic_uses_own_query_without_resolver(monkeypatch, question):
     assert response.status_code == 200
     events = [json.loads(line) for line in response.iter_lines()]
     assert next(event for event in events if event["type"] == "sources")["sources"][0]["passage_id"] == "education"
+
+
+def test_source_context_overflow_stops_before_embedding_or_generation(monkeypatch):
+    monkeypatch.setenv('API_ACCESS_TOKEN', 'test-access')
+    monkeypatch.setenv('OPENROUTER_API_KEY', 'test-provider')
+    monkeypatch.setenv('DEMO_ENABLED', 'true')
+
+    def provider(request):
+        payload = json.loads(request.content)
+        assert request.url.path.endswith('/chat/completions') and payload['stream'] is False
+        return httpx.Response(200, json={'choices': [{'message': {
+            'content': 'Standalone retrieval question ' + 'x' * 1900}, 'finish_reason': 'stop'}]})
+
+    with TestClient(create_app(httpx.MockTransport(provider))) as client:
+        response = client.post('/chat', json={'question': 'Would that apply in Indonesia?', 'history': [{
+            'question': 'What did the January 1971 Commonwealth welcome say? ' + 'x' * 1900,
+            'answer': 'It discussed donor interests.'}]}, headers={'Authorization': 'Bearer test-access'})
+    assert response.status_code == 503
+    assert 'follow-up could not be resolved' in response.json()['detail']
 
 
 @pytest.mark.parametrize("history,expected_count", [

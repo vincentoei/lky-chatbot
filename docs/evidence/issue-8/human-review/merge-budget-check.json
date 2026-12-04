@@ -1,0 +1,10 @@
+{
+  "observed_at": "2026-12-04T13:06:00.206787+00:00",
+  "current_key_usage_usd": 3.81240659,
+  "prior_project_usage_upper_bound_usd": 1.97,
+  "project_remaining_usd": 4.217593409999999,
+  "account_credit_remaining_usd": 8.152867830000002,
+  "reviewer_reserve_usd": 4,
+  "reserve_check": "passed",
+  "historical_category_gap": "Explicitly accepted by human user; not falsely reconstructed."
+}

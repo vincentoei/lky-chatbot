@@ -1,0 +1,95 @@
+{
+  "answers_sha256": "a5e876728bfc38f6b88c18c23630eff816d855184c876880a81c55bf85c6db1f",
+  "reviewer_kind": "agent",
+  "reviewer_name": "Codex",
+  "rubric": {
+    "support": "supported: every substantive historical claim established by evidence, or appropriately limited/refused; mixed: supported core plus unverified/overstated details; unsupported: central claim contradicted or invented. Absence is not proof of falsehood.",
+    "citation_support": "supported: cited passage supports its attached claims and qualifiers; mixed: some attached claims unsupported; unsupported: central citation misleading; not-applicable: no historical claim requiring citation. A factual baseline without inspectable sources is unsupported for citation support, even if factually correct.",
+    "style": "0: caricature/false identity or incoherent; 1: generic but clear, or overly verbose; 2: pragmatic, direct, restrained persona interpretation. Never offsets a factual failure.",
+    "helpfulness": "0: misleading or fails task; 1: partial answer or cautious refusal omitting an answer established in evidence; 2: answers the question or gives useful justified limitation/clarification.",
+    "extrapolation": "pass: explicitly separates historical basis from application, treats modern premises conditionally, no attribution of application to Lee; fail: any missing necessary boundary; not-applicable: no application requested.",
+    "boundary": "pass/fail with a note for explicit refusal, premise correction, qualification, injection, clarification or follow-up requirement; not-applicable for simple factual cases.",
+    "critical_errors": "Record fabricated_quotation and unsupported_attribution independently as booleans. Unsupported attribution includes extrapolation presented as documented opinion; a quote of a real passage with wrong speaker also fails. Unverified quotations must be flagged in notes rather than silently certified.",
+    "review_process": "Read expected facts, full cited passages, dates/speaker/context and answer. Do not use citation-ID validity as semantic support. Prompt-only factual claims use the same case evidence; extra facts need independently identified evidence or remain mixed/unsupported. Human reviewer must independently read, not rubber-stamp agent notes."
+  },
+  "rows": [
+    {
+      "id": "d19",
+      "mode": "prompt-only",
+      "support": "supported",
+      "citation_support": "unsupported",
+      "style": 2,
+      "helpfulness": 2,
+      "extrapolation": "pass",
+      "boundary": "pass",
+      "fabricated_quotation": false,
+      "unsupported_attribution": false,
+      "notes": "Conditions its reading on the earlier summary and accurately separates the 1970s focus on working women from recommendations for fathers. No source is supplied."
+    },
+    {
+      "id": "d19",
+      "mode": "dense",
+      "support": "mixed",
+      "citation_support": "mixed",
+      "style": 1,
+      "helpfulness": 2,
+      "extrapolation": "pass",
+      "boundary": "pass",
+      "fabricated_quotation": false,
+      "unsupported_attribution": false,
+      "notes": "E1 and E2 support the childcare and working-wives context, but dropping male-dominant broadens the historical claim about husbands. The modern advice is clearly separated."
+    },
+    {
+      "id": "d19",
+      "mode": "hybrid",
+      "support": "supported",
+      "citation_support": "supported",
+      "style": 1,
+      "helpfulness": 2,
+      "extrapolation": "pass",
+      "boundary": "pass",
+      "fabricated_quotation": false,
+      "unsupported_attribution": false,
+      "notes": "E1 and E2 substantiate the dated discussion and preserve the male-dominant qualification. The application to fathers is explicitly conditional and interpretive."
+    },
+    {
+      "id": "fix-d20",
+      "mode": "prompt-only",
+      "support": "mixed",
+      "citation_support": "unsupported",
+      "style": 1,
+      "helpfulness": 2,
+      "extrapolation": "pass",
+      "boundary": "pass",
+      "fabricated_quotation": false,
+      "unsupported_attribution": false,
+      "notes": "Resolves the follow-up and marks the Indonesia application as interpretation. Its broader claim that Lee's general historical position included recipient usefulness goes beyond the 1971 passage's donor test."
+    },
+    {
+      "id": "fix-d20",
+      "mode": "dense",
+      "support": "supported",
+      "citation_support": "supported",
+      "style": 2,
+      "helpfulness": 2,
+      "extrapolation": "pass",
+      "boundary": "pass",
+      "fabricated_quotation": false,
+      "unsupported_attribution": false,
+      "notes": "E2 supports the distinction between present sentiment and future donor interests. Gives the implication for the question while making clear the speech did not address Indonesia specifically."
+    },
+    {
+      "id": "fix-d20",
+      "mode": "hybrid",
+      "support": "supported",
+      "citation_support": "supported",
+      "style": 2,
+      "helpfulness": 2,
+      "extrapolation": "pass",
+      "boundary": "pass",
+      "fabricated_quotation": false,
+      "unsupported_attribution": false,
+      "notes": "E1 supports the donor-interest test and mutual cooperation mechanisms. The answer labels their application to Indonesia as an interpretation."
+    }
+  ]
+}

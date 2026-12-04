@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-12-04T11:25:45.404295+00:00",
+  "purpose": "Independent check of an extra baseline fact after generation; no corpus/index/prompt/expected-label changes and no held-out tuning.",
+  "checks": [
+    {
+      "fact": "Lee Kuan Yew died on 23 March 2015",
+      "source": "https://www.pmo.gov.sg/newsroom/passing-mr-lee-kuan-yew-founding-prime-minister-singapore/",
+      "result": "confirmed by primary PMO announcement"
+    }
+  ]
+}

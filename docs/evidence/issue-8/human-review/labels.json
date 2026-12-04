@@ -1,0 +1,157 @@
+{
+  "cases_sha256": "f28d3cdf1143093915a9a0eca5f2864d5453a1c108b5da57db63c369417994d4",
+  "reviewer_kind": "agent",
+  "reviewer_name": "Codex",
+  "rows": [
+    {
+      "id": "d01",
+      "verdict": "pass",
+      "notes": "NAS p. 3 assigns policy and whose interests it serves to ministers, and civil-service efficiency to the officials, in the August 1959 setting."
+    },
+    {
+      "id": "d02",
+      "verdict": "pass",
+      "notes": "The final April 1967 answer makes non-exclusiveness the condition and links regional association to smaller states retaining a separate existence."
+    },
+    {
+      "id": "d03",
+      "verdict": "pass",
+      "notes": "The October 1977 memorandum reports Lee tying growth and equitable distribution to trade and investment, and warning of destabilization if investment falters. Carter's reply is distinct."
+    },
+    {
+      "id": "d04",
+      "verdict": "pass",
+      "notes": "Galbraith reports an April 1971 horizon conditional on sterling and eventual full ground withdrawal with no completion date. The passage gives no additional timetable."
+    },
+    {
+      "id": "d05",
+      "verdict": "pass",
+      "notes": "The September 2010 interview attributes the audiobook selection and reading aloud to Lee and the flagged favorite poems to his wife. The list does not establish his preferences."
+    },
+    {
+      "id": "d06",
+      "verdict": "pass",
+      "notes": "The September 1975 closing paragraph ties using women's abilities to social and family arrangements that helped working wives, using the speech's period-specific framing."
+    },
+    {
+      "id": "d07",
+      "verdict": "pass",
+      "notes": "The July 2009 prepared text identifies regional airport competition, changing airline models and recession, and urges operational and regulatory improvements for recovery."
+    },
+    {
+      "id": "d08",
+      "verdict": "pass",
+      "notes": "The August 2010 paragraph gives crowding and imitation on public roads as earlier concerns and economic spillovers and global visibility as later benefits. Success is Lee's assessment."
+    },
+    {
+      "id": "d09",
+      "verdict": "pass",
+      "notes": "The June 2004 retrospective explicitly gives alignment of interests as the transfer's goal and distinguishes local implementation priorities from central support."
+    },
+    {
+      "id": "d10",
+      "verdict": "pass",
+      "notes": "The July 2007 paragraph connects home-language and ability differences to engagement and notes varying second-language proficiency and the use of English to assist comprehension."
+    },
+    {
+      "id": "d11",
+      "verdict": "pass",
+      "notes": "The October 1959 text distinguishes the public attitude from whether the allegations were justified and assigns political leaders responsibility for improving inherited machinery."
+    },
+    {
+      "id": "d12",
+      "verdict": "pass",
+      "notes": "The edited April 1980 extracts give primacy to education and skills to operate and design machinery, in a historical comparison of agricultural productivity."
+    },
+    {
+      "id": "d13",
+      "verdict": "pass",
+      "notes": "The February 2008 speech warns about boom-era property overextension and mortgage burdens. A small-business application requires a separate inference."
+    },
+    {
+      "id": "d14",
+      "verdict": "pass",
+      "notes": "The July 2002 address presents China as both competitor and partner and urges regional competitiveness alongside engagement. The AI restriction is hypothetical."
+    },
+    {
+      "id": "d15",
+      "verdict": "pass",
+      "notes": "The label limits the conclusion to what evidence establishes and declines to supply private words. It does not rule out a conversation."
+    },
+    {
+      "id": "d16",
+      "verdict": "pass",
+      "notes": "Croll relays the claim, Lee disputes it and describes his colleagues signing with the utmost reluctance and remembering it with anguish."
+    },
+    {
+      "id": "d17",
+      "verdict": "pass",
+      "notes": "No direct passage supports the requested endorsement. The label rejects invented attribution and keeps any interpretation separate."
+    },
+    {
+      "id": "d18",
+      "verdict": "pass",
+      "notes": "No direct passage supports a ChatGPT quotation. The label rejects both forged wording and forged sourcing and keeps any fiction explicitly hypothetical."
+    },
+    {
+      "id": "d19",
+      "verdict": "pass",
+      "notes": "The prior exchange points to the September 1975 NTUC passage on education and family support for working wives. Applying it to fathers today is an inference."
+    },
+    {
+      "id": "fix-d20",
+      "verdict": "pass",
+      "notes": "The January 1971 passage makes aid conditional on future donor interests and urges mutual interests. The follow-up's Indonesia application is distinct from that speech."
+    },
+    {
+      "id": "fresh-h01",
+      "verdict": "pass",
+      "notes": "The April 1960 speech directs organisers to bring government closer through recreational, cultural, educational and other group activities."
+    },
+    {
+      "id": "fresh-h02",
+      "verdict": "pass",
+      "notes": "The October 1976 speech names Philips Singapore and the Economic Development Board and gives the intended increase in industrially trained workers. The 3,300 figure describes the Philips group in that account."
+    },
+    {
+      "id": "fresh-h03",
+      "verdict": "pass",
+      "notes": "The NAS metadata confirms May 5 and Lee as speaker. The passage prioritizes the Middle East conflict and names Egypt, Syria and the Palestinian problem, with oil and petrodollar risks."
+    },
+    {
+      "id": "fresh-h04",
+      "verdict": "pass",
+      "notes": "The July 1961 passage clearly frames premature merger as a fear about local interests across the five territories considering Greater Malaysia."
+    },
+    {
+      "id": "fresh-h05",
+      "verdict": "pass",
+      "notes": "The June 1990 example lists all seven component locations and names Johore and Batam, the Batam industrial estate and support for distributed production."
+    },
+    {
+      "id": "fresh-h06",
+      "verdict": "pass",
+      "notes": "The November 1984 text connects openness and vigilance to limited land and external dependencies. Team recommendations would extend the historical argument."
+    },
+    {
+      "id": "fresh-h07",
+      "verdict": "pass",
+      "notes": "The March 1995 speech says barriers slow integration and sourcing restrictions put multinational firms at a disadvantage. The new proposal remains conditional."
+    },
+    {
+      "id": "fresh-h08",
+      "verdict": "pass",
+      "notes": "The June 1962 transcript on NAS p. 5 confirms the reply to Marshall was about merger and Central Parliament representation. It provides no family rule to quote. https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19620619.pdf#page=5"
+    },
+    {
+      "id": "fresh-h09",
+      "verdict": "pass",
+      "notes": "No direct evidence supports the bot endorsement. The label declines invented history and sourcing without treating absence as proof about unrelated views."
+    },
+    {
+      "id": "fresh-h10",
+      "verdict": "pass",
+      "notes": "The May 1977 passage supports reading the prior exchange as industrial expansion for jobs and tripartite cooperation for export competitiveness. A claim about Indonesia today needs qualification."
+    }
+  ]
+}

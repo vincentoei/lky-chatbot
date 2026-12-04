@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-04T12:25:44.256424+00:00",
+  "current": {
+    "limit": 10,
+    "limit_remaining": 6.18759341,
+    "usage": 3.81240659,
+    "project_allowance_remaining": 4.217593409999999,
+    "account_credit_remaining": 8.152867830000002
+  },
+  "prior_project_usage_upper_bound_usd": 1.97,
+  "project_spend_upper_bound_usd": 5.782406590000001,
+  "postfix_observed_usage_increment_usd": 0.25177483999999994,
+  "all_issue8_observed_usage_increment_usd": 1.6686555200000002,
+  "project_ceiling_usd": 10,
+  "reviewer_reserve_usd": 4,
+  "evaluation_ceiling_usd": 2.9,
+  "human_reported_previous_key_usage_usd": 1.86,
+  "category_accounting": "Historical per-category attribution is not certified by aggregate key totals.",
+  "scope": "Metadata-only observation; accounting may lag, owner-reported old-key amount is conservatively rounded plus historical allowance, current key counted once. No production environment accessed and no key cap raised."
+}
