@@ -9,7 +9,7 @@ export default defineConfig({
   use: {
     channel: process.env.SMOKE_BROWSER_CHANNEL,
     baseURL: process.env.SMOKE_BASE_URL ?? "http://127.0.0.1:3122",
-    httpCredentials: { username: "demo", password },
+    httpCredentials: process.env.SMOKE_PUBLIC ? undefined : { username: "demo", password },
     extraHTTPHeaders: process.env.SMOKE_PROTECTION_BYPASS
       ? { "x-vercel-protection-bypass": process.env.SMOKE_PROTECTION_BYPASS } : {},
     viewport: process.env.SMOKE_MOBILE ? { width: 390, height: 844 } : { width: 1280, height: 900 },
@@ -26,7 +26,7 @@ export default defineConfig({
       command: "npm run start -- --hostname 127.0.0.1 --port 3122",
       url: "http://127.0.0.1:3122",
       // A 401 proves the server is ready; the browser supplies Basic auth.
-      env: { DEMO_PASSWORD: password, API_BASE_URL: "http://127.0.0.1:8122", API_ACCESS_TOKEN: "local-smoke-token", API_PROTECTION_BYPASS: "fixture-preview-bypass" },
+      env: { PUBLIC_DEMO_ENABLED: process.env.SMOKE_PUBLIC ? "true" : "false", DEMO_PASSWORD: password, API_BASE_URL: "http://127.0.0.1:8122", API_ACCESS_TOKEN: "local-smoke-token", API_PROTECTION_BYPASS: "fixture-preview-bypass" },
       reuseExistingServer: false,
     },
   ],

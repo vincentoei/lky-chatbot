@@ -51,7 +51,8 @@ export async function POST(request: Request) {
     if (!response.ok) {
       await response.body?.cancel();
       return Response.json({ detail: requestErrorMessage(response.status) },
-        { status: response.status >= 400 && response.status < 600 ? response.status : 502 });
+        { status: response.status >= 400 && response.status < 600 ? response.status : 502,
+          headers: response.status === 429 ? { "Retry-After": "60", "Cache-Control": "no-store" } : { "Cache-Control": "no-store" } });
     }
     const headers: Record<string, string> = {
       "Content-Type": "application/x-ndjson", "Cache-Control": "no-store", "X-Accel-Buffering": "no",

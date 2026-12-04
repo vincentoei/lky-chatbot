@@ -2,9 +2,11 @@
 
 The Next.js → FastAPI → OpenRouter chatbot uses dense retrieval over **272 sources / 302 passages**: 267 NAS historical texts (1959–2011) and five CC0 U.S. diplomatic records (1967–1978). The NAS texts include speeches/interviews and explicitly labelled messages, comments, a film script and a speech précis. The corpus contains selected reviewed excerpts, not full source transcripts. NAS use proceeds on the owner’s confirmation of permission, including additional sources; written terms were not independently inspected.
 
-Answers use an LKY persona interpretation, cite historical claims, label extrapolations and acknowledge evidence limits. Memoir excerpts and periodical articles remain absent. The owner accepts the current corpus as sufficient; expansion to 1,000+ is optional future work. Of the 170 HTML files supplied through the owner’s browser session, 139 were admitted after passage review. Dense, BM25 and hybrid retrieval are selectable on the server. [Issue #8's evaluation](docs/evidence/issue-8/acceptance.md) selects dense from development results, freezes configuration before held-out testing, and discloses remaining support failures. [Human review and endorsement](docs/evidence/issue-8/human-review/acceptance.md) is recorded, preserving agent authorship and the reported diagnostic failures. Current-chat follow-ups are implemented. Production release and verification remain issue #9.
+Answers use an LKY persona interpretation, cite historical claims, label extrapolations and acknowledge evidence limits. Memoir excerpts and periodical articles remain absent. The owner accepts the current corpus as sufficient; expansion to 1,000+ is optional future work. Of the 170 HTML files supplied through the owner’s browser session, 139 were admitted after passage review. Dense, BM25 and hybrid retrieval are selectable on the server. [Issue #8's evaluation](docs/evidence/issue-8/acceptance.md) selects dense from development results, freezes configuration before held-out testing, and discloses remaining support failures. [Human review and endorsement](docs/evidence/issue-8/human-review/acceptance.md) is recorded, preserving agent authorship and the reported diagnostic failures. Current-chat follow-ups are implemented. [Reviewer delivery evidence](docs/evidence/issue-9/acceptance.md) records the release checks. [Submission and technical notes](docs/submission.md) describe the final implementation, results and limits.
 
 [The follow-up correction](docs/evidence/issue-8/postfix.md) preserves dated source context and checks actual account credit plus spending across the known project keys before evaluation calls. [Human-review instructions and packets](docs/evidence/issue-8/human-review/README.md) document the completed human endorsement and its review procedure.
+
+Demo: [lky-chatbot-web.vercel.app](https://lky-chatbot-web.vercel.app). Public reviewer mode is explicitly enabled only after platform rate limiting. Availability is bounded by the owner-controlled provider allowance.
 
 Try: “What economic priorities did Lee emphasize to Carter in October 1977?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [issue #4 current acceptance evidence](docs/evidence/issue-4-nas/pre-pr.md). The real index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
 
@@ -19,7 +21,7 @@ cp backend/.env.example backend/.env
 cp frontend/.env.example frontend/.env.local
 ```
 
-Set the variables below in those ignored files. Leave `DEMO_ENABLED=false` until a capped provider key and controlled access are configured. Start the servers in separate terminals:
+Set the variables below in those ignored files. Leave `DEMO_ENABLED=false` until credentials and access controls are configured. Local development uses Basic auth by default. Start the servers in separate terminals:
 
 ```bash
 uv run --directory backend --env-file .env uvicorn app:app --reload
@@ -45,7 +47,9 @@ Open `http://localhost:3000` and authenticate as `demo` using `DEMO_PASSWORD`. T
 | `API_PROTECTION_BYPASS` | Frontend server only, optional | Temporary Vercel automation authentication for a protected API preview; leave empty for normal production |
 | `DEMO_ENABLED` | Backend only | Explicit `true` enables generation; missing/other values pause it |
 | `API_BASE_URL` | Frontend server only | API origin, e.g. local port 8000 |
-| `DEMO_PASSWORD` | Frontend server only | Password for the fixed Basic-auth username `demo`; missing configuration fails closed |
+| `DEMO_PASSWORD` | Frontend server only | Password for username `demo` when public mode is off; missing configuration fails closed |
+| `PUBLIC_DEMO_ENABLED` | Frontend server only | Exact `true` permits signed-out reviewer access; default gated. Enable after configuring the platform firewall |
+| `SMOKE_PUBLIC` | Smoke runner only | Run without Basic auth and enable public mode on local fixture server |
 | `SMOKE_BASE_URL` | Smoke runner only | Existing frontend URL; setting this prevents local fixture servers from starting |
 | `SMOKE_DEMO_PASSWORD` | Smoke runner only | Password for the existing frontend |
 | `SMOKE_MOBILE` | Smoke runner only | Any nonempty value selects a 390 × 844 viewport |
@@ -63,6 +67,7 @@ npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npx --prefix frontend playwright install chromium
 npm --prefix frontend run smoke
+SMOKE_PUBLIC=1 npm --prefix frontend run smoke
 SMOKE_MOBILE=1 npm --prefix frontend run smoke
 ```
 
@@ -72,7 +77,7 @@ API tests use a fixed explicitly synthetic corpus, replace only external embeddi
 
 The committed index supplies both the vectors and the lexical corpus: BM25 is built in memory once at startup from exactly the same passage texts/identities. No new index format, document downloads or document embeddings are required. Lexical matching uses case-folded Unicode word tokens without stemming or stop-word removal, BM25 `k1=1.5`, `b=0.75`, and positive smoothed IDF. BM25 excludes zero-match candidates and skips query embedding calls. Dense and hybrid each make one query-embedding call. Hybrid merges by passage ID using equal-weight reciprocal rank fusion, one-based ranks and constant 60; raw BM25/cosine magnitudes do not determine the fusion. No ranking score is an evidence-confidence estimate or relevance threshold.
 
-Each mode removes heavily overlapping text before selecting up to five whole passages within an approximate 4,000-token evidence budget. The estimate is serialized evidence JSON characters divided by four, rounded up, including metadata; it is not a model-tokenizer guarantee. The budget applies to retrieved evidence, with the existing question, system prompt and output limits separate. An oversized passage is skipped rather than cut away from its qualifications. Fewer than four passages is expected for sparse lexical matches, duplicates or limited budget. All retrieval settings above are tunable development defaults, reported by `/health`, rather than a final mode/quality decision. Invalid configuration fails readiness before provider calls.
+Each mode removes heavily overlapping text before selecting up to five whole passages within an approximate 4,000-token evidence budget. The estimate is serialized evidence JSON characters divided by four, rounded up, including metadata; it is not a model-tokenizer guarantee. The budget applies to retrieved evidence, with the existing question, system prompt and output limits separate. An oversized passage is skipped rather than cut away from its qualifications. Fewer than four passages is expected for sparse lexical matches, duplicates or limited budget. The selected dense configuration keeps these evaluated settings; `/health` reports the actual loaded configuration. Invalid configuration fails readiness before provider calls.
 
 Reproduce the same 23 existing development questions against all modes, using the committed index, known-source labels and cached real query embeddings (no credentials or paid calls):
 
@@ -198,17 +203,26 @@ Create two projects connected to this Git repository:
 
 Each directory has its own `vercel.json`. Both functions allow 60 s. Keep the production branch `main`. Put backend variables on the API project and frontend variables on the web project, using identical `API_ACCESS_TOKEN` values. Deploy the API first, then set `API_BASE_URL` to its HTTPS production alias and deploy the frontend. Use Vercel's sensitive environment-variable storage; send values via stdin rather than CLI arguments. Changing the disable switch in Vercel requires redeploying the API. CLI monorepo deployments should upload from the repository root, with the correct linked project/`VERCEL_PROJECT_ID`, so Root Directory is applied once.
 
-The frontend Basic-auth gate and backend bearer token restrict this milestone to controlled testing. This milestone has no shared rate limiter and must not be advertised for unrestricted use. A process-local counter would not protect serverless spending. Verify shared/platform rate limiting and demo controls in the later final-demo ticket before inviting reviewers.
+Public reviewer mode uses `PUBLIC_DEMO_ENABLED=true` on the frontend while the API still requires a server-only bearer token. Apply the [frontend firewall configuration](docs/deployment/web-firewall.json) before opening public access. Vercel enforces six chat POSTs per IP per minute per region across frontend instances; a 429 is shown with retry guidance. Regional/IP counters are not a global spending cap. The existing non-resetting OpenRouter key cap remains the provider control. The owner waived the original $10/$4 delivery gates in issue #9; see the [operations guide](docs/deployment/operations.md) for actual scope, pause/recovery and accounting.
 
 GitHub PR previews require their own branch-scoped **Preview** secrets; Production variables do not configure them. For `feat/issue-3-dense-evidence`, the API has its provider/model, enable switch, embedding configuration and a separate preview access token. The frontend has the matching token, demo password, stable API branch URL and server-only protection-bypass credential. The stable API branch URL follows subsequent backend deployments. Variable changes apply to new deployments, so rebuild both previews after configuring them. Keep the Vercel protection gate enabled and scope these variables to this branch.
 
-Budget: $10 total, including $4 reserved for reviewers. The allocation is $0.10 for historical testing, a $2.50 development cap, $0.50 for embeddings, and at most $2.90 for evaluation. Inspect `/api/v1/key` before and after paid runs. Issue #2 used a separate $2.50 development key; the latest issue #4 checks report a $10 key with observed usage $2.09967133 and remaining allowance $7.90032867. Those are historical observations, not a current balance or independent project-wide accounting. See the [latest budget record](docs/evidence/issue-4-nas/pre-pr-budget.json) and [issue #2 budget follow-up](docs/evidence/issue-2-followup.md).
+The original plan allocated $10 total, including $4 for reviewers. For issue #9 the owner explicitly waived those cost/reserve gates to prioritize completing the project; no claim that the original financial criteria were met is made. Existing bounded requests/output/retries and the provider cap remain. Refresh the observation without paid generation:
+
+```bash
+uv run --directory backend --env-file ../.env python ../scripts/report_usage.py \
+  --output /tmp/usage.json
+```
+
+The report includes current-key usage and the $1.97 conservative prior-key/historical allowance once. It distinguishes account cash from project usage, and does not reconstruct historical cost categories.
 
 `check_boundaries.py` defaults to `--budget-scope project`: it requires at least $4.25 remaining before a question, retaining the $4 reviewer reserve plus a $0.25 run allowance. For a separate development key capped at **at most $2.50 without resets**, add `--budget-scope development` to the documented commands. That mode requires at least $0.25 remaining and records that the reviewer reserve is held outside this key; use it only when the overall project ledger keeps that $4 available separately. A larger or uncapped key is rejected in development mode. Neither mode changes provider key limits or increases the project budget. Reconcile usage across all project keys against the allocations before paid work; key caps do not reserve account cash against unrelated spending. The runner checks observed remaining allowance before each question and stops at $0.25 observed incremental usage. Provider accounting can lag and an in-flight question can exceed that observed ceiling, so it is not a guaranteed billing cap.
 
 Provider/deployment references: [Vercel FastAPI deployment](https://vercel.com/docs/frameworks/backend/fastapi), [OpenRouter streaming](https://openrouter.ai/docs/api/reference/streaming), [OpenRouter credit limits](https://openrouter.ai/docs/api/reference/limits).
 
 The API root and favicon probes use static CDN responses to avoid waking Python for deployment metadata. `/health` checks the running process. The reproducible cold-chat verifier in [the follow-up record](docs/evidence/issue-2-followup.md) requires platform-confirmed cold invocation metadata; warm-only success does not pass.
+
+The following issue #2/#3 records are historical; [issue #9](docs/evidence/issue-9/acceptance.md) identifies the final artifacts and deployment.
 
 Historical issue #2 baseline cold-start acceptance is recorded in [the acceptance and CI record](docs/evidence/issue-2-cold-acceptance.md). Issue #3 verifies the actual initial index through protected frontend/API previews, with 772 ms cold initialization and explicit streaming completion; see [current acceptance evidence](docs/evidence/issue-3.md). Production routing remains on main until this branch is released.
 

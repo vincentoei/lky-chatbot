@@ -1,0 +1,37 @@
+[
+  {
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "mode": "dense",
+      "retrieval": {
+        "mode": "dense",
+        "candidate_limit": 20,
+        "rrf_constant": 60,
+        "context_passages": 5,
+        "context_tokens": 4000,
+        "overlap_threshold": 0.8
+      },
+      "generator": "openai/gpt-5.4",
+      "prompt_version": "source-specific-v2",
+      "environment": "production",
+      "index": {
+        "sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+        "bytes": 10620786,
+        "passages": 302,
+        "embedding": {
+          "model": "openai/text-embedding-3-small",
+          "dimensions": 1536
+        }
+      }
+    }
+  },
+  {
+    "path": "/chat",
+    "status": 401,
+    "body": {
+      "detail": "Demo access required."
+    }
+  }
+]

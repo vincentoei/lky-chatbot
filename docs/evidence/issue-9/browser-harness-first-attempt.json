@@ -1,0 +1,40 @@
+{
+  "observed_at": "2026-12-04T13:34:50.694Z",
+  "signed_out": true,
+  "base_url": "https://lky-chatbot-web.vercel.app",
+  "rate_limit": [
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::w9nv8-1796391293430-e59e3ddbf978"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::hdn5s-1796391293850-08b2b0a021e4"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::hdn5s-1796391294166-072edd8ac5ed"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::2g47x-1796391294482-e0c91f672880"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::nsl6v-1796391294781-45fffa5ab68c"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::njcdl-1796391295082-2eff1cd35a89"
+    },
+    {
+      "status": 429,
+      "request_id": "sin1::njcdl-1796391295382-26c227b8875f"
+    }
+  ],
+  "screens": [],
+  "errors": [
+    "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByRole('alert')\nExpected substring: \"try again later\"\nError: strict mode violation: getByRole('alert') resolved to 2 elements:\n    1) <p role=\"alert\" class=\"error mt-5 rounded-lg border p-4\">The demo is busy. Please try again later.</p> aka getByText('The demo is busy. Please try')\n    2) <div role=\"alert\" aria-live=\"assertive\" id=\"__next-route-announcer__\"></div> aka locator('[id=\"__next-route-announcer__\"]')\n\nCall log:\n  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n"
+  ],
+  "passed": false
+}

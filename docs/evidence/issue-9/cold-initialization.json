@@ -1,0 +1,59 @@
+{
+  "verified_cold_initialization": true,
+  "verified_cold_chat": false,
+  "method": "One non-generating production GET /health; correlate x-vercel-id with recent Vercel function-invocations. Lifespan loads the actual index before health responds. Streaming is separately recorded in cold-chat.json; that invocation was warm.",
+  "request_id": "sin1::iad1::rmxff-1796393314332-fa5d72d6b604",
+  "health": {
+    "status": "ok",
+    "mode": "dense",
+    "retrieval": {
+      "mode": "dense",
+      "candidate_limit": 20,
+      "rrf_constant": 60,
+      "context_passages": 5,
+      "context_tokens": 4000,
+      "overlap_threshold": 0.8
+    },
+    "generator": "openai/gpt-5.4",
+    "prompt_version": "source-specific-v2",
+    "environment": "production",
+    "index": {
+      "sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+      "bytes": 10620786,
+      "passages": 302,
+      "embedding": {
+        "model": "openai/text-embedding-3-small",
+        "dimensions": 1536
+      }
+    }
+  },
+  "invocation": {
+    "timestamp": "2026-12-04T14:08:34.332Z",
+    "projectId": "prj_BO4wp8FFOf7ASWYq3xSAxebLzKF7",
+    "requestId": "rmxff-1796393314332-fa5d72d6b604",
+    "invocationId": "01M90P5ACJZ9NYXJ0D2VFR0YB6",
+    "deploymentId": "dpl_4jEEUT5qv36eB5q4XM8p7azWvcvW",
+    "environment": "production",
+    "requestHostname": "lky-chatbot-api.vercel.app",
+    "requestPath": "/health",
+    "requestMethod": "GET",
+    "httpStatus": 200,
+    "route": "/fastapi",
+    "pathType": "streaming_func",
+    "runtime": "python3.12",
+    "functionRegion": "iad1",
+    "functionStartType": "cold",
+    "edgeNetworkRegion": "sin1",
+    "errorCode": "",
+    "clientUserAgent": "curl/8.5.0",
+    "workflowRunId": "",
+    "workflowStepId": "",
+    "functionDurationMs": 1263,
+    "ttfbMs": "1604",
+    "billedDurationMs": "1263",
+    "functionCpuTimeMs": 270,
+    "peakMemoryMb": 258,
+    "provisionedMemoryMb": 2048,
+    "coldStartDurationMs": 839
+  }
+}

@@ -1,6 +1,6 @@
 {
   "service": "lky-chatbot-api",
-  "mode": "prompt-only",
+  "configuration": "/health",
   "chat": "/chat",
   "health": "/health"
 }

@@ -1,0 +1,39 @@
+[
+  {
+    "case": "d09",
+    "mode": "dense",
+    "capture": "development-final-answers.json",
+    "capture_sha256": "549bb1e9fdced059789ae3df9439542fb6c3bd4ed3d12b1b25b8159c05de78f5",
+    "complete": true,
+    "verified_passage_ids": [
+      "nas-784ae26c-115d-11e3-83d5-0050568939ad-9623b73d5b59f1ed"
+    ],
+    "text_matches_current_index": true,
+    "all_use_flags": true
+  },
+  {
+    "case": "d14",
+    "mode": "dense",
+    "capture": "development-final-answers.json",
+    "capture_sha256": "549bb1e9fdced059789ae3df9439542fb6c3bd4ed3d12b1b25b8159c05de78f5",
+    "complete": true,
+    "verified_passage_ids": [
+      "nas-77d5c6c4-115d-11e3-83d5-0050568939ad-d0d5f8bde9528485"
+    ],
+    "text_matches_current_index": true,
+    "all_use_flags": true
+  },
+  {
+    "case": "d19",
+    "mode": "dense",
+    "capture": "postfix-development-retests.json",
+    "capture_sha256": "a5e876728bfc38f6b88c18c23630eff816d855184c876880a81c55bf85c6db1f",
+    "complete": true,
+    "verified_passage_ids": [
+      "nas-73ec014a-115d-11e3-83d5-0050568939ad-4f4768d480ca4b91",
+      "nas-73ec014a-115d-11e3-83d5-0050568939ad-c172e4f696473582"
+    ],
+    "text_matches_current_index": true,
+    "all_use_flags": true
+  }
+]
