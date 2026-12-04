@@ -58,11 +58,14 @@ def needs_resolution(question: str) -> bool:
         return False
     if re.match(r"^(?:is|was) it true (?:that|whether)\b", text):
         return False
+    # Match references through intervening adverbs, without editing the query
+    # sent to either provider: "that also apply", "that really have worked".
+    modifiers = r"(?:(?:also|still|even|not|never|always|ever|[a-z]+ly)\s+)*"
     return bool(re.search(
         r"\b(?:it|its|they|them|their)\b|"
-        r"\b(?:this|that|these|those|such|same)\s+(?:work|apply|mean|help|fail|succeed|"
+        rf"\b(?:this|that|these|those|such|same)\s+{modifiers}(?:work|apply|mean|help|fail|succeed|"
         r"approach|policy|principle|idea|argument|view|strategy|lesson|proposal|system|model)\b|"
-        r"\b(?:this|that|these|those)\s+(?:have|has|had|be|been|would|could|should|might|can|will|did|does|do|in|to|for)\b|"
+        rf"\b(?:this|that|these|those)\s+{modifiers}(?:have|has|had|be|been|would|could|should|might|can|will|did|does|do|in|to|for)\b|"
         r"\b(?:this|that|these|those)[?!.]?\s*$|"
         r"^(?:what|how) about\b|^(?:why|why not|how so|tell me more|go on)[?!.]?\s*$|"
         r"^(?:explain|expand|elaborate|continue)(?: more| further)?[?!.]?\s*$",

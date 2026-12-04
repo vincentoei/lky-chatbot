@@ -9,7 +9,11 @@ from app import create_app
 
 @pytest.mark.parametrize("question", ["Would that work in Indonesia?",
                                       "Would that have worked in Indonesia?",
-                                      "Could the same approach work in Indonesia?"])
+                                      "Could the same approach work in Indonesia?",
+                                      "Does that also apply in Indonesia?",
+                                      "Would that still work in Indonesia?",
+                                      "Would that really have worked in Indonesia?",
+                                      "Could this approach also work in Indonesia?"])
 def test_referential_followup_resolves_before_real_dense_retrieval(monkeypatch, question):
     monkeypatch.setenv("API_ACCESS_TOKEN", "test-access")
     monkeypatch.setenv("OPENROUTER_API_KEY", "test-provider")
@@ -49,6 +53,8 @@ def test_referential_followup_resolves_before_real_dense_retrieval(monkeypatch, 
 
 @pytest.mark.parametrize("question", ["What did Lee say about schools?", "Explain education policy.",
                                       "What did Lee say about Singapore and its economy?",
+                                      "What did Lee say about schools that also teach English?",
+                                      "Does bilingual education still work in Indonesia?",
                                       "Is it true that Lee promoted bilingual education?",
                                       "New topic: what was Lee's approach to trade?"])
 def test_new_topic_uses_own_query_without_resolver(monkeypatch, question):
