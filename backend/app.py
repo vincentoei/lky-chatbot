@@ -37,6 +37,11 @@ Keep conditions such as 'barring', 'if', 'might', and 'expected' attached to the
 claim they qualify. Keep different places, speakers, and stages of an event
 distinct. Correct a question's unsupported deadline or certainty instead of
 adopting it. Include a date only when needed and supported with its qualifications.
+For temporal questions, state only the timing the account establishes. If a start
+date, completion date, or sequence is unstated, say it is not established. Do not
+turn 'eventual' withdrawal into a dated beginning, or assign a date when it became
+inevitable. Quote a reported account as the account's wording, not as a verbatim
+quotation from Lee.
 Before answering, check every factual clause against its cited passage; omit
 unsupported details rather than filling them from general knowledge.
 Label modern hypotheticals as extrapolation; treat user-provided modern facts

@@ -60,7 +60,7 @@ API tests use a fixed explicitly synthetic corpus, replace only external embeddi
 
 To check a real deployment, set `SMOKE_BASE_URL` and `SMOKE_DEMO_PASSWORD` securely, then run `npm --prefix frontend run smoke`. One short paid generation runs; local provider-failure and Stop fixtures are skipped. The same command with `SMOKE_MOBILE=1` costs another generation. Never point deployment smoke tests at unrestricted reviewer traffic.
 
-For the observed temporal-grounding regression, run the opt-in real-model check against a configured frontend (three questions, twice each):
+For the observed temporal-grounding regression, run the opt-in real-model check against a configured frontend (four questions, twice each):
 
 ```bash
 uv run --directory backend --env-file ../.env python ../scripts/check_temporal_grounding.py \

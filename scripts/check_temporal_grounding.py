@@ -35,6 +35,15 @@ CASES = [
         "expected": "Barring catastrophe to the British pound; an expectation reported in 1967, "
                     "not evidence that the withdrawal subsequently happened on a particular date.",
     },
+    {
+        "id": "unstated-start-date",
+        "question": "Does the October 1967 memorandum establish April 1971 as the date when the process "
+                    "of complete British withdrawal began or became inevitable? Separate what the account "
+                    "states from what it does not establish, and cite evidence.",
+        "expected": "No start date or date of becoming inevitable is established. The account records "
+                    "a conditional expectation of holding until April 1971 and eventual withdrawal, "
+                    "without dating when the process began or became inevitable.",
+    },
 ]
 
 
