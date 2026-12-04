@@ -21,12 +21,12 @@
     "typecheck": "passed",
     "production_build": "passed",
     "public_desktop": {
-      "passed": 21,
+      "passed": 22,
       "skipped": 1,
       "skip_reason": "Basic-auth check belongs to gated mode"
     },
     "mobile": {
-      "passed": 21,
+      "passed": 22,
       "skipped": 1,
       "skip_reason": "Public-only test is covered by desktop public mode"
     }
@@ -159,5 +159,20 @@
   "live_harness_corrections": [
     "First smoke selector matched both the visible alert and Next route announcer; scoped to p[role=alert]. No generation on that attempt.",
     "Second smoke completed a real answer but Chromium could not read an already-consumed stream body through DevTools. Use rendered answer and the separate HTTP streaming capture."
-  ]
+  ],
+  "continuation": {
+    "implementation_commit": "c1d2de7",
+    "backend": "116 passed, one existing Starlette/httpx deprecation warning",
+    "mypy": "20 modules passed",
+    "frontend": "production build/typecheck passed; public desktop and gated mobile 22 passed / 1 skip each",
+    "tdd_red": "New browser test failed: Read reviewed excerpt link not found",
+    "tdd_green": "Same test passed after fallback implementation",
+    "tooling_notes": [
+      "Initial fixture omitted finish_reason; corrected before meaningful red assertion.",
+      "Browser installation mismatch resolved with pinned Chromium v1255 under /tmp.",
+      "Sandbox build TypeScript subprocess failed and sandbox backend test stalled; reruns outside sandbox passed.",
+      "Mobile tests logged Next request-abort ECONNRESET diagnostics during aborted/oversized requests; all assertions passed."
+    ],
+    "allowlist": "267 reviewed NAS records with display and redistribution true at pinned commit; independent review verified each file hash and equality to current corpus."
+  }
 }

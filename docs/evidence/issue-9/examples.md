@@ -77,3 +77,7 @@ During issue #9 verification NAS returned HTTP 202 to a direct HTTP probe and a 
 - [NTUC September 1975 selection](../../../backend/corpus/nas-73ec014a-115d-11e3-83d5-0050568939ad.json)
 
 These are reviewed selected excerpts with recorded provenance and owner-reported permission, not substitutes for independently authenticating every original transcript.
+
+## Deployed fallback verification
+
+The [final NAS answer](nas-fallback-live.json) preserves the original archive URL and exposes a labelled **Read reviewed excerpt** link in its actual evidence panel. Signed-out browser navigation verified the pinned selection, including “better alignment of interests”, with HTTP 200. [Desktop](nas-fallback-desktop.png) and [mobile](nas-fallback-mobile.png) evidence show the selection/full-document distinction. Original NAS browser links still returned CloudFront 403.

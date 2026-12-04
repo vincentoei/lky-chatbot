@@ -1,0 +1,66 @@
+{
+  "observed_at": "2026-12-04T14:14:12.155Z",
+  "signed_out": true,
+  "status": 200,
+  "api_request_id": "sin1:iad1::iad1::lmc7w-1796393655655-3b650b7dc93a",
+  "index_hash": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+  "answer": "In that June 2004 speech, Lee said the January 2001 transfer of majority ownership and management to the Suzhou side was meant \u201cto bring about a better alignment of interests.\u201d [E1]",
+  "original_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/784ae26c-115d-11e3-83d5-0050568939ad",
+  "fallback_url": "https://github.com/vincentoei/lky-chatbot/blob/c98ff0429e58802b2aac619c4963b86d6f1d8bb5/backend/corpus/nas-784ae26c-115d-11e3-83d5-0050568939ad.json",
+  "label_visible": true,
+  "fallback_title": "lky-chatbot/backend/corpus/nas-784ae26c-115d-11e3-83d5-0050568939ad.json at c98ff0429e58802b2aac619c4963b86d6f1d8bb5 \u00b7 vincentoei/lky-chatbot \u00b7 GitHub",
+  "fallback_text_verified": true,
+  "fallback_http_status": 429,
+  "mobile_no_overflow": true,
+  "archive": [
+    {
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/784ae26c-115d-11e3-83d5-0050568939ad",
+      "status": 403,
+      "title": "ERROR: The request could not be satisfied"
+    },
+    {
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/2004061002.htm",
+      "status": 403,
+      "title": "ERROR: The request could not be satisfied"
+    }
+  ],
+  "passed": true,
+  "fallback_browser_verification": {
+    "status": 200,
+    "url": "https://github.com/vincentoei/lky-chatbot/blob/c98ff0429e58802b2aac619c4963b86d6f1d8bb5/backend/corpus/nas-784ae26c-115d-11e3-83d5-0050568939ad.json",
+    "text_verified": true,
+    "signed_out": true
+  },
+  "probe_note": "The actual evidence UI click rendered the correct GitHub excerpt. A redundant HTTP client probe returned 429. A separate signed-out browser navigation captured HTTP status and content without another paid chat.",
+  "invocations": [
+    {
+      "timestamp": "2026-12-04T14:14:15.655Z",
+      "projectId": "prj_BO4wp8FFOf7ASWYq3xSAxebLzKF7",
+      "requestId": "lmc7w-1796393655655-3b650b7dc93a",
+      "invocationId": "01M90PFQCG99AMQ4EZPP11AVM8",
+      "deploymentId": "dpl_4jEEUT5qv36eB5q4XM8p7azWvcvW",
+      "environment": "production",
+      "requestHostname": "lky-chatbot-api.vercel.app",
+      "requestPath": "/chat",
+      "requestMethod": "POST",
+      "httpStatus": 200,
+      "route": "/fastapi",
+      "pathType": "streaming_func",
+      "runtime": "python3.12",
+      "functionRegion": "iad1",
+      "functionStartType": "cold",
+      "edgeNetworkRegion": "iad1",
+      "errorCode": "",
+      "clientUserAgent": "node",
+      "workflowRunId": "",
+      "workflowStepId": "",
+      "functionDurationMs": 3307,
+      "ttfbMs": "2123",
+      "billedDurationMs": "3307",
+      "functionCpuTimeMs": 450,
+      "peakMemoryMb": 257,
+      "provisionedMemoryMb": 2048,
+      "coldStartDurationMs": 843
+    }
+  ]
+}

@@ -44,3 +44,20 @@ uv run --no-env-file --directory backend python ../scripts/check_cold_chat.py \
 ```
 
 Use `--vercel-bin /absolute/path/to/vercel` if a pinned installed CLI executable is available instead of the default npm launcher. This makes one paid question and correlates it with Vercel invocation metadata. A warm invocation does not pass cold verification. The verifier never retries paid requests to manufacture a cold result. Save cold initialization, streaming chunks, index identity, peak memory and the actual bundle metadata separately if platform probes prewarm the process.
+
+
+## Cold initialization without paid questions
+
+[Production cold evidence](../evidence/issue-9/cold-initialization.json) correlates a single signed-out `GET /health` with Vercel metadata using the suffix of `x-vercel-id` as `requestId`, the exact deployment ID and `/health` path. The response reports the loaded frozen index; FastAPI lifespan constructs the index and retriever before responding. Observed initialization: 839 ms, peak memory 258 MB of 2,048 MB. The older warm chat capture still establishes streaming separately; `verified_cold` in that record remains false.
+
+Capture response headers and JSON, then immediately run `vercel logs function-invocations --cwd backend --scope vincent-oeis-projects --project lky-chatbot-api --deployment <id> --since 25m --limit 100 --json`. Accept only an exact request/deployment match with HTTP 200, `functionStartType=cold`, positive `coldStartDurationMs`, and the expected response index hash. A hot result remains unverified; do not loop paid questions. Our 24-hour log query returned HTTP 402: invocations older than 30 minutes require Observability Plus. No add-on was purchased.
+
+[Vercel Fluid compute documentation](https://vercel.com/docs/fluid-compute) describes production prewarming, dynamic instance reuse and the per-deployment `fluid` setting. Disabling Fluid changes runtime behavior and does not constitute evidence for the existing production configuration. No documented force-cold control was found in the inspected docs, and no production runtime setting was changed. The observed cold request occurred naturally after idle time; idle duration alone never proves a cold start. Use the strict paid chat verifier only when a combined cold stream capture is specifically needed.
+
+The subsequent [real NAS browser chat](../evidence/issue-9/nas-fallback-live.json) also correlated to a cold invocation (843 ms, 257 MB) and completed with the frozen index hash. This is browser completion evidence, not a transport-chunk timing capture.
+
+## NAS archive fallback
+
+Original URLs are retained. The [NAS metadata page](https://www.nas.gov.sg/archivesonline/speeches/record-details/784ae26c-115d-11e3-83d5-0050568939ad) still identifies the June 2004 speech and links its [official document](https://www.nas.gov.sg/archivesonline/data/pdfdoc/2004061002.htm). Both returned HTTP-probe 200 but browser CloudFront 403 here. This establishes environment/client-dependent access, not a changed URL or a diagnosed NAS firewall rule. No bypass was attempted.
+
+The frontend allows fallback links only for the 267 NAS IDs marked reviewed and explicitly display/redistribution-permitted in the manifest at `c98ff0429e58802b2aac619c4963b86d6f1d8bb5`. Links point to selected text, locators and context at that immutable commit. Permission remains owner-reported; written terms were not independently inspected. Revisit the allowlist only with an explicitly reviewed corpus release. GitHub availability is external too: browser access passed while an additional HTTP-client probe returned 429.

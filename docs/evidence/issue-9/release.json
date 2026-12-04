@@ -1,5 +1,5 @@
 {
-  "source_commit": "c98ff04",
+  "source_commit": "backend c98ff04; frontend c1d2de7",
   "source": "Clean git archive of committed issue #9 branch; no untracked source or environment files uploaded",
   "deployments": [
     {
@@ -22,8 +22,8 @@
     },
     {
       "component": "frontend",
-      "id": "dpl_7jfGcLaMLiG3yjdCGRnqjT6zUzsc",
-      "url": "lky-chatbot-jwdkj9e7y-vincent-oeis-projects.vercel.app",
+      "id": "dpl_62qxarQ2ZCjwhUcB9f1vdfT3qRso",
+      "url": "lky-chatbot-l9ekx9e20-vincent-oeis-projects.vercel.app",
       "readyState": "READY",
       "target": "production",
       "regions": [
@@ -31,7 +31,7 @@
       ],
       "functions": null,
       "node_version": "22.x",
-      "source_commit_meta": "c98ff04"
+      "source_commit_meta": "c1d2de7"
     }
   ],
   "signed_out_access": [
@@ -104,5 +104,6 @@
     "observed_api_peak_memory_mb": 261,
     "provisioned_memory_mb": 2048,
     "compressed_function_bundle_bytes": "Not exposed by inspected deployment metadata; exact compressed size not measured. Actual production deployment and artifact loading succeeded."
-  }
+  },
+  "continuation_note": "Frontend-only permitted excerpt links deployed from clean git archive c1d2de7. Backend, index and platform firewall configuration unchanged."
 }
