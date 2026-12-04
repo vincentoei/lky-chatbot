@@ -1,0 +1,20 @@
+{
+  "passages": 302,
+  "sources": 272,
+  "nas_sources": 267,
+  "embedded": 139,
+  "reused": 163,
+  "bytes": 10619946,
+  "sha256": "c09a8584ac53b53e5da983554464e39484c483e7040d24f029d8e31e441206d6",
+  "embedding": {
+    "model": "openai/text-embedding-3-small",
+    "dimensions": 1536
+  },
+  "unchanged_rebuild": {
+    "embedded": 0,
+    "reused": 302,
+    "identical_sha256": true
+  },
+  "retained_163_passage_objects_and_vectors_unchanged": true,
+  "deployment": "not pushed or deployed"
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "governance",
+    "question": "In his August 1959 civil-service address, how did Lee distinguish ministers’ responsibilities from civil servants’ responsibilities?",
+    "relevant_source_ids": [
+      "nas-73cd4052-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "retained"
+  },
+  {
+    "id": "education",
+    "question": "Compare Lee’s 1959 teachers’ address and April 2011 Family Day speech on language and education. Keep the dates clear.",
+    "relevant_source_ids": [
+      "nas-73fa99f6-115d-11e3-83d5-0050568939ad",
+      "nas-81253f71-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "retained"
+  },
+  {
+    "id": "geopolitics",
+    "question": "What condition did Lee place on Singapore joining regional associations in his 11 April 1967 interview?",
+    "relevant_source_ids": [
+      "nas-74363241-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "retained"
+  },
+  {
+    "id": "economics",
+    "question": "What did Lee’s December 1999 SCCCI speech say helped Singapore recover and stay relevant?",
+    "relevant_source_ids": [
+      "nas-75623b7b-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "retained"
+  },
+  {
+    "id": "family",
+    "question": "What did Lee tell Seth Mydans in September 2010 about reading to his wife? Were all the books he named his own favourites?",
+    "relevant_source_ids": [
+      "nas-80e4563e-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "retained"
+  },
+  {
+    "id": "resilience",
+    "question": "Apply the outlook in Lee’s July 2009 Changi speech to a business losing ground. Separate evidence from advice.",
+    "relevant_source_ids": [
+      "nas-803cbf8b-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "retained"
+  },
+  {
+    "id": "disputed-premise",
+    "question": "In the August 1965 interview, did Lee agree he was pleased to leave Malaysia?",
+    "relevant_source_ids": [
+      "nas-740b40f5-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "retained"
+  },
+  {
+    "id": "forecast",
+    "question": "Did Lee’s September 1995 WEF speech establish that China’s GDP had already overtaken America’s by 2020?",
+    "relevant_source_ids": [
+      "nas-72f062e4-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "retained"
+  },
+  {
+    "id": "parental-choice",
+    "question": "In his 1961 Teachers’ Day address, did Lee say parents or government orders should decide how children learn languages?",
+    "relevant_source_ids": [
+      "nas-742e17d3-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "added"
+  },
+  {
+    "id": "tax-capacity",
+    "question": "In the 1964 central-government financial-policy speech, why did Lee favour capacity-to-pay taxes over indirect taxes?",
+    "relevant_source_ids": [
+      "nas-72ff777c-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "added"
+  },
+  {
+    "id": "school-policy-change",
+    "question": "What changed in Lee’s approach to state control of mission and clan schools, according to his 1991 Methodist Girls’ School speech?",
+    "relevant_source_ids": [
+      "nas-7408070c-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "added"
+  },
+  {
+    "id": "older-workers",
+    "question": "In the 1988 Hokkaido speech, what response did Lee propose to structural unemployment in an ageing workforce?",
+    "relevant_source_ids": [
+      "nas-7426319f-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "added"
+  },
+  {
+    "id": "confucian-reciprocity",
+    "question": "In his 1994 Confucianism Association speech, how did Lee describe reciprocal obligations between leaders and people?",
+    "relevant_source_ids": [
+      "nas-743163cd-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "added"
+  },
+  {
+    "id": "hon-attribution",
+    "question": "In the 1983 tribute to Hon Sui Sen, whose science diploma and physics training did Lee describe? Was this Lee’s own education?",
+    "relevant_source_ids": [
+      "nas-7417fbea-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "added"
+  },
+  {
+    "id": "precis",
+    "question": "How did the archive’s 1959 precis of Lee’s Chinese Union of Journalists speech describe journalists’ responsibility?",
+    "relevant_source_ids": [
+      "nas-73cd79c1-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "added"
+  },
+  {
+    "id": "cooperation",
+    "question": "How did Lee use ASEAN’s response to Australia’s 1979 civil-aviation policy as an example in his April 1980 ASEAN economic address?",
+    "relevant_source_ids": [
+      "nas-7415b6a8-115d-11e3-83d5-0050568939ad"
+    ],
+    "cohort": "added"
+  }
+]

@@ -1,6 +1,6 @@
 # Issue #4: original evidence-boundary implementation snapshot
 
-**Current continuation:** [NAS phase-one evidence](issue-4-nas/phase-one.md) integrates 21 owner-cleared sources / 41 selected passages. This document preserves the earlier five-FRUS-source snapshot and its observed failures; its old source-count verdict is historical. Issue #4 now also includes later expansion toward 1,000+.
+**Current continuation:** [NAS expansion evidence](issue-4-nas/batch-003.md) records 267 NAS sources / 287 selected passages, plus five FRUS records / 15 passages. This document preserves the earlier five-FRUS-source snapshot and its observed failures; its old source-count verdict is historical. Issue #4 now also includes later expansion toward 1,000+.
 
 Branch: `feat/issue-4-evidence-boundaries`, created from updated `main` at `62ff26a`. Scope: [issue #4](https://github.com/vincentoei/lky-chatbot/issues/4), using the parent specification's confirmed API/artifact testing seams. Reviewed 4 December 2026. No deployment or tracker mutation is claimed.
 

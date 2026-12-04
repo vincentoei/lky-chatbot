@@ -2,17 +2,26 @@
 
 The supplied browser export contains **57 consecutive pages, positions 1–1,140 of 1,989 keyword matches**. It reconciles to **1,140 distinct record IDs**, with **1,109 exact Lee speaker/attachment candidates** and 31 other/uncertain-attribution records. This is a metadata inventory, not 1,109 verified English sources or permission to serve them. The remaining **849 keyword matches / pages 58–100** are not collected. Completing pagination is no longer a phase-1 requirement; the existing catalogue is the agreed selection pool.
 
-The first batch is now integrated locally: **21 English sources, 41 reviewed selected passages, dated 1959–2011** (18 speeches/lectures/talks and 3 interviews). With the existing FRUS material, the serving artifact contains **26 sources / 56 passages**. NAS use proceeds on the project owner’s explicit confirmation that NAS granted permission; written terms have not been independently inspected. See [phase-one.md](phase-one.md) for current acceptance evidence, limits and reproduction. The scope is selected passages from all 21 PDFs, not the complete transcripts.
+Current local corpus: **267 NAS historical sources / 287 reviewed passages**, plus the existing **5 FRUS sources / 15 passages**, totalling **272 sources / 302 passages**. The first NAS batch remains 21 sources; the PDF expansion adds 107 selected paragraphs and the HTML expansion adds 139. The owner confirmed NAS permission also covers additional sources; written terms remain uninspected. [batch-003.md](batch-003.md) is the current acceptance/verification report. [phase-one.md](phase-one.md) preserves the first-batch snapshot.
+
+All 939 eligible PDF records are accounted for in the existing catalogue: 21 were already in the corpus and 918 additional candidates were processed. Only reviewed selections are admitted. The owner supplied all 170 HTML-only records through the working browser session. Offline import succeeded; 139 selected paragraphs are admitted and 31 records are deferred. The server still receives a verification challenge, and does not retry it. A catalogue record, a downloaded file and an admitted source remain different counts.
 
 ## Files
 
 | Artifact | Purpose |
+| [batch-003.md](batch-003.md) | Current per-criterion evidence, HTML review, comparison and remaining work. |
+| [batch-002.md](batch-002.md) | Historical 133-source PDF growth milestone. |
+| [expansion-inventory.json](expansion-inventory.json) | Complete PDF inventory, HTTP202 challenge diagnosis and separate admission counts. |
+| [batch-002-ledger.json](batch-002-ledger.json) / [plan](batch-002-plan.json) / [decisions](batch-002-decisions.json) | 107 admitted selections and reasons the other 43 candidates remain outside this batch. |
+| [batch-002-comparison.json](batch-002-comparison.json) | Same-query baseline/candidate retrieval and isolated local resource measurements. |
+| [expansion-permission.json](expansion-permission.json) | Owner confirmation extending NAS use beyond the first 21. |
+| [authored-material-leads.json](authored-material-leads.json) | New essay/periodical-reprint lead, not counted as included material. |
 | --- | --- |
 | [catalogue.csv](catalogue.csv) / [JSON](catalogue.json) | All 1,140 records, including dates, URLs, formats, review flags and duplicate candidates. |
 | [proposed-first-batch.csv](proposed-first-batch.csv) | The selected 21 records, chronological, with the owner-reported permission status. |
 | [candidate-review.json](candidate-review.json) | Ledger for 23 private PDFs: 21 recommendations, one ceremonial reserve, one exclusion pending explicit clearance. Hashes, reviewed locators, topics and attribution/extraction notes; no transcript text. Current use status is separate from initial screening. |
 | [duplicate-candidates.json](duplicate-candidates.json) | One possible duplicate/revision pair; neither record dropped. |
-| [deferred-leads.json](deferred-leads.json) | An uninspected HTML-only memoir-launch speech lead, not a memoir excerpt. |
+| [deferred-leads.json](deferred-leads.json) | Historical lead; the memoir-launch speech is now admitted in batch003, still not a memoir excerpt. |
 | [permission-status.json](permission-status.json) | Owner confirmation, exact 21-record scope and uninspected-written-terms limitation. |
 | [permission-request.txt](permission-request.txt) | Historical unsent draft, retained for provenance or later batches. |
 | [passage-plan.json](passage-plan.json) / [review](passage-review.json) | Pinned character spans, page locators, turn/context notes and selected-text hashes for all 21 sources. |

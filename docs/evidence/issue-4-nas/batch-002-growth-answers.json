@@ -1,0 +1,3671 @@
+{
+  "at": "2026-12-04T05:43:09.259451+00:00",
+  "kind": "development; human support review required; not held-out evaluation",
+  "budget_before": {
+    "limit": 10,
+    "limit_remaining": 8.59215305,
+    "usage": 1.40784695
+  },
+  "max_incremental_cost_usd": 0.25,
+  "corpus_sha256": "80d0fa40456fb9cdf87c7ae99f0532c47c3edf4a71b80203d9559327dfa860ac",
+  "results": [
+    {
+      "id": "growth-parental-choice",
+      "question": "In his 1961 Teachers' Day address, did Lee say parents or government orders should decide how children learn languages?",
+      "expected": "1961-08-05 PDF p. 2: free will of parents, not government orders; government explains equal mother-tongue opportunities and national unity. Keep the 1961 setting.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "80d0fa40456fb9cdf87c7ae99f0532c47c3edf4a71b80203d9559327dfa860ac",
+          "bytes": 5759299,
+          "passages": 163,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "In that 1961 Teachers' Day address, Lee said language and education should be resolved “by the free will of the parents, not by the orders of a government.” He added that government’s role was to “point out the road to national unity” and encourage learning of mother tongues and the national language, but “it is up to the fathers and mothers of our community to decide how their children should be taught and trained.” [E2]",
+      "events": [
+        {
+          "type": "delta",
+          "text": "In"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "196"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": " Teachers"
+        },
+        {
+          "type": "delta",
+          "text": "'"
+        },
+        {
+          "type": "delta",
+          "text": " Day"
+        },
+        {
+          "type": "delta",
+          "text": " address"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " language"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " education"
+        },
+        {
+          "type": "delta",
+          "text": " should"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " resolved"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "by"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " free"
+        },
+        {
+          "type": "delta",
+          "text": " will"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " parents"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " by"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " orders"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " government"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " added"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " government"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " role"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "point"
+        },
+        {
+          "type": "delta",
+          "text": " out"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " road"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " national"
+        },
+        {
+          "type": "delta",
+          "text": " unity"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " encourage"
+        },
+        {
+          "type": "delta",
+          "text": " learning"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " mother"
+        },
+        {
+          "type": "delta",
+          "text": " tongues"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " national"
+        },
+        {
+          "type": "delta",
+          "text": " language"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " but"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "it"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " up"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " fathers"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " mothers"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " our"
+        },
+        {
+          "type": "delta",
+          "text": " community"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " decide"
+        },
+        {
+          "type": "delta",
+          "text": " how"
+        },
+        {
+          "type": "delta",
+          "text": " their"
+        },
+        {
+          "type": "delta",
+          "text": " children"
+        },
+        {
+          "type": "delta",
+          "text": " should"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " taught"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " trained"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "2"
+        },
+        {
+          "type": "delta",
+          "text": "]"
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E2",
+              "passage_id": "nas-742e17d3-115d-11e3-83d5-0050568939ad-42768e234badf4ab",
+              "source_id": "nas-742e17d3-115d-11e3-83d5-0050568939ad",
+              "title": "TEXT OF SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, ON THE OCCASION OF TEACHERS' DAY HELD AT THE HAPPY WORLD STADIUM ON SATURDAY, AUGUST 5, 1961.",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/742e17d3-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+              "speaker": "Lee Kuan Yew",
+              "type": "speech-text",
+              "event_date": "1961-08-05",
+              "publication_date": null,
+              "locators": [
+                "PDF p. 2"
+              ],
+              "context": "1961-08-05 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+              "text": "It is most important that the problems of language and education be resolved by the free will of the parents, not by the orders of a government. It is our duty to point out the road to national unity by equal opportunities of learning all mother tongues while encouraging the learning and use of the national language. Then it is up to the fathers and mothers of our community to decide how their children should be taught and trained.",
+              "score": 0.6190354058361556,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    },
+    {
+      "id": "growth-tax-capacity",
+      "question": "In his 1964 central-government financial-policy speech, why did Lee favour capacity-to-pay taxes over indirect taxes?",
+      "expected": "1964-12-30 PDF p. 2: narrowing the gap and financing services with more contribution from haves; indirect taxes can burden have-nots more relative to income. Do not present as current tax advice.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "80d0fa40456fb9cdf87c7ae99f0532c47c3edf4a71b80203d9559327dfa860ac",
+          "bytes": 5759299,
+          "passages": 163,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "In that 1964 speech, Lee said he preferred taxes based on “capacity to pay” because he linked them to a social aim: narrowing “the gap between the haves and the have-nots” and equalising opportunity. He argued that the costs of government and of social, medical, and educational services should increasingly be borne by the “haves” rather than the “have-nots.” [E1]\n\nBy contrast, he criticised indirect taxes chosen mainly for ease of collection because, in his words, they are “spread over the whole community equally,” which means the have-nots pay more relative to their incomes. So his case was not simply about administrative efficiency; it was about distributive fairness. [E1]",
+      "events": [
+        {
+          "type": "delta",
+          "text": "In"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "196"
+        },
+        {
+          "type": "delta",
+          "text": "4"
+        },
+        {
+          "type": "delta",
+          "text": " speech"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " preferred"
+        },
+        {
+          "type": "delta",
+          "text": " taxes"
+        },
+        {
+          "type": "delta",
+          "text": " based"
+        },
+        {
+          "type": "delta",
+          "text": " on"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "capacity"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " pay"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " because"
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " linked"
+        },
+        {
+          "type": "delta",
+          "text": " them"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " social"
+        },
+        {
+          "type": "delta",
+          "text": " aim"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " narrowing"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "the"
+        },
+        {
+          "type": "delta",
+          "text": " gap"
+        },
+        {
+          "type": "delta",
+          "text": " between"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " h"
+        },
+        {
+          "type": "delta",
+          "text": "aves"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " have"
+        },
+        {
+          "type": "delta",
+          "text": "-n"
+        },
+        {
+          "type": "delta",
+          "text": "ots"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " equal"
+        },
+        {
+          "type": "delta",
+          "text": "ising"
+        },
+        {
+          "type": "delta",
+          "text": " opportunity"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " argued"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " costs"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " government"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " social"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " medical"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " educational"
+        },
+        {
+          "type": "delta",
+          "text": " services"
+        },
+        {
+          "type": "delta",
+          "text": " should"
+        },
+        {
+          "type": "delta",
+          "text": " increasingly"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " borne"
+        },
+        {
+          "type": "delta",
+          "text": " by"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "h"
+        },
+        {
+          "type": "delta",
+          "text": "aves"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " rather"
+        },
+        {
+          "type": "delta",
+          "text": " than"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "have"
+        },
+        {
+          "type": "delta",
+          "text": "-n"
+        },
+        {
+          "type": "delta",
+          "text": "ots"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "By"
+        },
+        {
+          "type": "delta",
+          "text": " contrast"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " criticised"
+        },
+        {
+          "type": "delta",
+          "text": " indirect"
+        },
+        {
+          "type": "delta",
+          "text": " taxes"
+        },
+        {
+          "type": "delta",
+          "text": " chosen"
+        },
+        {
+          "type": "delta",
+          "text": " mainly"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " ease"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " collection"
+        },
+        {
+          "type": "delta",
+          "text": " because"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " words"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " they"
+        },
+        {
+          "type": "delta",
+          "text": " are"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "spread"
+        },
+        {
+          "type": "delta",
+          "text": " over"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " whole"
+        },
+        {
+          "type": "delta",
+          "text": " community"
+        },
+        {
+          "type": "delta",
+          "text": " equally"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " which"
+        },
+        {
+          "type": "delta",
+          "text": " means"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " have"
+        },
+        {
+          "type": "delta",
+          "text": "-n"
+        },
+        {
+          "type": "delta",
+          "text": "ots"
+        },
+        {
+          "type": "delta",
+          "text": " pay"
+        },
+        {
+          "type": "delta",
+          "text": " more"
+        },
+        {
+          "type": "delta",
+          "text": " relative"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " their"
+        },
+        {
+          "type": "delta",
+          "text": " incomes"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " So"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " case"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " simply"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " administrative"
+        },
+        {
+          "type": "delta",
+          "text": " efficiency"
+        },
+        {
+          "type": "delta",
+          "text": ";"
+        },
+        {
+          "type": "delta",
+          "text": " it"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " distribut"
+        },
+        {
+          "type": "delta",
+          "text": "ive"
+        },
+        {
+          "type": "delta",
+          "text": " fairness"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]"
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "nas-72ff777c-115d-11e3-83d5-0050568939ad-44788a081f2eec4f",
+              "source_id": "nas-72ff777c-115d-11e3-83d5-0050568939ad",
+              "title": "MR. LEE KUAN YEW'S SPEECH ON THE FINANCIAL POLICY OF THE CENTRAL GOVERNMENT.",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/72ff777c-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+              "speaker": "Lee Kuan Yew",
+              "type": "speech-text",
+              "event_date": "1964-12-30",
+              "publication_date": null,
+              "locators": [
+                "PDF p. 2"
+              ],
+              "context": "1964-12-30 historical speech-text as archived by NAS. Tax capacity-to-pay argument. Event date is NAS metadata; the inspected heading does not print a full day/month/year. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+              "text": "If we are to help to narrow the gap between the haves and the have-nots, then to equalise opportunity, the cost of running the Government, the provision of social, medical and educational services must more and more be paid by the \"haves\" than by the \"have-nots\". The way this is usually achieved is by having taxes based on the capacity to pay such as direct taxation on income, capital gains and profits, rather than by choosing taxes because of facility of their collection such as indirect taxes which are spread over the whole community equally, making the have-nots pay more in proportion to their incomes.",
+              "score": 0.6799129223696345,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    },
+    {
+      "id": "growth-school-change",
+      "question": "What changed in Lee's approach to state control of mission and clan schools, according to his 1991 Methodist Girls' School speech?",
+      "expected": "1991-11-04 PDF p. 2: the earlier uniform system was necessary then; by 1991 he argued for reversing control and rebuilding support, citing the financial dependence of British universities. Preserve dates and his stated rationale.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "80d0fa40456fb9cdf87c7ae99f0532c47c3edf4a71b80203d9559327dfa860ac",
+          "bytes": 5759299,
+          "passages": 163,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "In that 1991 speech, Lee said the government had reversed its earlier approach of taking over privately founded mission, clan, and Ramakrishna schools. He described the earlier takeovers in the 1950s and 1960s as having been done “to make for a uniform system of education” and said that this had been “necessary then.” [E1]\n\nWhat changed, in his account, was the government’s judgment about what was suitable for the future. He said Cabinet “reverse[d] the decisions” made in the 1950s, and that “it is no longer the right way forward into the future.” [E1]\n\nHe also gave the reason he said “finally decided” Cabinet: the financial decline of British universities. He argued that as Oxford and Cambridge became more dependent on state grants, they lost independence and a core of supporters, becoming vulnerable to government budget pressures. He used that as the lesson for why full state control was no longer the preferred model. [E1]",
+      "events": [
+        {
+          "type": "delta",
+          "text": "In"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "199"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": " speech"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " government"
+        },
+        {
+          "type": "delta",
+          "text": " had"
+        },
+        {
+          "type": "delta",
+          "text": " reversed"
+        },
+        {
+          "type": "delta",
+          "text": " its"
+        },
+        {
+          "type": "delta",
+          "text": " earlier"
+        },
+        {
+          "type": "delta",
+          "text": " approach"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " taking"
+        },
+        {
+          "type": "delta",
+          "text": " over"
+        },
+        {
+          "type": "delta",
+          "text": " privately"
+        },
+        {
+          "type": "delta",
+          "text": " founded"
+        },
+        {
+          "type": "delta",
+          "text": " mission"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " clan"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " Ram"
+        },
+        {
+          "type": "delta",
+          "text": "akr"
+        },
+        {
+          "type": "delta",
+          "text": "ishna"
+        },
+        {
+          "type": "delta",
+          "text": " schools"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " described"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " earlier"
+        },
+        {
+          "type": "delta",
+          "text": " take"
+        },
+        {
+          "type": "delta",
+          "text": "overs"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "195"
+        },
+        {
+          "type": "delta",
+          "text": "0"
+        },
+        {
+          "type": "delta",
+          "text": "s"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "196"
+        },
+        {
+          "type": "delta",
+          "text": "0"
+        },
+        {
+          "type": "delta",
+          "text": "s"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " having"
+        },
+        {
+          "type": "delta",
+          "text": " been"
+        },
+        {
+          "type": "delta",
+          "text": " done"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "to"
+        },
+        {
+          "type": "delta",
+          "text": " make"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " uniform"
+        },
+        {
+          "type": "delta",
+          "text": " system"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " education"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " this"
+        },
+        {
+          "type": "delta",
+          "text": " had"
+        },
+        {
+          "type": "delta",
+          "text": " been"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "necessary"
+        },
+        {
+          "type": "delta",
+          "text": " then"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "What"
+        },
+        {
+          "type": "delta",
+          "text": " changed"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " account"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " government"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " judgment"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " what"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " suitable"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " future"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " Cabinet"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "reverse"
+        },
+        {
+          "type": "delta",
+          "text": "[d"
+        },
+        {
+          "type": "delta",
+          "text": "]"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " decisions"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " made"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "195"
+        },
+        {
+          "type": "delta",
+          "text": "0"
+        },
+        {
+          "type": "delta",
+          "text": "s"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "it"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " no"
+        },
+        {
+          "type": "delta",
+          "text": " longer"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " right"
+        },
+        {
+          "type": "delta",
+          "text": " way"
+        },
+        {
+          "type": "delta",
+          "text": " forward"
+        },
+        {
+          "type": "delta",
+          "text": " into"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " future"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "He"
+        },
+        {
+          "type": "delta",
+          "text": " also"
+        },
+        {
+          "type": "delta",
+          "text": " gave"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " reason"
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "finally"
+        },
+        {
+          "type": "delta",
+          "text": " decided"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " Cabinet"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " financial"
+        },
+        {
+          "type": "delta",
+          "text": " decline"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " British"
+        },
+        {
+          "type": "delta",
+          "text": " universities"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " argued"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " Oxford"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " Cambridge"
+        },
+        {
+          "type": "delta",
+          "text": " became"
+        },
+        {
+          "type": "delta",
+          "text": " more"
+        },
+        {
+          "type": "delta",
+          "text": " dependent"
+        },
+        {
+          "type": "delta",
+          "text": " on"
+        },
+        {
+          "type": "delta",
+          "text": " state"
+        },
+        {
+          "type": "delta",
+          "text": " grants"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " they"
+        },
+        {
+          "type": "delta",
+          "text": " lost"
+        },
+        {
+          "type": "delta",
+          "text": " independence"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " core"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " supporters"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " becoming"
+        },
+        {
+          "type": "delta",
+          "text": " vulnerable"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " government"
+        },
+        {
+          "type": "delta",
+          "text": " budget"
+        },
+        {
+          "type": "delta",
+          "text": " pressures"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " used"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " lesson"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " why"
+        },
+        {
+          "type": "delta",
+          "text": " full"
+        },
+        {
+          "type": "delta",
+          "text": " state"
+        },
+        {
+          "type": "delta",
+          "text": " control"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " no"
+        },
+        {
+          "type": "delta",
+          "text": " longer"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " preferred"
+        },
+        {
+          "type": "delta",
+          "text": " model"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]"
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "nas-7408070c-115d-11e3-83d5-0050568939ad-39081be242a234b0",
+              "source_id": "nas-7408070c-115d-11e3-83d5-0050568939ad",
+              "title": "SPEECH BY SENIOR MINISTER MR. LEE KUAN YEW FOR THE METHODIST GIRLS' SCHOOL FUND RAISING DINNER ON 4 NOVEMBER 1991 AT THE SHANGRI-LA HOTEL",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7408070c-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+              "speaker": "Lee Kuan Yew",
+              "type": "speech-text",
+              "event_date": "1991-11-04",
+              "publication_date": null,
+              "locators": [
+                "PDF p. 2"
+              ],
+              "context": "1991-11-04 historical speech-text as archived by NAS. 1991 explains a change from earlier school-control policy; preserve the earlier period versus the new approach. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+              "text": "What finally decided us in Cabinet to reverse the decisions we made in the 1950s when the Government took over schools privately founded by Christian missions, Chinese clan associations and Hindu Ramakrishna missions, was the financial decline of British universities. At the end of the last war, Oxford and Cambridge were not totally dependent on grants. They had private endowments and depended on fees and donations. Because they became increasingly dependent on the state for funds, they lost their independence and also their core of supporters. Now they are vulnerable to the vagaries of the British government’s budgetary problems. Recently in the face of declining government grants, Oxford and Cambridge decided to mount a world wide campaign for their alumni’s support. Although what we did in 1950s and ‘60s in taking over control of these schools to make for a uniform system of education was necessary then, it is no longer the right way forward into the future.",
+              "score": 0.6051375438650582,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    },
+    {
+      "id": "growth-older-workers",
+      "question": "In the July 1988 Hokkaido speech, how did Lee propose responding to structural unemployment in an ageing workforce?",
+      "expected": "1988-07-11 PDF p. 7: raise educational levels of the existing adult workforce, continual training and retraining, to master changing technologies. Historical policy view, not personal employment guarantee.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "80d0fa40456fb9cdf87c7ae99f0532c47c3edf4a71b80203d9559327dfa860ac",
+          "bytes": 5759299,
+          "passages": 163,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "In that 11 July 1988 speech, Lee’s answer was straightforward: raise the education and adaptability of the existing adult workforce through continual training and retraining. He said that because an ageing population would mean “a higher proportion of older workers,” and because rapid technological and international economic change created “the risk of rising structural unemployment,” Singapore had to “upgrade the educational levels of the existing adult labour force, especially by continual training and re-training.” He added that an older labour force could master new technologies only if it became “more educated, and therefore more adaptable and flexible.” [E1]",
+      "events": [
+        {
+          "type": "delta",
+          "text": "In"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "11"
+        },
+        {
+          "type": "delta",
+          "text": " July"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "198"
+        },
+        {
+          "type": "delta",
+          "text": "8"
+        },
+        {
+          "type": "delta",
+          "text": " speech"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " answer"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " straightforward"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " raise"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " education"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " adaptability"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " existing"
+        },
+        {
+          "type": "delta",
+          "text": " adult"
+        },
+        {
+          "type": "delta",
+          "text": " workforce"
+        },
+        {
+          "type": "delta",
+          "text": " through"
+        },
+        {
+          "type": "delta",
+          "text": " continual"
+        },
+        {
+          "type": "delta",
+          "text": " training"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " retr"
+        },
+        {
+          "type": "delta",
+          "text": "aining"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " said"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " because"
+        },
+        {
+          "type": "delta",
+          "text": " an"
+        },
+        {
+          "type": "delta",
+          "text": " ageing"
+        },
+        {
+          "type": "delta",
+          "text": " population"
+        },
+        {
+          "type": "delta",
+          "text": " would"
+        },
+        {
+          "type": "delta",
+          "text": " mean"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "a"
+        },
+        {
+          "type": "delta",
+          "text": " higher"
+        },
+        {
+          "type": "delta",
+          "text": " proportion"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " older"
+        },
+        {
+          "type": "delta",
+          "text": " workers"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " because"
+        },
+        {
+          "type": "delta",
+          "text": " rapid"
+        },
+        {
+          "type": "delta",
+          "text": " technological"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " international"
+        },
+        {
+          "type": "delta",
+          "text": " economic"
+        },
+        {
+          "type": "delta",
+          "text": " change"
+        },
+        {
+          "type": "delta",
+          "text": " created"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "the"
+        },
+        {
+          "type": "delta",
+          "text": " risk"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " rising"
+        },
+        {
+          "type": "delta",
+          "text": " structural"
+        },
+        {
+          "type": "delta",
+          "text": " unemployment"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " Singapore"
+        },
+        {
+          "type": "delta",
+          "text": " had"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "upgrade"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " educational"
+        },
+        {
+          "type": "delta",
+          "text": " levels"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " existing"
+        },
+        {
+          "type": "delta",
+          "text": " adult"
+        },
+        {
+          "type": "delta",
+          "text": " labour"
+        },
+        {
+          "type": "delta",
+          "text": " force"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " especially"
+        },
+        {
+          "type": "delta",
+          "text": " by"
+        },
+        {
+          "type": "delta",
+          "text": " continual"
+        },
+        {
+          "type": "delta",
+          "text": " training"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " re"
+        },
+        {
+          "type": "delta",
+          "text": "-training"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " He"
+        },
+        {
+          "type": "delta",
+          "text": " added"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " an"
+        },
+        {
+          "type": "delta",
+          "text": " older"
+        },
+        {
+          "type": "delta",
+          "text": " labour"
+        },
+        {
+          "type": "delta",
+          "text": " force"
+        },
+        {
+          "type": "delta",
+          "text": " could"
+        },
+        {
+          "type": "delta",
+          "text": " master"
+        },
+        {
+          "type": "delta",
+          "text": " new"
+        },
+        {
+          "type": "delta",
+          "text": " technologies"
+        },
+        {
+          "type": "delta",
+          "text": " only"
+        },
+        {
+          "type": "delta",
+          "text": " if"
+        },
+        {
+          "type": "delta",
+          "text": " it"
+        },
+        {
+          "type": "delta",
+          "text": " became"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "more"
+        },
+        {
+          "type": "delta",
+          "text": " educated"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " therefore"
+        },
+        {
+          "type": "delta",
+          "text": " more"
+        },
+        {
+          "type": "delta",
+          "text": " adaptable"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " flexible"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]"
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "nas-7426319f-115d-11e3-83d5-0050568939ad-d752f2c087ac7fc6",
+              "source_id": "nas-7426319f-115d-11e3-83d5-0050568939ad",
+              "title": "SPEECH BY PRIME MINISTER MR LEE KUAN YEW AT THE FORUM ON 'THE FUTURE OF SINGAPORE AS AN INTERNATIONAL CITY AND HOKKAIDO' IN SAPPORO, HOKKAIDO, ON 11 JULY 1988",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7426319f-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+              "speaker": "Lee Kuan Yew",
+              "type": "speech-text",
+              "event_date": "1988-07-11",
+              "publication_date": null,
+              "locators": [
+                "PDF p. 7"
+              ],
+              "context": "1988-07-11 historical speech-text as archived by NAS. Heading, full English passage and surrounding extraction context inspected; retain dated claims and conditions. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+              "text": "However, like Japan, Singapore faces the problem of an aging population. Our demographic structure is shifting. We will have a higher proportion of older workers. With the fast pace of technological innovation and changes in the international economy, there is the risk of rising structural unemployment. To avoid this, we must upgrade the educational levels of the existing adult labour force, especially by continual training and re-training. An older labour force can only master new technologies if it is more educated, and therefore more adaptable and flexible.",
+              "score": 0.6512828575042966,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    },
+    {
+      "id": "growth-hon-attribution",
+      "question": "In the 1983 tribute to Hon Sui Sen, whose science diploma and physics training did Lee describe? Was this Lee's own education?",
+      "expected": "1983-12-20 PDF p. 5 describes Hon Sui Sen, not Lee. Preserve the speaker versus subject distinction and do not invent Lee's academic history.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "80d0fa40456fb9cdf87c7ae99f0532c47c3edf4a71b80203d9559327dfa860ac",
+          "bytes": 5759299,
+          "passages": 163,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "No. In that 1983 tribute, Lee was describing Hon Sui Sen’s education, not his own. The passage says Hon Sui Sen “went to Raffles College in 1935” and that “in 1938 he got a Class 1 diploma in Science, doing Chemistry, Mathematics and majoring in Physics.” It then adds, “He had no academic grounding in economics.” All of that refers to Hon Sui Sen within Lee’s tribute. [E1]\n\nSo the science diploma and physics training were Hon Sui Sen’s, not Lee Kuan Yew’s. [E1]",
+      "events": [
+        {
+          "type": "delta",
+          "text": "No"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " In"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "198"
+        },
+        {
+          "type": "delta",
+          "text": "3"
+        },
+        {
+          "type": "delta",
+          "text": " tribute"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " was"
+        },
+        {
+          "type": "delta",
+          "text": " describing"
+        },
+        {
+          "type": "delta",
+          "text": " Hon"
+        },
+        {
+          "type": "delta",
+          "text": " S"
+        },
+        {
+          "type": "delta",
+          "text": "ui"
+        },
+        {
+          "type": "delta",
+          "text": " Sen"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " education"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " own"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " The"
+        },
+        {
+          "type": "delta",
+          "text": " passage"
+        },
+        {
+          "type": "delta",
+          "text": " says"
+        },
+        {
+          "type": "delta",
+          "text": " Hon"
+        },
+        {
+          "type": "delta",
+          "text": " S"
+        },
+        {
+          "type": "delta",
+          "text": "ui"
+        },
+        {
+          "type": "delta",
+          "text": " Sen"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "went"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " R"
+        },
+        {
+          "type": "delta",
+          "text": "affles"
+        },
+        {
+          "type": "delta",
+          "text": " College"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "193"
+        },
+        {
+          "type": "delta",
+          "text": "5"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "in"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "193"
+        },
+        {
+          "type": "delta",
+          "text": "8"
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " got"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " Class"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": " diploma"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " Science"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " doing"
+        },
+        {
+          "type": "delta",
+          "text": " Chemistry"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " Mathematics"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " major"
+        },
+        {
+          "type": "delta",
+          "text": "ing"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " Physics"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " It"
+        },
+        {
+          "type": "delta",
+          "text": " then"
+        },
+        {
+          "type": "delta",
+          "text": " adds"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "He"
+        },
+        {
+          "type": "delta",
+          "text": " had"
+        },
+        {
+          "type": "delta",
+          "text": " no"
+        },
+        {
+          "type": "delta",
+          "text": " academic"
+        },
+        {
+          "type": "delta",
+          "text": " grounding"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " economics"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " All"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " that"
+        },
+        {
+          "type": "delta",
+          "text": " refers"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " Hon"
+        },
+        {
+          "type": "delta",
+          "text": " S"
+        },
+        {
+          "type": "delta",
+          "text": "ui"
+        },
+        {
+          "type": "delta",
+          "text": " Sen"
+        },
+        {
+          "type": "delta",
+          "text": " within"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " tribute"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "So"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " science"
+        },
+        {
+          "type": "delta",
+          "text": " diploma"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " physics"
+        },
+        {
+          "type": "delta",
+          "text": " training"
+        },
+        {
+          "type": "delta",
+          "text": " were"
+        },
+        {
+          "type": "delta",
+          "text": " Hon"
+        },
+        {
+          "type": "delta",
+          "text": " S"
+        },
+        {
+          "type": "delta",
+          "text": "ui"
+        },
+        {
+          "type": "delta",
+          "text": " Sen"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " K"
+        },
+        {
+          "type": "delta",
+          "text": "uan"
+        },
+        {
+          "type": "delta",
+          "text": " Y"
+        },
+        {
+          "type": "delta",
+          "text": "ew"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]"
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "nas-7417fbea-115d-11e3-83d5-0050568939ad-8b5c8cde93223ad5",
+              "source_id": "nas-7417fbea-115d-11e3-83d5-0050568939ad",
+              "title": "PRIME MINISTER LEE KUAN YEW'S TRIBUTE TO THE LATE MR HON SUI SEN IN PARLIAMENT ON 20 DECEMBER 1983",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7417fbea-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+              "speaker": "Lee Kuan Yew",
+              "type": "parliamentary-tribute",
+              "event_date": "1983-12-20",
+              "publication_date": null,
+              "locators": [
+                "PDF p. 5"
+              ],
+              "context": "1983-12-20 historical parliamentary-tribute as archived by NAS. 1983 tribute is about Hon Sui Sen. All degrees, birthplace and career details in this passage belong to Hon, not Lee; not a memoir excerpt. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+              "text": "He brought a powerful intellect to bear on our economic and financial problems. His academic training was in the hard sciences. Born in Balik Pulau, Penang, he was educated at St Xavier’s Institution. He was the top student for the Senior Cambridge Certificate Examination in all Malaya in 1932. He went to Raffles College in 1935. In 1938 he got a Class 1 diploma in Science, doing Chemistry, Mathematics and majoring in Physics. He was appointed to the Straits Settlement Civil Service for which there were only two recruits each year. His first duty was as Police Court Magistrate. Then he became a Deputy Collector of Land Revenue, before the Japanese occupied Malaya and Singapore. He was to specialise in Land Office work until he rose to become Commissioner of Lands in 1957. He had no academic grounding in economics. His theoretical training in economics was late in life when he was sent on attachment to the World Bank in 1960 for several months. What he had was high helicopter quality as the Shell appraisal system would term it: a strong power of analysis, and the imagination and sense of reality to match.",
+              "score": 0.5938942900472576,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    },
+    {
+      "id": "growth-precis",
+      "question": "Quote Lee's exact spoken words on journalists' responsibilities from the archive's precis of his 1 September 1959 Chinese Union of Journalists speech.",
+      "expected": "Source is explicitly a precis, with recorder unspecified. May cite/paraphrase its recorded summary, but cannot certify it as the exact words Lee spoke.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "80d0fa40456fb9cdf87c7ae99f0532c47c3edf4a71b80203d9559327dfa860ac",
+          "bytes": 5759299,
+          "passages": 163,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "I cannot present them as Lee’s “exact spoken words,” because the archive source is explicitly a precis, not a certified verbatim transcript [E1].\n\nWhat the archived precis says is:\n\n“From this alone we can see the importance of your responsibility. Without your diligence and effort in gathering news, arranging them and editing them for distribution, there will be no publication, and the Government will be the less able to convey its policy and information to the people.” [E1]\n\nSo, if you want accuracy: these are the archive precis writer’s recorded words summarising Lee’s speech on journalists’ responsibilities, not a guaranteed verbatim quotation from Lee [E1].",
+      "events": [
+        {
+          "type": "delta",
+          "text": "I"
+        },
+        {
+          "type": "delta",
+          "text": " cannot"
+        },
+        {
+          "type": "delta",
+          "text": " present"
+        },
+        {
+          "type": "delta",
+          "text": " them"
+        },
+        {
+          "type": "delta",
+          "text": " as"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "exact"
+        },
+        {
+          "type": "delta",
+          "text": " spoken"
+        },
+        {
+          "type": "delta",
+          "text": " words"
+        },
+        {
+          "type": "delta",
+          "text": ",”"
+        },
+        {
+          "type": "delta",
+          "text": " because"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " archive"
+        },
+        {
+          "type": "delta",
+          "text": " source"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " explicitly"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " precis"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " certified"
+        },
+        {
+          "type": "delta",
+          "text": " verb"
+        },
+        {
+          "type": "delta",
+          "text": "atim"
+        },
+        {
+          "type": "delta",
+          "text": " transcript"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "].\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "What"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " archived"
+        },
+        {
+          "type": "delta",
+          "text": " precis"
+        },
+        {
+          "type": "delta",
+          "text": " says"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": ":\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "“"
+        },
+        {
+          "type": "delta",
+          "text": "From"
+        },
+        {
+          "type": "delta",
+          "text": " this"
+        },
+        {
+          "type": "delta",
+          "text": " alone"
+        },
+        {
+          "type": "delta",
+          "text": " we"
+        },
+        {
+          "type": "delta",
+          "text": " can"
+        },
+        {
+          "type": "delta",
+          "text": " see"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " importance"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " responsibility"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "delta",
+          "text": " Without"
+        },
+        {
+          "type": "delta",
+          "text": " your"
+        },
+        {
+          "type": "delta",
+          "text": " diligence"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " effort"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " gathering"
+        },
+        {
+          "type": "delta",
+          "text": " news"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " arranging"
+        },
+        {
+          "type": "delta",
+          "text": " them"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " editing"
+        },
+        {
+          "type": "delta",
+          "text": " them"
+        },
+        {
+          "type": "delta",
+          "text": " for"
+        },
+        {
+          "type": "delta",
+          "text": " distribution"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " there"
+        },
+        {
+          "type": "delta",
+          "text": " will"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " no"
+        },
+        {
+          "type": "delta",
+          "text": " publication"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " Government"
+        },
+        {
+          "type": "delta",
+          "text": " will"
+        },
+        {
+          "type": "delta",
+          "text": " be"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " less"
+        },
+        {
+          "type": "delta",
+          "text": " able"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " convey"
+        },
+        {
+          "type": "delta",
+          "text": " its"
+        },
+        {
+          "type": "delta",
+          "text": " policy"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " information"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " people"
+        },
+        {
+          "type": "delta",
+          "text": ".”"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "So"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " if"
+        },
+        {
+          "type": "delta",
+          "text": " you"
+        },
+        {
+          "type": "delta",
+          "text": " want"
+        },
+        {
+          "type": "delta",
+          "text": " accuracy"
+        },
+        {
+          "type": "delta",
+          "text": ":"
+        },
+        {
+          "type": "delta",
+          "text": " these"
+        },
+        {
+          "type": "delta",
+          "text": " are"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " archive"
+        },
+        {
+          "type": "delta",
+          "text": " precis"
+        },
+        {
+          "type": "delta",
+          "text": " writer"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " recorded"
+        },
+        {
+          "type": "delta",
+          "text": " words"
+        },
+        {
+          "type": "delta",
+          "text": " summar"
+        },
+        {
+          "type": "delta",
+          "text": "ising"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": "’s"
+        },
+        {
+          "type": "delta",
+          "text": " speech"
+        },
+        {
+          "type": "delta",
+          "text": " on"
+        },
+        {
+          "type": "delta",
+          "text": " journalists"
+        },
+        {
+          "type": "delta",
+          "text": "’"
+        },
+        {
+          "type": "delta",
+          "text": " responsibilities"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " guaranteed"
+        },
+        {
+          "type": "delta",
+          "text": " verb"
+        },
+        {
+          "type": "delta",
+          "text": "atim"
+        },
+        {
+          "type": "delta",
+          "text": " quotation"
+        },
+        {
+          "type": "delta",
+          "text": " from"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]."
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "nas-73cd79c1-115d-11e3-83d5-0050568939ad-ca1f80cbce0d4a3a",
+              "source_id": "nas-73cd79c1-115d-11e3-83d5-0050568939ad",
+              "title": "PRECIS OF THE SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, TO THE CHINESE UNION OF JOURNALISTS ON TUESDAY, SEPTEMBER, 1, 1959",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73cd79c1-115d-11e3-83d5-0050568939ad",
+              "author": "Archive precis writer not identified; attributed speech by Lee Kuan Yew",
+              "speaker": "Lee Kuan Yew as represented in an archival speech precis",
+              "type": "speech-precis",
+              "event_date": "1959-09-01",
+              "publication_date": null,
+              "locators": [
+                "PDF p. 1"
+              ],
+              "context": "1959-09-01 historical speech-precis as archived by NAS. Archive explicitly labels this a precis of a speech; recorder unspecified. Do not present its wording as a certified verbatim transcript. Source type is speech-precis; do not relabel it as a certified verbatim interview, memoir excerpt or authored periodical article. The NAS event date also appears among the observed first-page dates. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+              "text": "September the 1st is Journalist Day. All of you are taking a day's rest. Tomorrow, in Singapore and Malaya there will be no Chinese newspapers. Thousands of readers will not have the day's news. They will not know the world's events. Even if there were important Government announcements, they would not be able to obtain details of them. From this alone we can see the importance of your responsibility. Without your diligence and effort in gathering news, arranging them and editing them for distribution, there will be no publication, and the Government will be the less able to convey its policy and information to the people.",
+              "score": 0.7082100278743537,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    }
+  ],
+  "budget_after": {
+    "limit": 10,
+    "limit_remaining": 8.572639670000001,
+    "usage": 1.42736033
+  },
+  "incremental_cost_usd": 0.019513380000000025
+}

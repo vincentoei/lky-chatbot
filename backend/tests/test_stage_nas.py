@@ -129,3 +129,40 @@ def test_reproduction_merges_the_batch_without_losing_existing_sources(tmp_path)
     assert (output / original["file"]).read_bytes() == original_bytes
     main(args)
     assert manifest.read_bytes() == first
+
+
+def test_html_selections_retain_paragraph_locators_and_reject_changed_original_bytes(tmp_path):
+    from stage_nas import main
+    import pytest
+
+    cache, ledger, plan = write_review(tmp_path)
+    identity = '73cd4052-115d-11e3-83d5-0050568939ad'
+    html = cache / 'html'
+    html.mkdir()
+    original = b'<html><p>Fixture heading</p><div>Only if the condition holds.</div></html>'
+    (html / f'{identity}.html').write_bytes(original)
+    paragraphs = json.dumps(['Fixture heading', 'Only if the condition holds.']).encode()
+    (html / f'{identity}-paragraphs.json').write_bytes(paragraphs)
+    rows = json.loads(ledger.read_text())
+    rows[0].update(html_sha256=hashlib.sha256(original).hexdigest(), html_paragraphs=2)
+    ledger.write_text(json.dumps(rows))
+    review = json.loads(plan.read_text())
+    source = review['sources'][0]
+    source.pop('pages_sha256')
+    source.update(source_format='html', paragraphs_sha256=hashlib.sha256(paragraphs).hexdigest())
+    source['selections'][0]['parts'] = [{'paragraph': 2, 'start': 0, 'end': 28}]
+    plan.write_text(json.dumps(review))
+    args = ['--cache', str(cache), '--ledger', str(ledger), '--plan', str(plan)]
+    main(args)
+    staged = cache / 'staged'
+    manifest = staged / 'manifest.json'
+    entry = json.loads(manifest.read_text())['sources'][0]
+    block = json.loads((staged / entry['file']).read_text())[0]
+    assert block['text'] == 'Only if the condition holds.'
+    assert block['locator'] == 'HTML paragraph 2'
+    assert 'HTML SHA256' in entry['extraction_method']
+    before = manifest.read_bytes()
+    (html / f'{identity}.html').write_bytes(original + b'changed')
+    with pytest.raises(ValueError, match='pinned HTML/text changed'):
+        main(args)
+    assert manifest.read_bytes() == before

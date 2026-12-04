@@ -1,0 +1,44 @@
+{
+  "catalogue_records": 1140,
+  "exact_lee_candidates": 1109,
+  "pdf_candidates_in_catalogue": 939,
+  "html_only_candidates_in_catalogue": 170,
+  "pdf_batch_candidates_processed": 918,
+  "pdf_batch_status_counts": {
+    "extracted-awaiting-review": 873,
+    "attachment-date-conflict-review-required": 3,
+    "little-extractable-text-review-required": 29,
+    "attachment-too-large": 1,
+    "source-specific-use-review-required": 11,
+    "duplicate-attachment-review-required": 1
+  },
+  "existing_phase_one_pdf_sources": 21,
+  "cached_pdf_files": 938,
+  "cached_pdf_bytes": 99620700,
+  "current_nas_sources": 267,
+  "current_all_sources": 272,
+  "current_passages": 302,
+  "html_requests_before_manual_stop": 113,
+  "html_observed_http_status_counts": {
+    "202": 113
+  },
+  "html_cached_sources": 170,
+  "html_access_probe": {
+    "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/2005040401.htm",
+    "http_status": 202,
+    "content_type": "text/html; charset=UTF-8",
+    "x-amzn-waf-action": "challenge"
+  },
+  "initial_collector_issue": "The collector initially classified HTTP202 as attachment-unavailable, so 113 different HTML URLs were attempted. After identifying the WAF header, the process was terminated (exit143), and the collector was changed to stop on challenge/captcha headers regardless of status. A regression failed before that fix and passed afterward. No challenge was solved or retried.",
+  "browser_status": "Owner supplied the complete 170-record export; all original HTML bytes imported offline. Parser div support recovered six initially incomplete extractions. 139 selected paragraphs reviewed/admitted; 31 deferred. Raw export remains ignored.",
+  "thousand_source_limit": "267 NAS sources admitted. The complete known pool has 939 PDF candidates and170 HTML-only candidates before exclusions. Another733 NAS sources would be needed for1000NAS; readable acquisition counts do not establish that this catalogue can yield that many attributable usable sources. Additional review and potentially discovery are required.",
+  "discovery_scope": "Remaining849keyword matches are still uncollected. Raw downloads, review-ready candidates and admitted sources are different counts.",
+  "manifest_count_note": "The original PDF report used existing_sources_skipped=26 for all entries in the initial manifest; 21 of these were NAS sources actually excluded from the candidate queue. New collector reports distinguish existing_nas_sources.",
+  "unadmitted_pdf_candidates_in_extracted_queue": 766,
+  "html_reviewed_admitted_sources": 139,
+  "html_deferred_sources": 31,
+  "html_import_status_counts": {
+    "extracted-awaiting-review": 168,
+    "attachment-date-conflict-review-required": 2
+  }
+}

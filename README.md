@@ -1,8 +1,10 @@
 # LKY persona chatbot · historical evidence
 
-The Next.js → FastAPI → OpenRouter streaming chatbot uses dense retrieval over **26 sources / 56 evidence passages**: 21 English NAS speeches/interviews (1959–2011) and five CC0 U.S. diplomatic records (1967–1978). NAS use proceeds on the project owner’s confirmation of permission from NAS; written terms were not independently inspected. The selected passages cover governance, geopolitics, education, economics, family and resilience, with narrow family coverage. They represent selected excerpts, not full PDF transcripts. Answers use an LKY persona interpretation, cite historical claims, label modern and personal-advice extrapolations, and acknowledge evidence limits. Memoir excerpts and authored articles remain absent. This first batch is integrated locally; the enlarged index has not been deployed. Later expansion toward 1,000+ remains in issue #4. Each question remains independent; hybrid retrieval, current-chat follow-ups and the full held-out evaluation belong to their existing tickets.
+The Next.js → FastAPI → OpenRouter chatbot uses dense retrieval over **272 sources / 302 passages**: 267 NAS historical texts (1959–2011) and five CC0 U.S. diplomatic records (1967–1978). The NAS texts include speeches/interviews and explicitly labelled messages, comments, a film script and a speech précis. The corpus contains selected reviewed excerpts, not full source transcripts. NAS use proceeds on the owner’s confirmation of permission, including additional sources; written terms were not independently inspected.
 
-Try: “What economic priorities did Lee emphasize to Carter in October 1977?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [issue #4 current acceptance evidence](docs/evidence/issue-4-nas/phase-one.md). The real index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
+Answers use an LKY persona interpretation, cite historical claims, label extrapolations and acknowledge evidence limits. Memoir excerpts and periodical articles remain absent. The first expansion milestone is integrated locally; the enlarged index has not been pushed or deployed. Issue #4 stays open toward 1,000+, with 170 HTML files now supplied through the owner’s working browser session and 139 admitted after passage review. Hybrid retrieval, current-chat follow-ups and full held-out evaluation remain in their existing tickets.
+
+Try: “What economic priorities did Lee emphasize to Carter in October 1977?” Inspect the inline citation to read the supporting passage and its context. See [source permissions and index reproduction](backend/corpus/README.md) and [issue #4 current acceptance evidence](docs/evidence/issue-4-nas/batch-003.md). The real index is committed at `backend/data/index.json`; serving does not require rebuilding it or downloading source material.
 
 ## Local setup
 
@@ -48,7 +50,7 @@ None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`,
 
 ```bash
 uv run --directory backend python -m pytest
-uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py acquire_topics.py catalogue_nas.py check_boundaries.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
+uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py acquire_topics.py catalogue_nas.py stage_nas.py acquire_nas.py import_nas_html.py benchmark_corpus.py check_boundaries.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
 npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npx --prefix frontend playwright install chromium
@@ -58,11 +60,11 @@ SMOKE_MOBILE=1 npm --prefix frontend run smoke
 
 API tests use a fixed explicitly synthetic corpus, replace only external embedding/generation HTTP calls, and exercise real cosine ranking and citation mapping. Offline checks inspect preparation artifacts/cache and reject restricted, unreviewed, unattributed or changed input before provider work. Browser checks launch production Next.js and a real FastAPI socket server with delayed provider fixtures and the actual index; query semantics are stubbed for UI checks. No OpenRouter credit is consumed. Build before browser tests. Local servers use ports 3122 and 8122. CI runs these checks without credentials on PRs and main, adds mobile coverage, and retains desktop/mobile artifacts for seven days. The build uses webpack because this development environment blocks Turbopack worker ports.
 
-For the issue #4 opt-in development examples (11 real-model calls, separate from CI):
+For a bounded group of issue #4 opt-in development examples (seven HTML cases, separate from CI):
 
 ```bash
-uv run --directory backend --env-file ../.env python check_boundaries.py \
-  --output ../docs/evidence/issue-4-development.json
+uv run --directory backend --env-file ../.env python check_boundaries.py --html-only \
+  --output /tmp/issue-4-html-development.json
 ```
 
 The runner exercises the local API with actual embeddings/generation, records `/health` configuration and stream events, and checks observed usage before/after calls. It stops further calls at an observed $0.25 increment; provider accounting can lag, so this is not a hard spending cap. Use a provider-capped development key. The evidence-injection case modifies only a temporary artifact and labels that mutation in the report. Inspect the expected facts and every generated claim/citation manually; fixtures and completed streams do not establish historical accuracy. The prompt is versioned as `evidence-boundaries-v3`, exposed by `/health`; retrieval and output settings remain unchanged.

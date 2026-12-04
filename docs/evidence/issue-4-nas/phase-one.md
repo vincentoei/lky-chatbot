@@ -1,5 +1,7 @@
 # Issue #4 — first 21 NAS sources
 
+This is the historical first-batch snapshot. [batch-003.md](batch-003.md) records the current 272-source / 302-passage continuation. Counts, hashes and captures below refer to the earlier snapshot.
+
 The local corpus now contains **21 English NAS sources / 41 reviewed selected passages**, plus the existing **5 FRUS sources / 15 passages**. NAS event dates span **1959–2011**, comprising **18 speeches/lectures/talks and 3 interviews**. This completes the initial source-count milestone locally; issue #4 remains open for the agreed later expansion toward 1,000+. Memoir excerpts and authored articles are still absent. No new deployment is claimed.
 
 ## Source-use basis
@@ -53,7 +55,7 @@ Configuration: dense retrieval; `openai/text-embedding-3-small`, 1,536 dimension
 
 [index-build.json](index-build.json) records **41 new embeddings / 15 reused**. An unchanged no-key rebuild reused **all 56** and produced the same artifact. The original 15 FRUS passages and vectors are byte-for-byte unchanged. All 26 source-file hashes match the manifest.
 
-Current artifact: **1,996,557 bytes**, SHA256 `fdb75a98bb89edd06efacd5e76646699d6e5872d49a2818e2a7cca1223ec7121`.
+Artifact at this snapshot: **1,996,557 bytes**, SHA256 `fdb75a98bb89edd06efacd5e76646699d6e5872d49a2818e2a7cca1223ec7121`.
 
 Pricing was checked before paid work: [embedding model](https://openrouter.ai/openai/text-embedding-3-small), $0.02/M tokens; [generator](https://openrouter.ai/openai/gpt-5.4), $2.50/M input and $15/M output. The observed key meter moved from $1.26962237 to $1.39405147 used during this continuation (observed difference **$0.12442910**); remaining snapshot **$8.60594853** of the $10 key, above the $4 reviewer reserve. Billing can lag, so this is not an exact final charge or evidence that an unchanged reading meant free calls.
 

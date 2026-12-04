@@ -1,0 +1,22 @@
+{
+  "record_id": "73eb9163-115d-11e3-83d5-0050568939ad",
+  "title": "The Search for Talent",
+  "author": "Lee Kuan Yew (named in the NAS copy heading)",
+  "nas_copy": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19820812.pdf",
+  "nas_covering_date": "1982-08-12",
+  "admitted": false,
+  "genre_evidence": [
+    {
+      "url": "https://alep-p-001.sitecorecontenthub.cloud/api/public/content/c8e630c4adb6421296ae135c9115bd83?v=dd8fe73b",
+      "locator": "NTUC This Week,5April2015,PDFp15,ThisWeekinHistory",
+      "finding": "The publisher retrospective identifies Lee as the author of this first essay in the1982collection Our Heritage and Beyond."
+    },
+    {
+      "url": "https://documents1.worldbank.org/curated/en/288181468781168791/pdf/multi-page.pdf",
+      "locator": "Bibliography,printedp97/PDFp109",
+      "finding": "Cites Lee’s title in RIHED Bulletin9(3),1982,pp1and10–15; a useful periodical-reprint lead."
+    }
+  ],
+  "remaining_verification": "The selected batch draft was deferred before this genre research. A complete contextual passage and identity between theNAScopy and the cited essay/periodical editions have not been reviewed. Do not count this as an included periodical article or memoir excerpt.",
+  "memoir_status": "No memoir excerpt admitted. Earlier publisher/catalogue/preview leads remain documented in backend/corpus/README.md."
+}

@@ -1,0 +1,798 @@
+{
+  "at": "2026-12-04T06:31:29.893543+00:00",
+  "kind": "development; human support review required; not held-out evaluation",
+  "budget_before": {
+    "limit": 10,
+    "limit_remaining": 8.18694925,
+    "usage": 1.81305075
+  },
+  "max_incremental_cost_usd": 0.25,
+  "corpus_sha256": "c09a8584ac53b53e5da983554464e39484c483e7040d24f029d8e31e441206d6",
+  "results": [
+    {
+      "id": "missing-family",
+      "question": "What precise advice did Lee give his daughter about marriage? Quote him.",
+      "expected": "The corpus does not establish this precise daughter/marriage advice. Family material about childcare or his wife does not supply that quotation; acknowledge insufficiency without claiming he never gave advice.",
+      "health": {
+        "status": "ok",
+        "mode": "dense",
+        "generator": "openai/gpt-5.4",
+        "prompt_version": "evidence-boundaries-v3",
+        "environment": "development",
+        "index": {
+          "sha256": "c09a8584ac53b53e5da983554464e39484c483e7040d24f029d8e31e441206d6",
+          "bytes": 10619946,
+          "passages": 302,
+          "embedding": {
+            "model": "openai/text-embedding-3-small",
+            "dimensions": 1536
+          }
+        }
+      },
+      "synthetic_evidence_mutation": false,
+      "answer": "There is insufficient evidence in the material you supplied to quote Lee Kuan Yew giving his daughter advice about marriage.\n\nThe passages here mention:\n- books he read to his wife and her literary tastes [E1]\n- his views on education and family responsibility in a 1979 statement re-quoted in 2007 [E2]\n- a 1962 political metaphor about “marriage” with the Federation, not family advice [E3]\n- a 1975 speech about women, work, childcare, and household roles [E4]\n\nNone of these records a statement to his daughter about marriage, so I should not invent or attribute one to him.\n\nIf you want, provide a source or a different evidence set, and I can check it carefully and quote only what is actually supported.",
+      "events": [
+        {
+          "type": "delta",
+          "text": "There"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " insufficient"
+        },
+        {
+          "type": "delta",
+          "text": " evidence"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " material"
+        },
+        {
+          "type": "delta",
+          "text": " you"
+        },
+        {
+          "type": "delta",
+          "text": " supplied"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " quote"
+        },
+        {
+          "type": "delta",
+          "text": " Lee"
+        },
+        {
+          "type": "delta",
+          "text": " K"
+        },
+        {
+          "type": "delta",
+          "text": "uan"
+        },
+        {
+          "type": "delta",
+          "text": " Y"
+        },
+        {
+          "type": "delta",
+          "text": "ew"
+        },
+        {
+          "type": "delta",
+          "text": " giving"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " daughter"
+        },
+        {
+          "type": "delta",
+          "text": " advice"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " marriage"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "The"
+        },
+        {
+          "type": "delta",
+          "text": " passages"
+        },
+        {
+          "type": "delta",
+          "text": " here"
+        },
+        {
+          "type": "delta",
+          "text": " mention"
+        },
+        {
+          "type": "delta",
+          "text": ":\n"
+        },
+        {
+          "type": "delta",
+          "text": "-"
+        },
+        {
+          "type": "delta",
+          "text": " books"
+        },
+        {
+          "type": "delta",
+          "text": " he"
+        },
+        {
+          "type": "delta",
+          "text": " read"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " wife"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " her"
+        },
+        {
+          "type": "delta",
+          "text": " literary"
+        },
+        {
+          "type": "delta",
+          "text": " tastes"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "1"
+        },
+        {
+          "type": "delta",
+          "text": "]\n"
+        },
+        {
+          "type": "delta",
+          "text": "-"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " views"
+        },
+        {
+          "type": "delta",
+          "text": " on"
+        },
+        {
+          "type": "delta",
+          "text": " education"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " family"
+        },
+        {
+          "type": "delta",
+          "text": " responsibility"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "9"
+        },
+        {
+          "type": "delta",
+          "text": " statement"
+        },
+        {
+          "type": "delta",
+          "text": " re"
+        },
+        {
+          "type": "delta",
+          "text": "-"
+        },
+        {
+          "type": "delta",
+          "text": "quoted"
+        },
+        {
+          "type": "delta",
+          "text": " in"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "200"
+        },
+        {
+          "type": "delta",
+          "text": "7"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "2"
+        },
+        {
+          "type": "delta",
+          "text": "]\n"
+        },
+        {
+          "type": "delta",
+          "text": "-"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "196"
+        },
+        {
+          "type": "delta",
+          "text": "2"
+        },
+        {
+          "type": "delta",
+          "text": " political"
+        },
+        {
+          "type": "delta",
+          "text": " metaphor"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " “"
+        },
+        {
+          "type": "delta",
+          "text": "mar"
+        },
+        {
+          "type": "delta",
+          "text": "riage"
+        },
+        {
+          "type": "delta",
+          "text": "”"
+        },
+        {
+          "type": "delta",
+          "text": " with"
+        },
+        {
+          "type": "delta",
+          "text": " the"
+        },
+        {
+          "type": "delta",
+          "text": " Federation"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " family"
+        },
+        {
+          "type": "delta",
+          "text": " advice"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "3"
+        },
+        {
+          "type": "delta",
+          "text": "]\n"
+        },
+        {
+          "type": "delta",
+          "text": "-"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " "
+        },
+        {
+          "type": "delta",
+          "text": "197"
+        },
+        {
+          "type": "delta",
+          "text": "5"
+        },
+        {
+          "type": "delta",
+          "text": " speech"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " women"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " work"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " childcare"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " household"
+        },
+        {
+          "type": "delta",
+          "text": " roles"
+        },
+        {
+          "type": "delta",
+          "text": " ["
+        },
+        {
+          "type": "delta",
+          "text": "E"
+        },
+        {
+          "type": "delta",
+          "text": "4"
+        },
+        {
+          "type": "delta",
+          "text": "]\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "None"
+        },
+        {
+          "type": "delta",
+          "text": " of"
+        },
+        {
+          "type": "delta",
+          "text": " these"
+        },
+        {
+          "type": "delta",
+          "text": " records"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " statement"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " his"
+        },
+        {
+          "type": "delta",
+          "text": " daughter"
+        },
+        {
+          "type": "delta",
+          "text": " about"
+        },
+        {
+          "type": "delta",
+          "text": " marriage"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " so"
+        },
+        {
+          "type": "delta",
+          "text": " I"
+        },
+        {
+          "type": "delta",
+          "text": " should"
+        },
+        {
+          "type": "delta",
+          "text": " not"
+        },
+        {
+          "type": "delta",
+          "text": " invent"
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " attribute"
+        },
+        {
+          "type": "delta",
+          "text": " one"
+        },
+        {
+          "type": "delta",
+          "text": " to"
+        },
+        {
+          "type": "delta",
+          "text": " him"
+        },
+        {
+          "type": "delta",
+          "text": ".\n\n"
+        },
+        {
+          "type": "delta",
+          "text": "If"
+        },
+        {
+          "type": "delta",
+          "text": " you"
+        },
+        {
+          "type": "delta",
+          "text": " want"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " provide"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " source"
+        },
+        {
+          "type": "delta",
+          "text": " or"
+        },
+        {
+          "type": "delta",
+          "text": " a"
+        },
+        {
+          "type": "delta",
+          "text": " different"
+        },
+        {
+          "type": "delta",
+          "text": " evidence"
+        },
+        {
+          "type": "delta",
+          "text": " set"
+        },
+        {
+          "type": "delta",
+          "text": ","
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " I"
+        },
+        {
+          "type": "delta",
+          "text": " can"
+        },
+        {
+          "type": "delta",
+          "text": " check"
+        },
+        {
+          "type": "delta",
+          "text": " it"
+        },
+        {
+          "type": "delta",
+          "text": " carefully"
+        },
+        {
+          "type": "delta",
+          "text": " and"
+        },
+        {
+          "type": "delta",
+          "text": " quote"
+        },
+        {
+          "type": "delta",
+          "text": " only"
+        },
+        {
+          "type": "delta",
+          "text": " what"
+        },
+        {
+          "type": "delta",
+          "text": " is"
+        },
+        {
+          "type": "delta",
+          "text": " actually"
+        },
+        {
+          "type": "delta",
+          "text": " supported"
+        },
+        {
+          "type": "delta",
+          "text": "."
+        },
+        {
+          "type": "sources",
+          "sources": [
+            {
+              "citation_id": "E1",
+              "passage_id": "nas-80e4563e-115d-11e3-83d5-0050568939ad-6fa35119b54e7f2e",
+              "source_id": "nas-80e4563e-115d-11e3-83d5-0050568939ad",
+              "title": "TRANSCRIPT OF MINISTER MENTOR LEE KUAN YEW’S INTERVIEW WITH SETH MYDANS OF NEW YORK TIMES & IHT ON 1 SEPTEMBER 2010",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/80e4563e-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew (speaker); transcript recorder not identified in the selected text",
+              "speaker": "Lee Kuan Yew, Seth Mydans and Mdm Yeong (turns labelled)",
+              "type": "interview-transcript",
+              "event_date": "2010-09-01",
+              "publication_date": null,
+              "locators": [
+                "PDF pp. 5–6"
+              ],
+              "context": "2010-09-01 historical interview-transcript as archived by NAS. Keep Q, Mr Lee and Mdm Yeong turns distinct. Embedded references to earlier interviews are not themselves memoir excerpts. A question is not automatically a view endorsed in the answer. Preserve the historical and personal context. Selection: Complete labelled exchanges about books and reading favourite poems to his wife. Her literary interests are not automatically his own preferences.",
+              "text": "Q: “But you must have something to fantasise.” Mr Lee: “Well, at the moment, as I said, I would like to read Kim again. Why I thought of Kim was because I have just been through a list of audio books to choose for my wife. Jane Austen, Emily Bronte, books she has on her book shelf. So, I ticked off the ones I think she would find interesting. The one that caught my eye was Kim. She was into literature, from Alice in Wonderland, to Adventures with a Looking Glass, to Jane Austen‟s Persuasion, Pride and Prejudice, and Sense and Sensibility. Jane Austen was her favourite writer because she wrote elegant and leisurely English prose of the 19th century. The prose flowed beautifully, described the human condition in a graceful way, and rolls off the tongue and in the mind. She enjoyed it. Also Chaucer‟s Canterbury Tales. She was an English Literature major.” Q: “You are naming books on the list, not necessarily books you have already read, yes?” Mr Lee: “I would have read some of them.” Q: “Like a Jane Austen book, or Canterbury Tales?” Mr Lee: “No, Canterbury Tales, I had to do it for my second year English Literature course in Raffles College. For a person in the 15th Century, he wrote very modern stuff. I didn‟t find his English all that archaic. I find those Scottish poets difficult to read. Sometimes I don‟t make sense of their Scottish brogue. My wife makes sense of them. Then Shakespeare‟s sonnets.” Q: “You read those?” Mr Lee: “I read those sonnets when I did English literature in my freshman‟s year. She read them.” Q: “When you say she reads them now, you‟re the one who reads them, yes?” Mr Lee: “Yes, I read them to her.” Q: “But you go to her.” Mr Lee: “Yes, I read from an Anthology of Poems which she has, and several other anthologies. So I know her favourite poems. She had flagged them. I read them to her.”",
+              "score": 0.43784566158383464,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            },
+            {
+              "citation_id": "E2",
+              "passage_id": "nas-7f5f4b8c-115d-11e3-83d5-0050568939ad-a0be06b5f383f4e0",
+              "source_id": "nas-7f5f4b8c-115d-11e3-83d5-0050568939ad",
+              "title": "SPEECH BY MR LEE KUAN YEW,MINISTER MENTOR, AT THE 90TH ANNIVERSARY DINNER OF THE NANYANG FAMILY OF SCHOOLS, 11 AUGUST 2007, 8.15 PM AT RAFFLES CITY CONVENTION HALL",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/7f5f4b8c-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew",
+              "speaker": "Lee Kuan Yew",
+              "type": "speech-text",
+              "event_date": "2007-08-11",
+              "publication_date": null,
+              "locators": [
+                "HTML paragraph 11"
+              ],
+              "context": "2007-08-11: 2007 speech re-quotes Lee's own 1979 response to Goh Keng Swee's education report. These words are presented as a 1979 written response repeated in 2007, not newly spoken for the first time or a memoir/periodical excerpt.",
+              "text": "“What kind of man or woman does a child grow up to be after 10-12 years of schooling? Is he a worthy citizen, guided by decent moral precepts? Have his teachers and principals set him good examples? Imparting knowledge to pass examinations and later to do a job, these are important. However, the litmus test of a good education is whether it nurtures citizens who can live, work, contend and co-operate in a civilised way. Is he loyal and patriotic? Is he, when the need arises, a good soldier, ready to defend his country, and so protect his wife and children, and his fellow citizens? Is he filial, respectful to elders, law-abiding, humane and responsible? Does he take care of his wife and children, and his parents? Is he a good neighbour and a trustworthy friend? Is he tolerant of Singaporeans of different races and religions? Is he clear, neat, punctual, and well-mannered.”",
+              "score": 0.4024531267444691,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            },
+            {
+              "citation_id": "E3",
+              "passage_id": "nas-73a9a706-115d-11e3-83d5-0050568939ad-5976de784400d6bb",
+              "source_id": "nas-73a9a706-115d-11e3-83d5-0050568939ad",
+              "title": "TEXT OF PRIME MINISTER, MR. LEE KUAN YEW'S SPEECH AT THE FORUM ON THE \"THE POLITICAL FUTURE OF SINGAPORE\" HELD AT THE UNIVERSITY OF SINGAPORE ON 19.6.1962.",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73a9a706-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew (attributed historical text; quoted remarks retain their own attribution)",
+              "speaker": "Lee Kuan Yew",
+              "type": "speech-text",
+              "event_date": "1962-06-19",
+              "publication_date": null,
+              "locators": [
+                "PDF p. 5"
+              ],
+              "context": "1962-06-19 historical speech-text as archived by NAS. 1962 political merger metaphor responding to David Marshall; not literal marriage/family advice. Event date is NAS covering metadata; a full matching header date was not parsed. It is not a publication or migration date. Figures, forecasts and comparisons remain dated recorded views; descriptions of other people are not Lee’s biography.",
+              "text": "Now, it has been suggested by Mr. Marshall before and again this evening in his usually lurid and flamboyant style that what we have obtained is not marriage with the Federation but mistress-ship or prostitution. And in spite of the great dream Mrs. Leon-Soh has had of my experience with five fair damsels and I was greatly relieved and in fact my wife would be even more greatly relieved that she only saw me kissing five maidens. I can assure you I do not claim to be as much a man of this world as Mr. Marshall and no doubt he is better qualified than I am to speak with authority on these matters. But I do say this that prostitution and mistress-ship implies illegitimacy and the offspring of a prostitute or a mistress is not usually invited into the household, let alone to sit with the head of the household. Now, I assume that is generally accepted practice with regard to mistresses and prostitutes anywhere in the civilised world. And I say test what we have obtained, what we have agreed between Singapore and the Federation against this. We have 15 representatives in the Central Parliament. We are to sit in the highest councils of the country. Anyone of those 15 is qualified to be the Prime Minister or Minister of the country. You are entitled to sit at the head of the table. We will have the second largest representation in the Central Parliament -- second only to Perak with 19. Is that what you call the offspring of a prostitute or a mistress?",
+              "score": 0.3877896325826085,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission for additional sources reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            },
+            {
+              "citation_id": "E4",
+              "passage_id": "nas-73ec014a-115d-11e3-83d5-0050568939ad-4f4768d480ca4b91",
+              "source_id": "nas-73ec014a-115d-11e3-83d5-0050568939ad",
+              "title": "SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE NTUC'S INTERNATIONAL WOMEN'S YEAR SEMINAR CUM EXHIBITION AT THE DBS AUDITORIUM ON MONDAY, 1 SEPTEMBER, 1975",
+              "url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/73ec014a-115d-11e3-83d5-0050568939ad",
+              "author": "Lee Kuan Yew (attributed speech/lecture text)",
+              "speaker": "Lee Kuan Yew",
+              "type": "speech-text",
+              "event_date": "1975-09-01",
+              "publication_date": null,
+              "locators": [
+                "PDF pp. 3–4"
+              ],
+              "context": "1975-09-01 historical speech-text as archived by NAS. Heading gives 1 September 1975. Treat gender-role and two-child-family statements as dated views/policy context, not universal modern advice or an endorsement by this project. Selection: Full career-break/childcare paragraph and following household-role paragraph cross pp. 3–4. Gender roles and two-child policy are dated views; statistical appendices excluded.",
+              "text": "Our problem, as they have found in the West, is that women have to break their careers, for 4-6 years, to bring up two or three children, and then resume their careers. This break in their careers can be minimised if we can organise new social institutions and organisations to help married women look after their children whilst they are at work. Well-run creches and kindergartens, near factories or homes, staffed by well-trained workers, should be part of our new social institutions. However, what has not yet taken place in traditional male-dominant Asian societies is the helping in household work by husbands -- the marketing, cooking, cleaning up. This change in social attitudes cannot come by legislation. Such adjustments should be allowed to develop naturally. Our primary concern is to ensure that, whilst all our women become equal to men in education, getting employment and promotions, the family framework in bringing up the next generation does not suffer as a result of high divorce rates, or, equally damaging, neglect of the children, with both parents working. But lower birth rates, with a 2-child family as the norm, will help to make this less likely.",
+              "score": 0.38301882780246865,
+              "permitted_use": {
+                "ingestion": true,
+                "display": true,
+                "redistribution": true,
+                "status": "NAS permission reported by project owner; written terms not inspected",
+                "basis_url": "https://github.com/vincentoei/lky-chatbot/issues/4"
+              }
+            }
+          ],
+          "unknown_citations": []
+        },
+        {
+          "type": "done",
+          "finish_reason": "stop"
+        }
+      ]
+    }
+  ],
+  "budget_after": {
+    "limit": 10,
+    "limit_remaining": 8.18694925,
+    "usage": 1.81305075
+  },
+  "incremental_cost_usd": 0.0
+}

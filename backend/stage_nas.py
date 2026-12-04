@@ -1,19 +1,31 @@
-"""Reproduce manually reviewed NAS selections from pinned local PDF/text caches."""
+"""Reproduce manually reviewed NAS selections from pinned local PDF or HTML/text caches."""
 import argparse
 import json
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
-from pydantic import Field
+from pydantic import Field, model_validator
 
 from corpus import Block, PermittedUse, Record, Source, digest
 from prepare import passages_for, save_json
 
 
 class Part(Record):
-    page: int = Field(ge=1)
+    page: int | None = Field(default=None, ge=1)
+    paragraph: int | None = Field(default=None, ge=1)
     start: int = Field(ge=0)
     end: int = Field(gt=0)
+
+
+    @model_validator(mode="after")
+    def one_locator(self) -> "Part":
+        if (self.page is None) == (self.paragraph is None):
+            raise ValueError("Specify exactly one page or paragraph")
+        return self
+
+    @property
+    def unit(self) -> int:
+        return self.page if self.page is not None else int(self.paragraph or 0)
 
 
 class Selection(Record):
@@ -27,7 +39,9 @@ class Selection(Record):
 
 class ReviewedSource(Record):
     record_id: str
-    pages_sha256: str
+    source_format: Literal["pdf", "html"] = "pdf"
+    pages_sha256: str | None = None
+    paragraphs_sha256: str | None = None
     author: str = Field(min_length=1)
     speaker: str = Field(min_length=1)
     selections: list[Selection] = Field(min_length=1)
@@ -63,30 +77,46 @@ def stage(ledger_path: Path, plan_path: Path, cache: Path, output: Path,
     for reviewed in plan.sources:
         row = ledger[reviewed.record_id]
         identity = f"nas-{reviewed.record_id}"
-        pdf = (cache / "pdfs" / f"{reviewed.record_id}.pdf").read_bytes()
-        raw_pages = (cache / "pdfs" / f"{reviewed.record_id}-pages.json").read_bytes()
-        if digest(pdf) != row["pdf_sha256"] or digest(raw_pages) != reviewed.pages_sha256:
-            raise ValueError(f"{identity}: pinned PDF/text changed; renewed review required")
+        is_html = reviewed.source_format == "html"
+        kind, folder, suffix = ("HTML", "html", "html") if is_html else ("PDF", "pdfs", "pdf")
+        text_suffix = "paragraphs" if is_html else "pages"
+        pinned_hash = reviewed.paragraphs_sha256 if is_html else reviewed.pages_sha256
+        original = (cache / folder / f"{reviewed.record_id}.{suffix}").read_bytes()
+        raw_pages = (cache / folder / f"{reviewed.record_id}-{text_suffix}.json").read_bytes()
+        original_hash = row["html_sha256" if is_html else "pdf_sha256"]
+        if digest(original) != original_hash or digest(raw_pages) != pinned_hash:
+            raise ValueError(f"{identity}: pinned {kind}/text changed; renewed review required")
         pages = json.loads(raw_pages)
-        if not isinstance(pages, list) or len(pages) != row["pdf_pages"] or not all(isinstance(p, str) for p in pages):
-            raise ValueError(f"{identity}: extracted page structure changed")
+        if (not isinstance(pages, list) or len(pages) != row["html_paragraphs" if is_html else "pdf_pages"]
+                or not all(isinstance(p, str) for p in pages)):
+            raise ValueError(f"{identity}: extracted {text_suffix} structure changed")
+        extraction = ("stdlib HTMLParser p/li/div blocks; manually reviewed character spans from "
+                      "pinned paragraph cache; entities decoded, whitespace joined, no wording corrections. "
+                      f"HTML SHA256 {original_hash}; paragraphs SHA256 {pinned_hash}." if is_html else
+                      "pypdf 7.2.0 page text; manually reviewed character spans from "
+                      "pinned page cache; whitespace joined, no wording corrections. "
+                      f"PDF SHA256 {original_hash}; pages SHA256 {pinned_hash}.")
         blocks: list[Block] = []
         if len({item.id for item in reviewed.selections}) != len(reviewed.selections):
             raise ValueError(f"{identity}: duplicate selection IDs")
         for selection in reviewed.selections:
             pieces: list[str] = []
-            positions = [(part.page, part.start) for part in selection.parts]
+            if any((part.paragraph is None) == is_html for part in selection.parts):
+                raise ValueError(f"{identity}: locator must match source format")
+            positions = [(part.unit, part.start) for part in selection.parts]
             if positions != sorted(positions):
                 raise ValueError(f"{identity}: selection parts must follow document order")
             for left, right in zip(selection.parts, selection.parts[1:]):
-                if left.page == right.page and right.start < left.end:
+                if left.unit == right.unit and right.start < left.end:
                     raise ValueError(f"{identity}: selection parts overlap")
             for part in selection.parts:
-                if part.page > len(pages) or not 0 <= part.start < part.end <= len(pages[part.page - 1]):
+                if part.unit > len(pages) or not 0 <= part.start < part.end <= len(pages[part.unit - 1]):
                     raise ValueError(f"{identity}: selection outside extracted page")
-                pieces.append(pages[part.page - 1][part.start:part.end])
-            first, last = selection.parts[0].page, selection.parts[-1].page
+                pieces.append(pages[part.unit - 1][part.start:part.end])
+            first, last = selection.parts[0].unit, selection.parts[-1].unit
             locator = f"PDF p. {first}" if first == last else f"PDF pp. {first}–{last}"
+            if is_html:
+                locator = f"HTML paragraph {first}" if first == last else f"HTML paragraphs {first}–{last}"
             blocks.append(Block(text=" ".join(" ".join(pieces).split()), locator=locator,
                                 speaker=selection.speaker, context=selection.context))
         raw = (json.dumps([block.model_dump() for block in blocks], ensure_ascii=False, indent=2) + "\n").encode()
@@ -95,9 +125,7 @@ def stage(ledger_path: Path, plan_path: Path, cache: Path, output: Path,
                         speaker=reviewed.speaker, type=row["source_type"], event_date=row["event_date"],
                         publication_date=row["publication_date"], access_date=plan.access_date,
                         locators="; ".join(dict.fromkeys(block.locator for block in blocks)),
-                        extraction_method="pypdf 7.2.0 page text; manually reviewed character spans from "
-                                          "pinned page cache; whitespace joined, no wording corrections. "
-                                          f"PDF SHA256 {row['pdf_sha256']}; pages SHA256 {reviewed.pages_sha256}.",
+                        extraction_method=extraction,
                         content_hash=digest(raw), review_status="reviewed" if cleared else
                         "selected-passages-reviewed; clearance-pending", permitted_use=use,
                         file=f"{identity}.json")
@@ -123,7 +151,7 @@ def stage(ledger_path: Path, plan_path: Path, cache: Path, output: Path,
         output.mkdir(parents=True, exist_ok=True)
         (output / filename).write_bytes(raw)
     save_json(manifest_path, {"sources": [source.model_dump() for source in existing + sources]})
-    return {"scope": "Manually selected passages, not complete PDF transcripts or an independent historical fact audit",
+    return {"scope": "Manually selected passages, not complete source transcripts or an independent historical fact audit",
             "sources_staged": len(sources), "blocks_staged": sum(row["blocks"] for row in summaries),
             "passages_staged": sum(row["passages"] for row in summaries),
             "sources_approved_for_serving": sum(source.review_status == "reviewed" for source in sources),

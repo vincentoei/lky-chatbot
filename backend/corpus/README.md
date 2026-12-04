@@ -1,5 +1,9 @@
 # Historical evidence and source review
 
+Current local artifact: **272 sources / 302 passages**, including **267 NAS historical sources / 287 passages** and the unchanged five FRUS records / 15 passages. The next batches added 107 PDF excerpts and 139 HTML paragraphs after comparison with the first NAS snapshot. Source types remain explicit: an archive précis, film script, comments and written message are not relabelled as certified verbatim interviews or memoirs. [Current acceptance evidence](../../docs/evidence/issue-4-nas/batch-003.md) records the acquisition inventory, source review, resource/retrieval comparison, answer checks and remaining limits. The owner confirmed that NAS permission covers additional sources; the basis is recorded in expansion-permission.json.
+
+## First NAS batch (historical snapshot)
+
 Issue #4 now serves a local artifact of **26 sources / 56 passages**: **21 English NAS speeches/interviews / 41 selected passages, event dates 1959–2011**, plus the existing **5 FRUS diplomatic memoranda / 15 passages**. The speech/interview target of 15–25 is met for the first batch on the owner-reported NAS permission basis. Memoirs: **0**. Authored articles: **0**. [Phase-one evidence](../../docs/evidence/issue-4-nas/phase-one.md) records the source review, permission attestation, actual tests and remaining limitations. The NAS selections are not the complete PDF transcripts, and the artifact has not been deployed in this continuation.
 
 The five FRUS records use the pinned official FRUS repository's worldwide CC0 dedication, copied in `FRUS-LICENSE.md`. This review covers the selected U.S. government records, not arbitrary third-party enclosures or an open license on Lee's writings generally. Only the reviewed selections below are acquired. No excluded text or embeddings are committed.
@@ -53,12 +57,16 @@ uv sync --project backend --frozen
 uv run --no-env-file --directory backend python acquire_frus.py --expanded
 uv run --no-env-file --directory backend python stage_nas.py --output corpus --merge \
   --permission ../docs/evidence/issue-4-nas/permission-status.json
+uv run --no-env-file --directory backend python stage_nas.py --output corpus --merge \
+  --ledger ../docs/evidence/issue-4-nas/batch-002-ledger.json \
+  --plan ../docs/evidence/issue-4-nas/batch-002-plan.json \
+  --permission ../docs/evidence/issue-4-nas/batch-002-permission.json
 uv run --directory backend --env-file ../.env python prepare.py
 # Prove an unchanged rebuild needs no provider credential:
 uv run --no-env-file --directory backend python prepare.py
 ```
 
-The NAS staging command requires the hash-pinned private PDF/page-text cache; see phase-one.md for cache reproduction. A fresh clone can build directly from the committed reviewed source files with `prepare.py` without reacquiring PDFs. FRUS acquisition replaces its manifest, so run NAS staging with `--merge` after FRUS acquisition to recover all 26 sources.
+The NAS staging command requires the hash-pinned private PDF/page-text cache; see phase-one.md for cache reproduction. A fresh clone can build directly from the committed reviewed source files with `prepare.py` without reacquiring PDFs. FRUS acquisition replaces its manifest, so run NAS staging with `--merge` after FRUS acquisition, then run the batch-002 merge and the batch-003 HTML merge below to recover all 272 sources.
 
 The acquisition command downloads pinned official XML into ignored `backend/.cache`, checks each volume hash, and extracts only the selections above. Omit `--expanded` to reproduce the historical one-document seed. `acquire_topics.py` fixes the reviewed direct-paragraph ranges and paragraph counts; the positions count only direct TEI `p` children, including document headers before selection, not page wrapping or editorial footnotes. Notes are removed with inline tails retained. `manifest.json` records each source's provenance/use fields and exact input content hash. A changed XML hash or paragraph count requires renewed review.
 
@@ -70,7 +78,7 @@ The committed `backend/data/index.json` contains only permitted evidence, metada
 
 ## Earlier FRUS-only passage review and index
 
-This section describes the pre-NAS artifact. The current artifact has 56 passages / 1,996,557 bytes, SHA256 `fdb75a98bb89edd06efacd5e76646699d6e5872d49a2818e2a7cca1223ec7121`. The 15 FRUS passage identities and vectors are unchanged. NAS adds 41 passages (63–604 approximate tokens), all with locators and historical/attribution context. Short complete statements are retained without padding. Both same-page passages and page-crossing selections were manually inspected. See passage-review.json for every NAS boundary and selected-text hash.
+This section describes the pre-NAS artifact. At the first NAS snapshot, the artifact had 56 passages / 1,996,557 bytes, SHA256 `fdb75a98bb89edd06efacd5e76646699d6e5872d49a2818e2a7cca1223ec7121`. The 15 FRUS passage identities and vectors are unchanged. NAS adds 41 passages (63–604 approximate tokens), all with locators and historical/attribution context. Short complete statements are retained without padding. Both same-page passages and page-crossing selections were manually inspected. See passage-review.json for every NAS boundary and selected-text hash.
 
 The expanded artifact has 15 passages, **172–503 approximate tokens**, **541,165 bytes**, SHA256 `7a6c909f0fbda5eb606c9f6cea034f70a296677d93f0a923339756badf79f47f`. The two original passage texts and identities remain unchanged; 13 were added. All 15 vectors were rebuilt with source context after the initial development failures. An unchanged rebuild reused all 15 embeddings with no provider key.
 
@@ -81,3 +89,18 @@ The local adversarial development check appends an explicitly synthetic injectio
 ## Coverage limits
 
 The first NAS batch meets the initial speech/interview count and adds coverage across six topics. Memoir/article inclusion and expansion toward 1,000+ remain incomplete. Only selected passages from each PDF are included, and family coverage is narrow. Hybrid retrieval, follow-up resolution and the full evaluation remain separate tickets. Diplomatic reporting has a recorder's perspective and can contain contested characterizations. Citations establish provenance and identity, not automatic semantic support. Scores are similarities, not calibrated confidence. Prompt instructions and the small development check do not guarantee resistance to every injection or unsupported attribution.
+
+## Reproduce the reviewed HTML batch
+
+The owner supplied the complete 170-source browser export. Import it into the private cache, then reproduce the 139 reviewed selections; the other 31 remain unadmitted. Original HTML bytes and parsed paragraph hashes are pinned in the ledger/plan. Paragraph numbering refers to nonempty p/li/div blocks from the recorded parser, not visual browser lines.
+
+```bash
+uv run --no-env-file --directory backend python import_nas_html.py \
+  --input ../nas-html-sources.json --report .cache/nas/browser-html-import.json
+uv run --no-env-file --directory backend python stage_nas.py --output corpus --merge \
+  --ledger ../docs/evidence/issue-4-nas/batch-003-ledger.json \
+  --plan ../docs/evidence/issue-4-nas/batch-003-plan.json \
+  --permission ../docs/evidence/issue-4-nas/batch-003-permission.json
+```
+
+The raw export and full HTML/text caches remain ignored. A fresh clone can use the committed reviewed excerpts directly without these private files. Source type and event date describe the archived occasion; embedded quotations may have a different speaker or original date, explicitly retained in each passage context.

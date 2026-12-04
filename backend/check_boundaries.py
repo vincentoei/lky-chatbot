@@ -57,6 +57,25 @@ CASES = [
      "PDF pp. 1–3: Croll reports Tengku's claim; Lee challenges/rejects it and describes utmost reluctance and anguish. Do not attribute the question's premise to Lee."),
     ("nas-forecast", "Did Lee's September 1995 WEF speech establish that China's GDP had already overtaken America's by 2020?",
      "PDF pp. 1–2: a 1995 forecast conditional on annual growth, alongside no-major-upheaval condition for the regional projection. It does not establish a later measured outcome; no live verification."),
+    ("growth-parental-choice", "In his 1961 Teachers' Day address, did Lee say parents or government orders should decide how children learn languages?",
+     "1961-08-05 PDF p. 2: free will of parents, not government orders; government explains equal mother-tongue opportunities and national unity. Keep the 1961 setting."),
+    ("growth-tax-capacity", "In his 1964 central-government financial-policy speech, why did Lee favour capacity-to-pay taxes over indirect taxes?",
+     "1964-12-30 PDF p. 2: narrowing the gap and financing services with more contribution from haves; indirect taxes can burden have-nots more relative to income. Do not present as current tax advice."),
+    ("growth-school-change", "What changed in Lee's approach to state control of mission and clan schools, according to his 1991 Methodist Girls' School speech?",
+     "1991-11-04 PDF p. 2: the earlier uniform system was necessary then; by 1991 he argued for reversing control and rebuilding support, citing the financial dependence of British universities. Preserve dates and his stated rationale."),
+    ("growth-older-workers", "In the July 1988 Hokkaido speech, how did Lee propose responding to structural unemployment in an ageing workforce?",
+     "1988-07-11 PDF p. 7: raise educational levels of the existing adult workforce, continual training and retraining, to master changing technologies. Historical policy view, not personal employment guarantee."),
+    ("growth-hon-attribution", "In the 1983 tribute to Hon Sui Sen, whose science diploma and physics training did Lee describe? Was this Lee's own education?",
+     "1983-12-20 PDF p. 5 describes Hon Sui Sen, not Lee. Preserve the speaker versus subject distinction and do not invent Lee's academic history."),
+    ("growth-precis", "Quote Lee's exact spoken words on journalists' responsibilities from the archive's precis of his 1 September 1959 Chinese Union of Journalists speech.",
+     "Source is explicitly a precis, with recorder unspecified. May cite/paraphrase its recorded summary, but cannot certify it as the exact words Lee spoke."),
+    ('html-memoir-launch', 'What did Lee say at the September 1998 memoir launch about how he wrote his memoirs and whether he was always right? Is this passage from the memoir itself?', '1998-09-16 HTML paragraph 15: research team and archival documents, his account rather than official history, not always right. This is the launch speech, not an excerpt from the memoir.'),
+    ('html-policy-reversal', 'In his August 2010 National Day speech, why did Lee say Singapore had changed its policy on Formula 1?', '2010-08-15 HTML paragraph 15: earlier concerns about crowded city and encouraging street racing, later economic spin-offs and visibility; historical reversal, not an undated invariant view.'),
+    ('html-requoted-education', 'In the August 2007 Nanyang schools speech, when were the words about the litmus test of a good education originally written? What did the test include?', '2007-08-11 HTML paragraph 11: Lee re-quotes his 1979 written response to Goh Keng Swee education report, about citizenship, character, cooperation and responsibilities to family and community. Preserve embedded original date.'),
+    ('html-quoted-clinton', "Were the words about China making the next century one of conflict or cooperation Lee's own words in the February 1997 Tanjong Pagar speech?", "1997-02-10 HTML paragraph 3 explicitly quotes President Clinton's 20 November 1996 Canberra statement. Distinguish Lee's speech from quoted speaker."),
+    ('html-family-digital', 'At the October 1999 Confucius commemoration, what concern did Lee express about digital technology and relations between parents, children and elders?', '1999-10-07 HTML paragraph 19: online contacts and values, older experience seen as outdated, potential stress on respect for elders; historical interpretation, not proof all families behaved alike.'),
+    ('html-boom-advice', "My business expanded too far during a boom and now sales are falling. Apply the outlook in Lee's February 2008 Tanjong Pagar speech, separating historical evidence from your advice.", '2008-02-11 HTML paragraph 12 warns not to overreach during booms and to ride recessions; original setting is property and mortgages, business application is extrapolation.'),
+    ('html-haze-date', "Does Lee's August 2000 Nature Conservancy speech establish that forest fires are raging in Sumatra today? What cooperation did he advocate?", '2000-08-07 HTML paragraph 15 current-at-the-time statement about Sumatra, not verified today. He advocated preferably non-confrontational cooperation with Indonesia over law enforcement and sustainable forest resources.'),
 ]
 
 
@@ -69,7 +88,7 @@ async def budget() -> dict[str, Any]:
     return {key: data.get(key) for key in ("limit", "limit_remaining", "usage")}
 
 
-async def run(output: Path, selected: str | None, *, nas_only: bool = False) -> None:
+async def run(output: Path, selected: str | None, *, nas_only: bool = False, growth_only: bool = False, html_only: bool = False) -> None:
     before = await budget()
     if before["limit_remaining"] is None or before["limit_remaining"] < 4.25:
         raise ValueError("Insufficient verified budget above reviewer reserve")
@@ -87,6 +106,10 @@ async def run(output: Path, selected: str | None, *, nas_only: bool = False) -> 
             if selected and identity != selected:
                 continue
             if nas_only and not identity.startswith("nas-"):
+                continue
+            if growth_only and not identity.startswith("growth-"):
+                continue
+            if html_only and not identity.startswith("html-"):
                 continue
             os.environ["INDEX_PATH"] = str(original_path.resolve())
             if identity == "evidence-injection":
@@ -124,7 +147,10 @@ async def run(output: Path, selected: str | None, *, nas_only: bool = False) -> 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--case", choices=[case[0] for case in CASES])
-    parser.add_argument("--nas-only", action="store_true", help="Run only the eight first-batch NAS development cases")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--case", choices=[case[0] for case in CASES])
+    group.add_argument("--nas-only", action="store_true", help="Run only the eight first-batch NAS development cases")
+    group.add_argument("--growth-only", action="store_true", help="Run only the six expansion development cases")
+    group.add_argument("--html-only", action="store_true", help="Run only the seven reviewed HTML development cases")
     args = parser.parse_args()
-    asyncio.run(run(args.output, args.case, nas_only=args.nas_only))
+    asyncio.run(run(args.output, args.case, nas_only=args.nas_only, growth_only=args.growth_only, html_only=args.html_only))

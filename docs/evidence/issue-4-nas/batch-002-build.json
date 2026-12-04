@@ -1,0 +1,27 @@
+{
+  "kind": "batch002candidate index build; adoption pending comparison",
+  "budget_before": {
+    "limit": 10,
+    "limit_remaining": 8.59275203,
+    "usage": 1.40724797
+  },
+  "embedding_price_url": "https://openrouter.ai/openai/text-embedding-3-small",
+  "build": {
+    "passages": 163,
+    "embedded": 107,
+    "reused": 56,
+    "bytes": 5759299,
+    "sha256": "80d0fa40456fb9cdf87c7ae99f0532c47c3edf4a71b80203d9559327dfa860ac",
+    "embedding": {
+      "model": "openai/text-embedding-3-small",
+      "dimensions": 1536
+    }
+  },
+  "budget_after": {
+    "limit": 10,
+    "limit_remaining": 8.59275203,
+    "usage": 1.40724797
+  },
+  "observed_usage_difference_usd": 0.0,
+  "billing_note": "Observed key readings can lag; not an exact final charge."
+}
