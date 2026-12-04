@@ -13,6 +13,7 @@ from pathlib import Path
 import re
 from typing import Any
 from urllib.parse import urlsplit
+from uuid import UUID
 
 RECORD = re.compile(r"^\[(.+)\]\((https://www\.nas\.gov\.sg/archivesonline/speeches/record-details/[^\s)]+)\)", re.M)
 LINK = re.compile(r"\[[^\n]*?\]\((https://www\.nas\.gov\.sg/archivesonline/data/pdfdoc/[^\s)]+)\)")
@@ -38,22 +39,44 @@ def normalize_record(metadata: dict[str, Any], url: str, position: int) -> dict[
     if not title:
         flags.append("missing-title")
     record_url = str(metadata.get("record_url") or "")
+    supplied_id = str(metadata.get("record_id") or "").strip()
+    validated_id = ""
+    if supplied_id:
+        try:
+            validated_id = str(UUID(supplied_id))
+        except ValueError:
+            flags.append("invalid-supplied-record-id")
     parts = urlsplit(record_url)
-    if parts.scheme == "https" and parts.netloc == "www.nas.gov.sg" and parts.path.startswith("/archivesonline/speeches/record-details/"):
+    prefix = "/archivesonline/speeches/record-details/"
+    valid_url = (parts.scheme == "https" and parts.netloc == "www.nas.gov.sg"
+                 and parts.path.startswith(prefix) and bool(parts.path[len(prefix):].strip("/")))
+    if valid_url:
         identity = parts.path.rstrip("/").split("/")[-1]
+        identity_basis = "record-url"
+        if validated_id and identity.lower() != validated_id:
+            flags.append("record-id-conflict")
     else:
-        # An internal placeholder preserves the row, not an invented NAS ID/link.
-        identity = "unresolved-" + hashlib.sha256(f"{url}|{position}".encode()).hexdigest()[:20]
         flags.append("missing-or-invalid-record-url")
+        if validated_id:
+            identity, identity_basis = validated_id, "supplied-checkbox-id"
+        else:
+            # A placeholder preserves unknown metadata, never a fabricated NAS
+            # identity/link. Include raw metadata so changed rows cannot collide
+            # merely because they occupy the same page position in two exports.
+            seed = json.dumps([url, position, metadata], ensure_ascii=False, sort_keys=True)
+            identity = "unresolved-" + hashlib.sha256(seed.encode()).hexdigest()[:20]
+            identity_basis = "unresolved-placeholder"
     speaker = str(metadata.get("speaker") or "").strip()
     pdfs = list(metadata.get("pdf_urls") or [])
     html = list(metadata.get("html_urls") or [])
-    return {"record_id": identity, "title": title, "speaker": speaker,
+    return {"record_id": identity, "supplied_record_id": supplied_id, "record_id_basis": identity_basis,
+            "title": title, "speaker": speaker,
             "event_date": event_date, "event_date_raw": raw_date,
             "publication_date": "", "agency": str(metadata.get("agency") or "").strip(),
             "record_url": record_url, "pdf_urls": pdfs, "html_urls": html,
             "document_number_hint": "",
-            "eligible_for_review": speaker == "Lee, Kuan Yew" and bool(title and record_url and (pdfs or html)),
+            "eligible_for_review": speaker == "Lee, Kuan Yew" and valid_url and bool(title and (pdfs or html))
+                                   and "record-id-conflict" not in flags,
             "selection_reason": "Speaker field matches; content/language/use still require review"
                                 if speaker == "Lee, Kuan Yew" else "No exact Lee speaker attribution in result metadata",
             "review_status": "metadata-only", "permission_status": "unresolved",
@@ -126,7 +149,8 @@ def main(argv: list[str] | None = None) -> dict[str, Any]:
     rows = list(records.values())
     for row in rows:
         row["eligible_for_review"] = (row["speaker"] == "Lee, Kuan Yew" and bool(row["title"])
-                                      and not row["record_id"].startswith("unresolved-")
+                                      and "missing-or-invalid-record-url" not in row["metadata_flags"]
+                                      and "record-id-conflict" not in row["metadata_flags"]
                                       and bool(row["pdf_urls"] or row["html_urls"]))
         links = row["pdf_urls"] + row["html_urls"]
         hints = {hint[1] for link in links if (hint := re.search(r"/pdfdoc/(\d{8,14})(?:/|\.htm)", link))}

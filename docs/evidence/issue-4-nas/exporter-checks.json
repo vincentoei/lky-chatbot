@@ -28,5 +28,11 @@
   "reproduce": "PLAYWRIGHT_BROWSERS_PATH=/tmp/lky-playwright node scripts/check_nas_exporter.cjs",
   "network": "All regression requests intercepted locally; no live resume from page 58 claimed",
   "script_sha256": "ac22593dcf07ed03f375993e7f8e6d97dc7ebde72033c0833e441fad516da122",
-  "harness_sha256": "dab12a183586d9d0c1bf623ecd9c00cf0b87cfa815a77a51f97fe6d1ced7d7a5"
+  "harness_sha256": "dab12a183586d9d0c1bf623ecd9c00cf0b87cfa815a77a51f97fe6d1ced7d7a5",
+  "importer_review_regression": {
+    "case": "Validated checkbox UUIDs survive missing links across pages and remain distinct at the same page position",
+    "red_before_fix": true,
+    "passed_after_fix": true,
+    "command": "uv run --no-env-file --directory backend python -m pytest tests/test_catalogue_nas.py -q"
+  }
 }

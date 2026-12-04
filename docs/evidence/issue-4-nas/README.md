@@ -25,7 +25,7 @@ The user export SHA256 is `387dba03dd5ad215d3d23d6439eb36439a1c2ba3d52116b9c5427
 
 The saved run says **`Incomplete record metadata. Stopping.`** This was the exporter's strict check for a title element and a date formatted exactly as `dd/mm/yyyy`, when attempting page 58. It was not a 1,140-record limit or a reported rate limit. The failed page was not saved, so the exact offending field/record cannot be identified from this file.
 
-A minimal offline fixture reproduced the same message when the next page had a missing date. Other plausible triggers were a missing title element or an incomplete/different result item. No live inspection of the failed page is claimed. Export schema **v2** retains structured fields including raw covering dates and missing titles/links. The importer leaves absent dates unknown, converts recognized month/year dates without inventing a day, flags unparsed ranges, and gives missing identities explicitly unresolved internal placeholders rather than fabricated NAS links. Incomplete metadata never becomes approved evidence.
+A minimal offline fixture reproduced the same message when the next page had a missing date. Other plausible triggers were a missing title element or an incomplete/different result item. No live inspection of the failed page is claimed. Export schema **v2** retains structured fields including raw covering dates and missing titles/links. The importer leaves absent dates unknown, converts recognized month/year dates without inventing a day, and flags unparsed ranges. Available checkbox UUIDs are validated and retained even when a record link is missing; genuinely unidentified rows receive explicitly unresolved internal placeholders. Missing links remain flagged and no NAS link is fabricated. Incomplete metadata never becomes approved evidence.
 
 HTTP errors, human-verification pages, shifted result ranges and count mismatches still stop collection and save available pages. The new start-page prompt supports resuming at **58**. The visible page is also retained as useful overlap. `catalogue_run.completed` means the **requested range** was fetched, not that the whole archive or every field is verified. The importer keeps completeness partial pending independent reconciliation.
 
@@ -92,4 +92,17 @@ PLAYWRIGHT_BROWSERS_PATH=/tmp/lky-playwright node scripts/check_nas_exporter.cjs
 
 The [NAS permission request](permission-request.txt) is ready for editing/submission through [NAS eRequest](https://www.nas.gov.sg/erequest/) or the channel NAS specifies. It asks NAS to identify other relevant rights holders, particularly for interviews. No request has been sent and no approval is assumed.
 
-Verification: **33 backend tests passed**, strict Python typechecking passed for **9 files**, and all **6 offline browser exporter cases passed**. The exact 57-page user input re-imported successfully, all 23 private PDF hashes matched the ledger, the proposed CSV contained 21 recommendations, and the original root export and serving-index SHA256 were unchanged. No paid model calls were made.
+Verification: **34 backend tests passed**, strict Python typechecking passed for **9 files**, and all **6 offline browser exporter cases passed**. The exact 57-page user input re-imported successfully, all 23 private PDF hashes matched the ledger, the proposed CSV contained 21 recommendations, and the original root export and serving-index SHA256 were unchanged. A constructed v2 overlap also reconciled with the full legacy input to the same 1,140 records. No paid model calls were made.
+
+
+## Standards
+
+Independent review found **0 documented-standard violations and 0 material smell findings**. The catalogue remains offline metadata, distinct from the permitted serving corpus under ADR 0001. Intentional local files and the original root export were excluded from commits.
+
+## Spec
+
+Review confirmed the counts, source/ledger links and dates, topic/page/byte totals, unchanged root/export hashes, and unsent permission draft. One new P2 was found: the importer ignored a captured checkbox UUID when a title/link was missing. The fix validates and retains that ID, preserves its provenance and missing-link flag, and keeps review eligibility conservative. A CLI-level regression failed before the fix and passed after it; independent review rechecked the correction.
+
+Remaining disclosed requirements: **849 keyword matches uncollected and live resume unverified**; **21 proposed sources await clearance, with memoir/article categories absent**. These remain incomplete rather than being counted as accepted evidence. No further focused correctness issue or scope creep was found.
+
+Final review: **Standards 0 findings; Spec 2 remaining completeness/clearance gaps**. Neither gap is resolved by privately inspecting or listing candidate PDFs.

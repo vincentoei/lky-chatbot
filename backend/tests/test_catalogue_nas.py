@@ -123,3 +123,28 @@ def test_matching_titles_speakers_and_dates_flag_duplicate_candidates_without_dr
     assert rows[0]["duplicate_candidate_ids"] == ["synthetic-2"]
     assert rows[0]["duplicate_reasons"] == {"synthetic-2": ["same-title-speaker-date"]}
     assert rows[1]["duplicate_candidate_ids"] == ["synthetic-1"]
+
+
+def test_sparse_records_keep_supplied_ids_across_pages_without_inventing_links(tmp_path):
+    from catalogue_nas import main
+
+    first = "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"
+    second = "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb"
+    pages = []
+    for page_number, identity in [(1, first), (2, first), (1, second)]:
+        pages.append({"url": f"https://www.nas.gov.sg/archivesonline/speeches/search-result?page-num={page_number}",
+                      "range": {"start": page_number, "end": page_number, "total": 3},
+                      "records": [{"record_id": identity, "title": "", "speaker": "Lee, Kuan Yew",
+                                   "covering_date": "01/01/1967", "agency": "Synthetic agency",
+                                   "record_url": "", "pdf_urls": [], "html_urls": []}]})
+    source = tmp_path / "sparse.json"
+    source.write_text(json.dumps({"ok": True, "schema_version": 2, "items": pages}))
+    output = tmp_path / "out"
+    report = main(["--input", str(source), "--output", str(output)])
+    rows = json.loads((output / "catalogue.json").read_text())
+    assert [row["record_id"] for row in rows] == [first, second]
+    assert len(rows[0]["source_pages"]) == 2
+    assert all(row["record_url"] == "" and not row["eligible_for_review"] for row in rows)
+    assert all("missing-or-invalid-record-url" in row["metadata_flags"] for row in rows)
+    assert all(row["record_id_basis"] == "supplied-checkbox-id" for row in rows)
+    assert report["repeated_record_appearances"] == 1
