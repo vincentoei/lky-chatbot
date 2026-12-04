@@ -1,0 +1,14 @@
+challenge3.md
+.env
+.env.*
+**/.env
+**/.env.*
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.mypy_cache
+**/test-results
+**/playwright-report
+GLOSSARY.md
+docs/adr
+docs/build-plan.md

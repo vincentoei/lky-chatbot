@@ -1,0 +1,42 @@
+{
+  "observed_at": "2026-12-03T17:48:19.855989+00:00",
+  "key_metadata": {
+    "limit": 2.5,
+    "limit_reset": null,
+    "usage": 0.0010892,
+    "limit_remaining": 2.4989108
+  },
+  "production_api": {
+    "deployment": "dpl_E7z6ssxGHdueW2MWagP8Z3P8bZ4V",
+    "health": {
+      "status": "ok",
+      "mode": "prompt-only",
+      "generator": "openai/gpt-4.1-mini",
+      "environment": "production"
+    },
+    "fluid": true
+  },
+  "production_frontend": {
+    "deployment": "dpl_3iS6vpW66QD2A78LorDY4643MkX7",
+    "api_origin": "https://lky-chatbot-api.vercel.app",
+    "browser_checks": {
+      "passed": 3,
+      "fixture_only_skips": 2
+    }
+  },
+  "temporary_access": {
+    "dedicated_credential_revoked": true,
+    "frontend_variable_removed": true,
+    "preview_branch_variables_removed": true,
+    "local_variable_removed": true
+  },
+  "ci": {
+    "successful_run": 47164412095,
+    "head_sha": "eb0ed5fb16ed83f0283d26ddcd687c4df0dd6d0b",
+    "artifacts": [
+      "browser-desktop",
+      "browser-mobile"
+    ]
+  },
+  "controlled_model_requests_this_check": 3
+}

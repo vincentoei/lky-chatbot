@@ -1,0 +1,151 @@
+{
+  "deployment_id": "dpl_6uehjbznVsp4wE9eqdykjuJ2w6wZ",
+  "started_at": "2026-12-03T16:39:45.423656+00:00",
+  "frontend_request_id": "sin1::iad1::tpv2v-1796315985650-7ee58e06e399",
+  "events": [
+    {
+      "type": "delta",
+      "seconds": 1.604
+    },
+    {
+      "type": "delta",
+      "seconds": 1.604
+    },
+    {
+      "type": "delta",
+      "seconds": 1.648
+    },
+    {
+      "type": "delta",
+      "seconds": 1.653
+    },
+    {
+      "type": "delta",
+      "seconds": 1.653
+    },
+    {
+      "type": "delta",
+      "seconds": 1.653
+    },
+    {
+      "type": "delta",
+      "seconds": 1.653
+    },
+    {
+      "type": "delta",
+      "seconds": 1.668
+    },
+    {
+      "type": "delta",
+      "seconds": 1.678
+    },
+    {
+      "type": "delta",
+      "seconds": 1.678
+    },
+    {
+      "type": "delta",
+      "seconds": 1.678
+    },
+    {
+      "type": "delta",
+      "seconds": 1.702
+    },
+    {
+      "type": "delta",
+      "seconds": 1.712
+    },
+    {
+      "type": "delta",
+      "seconds": 1.712
+    },
+    {
+      "type": "delta",
+      "seconds": 1.712
+    },
+    {
+      "type": "delta",
+      "seconds": 1.747
+    },
+    {
+      "type": "delta",
+      "seconds": 1.756
+    },
+    {
+      "type": "delta",
+      "seconds": 1.757
+    },
+    {
+      "type": "delta",
+      "seconds": 1.757
+    },
+    {
+      "type": "delta",
+      "seconds": 1.826
+    },
+    {
+      "type": "delta",
+      "seconds": 1.826
+    },
+    {
+      "type": "delta",
+      "seconds": 1.826
+    },
+    {
+      "type": "delta",
+      "seconds": 1.826
+    },
+    {
+      "type": "delta",
+      "seconds": 1.826
+    },
+    {
+      "type": "delta",
+      "seconds": 1.831
+    },
+    {
+      "type": "delta",
+      "seconds": 1.831
+    },
+    {
+      "type": "delta",
+      "seconds": 1.831
+    },
+    {
+      "type": "delta",
+      "seconds": 1.841
+    },
+    {
+      "type": "delta",
+      "seconds": 1.852
+    },
+    {
+      "type": "delta",
+      "seconds": 1.852
+    },
+    {
+      "type": "delta",
+      "seconds": 1.852
+    },
+    {
+      "type": "done",
+      "seconds": 1.987
+    }
+  ],
+  "invocations": [
+    {
+      "timestamp": "2026-12-03T16:39:45.871Z",
+      "requestId": "lz7lk-1796315985871-6b5f57611f78",
+      "deploymentId": "dpl_6uehjbznVsp4wE9eqdykjuJ2w6wZ",
+      "requestPath": "/chat",
+      "httpStatus": 200,
+      "pathType": "streaming_func",
+      "runtime": "python3.12",
+      "functionStartType": "hot",
+      "coldStartDurationMs": -1,
+      "functionDurationMs": 1152,
+      "peakMemoryMb": 201
+    }
+  ],
+  "verified_cold": false
+}

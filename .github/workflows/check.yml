@@ -1,0 +1,57 @@
+name: Check streamed baseline
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      SMOKE_BROWSER_CHANNEL: chrome
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --project backend --frozen
+      - run: uv run --directory backend python -m pytest
+      - run: uv run --directory backend mypy app.py ../scripts/check_cold_chat.py
+      - run: npm ci --prefix frontend
+      - run: npm --prefix frontend run typecheck
+      - run: npm --prefix frontend run build
+      - name: Verify runner browser
+        run: google-chrome --version
+      - name: Browser smoke (desktop)
+        id: desktop
+        run: npm --prefix frontend run smoke
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.desktop.outcome != 'skipped'
+        with:
+          name: browser-desktop
+          path: frontend/test-results/
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Browser smoke (mobile)
+        id: mobile
+        run: npm --prefix frontend run smoke
+        env:
+          SMOKE_MOBILE: '1'
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.mobile.outcome != 'skipped'
+        with:
+          name: browser-mobile
+          path: frontend/test-results/
+          if-no-files-found: ignore
+          retention-days: 7

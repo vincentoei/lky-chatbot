@@ -1,1 +1,14 @@
 /challenge3.md
+**/.env
+**/.env.*
+!**/.env.example
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/node_modules/
+**/.next/
+**/.vercel/
+**/*.tsbuildinfo
+/frontend/playwright-report/
+/frontend/test-results/

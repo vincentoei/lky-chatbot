@@ -1,0 +1,152 @@
+[
+  {
+    "project": "lky-chatbot-api",
+    "invocations": [
+      {
+        "timestamp": "2026-12-03T16:22:54.972Z",
+        "deploymentId": "dpl_ETJ8U7tvQwVe8A9ZqieTfvCrVRc4",
+        "requestPath": "/chat",
+        "requestMethod": "POST",
+        "httpStatus": 200,
+        "pathType": "streaming_func",
+        "runtime": "python3.12",
+        "functionRegion": "iad1",
+        "functionStartType": "hot",
+        "functionDurationMs": 1220,
+        "peakMemoryMb": 202,
+        "coldStartDurationMs": -1
+      },
+      {
+        "timestamp": "2026-12-03T16:22:49.293Z",
+        "deploymentId": "dpl_ETJ8U7tvQwVe8A9ZqieTfvCrVRc4",
+        "requestPath": "/chat",
+        "requestMethod": "POST",
+        "httpStatus": 200,
+        "pathType": "streaming_func",
+        "runtime": "python3.12",
+        "functionRegion": "iad1",
+        "functionStartType": "hot",
+        "functionDurationMs": 1303,
+        "peakMemoryMb": 200,
+        "coldStartDurationMs": -1
+      },
+      {
+        "timestamp": "2026-12-03T16:21:49.379Z",
+        "deploymentId": "dpl_ETJ8U7tvQwVe8A9ZqieTfvCrVRc4",
+        "requestPath": "/",
+        "requestMethod": "GET",
+        "httpStatus": 404,
+        "pathType": "streaming_func",
+        "runtime": "python3.12",
+        "functionRegion": "iad1",
+        "functionStartType": "hot",
+        "functionDurationMs": 43,
+        "peakMemoryMb": 193,
+        "coldStartDurationMs": -1
+      },
+      {
+        "timestamp": "2026-12-03T16:21:49.163Z",
+        "deploymentId": "dpl_ETJ8U7tvQwVe8A9ZqieTfvCrVRc4",
+        "requestPath": "/",
+        "requestMethod": "GET",
+        "httpStatus": 404,
+        "pathType": "streaming_func",
+        "runtime": "python3.12",
+        "functionRegion": "iad1",
+        "functionStartType": "cold",
+        "functionDurationMs": 733,
+        "peakMemoryMb": 193,
+        "coldStartDurationMs": 693
+      }
+    ]
+  },
+  {
+    "project": "lky-chatbot-web",
+    "invocations": [
+      {
+        "timestamp": "2026-12-03T16:23:00.110Z",
+        "deploymentId": "dpl_EEt1y3JfFgKi76jeRHwZfEzEjoE5",
+        "requestPath": "/api/chat",
+        "requestMethod": "POST",
+        "httpStatus": 415,
+        "pathType": "streaming_func",
+        "runtime": "nodejs22.x",
+        "functionRegion": "iad1",
+        "functionStartType": "hot",
+        "functionDurationMs": 10,
+        "peakMemoryMb": 196,
+        "coldStartDurationMs": -1
+      },
+      {
+        "timestamp": "2026-12-03T16:22:59.342Z",
+        "deploymentId": "dpl_EEt1y3JfFgKi76jeRHwZfEzEjoE5",
+        "requestPath": "/api/chat",
+        "requestMethod": "POST",
+        "httpStatus": 403,
+        "pathType": "streaming_func",
+        "runtime": "nodejs22.x",
+        "functionRegion": "iad1",
+        "functionStartType": "hot",
+        "functionDurationMs": 91,
+        "peakMemoryMb": 196,
+        "coldStartDurationMs": -1
+      },
+      {
+        "timestamp": "2026-12-03T16:22:54.741Z",
+        "deploymentId": "dpl_EEt1y3JfFgKi76jeRHwZfEzEjoE5",
+        "requestPath": "/api/chat",
+        "requestMethod": "POST",
+        "httpStatus": 200,
+        "pathType": "streaming_func",
+        "runtime": "nodejs22.x",
+        "functionRegion": "iad1",
+        "functionStartType": "hot",
+        "functionDurationMs": 1295,
+        "peakMemoryMb": 206,
+        "coldStartDurationMs": -1
+      },
+      {
+        "timestamp": "2026-12-03T16:22:53.283Z",
+        "deploymentId": "dpl_EEt1y3JfFgKi76jeRHwZfEzEjoE5",
+        "requestPath": "/api/chat",
+        "requestMethod": "POST",
+        "httpStatus": 415,
+        "pathType": "streaming_func",
+        "runtime": "nodejs22.x",
+        "functionRegion": "iad1",
+        "functionStartType": "hot",
+        "functionDurationMs": 11,
+        "peakMemoryMb": 212,
+        "coldStartDurationMs": -1
+      },
+      {
+        "timestamp": "2026-12-03T16:22:52.760Z",
+        "deploymentId": "dpl_EEt1y3JfFgKi76jeRHwZfEzEjoE5",
+        "requestPath": "/api/chat",
+        "requestMethod": "POST",
+        "httpStatus": 403,
+        "pathType": "streaming_func",
+        "runtime": "nodejs22.x",
+        "functionRegion": "iad1",
+        "functionStartType": "hot",
+        "functionDurationMs": 28,
+        "peakMemoryMb": 212,
+        "coldStartDurationMs": -1
+      },
+      {
+        "timestamp": "2026-12-03T16:22:48.920Z",
+        "deploymentId": "dpl_EEt1y3JfFgKi76jeRHwZfEzEjoE5",
+        "requestPath": "/api/chat",
+        "requestMethod": "POST",
+        "httpStatus": 200,
+        "pathType": "streaming_func",
+        "runtime": "nodejs22.x",
+        "functionRegion": "iad1",
+        "functionStartType": "prewarmed",
+        "functionDurationMs": 1641,
+        "peakMemoryMb": 209,
+        "coldStartDurationMs": -1
+      }
+    ]
+  }
+]

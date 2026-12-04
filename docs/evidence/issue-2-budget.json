@@ -1,0 +1,27 @@
+{
+  "observed_at": "2026-12-03T16:55:58.730486+00:00",
+  "dedicated_key": true,
+  "key_metadata": {
+    "limit": 2.5,
+    "limit_remaining": 2.4992888,
+    "limit_reset": null,
+    "usage": 0.0007112
+  },
+  "project_budget_usd": 10,
+  "reviewer_allocation_usd": 4,
+  "allocation_usd": {
+    "historical_shared_testing_allowance": 0.1,
+    "dedicated_development_cap": 2.5,
+    "embeddings_ceiling": 0.5,
+    "evaluation_ceiling": 2.9,
+    "reviewer_reserve": 4
+  },
+  "account_cash_ring_fenced": false,
+  "restored_fluid_compute": true,
+  "api_deployment": "dpl_FmRQgJLJ58gX2Tbmia55qiNw99Du",
+  "frontend_deployment": "dpl_CUNTZgGuZgUeXM72ktzLE7AiB9DP",
+  "followup_requests_initiated": {
+    "old_shared_key": 1,
+    "dedicated_key": 6
+  }
+}

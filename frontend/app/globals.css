@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; --ink: #172c28; --muted: #425b54; --action: #185b48; --line: #9aafa7; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: Arial, Helvetica, sans-serif; font-size: 1rem; }
+h1 { font-family: Georgia, "Times New Roman", serif; line-height: 1.15; text-wrap: balance; }
+p { color: var(--muted); }
+.notice { line-height: 1.8; max-width: 70ch; }
+button { background: var(--action); color: white; padding: .7rem 1.2rem; border-radius: .5rem; font-weight: 600; cursor: pointer; }
+button:hover:not(:disabled) { background: #104334; }
+button:disabled { background: #dfe7e3; color: #4b6058; cursor: not-allowed; }
+button.secondary { color: var(--ink); background: #eaf0ed; }
+textarea, .border, .border-t { border-color: var(--line); }
+textarea { color: var(--ink); caret-color: var(--action); background: #fbfdfc; }
+textarea::placeholder { color: #52675f; }
+:focus-visible { outline: 3px solid var(--action); outline-offset: 4px; }
+::selection { background: #c6e7d8; color: #102c22; }
+.error { color: #812822; background: #fff4f2; border-color: #b9736c; }
+.answer { max-width: 70ch; }

@@ -1,0 +1,236 @@
+{
+  "deployment_id": "dpl_CmLYVQVowimRhbtZ11SGhGeGBYjR",
+  "started_at": "2026-12-03T17:26:32.637286+00:00",
+  "frontend_request_id": "sin1::iad1::9v4jj-1796318792992-6ea74c8047b5",
+  "events": [
+    {
+      "type": "delta",
+      "seconds": 3.143,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 3.143,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 3.143,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 3.169,
+      "chunk": 1
+    },
+    {
+      "type": "delta",
+      "seconds": 3.177,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.177,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.177,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.212,
+      "chunk": 3
+    },
+    {
+      "type": "delta",
+      "seconds": 3.222,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.222,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.222,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.266,
+      "chunk": 5
+    },
+    {
+      "type": "delta",
+      "seconds": 3.276,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.276,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.276,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.299,
+      "chunk": 7
+    },
+    {
+      "type": "delta",
+      "seconds": 3.35,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 3.35,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 3.35,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 3.35,
+      "chunk": 9
+    },
+    {
+      "type": "delta",
+      "seconds": 3.35,
+      "chunk": 9
+    },
+    {
+      "type": "delta",
+      "seconds": 3.35,
+      "chunk": 9
+    },
+    {
+      "type": "delta",
+      "seconds": 3.35,
+      "chunk": 9
+    },
+    {
+      "type": "delta",
+      "seconds": 3.419,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 3.429,
+      "chunk": 11
+    },
+    {
+      "type": "delta",
+      "seconds": 3.429,
+      "chunk": 11
+    },
+    {
+      "type": "delta",
+      "seconds": 3.429,
+      "chunk": 11
+    },
+    {
+      "type": "delta",
+      "seconds": 3.513,
+      "chunk": 12
+    },
+    {
+      "type": "delta",
+      "seconds": 3.523,
+      "chunk": 13
+    },
+    {
+      "type": "done",
+      "seconds": 3.608,
+      "chunk": 14
+    }
+  ],
+  "api_request_id": "9b2mq-1796318794609-02ef46287523",
+  "chunks": [
+    {
+      "seconds": 3.143,
+      "bytes": 102
+    },
+    {
+      "seconds": 3.169,
+      "bytes": 40
+    },
+    {
+      "seconds": 3.177,
+      "bytes": 102
+    },
+    {
+      "seconds": 3.212,
+      "bytes": 37
+    },
+    {
+      "seconds": 3.222,
+      "bytes": 114
+    },
+    {
+      "seconds": 3.266,
+      "bytes": 41
+    },
+    {
+      "seconds": 3.276,
+      "bytes": 107
+    },
+    {
+      "seconds": 3.299,
+      "bytes": 31
+    },
+    {
+      "seconds": 3.35,
+      "bytes": 107
+    },
+    {
+      "seconds": 3.35,
+      "bytes": 142
+    },
+    {
+      "seconds": 3.419,
+      "bytes": 33
+    },
+    {
+      "seconds": 3.429,
+      "bytes": 102
+    },
+    {
+      "seconds": 3.513,
+      "bytes": 41
+    },
+    {
+      "seconds": 3.523,
+      "bytes": 31
+    },
+    {
+      "seconds": 3.608,
+      "bytes": 42
+    }
+  ],
+  "invocations": [
+    {
+      "timestamp": "2026-12-03T17:26:34.609Z",
+      "requestId": "9b2mq-1796318794609-02ef46287523",
+      "deploymentId": "dpl_CmLYVQVowimRhbtZ11SGhGeGBYjR",
+      "requestPath": "/chat",
+      "httpStatus": 200,
+      "pathType": "streaming_func",
+      "runtime": "python3.12",
+      "functionStartType": "hot",
+      "coldStartDurationMs": -1,
+      "functionDurationMs": 1228,
+      "peakMemoryMb": 201
+    }
+  ],
+  "verified_cold": false
+}
