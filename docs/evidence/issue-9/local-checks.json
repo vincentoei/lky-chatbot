@@ -25,7 +25,11 @@
       "skipped": 1,
       "skip_reason": "Basic-auth check belongs to gated mode"
     },
-    "mobile": "pending"
+    "mobile": {
+      "passed": 21,
+      "skipped": 1,
+      "skip_reason": "Public-only test is covered by desktop public mode"
+    }
   },
   "tdd": {
     "red": "Signed-out GET / returned 401 rather than expected 200",
@@ -40,6 +44,17 @@
       "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
       "modes": {
         "bm25": {
+          "config": {
+            "mode": "bm25",
+            "candidate_limit": 20,
+            "rrf_constant": 60,
+            "context_passages": 5,
+            "context_tokens": 4000,
+            "overlap_threshold": 0.8
+          },
+          "lexical_build_ms": 56.96665100003884,
+          "retrieval_median_ms": 0.5698989999700643,
+          "retrieval_p95_ms": 0.7399160001568816,
           "hit_at_5": 0.75,
           "mrr_at_5": 0.6,
           "misses": [
@@ -49,11 +64,33 @@
           ]
         },
         "dense": {
+          "config": {
+            "mode": "dense",
+            "candidate_limit": 20,
+            "rrf_constant": 60,
+            "context_passages": 5,
+            "context_tokens": 4000,
+            "overlap_threshold": 0.8
+          },
+          "lexical_build_ms": 23.180450999916502,
+          "retrieval_median_ms": 11.232970000151,
+          "retrieval_p95_ms": 11.796899000046324,
           "hit_at_5": 1.0,
           "mrr_at_5": 0.9166666666666666,
           "misses": []
         },
         "hybrid": {
+          "config": {
+            "mode": "hybrid",
+            "candidate_limit": 20,
+            "rrf_constant": 60,
+            "context_passages": 5,
+            "context_tokens": 4000,
+            "overlap_threshold": 0.8
+          },
+          "lexical_build_ms": 20.34077400003298,
+          "retrieval_median_ms": 11.831467500087456,
+          "retrieval_p95_ms": 12.466490000178965,
           "hit_at_5": 1.0,
           "mrr_at_5": 0.7569444444444445,
           "misses": []
@@ -67,21 +104,60 @@
       "index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
       "modes": {
         "bm25": {
+          "config": {
+            "mode": "bm25",
+            "candidate_limit": 20,
+            "rrf_constant": 60,
+            "context_passages": 5,
+            "context_tokens": 4000,
+            "overlap_threshold": 0.8
+          },
+          "lexical_build_ms": 47.11943099994187,
+          "retrieval_median_ms": 0.5169519999981276,
+          "retrieval_p95_ms": 0.62818099991091,
           "hit_at_5": 1.0,
           "mrr_at_5": 1.0,
           "misses": []
         },
         "dense": {
+          "config": {
+            "mode": "dense",
+            "candidate_limit": 20,
+            "rrf_constant": 60,
+            "context_passages": 5,
+            "context_tokens": 4000,
+            "overlap_threshold": 0.8
+          },
+          "lexical_build_ms": 20.90808200000538,
+          "retrieval_median_ms": 11.353224000004047,
+          "retrieval_p95_ms": 13.725151000016922,
           "hit_at_5": 1.0,
           "mrr_at_5": 1.0,
           "misses": []
         },
         "hybrid": {
+          "config": {
+            "mode": "hybrid",
+            "candidate_limit": 20,
+            "rrf_constant": 60,
+            "context_passages": 5,
+            "context_tokens": 4000,
+            "overlap_threshold": 0.8
+          },
+          "lexical_build_ms": 26.74720699997124,
+          "retrieval_median_ms": 12.878816000011284,
+          "retrieval_p95_ms": 14.893068999981551,
           "hit_at_5": 1.0,
           "mrr_at_5": 1.0,
           "misses": []
         }
       }
     }
+  ],
+  "documentation_links": "All local documentation targets in changed README/submission/operations/evidence pages resolve",
+  "browser_environment": "Installed required Chromium v1255 under /tmp. Initial runs with CI-only chrome channel and stale browser revision could not launch; complete suites subsequently passed.",
+  "live_harness_corrections": [
+    "First smoke selector matched both the visible alert and Next route announcer; scoped to p[role=alert]. No generation on that attempt.",
+    "Second smoke completed a real answer but Chromium could not read an already-consumed stream body through DevTools. Use rendered answer and the separate HTTP streaming capture."
   ]
 }

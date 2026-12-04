@@ -1,0 +1,41 @@
+{
+  "observed_at": "2026-12-04T13:35:26.917Z",
+  "signed_out": true,
+  "base_url": "https://lky-chatbot-web.vercel.app",
+  "rate_limit": [
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::x46xm-1796391328294-c197cafb615f"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::xmzd7-1796391329596-6a0560596f18"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::xmzd7-1796391329927-06d12ab2bf6c"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::bhlvq-1796391330232-829308cea326"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::56m6x-1796391330558-33027b86338d"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::56m6x-1796391330853-3ad9eaa2a2eb"
+    },
+    {
+      "status": 429,
+      "request_id": "sin1::2rq6b-1796391331162-45d2ce0256b6"
+    }
+  ],
+  "screens": [],
+  "errors": [
+    "Error: response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+  ],
+  "recoverable_429": true,
+  "passed": false
+}

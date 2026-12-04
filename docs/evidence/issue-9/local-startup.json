@@ -1,0 +1,15 @@
+{
+  "scope": "Fresh local Python process; real index and startup retriever initialization; not deployed cold initialization",
+  "index": {
+    "sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+    "bytes": 10620786,
+    "passages": 302,
+    "embedding": {
+      "model": "openai/text-embedding-3-small",
+      "dimensions": 1536
+    }
+  },
+  "startup_load_ms": 110.81959500006633,
+  "process_peak_rss_kib": 94816,
+  "network_calls": 0
+}

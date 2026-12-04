@@ -1,0 +1,756 @@
+{
+  "deployment_id": "dpl_4jEEUT5qv36eB5q4XM8p7azWvcvW",
+  "started_at": "2026-12-04T13:33:23.136824+00:00",
+  "frontend_request_id": "sin1::iad1::kftcj-1796391203939-fa74db625d39",
+  "events": [
+    {
+      "type": "delta",
+      "seconds": 3.313,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 3.313,
+      "chunk": 0
+    },
+    {
+      "type": "delta",
+      "seconds": 3.581,
+      "chunk": 1
+    },
+    {
+      "type": "delta",
+      "seconds": 3.59,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.59,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.59,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.59,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.59,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.59,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.59,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.59,
+      "chunk": 2
+    },
+    {
+      "type": "delta",
+      "seconds": 3.707,
+      "chunk": 3
+    },
+    {
+      "type": "delta",
+      "seconds": 3.716,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.716,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.716,
+      "chunk": 4
+    },
+    {
+      "type": "delta",
+      "seconds": 3.959,
+      "chunk": 5
+    },
+    {
+      "type": "delta",
+      "seconds": 3.969,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.969,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.969,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.969,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 3.969,
+      "chunk": 6
+    },
+    {
+      "type": "delta",
+      "seconds": 4.084,
+      "chunk": 7
+    },
+    {
+      "type": "delta",
+      "seconds": 4.095,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 4.095,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 4.095,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 4.095,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 4.095,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 4.095,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 4.095,
+      "chunk": 8
+    },
+    {
+      "type": "delta",
+      "seconds": 4.22,
+      "chunk": 9
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.23,
+      "chunk": 10
+    },
+    {
+      "type": "delta",
+      "seconds": 4.344,
+      "chunk": 11
+    },
+    {
+      "type": "delta",
+      "seconds": 4.354,
+      "chunk": 12
+    },
+    {
+      "type": "delta",
+      "seconds": 4.354,
+      "chunk": 12
+    },
+    {
+      "type": "delta",
+      "seconds": 4.354,
+      "chunk": 12
+    },
+    {
+      "type": "delta",
+      "seconds": 4.462,
+      "chunk": 13
+    },
+    {
+      "type": "delta",
+      "seconds": 4.467,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 4.467,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 4.467,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 4.467,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 4.467,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 4.467,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 4.467,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 4.467,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 4.467,
+      "chunk": 14
+    },
+    {
+      "type": "delta",
+      "seconds": 4.599,
+      "chunk": 15
+    },
+    {
+      "type": "delta",
+      "seconds": 4.611,
+      "chunk": 16
+    },
+    {
+      "type": "delta",
+      "seconds": 4.611,
+      "chunk": 16
+    },
+    {
+      "type": "delta",
+      "seconds": 4.611,
+      "chunk": 16
+    },
+    {
+      "type": "delta",
+      "seconds": 4.611,
+      "chunk": 16
+    },
+    {
+      "type": "delta",
+      "seconds": 4.611,
+      "chunk": 16
+    },
+    {
+      "type": "delta",
+      "seconds": 4.722,
+      "chunk": 17
+    },
+    {
+      "type": "delta",
+      "seconds": 4.732,
+      "chunk": 18
+    },
+    {
+      "type": "delta",
+      "seconds": 4.732,
+      "chunk": 18
+    },
+    {
+      "type": "delta",
+      "seconds": 4.732,
+      "chunk": 18
+    },
+    {
+      "type": "delta",
+      "seconds": 4.732,
+      "chunk": 18
+    },
+    {
+      "type": "delta",
+      "seconds": 4.732,
+      "chunk": 18
+    },
+    {
+      "type": "delta",
+      "seconds": 4.732,
+      "chunk": 18
+    },
+    {
+      "type": "delta",
+      "seconds": 4.85,
+      "chunk": 19
+    },
+    {
+      "type": "delta",
+      "seconds": 4.859,
+      "chunk": 20
+    },
+    {
+      "type": "delta",
+      "seconds": 4.859,
+      "chunk": 20
+    },
+    {
+      "type": "delta",
+      "seconds": 4.859,
+      "chunk": 20
+    },
+    {
+      "type": "delta",
+      "seconds": 4.966,
+      "chunk": 21
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 4.976,
+      "chunk": 22
+    },
+    {
+      "type": "delta",
+      "seconds": 5.104,
+      "chunk": 23
+    },
+    {
+      "type": "delta",
+      "seconds": 5.115,
+      "chunk": 24
+    },
+    {
+      "type": "delta",
+      "seconds": 5.115,
+      "chunk": 24
+    },
+    {
+      "type": "delta",
+      "seconds": 5.115,
+      "chunk": 24
+    },
+    {
+      "type": "delta",
+      "seconds": 5.115,
+      "chunk": 24
+    },
+    {
+      "type": "delta",
+      "seconds": 5.115,
+      "chunk": 24
+    },
+    {
+      "type": "delta",
+      "seconds": 5.115,
+      "chunk": 24
+    },
+    {
+      "type": "delta",
+      "seconds": 5.115,
+      "chunk": 24
+    },
+    {
+      "type": "delta",
+      "seconds": 5.232,
+      "chunk": 25
+    },
+    {
+      "type": "delta",
+      "seconds": 5.241,
+      "chunk": 26
+    },
+    {
+      "type": "delta",
+      "seconds": 5.241,
+      "chunk": 26
+    },
+    {
+      "type": "delta",
+      "seconds": 5.241,
+      "chunk": 26
+    },
+    {
+      "type": "delta",
+      "seconds": 5.241,
+      "chunk": 26
+    },
+    {
+      "type": "delta",
+      "seconds": 5.241,
+      "chunk": 26
+    },
+    {
+      "type": "delta",
+      "seconds": 5.542,
+      "chunk": 27
+    },
+    {
+      "type": "delta",
+      "seconds": 5.55,
+      "chunk": 28
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.565,
+      "chunk": 29
+    },
+    {
+      "type": "delta",
+      "seconds": 5.572,
+      "chunk": 30
+    },
+    {
+      "type": "delta",
+      "seconds": 5.572,
+      "chunk": 30
+    },
+    {
+      "type": "delta",
+      "seconds": 5.572,
+      "chunk": 30
+    },
+    {
+      "type": "delta",
+      "seconds": 5.572,
+      "chunk": 30
+    },
+    {
+      "type": "delta",
+      "seconds": 5.572,
+      "chunk": 30
+    },
+    {
+      "type": "delta",
+      "seconds": 5.572,
+      "chunk": 30
+    },
+    {
+      "type": "sources",
+      "seconds": 5.662,
+      "chunk": 31
+    },
+    {
+      "type": "done",
+      "seconds": 5.662,
+      "chunk": 32
+    }
+  ],
+  "api_request_id": "tqkdc-1796391204623-62483cdae423",
+  "chunks": [
+    {
+      "seconds": 3.313,
+      "bytes": 66
+    },
+    {
+      "seconds": 3.581,
+      "bytes": 39
+    },
+    {
+      "seconds": 3.59,
+      "bytes": 264
+    },
+    {
+      "seconds": 3.707,
+      "bytes": 34
+    },
+    {
+      "seconds": 3.716,
+      "bytes": 116
+    },
+    {
+      "seconds": 3.959,
+      "bytes": 36
+    },
+    {
+      "seconds": 3.969,
+      "bytes": 193
+    },
+    {
+      "seconds": 4.084,
+      "bytes": 34
+    },
+    {
+      "seconds": 4.095,
+      "bytes": 254
+    },
+    {
+      "seconds": 4.22,
+      "bytes": 43
+    },
+    {
+      "seconds": 4.23,
+      "bytes": 353
+    },
+    {
+      "seconds": 4.344,
+      "bytes": 41
+    },
+    {
+      "seconds": 4.354,
+      "bytes": 104
+    },
+    {
+      "seconds": 4.462,
+      "bytes": 36
+    },
+    {
+      "seconds": 4.467,
+      "bytes": 318
+    },
+    {
+      "seconds": 4.599,
+      "bytes": 31
+    },
+    {
+      "seconds": 4.611,
+      "bytes": 182
+    },
+    {
+      "seconds": 4.722,
+      "bytes": 39
+    },
+    {
+      "seconds": 4.732,
+      "bytes": 200
+    },
+    {
+      "seconds": 4.85,
+      "bytes": 34
+    },
+    {
+      "seconds": 4.859,
+      "bytes": 107
+    },
+    {
+      "seconds": 4.966,
+      "bytes": 41
+    },
+    {
+      "seconds": 4.976,
+      "bytes": 462
+    },
+    {
+      "seconds": 5.104,
+      "bytes": 34
+    },
+    {
+      "seconds": 5.115,
+      "bytes": 245
+    },
+    {
+      "seconds": 5.232,
+      "bytes": 40
+    },
+    {
+      "seconds": 5.241,
+      "bytes": 178
+    },
+    {
+      "seconds": 5.542,
+      "bytes": 37
+    },
+    {
+      "seconds": 5.55,
+      "bytes": 36
+    },
+    {
+      "seconds": 5.565,
+      "bytes": 350
+    },
+    {
+      "seconds": 5.572,
+      "bytes": 194
+    },
+    {
+      "seconds": 5.662,
+      "bytes": 3215
+    },
+    {
+      "seconds": 5.662,
+      "bytes": 42
+    }
+  ],
+  "invocations": [
+    {
+      "timestamp": "2026-12-04T13:33:24.623Z",
+      "requestId": "tqkdc-1796391204623-62483cdae423",
+      "deploymentId": "dpl_4jEEUT5qv36eB5q4XM8p7azWvcvW",
+      "environment": "production",
+      "requestPath": "/chat",
+      "httpStatus": 200,
+      "pathType": "streaming_func",
+      "runtime": "python3.12",
+      "functionStartType": "hot",
+      "coldStartDurationMs": -1,
+      "functionDurationMs": 4320,
+      "peakMemoryMb": 261
+    }
+  ],
+  "verified_cold": false,
+  "loaded_index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+  "expected_index_sha256": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347"
+}

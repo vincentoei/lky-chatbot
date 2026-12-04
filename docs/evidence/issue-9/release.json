@@ -1,0 +1,108 @@
+{
+  "source_commit": "c98ff04",
+  "source": "Clean git archive of committed issue #9 branch; no untracked source or environment files uploaded",
+  "deployments": [
+    {
+      "component": "backend",
+      "id": "dpl_4jEEUT5qv36eB5q4XM8p7azWvcvW",
+      "url": "lky-chatbot-d76ecvwgm-vincent-oeis-projects.vercel.app",
+      "readyState": "READY",
+      "target": "production",
+      "regions": [
+        "iad1"
+      ],
+      "functions": {
+        "app.py": {
+          "maxDuration": 60,
+          "includeFiles": "data/**"
+        }
+      },
+      "node_version": "22.x",
+      "source_commit_meta": "c98ff04"
+    },
+    {
+      "component": "frontend",
+      "id": "dpl_7jfGcLaMLiG3yjdCGRnqjT6zUzsc",
+      "url": "lky-chatbot-jwdkj9e7y-vincent-oeis-projects.vercel.app",
+      "readyState": "READY",
+      "target": "production",
+      "regions": [
+        "iad1"
+      ],
+      "functions": null,
+      "node_version": "22.x",
+      "source_commit_meta": "c98ff04"
+    }
+  ],
+  "signed_out_access": [
+    {
+      "url": "https://github.com/vincentoei/lky-chatbot",
+      "status": 200,
+      "final_url": "https://github.com/vincentoei/lky-chatbot"
+    },
+    {
+      "url": "https://github.com/vincentoei/lky-chatbot/tree/feat/issue-9-reviewer-demo",
+      "status": 200,
+      "final_url": "https://github.com/vincentoei/lky-chatbot/tree/feat/issue-9-reviewer-demo"
+    },
+    {
+      "url": "https://lky-chatbot-api.vercel.app/",
+      "status": 200,
+      "final_url": "https://lky-chatbot-api.vercel.app/"
+    }
+  ],
+  "firewall": {
+    "id": "waf_FvFR1YkdBmfd",
+    "version": 1,
+    "updatedAt": "2026-12-04T13:23:25.311Z",
+    "firewallEnabled": true,
+    "rules": [
+      {
+        "action": {
+          "mitigate": {
+            "action": "rate_limit",
+            "rateLimit": {
+              "action": "rate_limit",
+              "algo": "fixed_window",
+              "keys": [
+                "ip"
+              ],
+              "limit": 6,
+              "window": 60
+            }
+          }
+        },
+        "active": true,
+        "conditionGroup": [
+          {
+            "conditions": [
+              {
+                "op": "pre",
+                "type": "path",
+                "value": "/api/chat"
+              },
+              {
+                "op": "eq",
+                "type": "method",
+                "value": "POST"
+              }
+            ]
+          }
+        ],
+        "description": "Six POST requests per IP per minute per region, shared across frontend instances. Provider lifetime credit limit is the spending control.",
+        "id": "rule_bound_reviewer_generation_wuXJW2",
+        "name": "Bound reviewer generation",
+        "valid": true,
+        "validationErrors": null
+      }
+    ]
+  },
+  "bundle_feasibility": {
+    "deployment_ready": true,
+    "artifact_bytes": 10620786,
+    "actual_stream_loaded_frozen_hash": true,
+    "observed_api_peak_memory_mb": 261,
+    "provisioned_memory_mb": 2048,
+    "compressed_function_bundle_bytes": "Not exposed by inspected deployment metadata; exact compressed size not measured. Actual production deployment and artifact loading succeeded."
+  }
+}

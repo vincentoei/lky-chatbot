@@ -33,7 +33,7 @@ Use Node.js 22 and Python 3.12. Keep the Vercel production branch `main`; issue 
 
 Set the server variables from the examples. In addition to credentials, select dense / GPT-5.4 / GPT-4.1-mini resolver / text-embedding-3-small at 1536 dimensions, and the retrieval values in [the submission notes](../submission.md#actual-selected-configuration). Set matching fresh `API_ACCESS_TOKEN` values on both projects and `API_BASE_URL` on the frontend. Use sensitive environment storage and stdin/API bodies; never secret values in shell arguments. Configure platform rate limiting before enabling public access. Production environment variables do not configure previews.
 
-Deploy API first, then frontend. For CLI deployment from a monorepo, run at repository root with the intended linked project or `VERCEL_PROJECT_ID`/`VERCEL_ORG_ID`; Root Directory must be applied once. A clean `git archive` of the committed release avoids uploading untracked local material. Confirm READY, aliases, loaded artifact hash, model/configuration and signed-out access. For cold verification use the pinned CLI and public frontend:
+Deploy API first, then frontend. A later automatic deployment from `main` supersedes a manually deployed branch snapshot; merge through normal review to retain the release on future main deployments. For CLI deployment from a monorepo, run at repository root with the intended linked project or `VERCEL_PROJECT_ID`/`VERCEL_ORG_ID`; Root Directory must be applied once. A clean `git archive` of the committed release avoids uploading untracked local material. Confirm READY, aliases, loaded artifact hash, model/configuration and signed-out access. For cold verification use the pinned CLI and public frontend:
 
 ```bash
 uv run --no-env-file --directory backend python ../scripts/check_cold_chat.py \
@@ -43,4 +43,4 @@ uv run --no-env-file --directory backend python ../scripts/check_cold_chat.py \
   --output /tmp/cold-chat.json
 ```
 
-This makes one paid question and correlates it with Vercel invocation metadata. A warm invocation does not pass cold verification. The verifier never retries paid requests to manufacture a cold result. Save cold initialization, streaming chunks, index identity, peak memory and the actual bundle metadata separately if platform probes prewarm the process.
+Use `--vercel-bin /absolute/path/to/vercel` if a pinned installed CLI executable is available instead of the default npm launcher. This makes one paid question and correlates it with Vercel invocation metadata. A warm invocation does not pass cold verification. The verifier never retries paid requests to manufacture a cold result. Save cold initialization, streaming chunks, index identity, peak memory and the actual bundle metadata separately if platform probes prewarm the process.

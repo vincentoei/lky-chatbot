@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-12-04T13:33:24.623Z",
+    "requestId": "tqkdc-1796391204623-62483cdae423",
+    "deploymentId": "dpl_4jEEUT5qv36eB5q4XM8p7azWvcvW",
+    "environment": "production",
+    "requestPath": "/chat",
+    "httpStatus": 200,
+    "pathType": "streaming_func",
+    "runtime": "python3.12",
+    "functionStartType": "hot",
+    "coldStartDurationMs": -1,
+    "functionDurationMs": 4320,
+    "peakMemoryMb": 261
+  }
+]

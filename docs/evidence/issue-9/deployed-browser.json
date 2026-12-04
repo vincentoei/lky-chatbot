@@ -1,0 +1,74 @@
+{
+  "observed_at": "2026-12-04T13:39:28.110Z",
+  "signed_out": true,
+  "base_url": "https://lky-chatbot-web.vercel.app",
+  "rate_limit": [
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::dbsq5-1796391429999-eca61aaa7d17"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::qph9w-1796391430341-ac7963671bf8"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::qph9w-1796391430631-7723cb69d7b8"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::fs2hk-1796391431153-f7d8df6efabc"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::mv5c2-1796391431447-b8824ff69cce"
+    },
+    {
+      "status": 415,
+      "request_id": "sin1::iad1::2fw8q-1796391431781-af99c265b5de"
+    },
+    {
+      "status": 429,
+      "request_id": "sin1::dbsq5-1796391432164-7411af86fc02"
+    }
+  ],
+  "screens": [],
+  "errors": [],
+  "recoverable_429": true,
+  "nas_desktop": {
+    "status": 200,
+    "index_hash": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+    "api_request_id": "sin1:iad1::iad1::zxv5t-1796391493645-5568c2d35320",
+    "question": "In his June 2004 Suzhou speech, what did Lee say the January 2001 transfer of majority ownership and management was meant to achieve?",
+    "answer": "In that June 2004 speech, Lee said the January 2001 transfer of majority ownership and management of the Suzhou Industrial Park to the Suzhou side was meant “to bring about a better alignment of interests.” [E1]",
+    "completion": "Complete observed in UI",
+    "source_url": "https://www.nas.gov.sg/archivesonline/speeches/record-details/784ae26c-115d-11e3-83d5-0050568939ad",
+    "source_link_status": 202
+  },
+  "nas_archive_access": {
+    "http_probe_status": 202,
+    "browser_status": 403,
+    "reason": "NAS CloudFront blocked this verification environment; original metadata URL retained; in-app passage display works."
+  },
+  "desktop": {
+    "status": 200,
+    "index_hash": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+    "api_request_id": "sin1:iad1::iad1::hc68t-1796391569367-404146e0a491",
+    "question": "What economic priorities did Lee emphasize to Carter in October 1977? Answer in two sentences.",
+    "answer": "In the 1977 meeting as recorded by the U.S. memorandum, Lee emphasized that Southeast Asian governments’ most important economic objective was rapid growth together with a more equitable distribution of its benefits, and he warned that if ASEAN needs for investment and trade were not met, strategic competition would be meaningless [E3]. He specifically stressed that continued American economic involvement was decisive and expressed concern that proposed U.S. changes to tax deferral rules might discourage foreign investment, which he predicted would erode confidence, cause political confusion, and encourage insurgencies and Vietnamese adventurism if growth faltered [E3].",
+    "completion": "Complete observed in UI",
+    "source_url": "https://history.state.gov/historicaldocuments/frus1977-80v22/d199",
+    "source_link_status": 200,
+    "source_link_accessible": true,
+    "no_horizontal_overflow": true
+  },
+  "refresh_clears_chat": true,
+  "mobile": {
+    "status": 200,
+    "fresh_session": true,
+    "index_hash": "3a5f53e5c0db0859369cdbfd084f94a740371b5e370c7d4ac812e41675dc4347",
+    "no_horizontal_overflow": true,
+    "evidence_visible": true
+  },
+  "passed": true
+}

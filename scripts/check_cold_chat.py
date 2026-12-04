@@ -18,6 +18,7 @@ def main() -> None:
     parser.add_argument("--question", default="What makes a country resilient? Answer in one sentence.")
     parser.add_argument("--expected-index", help="Require this loaded index SHA256 on the actual chat response")
     parser.add_argument("--public", action="store_true", help="Verify signed-out public access without Basic auth")
+    parser.add_argument("--vercel-bin", type=Path, help="Optional installed Vercel CLI executable; default uses pinned npm package")
     args = parser.parse_args()
     password = os.environ.get("DEMO_PASSWORD")
     if not args.public and not password:
@@ -26,6 +27,8 @@ def main() -> None:
     if cache := os.environ.get("npm_config_cache"):
         cli += ["--cache", cache]
     cli += ["exec", "--yes", "--package", "vercel@68.5.0", "--", "vercel"]
+    if args.vercel_bin:
+        cli = [str(args.vercel_bin.resolve())]
     try:
         preparation = subprocess.run(cli + ["--version"], capture_output=True, timeout=60)
     except (OSError, subprocess.TimeoutExpired):

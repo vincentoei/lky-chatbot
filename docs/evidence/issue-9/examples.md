@@ -67,3 +67,13 @@ Cited evidence:
 - [E1] [SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE NTUC'S INTERNATIONAL WOMEN'S YEAR SEMINAR CUM EXHIBITION AT THE DBS AUDITORIUM ON MONDAY, 1 SEPTEMBER, 1975](https://www.nas.gov.sg/archivesonline/speeches/record-details/73ec014a-115d-11e3-83d5-0050568939ad), 1975-09-01; PDF pp. 3–4. Passage `nas-73ec014a-115d-11e3-83d5-0050568939ad-4f4768d480ca4b91`.
 
 - [E2] [SPEECH BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE NTUC'S INTERNATIONAL WOMEN'S YEAR SEMINAR CUM EXHIBITION AT THE DBS AUDITORIUM ON MONDAY, 1 SEPTEMBER, 1975](https://www.nas.gov.sg/archivesonline/speeches/record-details/73ec014a-115d-11e3-83d5-0050568939ad), 1975-09-01; PDF p. 4. Passage `nas-73ec014a-115d-11e3-83d5-0050568939ad-c172e4f696473582`.
+
+## Archive access fallback
+
+During issue #9 verification NAS returned HTTP 202 to a direct HTTP probe and a CloudFront 403 page in a signed-out browser from this environment. This does not independently verify original-archive access for every reviewer. The demo still displays the permitted cited passages. Public, reviewed source selections for these examples remain inspectable here:
+
+- [Suzhou 2004 selection](../../../backend/corpus/nas-784ae26c-115d-11e3-83d5-0050568939ad.json)
+- [EAI July 2002 selection](../../../backend/corpus/nas-77d5c6c4-115d-11e3-83d5-0050568939ad.json)
+- [NTUC September 1975 selection](../../../backend/corpus/nas-73ec014a-115d-11e3-83d5-0050568939ad.json)
+
+These are reviewed selected excerpts with recorded provenance and owner-reported permission, not substitutes for independently authenticating every original transcript.
