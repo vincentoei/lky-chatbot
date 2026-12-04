@@ -1,6 +1,48 @@
 import { test, expect } from "@playwright/test";
 
 const deployed = Boolean(process.env.SMOKE_BASE_URL);
+const viewportName = process.env.SMOKE_MOBILE ? "mobile" : "desktop";
+
+test("suggested questions prepare an editable question and a completed uncited answer explains missing evidence", async ({ page }) => {
+  test.skip(deployed, "Local missing-evidence fixture is not deployed.");
+  await page.goto("/");
+  await expect(page.getByRole("status")).toContainText("refreshing clears this chat");
+  await page.screenshot({ path: `test-results/issue-7-${viewportName}-initial.png`, fullPage: true });
+  const suggestion = page.getByRole("button", { name: "How did Lee approach education?", exact: true });
+  await expect(suggestion).toBeVisible();
+  await suggestion.click();
+  const input = page.getByLabel("Your question in English");
+  await expect(input).toBeFocused();
+  await expect(input).toHaveValue("How did Lee approach education?");
+  await expect(page.locator(".answer")).toHaveCount(0);
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toHaveText("Complete");
+  await expect(page.getByText("No inspectable evidence passages were cited. This answer does not establish a documented view of Lee Kuan Yew.")).toBeVisible();
+  await expect(page.getByRole("link")).toHaveCount(0);
+});
+
+test("the input limit explains how to continue without sending an oversized question", async ({ page }) => {
+  test.skip(deployed, "Local input-limit smoke.");
+  await page.goto("/");
+  await page.getByLabel("Your question in English").fill("a".repeat(2001));
+  await expect(page.getByLabel("Your question in English")).toHaveValue("a".repeat(2000));
+  await expect(page.locator("#question-help")).toContainText("Limit reached. Shorten your question to add more.");
+  await page.getByLabel("Your question in English").fill("Explain education policy.");
+  await expect(page.locator("#question-help")).not.toContainText("Limit reached");
+  await expect(page.getByRole("button", { name: "Ask question" })).toBeEnabled();
+});
+
+test("source display requires explicit permission and valid metadata", async ({ page }) => {
+  test.skip(deployed, "Malformed backend-wire fixture is local only.");
+  await page.goto("/");
+  await page.getByLabel("Your question in English").fill("Trigger invalid evidence metadata");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toHaveText("Complete");
+  await expect(page.locator(".evidence")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Read evidence E1" })).toHaveCount(0);
+  await expect(page.locator("body")).not.toContainText("PRIVATE_PASSAGE");
+  await expect(page.getByText("[unverified reference]", { exact: true })).toBeVisible();
+});
 
 test("visitor receives streamed interpretation and explicit completion through the real API", async ({ page }) => {
   await page.goto("/");
@@ -18,9 +60,18 @@ test("visitor receives streamed interpretation and explicit completion through t
   await expect(page.getByLabel("Your question in English")).toBeEnabled();
   await expect(page.getByLabel("Your question in English")).toHaveValue("");
   if (!deployed) {
-    await page.getByRole("button", { name: "Read evidence E1" }).click();
+    await page.getByRole("button", { name: "Read evidence E1" }).focus();
+    await page.keyboard.press("Enter");
     const evidence = page.locator("#evidence-E1");
     await expect(evidence).toHaveAttribute("open", "");
+    const summary = evidence.locator("summary");
+    await expect(summary).toBeFocused();
+    await page.keyboard.press("Space");
+    await expect(evidence).not.toHaveAttribute("open", "");
+    await page.keyboard.press("Enter");
+    await expect(evidence).toHaveAttribute("open", "");
+    await expect(evidence.locator("blockquote")).toContainText("barring catastrophe to the British pound");
+    await expect(evidence.getByText("Lee Kuan Yew and Dean Rusk, as reported by Francis J. Galbraith", { exact: true })).toBeVisible();
     await expect(evidence.getByText("1967-10-17", { exact: true })).toBeVisible();
     await expect(evidence.getByText("2001-08-08", { exact: true })).toBeVisible();
     await expect(evidence.getByRole("link", { name: "Open original source" })).toHaveAttribute("href", "https://history.state.gov/historicaldocuments/frus1964-68v26/d285");
@@ -42,6 +93,108 @@ test("a provider failure is shown as incomplete and the visitor can ask again", 
   await expect(page.getByRole("alert").filter({ hasText: "could not finish" })).toBeVisible();
   await expect(page.getByRole("status")).toContainText("Incomplete");
   await expect(page.getByRole("button", { name: "Ask question" })).toBeEnabled();
+  await page.screenshot({ path: `test-results/issue-7-${viewportName}-provider-error.png`, fullPage: true });
+  await page.getByLabel("Your question in English").fill("Explain education policy.");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toHaveText("Complete");
+});
+
+for (const [status, message] of [
+  [401, "Demo access is unavailable"],
+  [413, "Request too large. Shorten your question."],
+  [422, "Enter a question of at most 2,000 characters."],
+  [429, "The demo is busy. Please try again later."],
+  [503, "The answer service is unavailable"],
+  [500, "The answer service could not be reached"],
+] as const) {
+  test(`HTTP ${status} gives safe recovery guidance`, async ({ page }) => {
+    test.skip(deployed, "Backend HTTP fixtures are local only.");
+    await page.goto("/");
+    await page.getByLabel("Your question in English").fill(`Trigger HTTP ${status}`);
+    await page.getByRole("button", { name: "Ask question" }).click();
+    await expect(page.locator("p[role=alert]")).toContainText(message);
+    await expect(page.locator("body")).not.toContainText("PRIVATE_DIAGNOSTIC");
+    await expect(page.getByRole("status")).toContainText("Incomplete");
+    await expect(page.getByRole("button", { name: "Ask question" })).toBeEnabled();
+  });
+}
+
+test("EOF without completion preserves the partial answer and permits recovery", async ({ page }) => {
+  test.skip(deployed, "Interrupted backend-wire fixture is local only.");
+  await page.goto("/");
+  await page.getByLabel("Your question in English").fill("Trigger interrupted connection");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toContainText("Incomplete");
+  await expect(page.locator(".answer")).toHaveText("Partial interpretation.");
+  await expect(page.locator("p[role=alert]")).toContainText("The connection ended before the answer finished");
+  await page.screenshot({ path: `test-results/issue-7-${viewportName}-interrupted.png`, fullPage: true });
+  const nextRequest = page.waitForRequest(request => request.url().endsWith("/api/chat"));
+  await page.getByLabel("Your question in English").fill("Explain education policy.");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  expect((await nextRequest).postDataJSON().history).toEqual([]);
+  await expect(page.getByRole("status")).toHaveText("Complete");
+});
+
+test("stream errors hide backend details and a new question excludes the failed exchange", async ({ page }) => {
+  test.skip(deployed, "Unsafe backend-wire fixture is local only.");
+  await page.goto("/");
+  const sent: { history: unknown[] }[] = [];
+  page.on("request", request => {
+    if (request.url().endsWith("/api/chat")) sent.push(request.postDataJSON());
+  });
+  const input = page.getByLabel("Your question in English");
+  await input.fill("Trigger unsafe stream error");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toContainText("Incomplete");
+  await expect(page.locator(".answer")).toHaveText("Partial interpretation.");
+  await expect(page.locator("p[role=alert]")).toHaveText("The answer could not finish. Please try again.");
+  await expect(page.locator("body")).not.toContainText("PRIVATE_DIAGNOSTIC");
+  await expect(input).toHaveValue("Trigger unsafe stream error");
+  await input.fill("Explain education policy.");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toHaveText("Complete");
+  expect(sent).toHaveLength(2);
+  expect(sent[1].history).toEqual([]);
+});
+
+test("an empty terminal event cannot become a completed answer or conversation context", async ({ page }) => {
+  test.skip(deployed, "Malformed backend-wire fixture is local only.");
+  await page.goto("/");
+  await page.getByLabel("Your question in English").fill("Trigger empty completion");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toContainText("Incomplete");
+  await expect(page.locator("p[role=alert]")).toContainText("No answer was received");
+  const nextRequest = page.waitForRequest(request => request.url().endsWith("/api/chat"));
+  await page.getByLabel("Your question in English").fill("Explain education policy.");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  expect((await nextRequest).postDataJSON().history).toEqual([]);
+  await expect(page.getByRole("status")).toHaveText("Complete");
+});
+
+test("rapid submissions send one in-flight request and Stop permits a fresh request without partial context", async ({ page }) => {
+  test.skip(deployed, "Deterministic delayed-provider fixture is local only.");
+  await page.goto("/");
+  const sent: { history: unknown[] }[] = [];
+  page.on("request", request => {
+    if (request.url().endsWith("/api/chat")) sent.push(request.postDataJSON());
+  });
+  await page.getByLabel("Your question in English").fill("Explain resilience");
+  await page.locator("form").evaluate((form: HTMLFormElement) => {
+    form.requestSubmit();
+    form.requestSubmit();
+    form.requestSubmit();
+  });
+  await expect(page.locator(".answer")).not.toBeEmpty();
+  expect(sent).toHaveLength(1);
+  await expect(page.getByRole("button", { name: "Ask question" })).toHaveCount(0);
+  await expect(page.getByLabel("Your question in English")).toBeDisabled();
+  await page.getByRole("button", { name: "Stop", exact: true }).click();
+  await expect(page.getByRole("status")).toContainText("Incomplete");
+  await page.getByLabel("Your question in English").fill("Explain education policy.");
+  await page.getByRole("button", { name: "Ask question" }).click();
+  await expect(page.getByRole("status")).toHaveText("Complete");
+  expect(sent).toHaveLength(2);
+  expect(sent[1].history).toEqual([]);
 });
 
 test("stopping a partial answer leaves it incomplete", async ({ page }) => {
@@ -76,6 +229,16 @@ test("the frontend rejects cross-origin and non-JSON generation requests", async
     data: '{"question":"=Should not generate"}',
   });
   expect(form.status()).toBe(415);
+});
+
+test("the real proxy and API reject oversized input with public guidance", async ({ request }) => {
+  test.skip(deployed, "Deterministic local validation check.");
+  const tooLong = await request.post("/api/chat", { data: { question: "a".repeat(2001) } });
+  expect(tooLong.status()).toBe(422);
+  expect(await tooLong.json()).toEqual({ detail: "Enter a question of at most 2,000 characters." });
+  const tooLarge = await request.post("/api/chat", { data: { question: "a".repeat(48_001) } });
+  expect(tooLarge.status()).toBe(413);
+  expect(await tooLarge.json()).toEqual({ detail: "Request too large. Shorten your question." });
 });
 
 test("current chat sends completed exchanges and refresh clears context", async ({ page }) => {

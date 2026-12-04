@@ -1,6 +1,10 @@
 "use client";
 
 import { FormEvent, useRef, useState } from "react";
+import { requestErrorMessage } from "./chat-errors";
+
+// Only errors authored here may be shown to visitors.
+class ChatError extends Error {}
 
 type Status = "idle" | "waiting" | "streaming" | "done" | "error";
 type Evidence = {
@@ -12,6 +16,25 @@ type Evidence = {
 
 type Exchange = { question: string; answer: string };
 type PastAnswer = Exchange & { sources: Evidence[]; unknownCitations: boolean; limited: boolean };
+
+const suggestedQuestions = [
+  "Why was Lee concerned about British withdrawal in 1967?",
+  "How did Lee approach education?",
+  "How might Lee’s recorded views inform leading a team through change?",
+];
+
+function displayableEvidence(value: unknown): value is Evidence {
+  if (!value || typeof value !== "object") return false;
+  const source = value as Partial<Evidence>;
+  return source.permitted_use?.display === true &&
+    typeof source.permitted_use.status === "string" &&
+    typeof source.citation_id === "string" && /^E\d+$/.test(source.citation_id) &&
+    typeof source.url === "string" && source.url.startsWith("https://") && URL.canParse(source.url) &&
+    [source.passage_id, source.title, source.author, source.speaker, source.type, source.context, source.text]
+      .every(field => typeof field === "string") &&
+    [source.event_date, source.publication_date].every(date => date === null || typeof date === "string") &&
+    Array.isArray(source.locators) && source.locators.every(locator => typeof locator === "string");
+}
 
 // Same conservative byte-token budget as the API, including JSON framing.
 function boundHistory(history: Exchange[]): Exchange[] {
@@ -47,11 +70,12 @@ export default function Chat() {
   const history = useRef<Exchange[]>([]);
   const [previous, setPrevious] = useState<PastAnswer[]>([]);
   const controller = useRef<AbortController | null>(null);
+  const questionInput = useRef<HTMLTextAreaElement>(null);
   const busy = status === "waiting" || status === "streaming";
 
   async function ask(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (busy || !question.trim()) return;
+    if (controller.current || busy || !question.trim()) return;
     const currentQuestion = question.trim();
     if (status === "done") {
       setPrevious(old => [...old, { question: submitted, answer, sources, unknownCitations, limited }].slice(-5));
@@ -74,10 +98,10 @@ export default function Chat() {
         signal: AbortSignal.any([abort.signal, AbortSignal.timeout(55_000)]),
       });
       if (!response.ok) {
-        const data = await response.json().catch(() => null);
-        throw new Error(data?.detail ?? "The demo could not answer. Please try again.");
+        await response.body?.cancel();
+        throw new ChatError(requestErrorMessage(response.status));
       }
-      if (!response.body) throw new Error("The answer stream is unavailable. Please try again.");
+      if (!response.body) throw new ChatError("The answer stream is unavailable. Please try again.");
       reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
       let buffer = "";
       while (true) {
@@ -95,31 +119,35 @@ export default function Chat() {
             setAnswer((previous) => previous + item.text);
             setStatus("streaming");
           } else if (item.type === "sources" && Array.isArray(item.sources)) {
-            setSources(item.sources.filter((source: Evidence) =>
-              source.permitted_use?.display && /^E\d+$/.test(source.citation_id) &&
-              typeof source.url === "string" && source.url.startsWith("https://")));
+            setSources(item.sources.filter(displayableEvidence));
             setUnknownCitations(Boolean(item.unknown_citations?.length));
           } else if (item.type === "done") {
+            if (!completedAnswer.trim()) {
+              throw new ChatError("No answer was received. Please try again.");
+            }
+            if (item.finish_reason !== "stop" && item.finish_reason !== "length") {
+              throw new ChatError("The answer stream was invalid. Please try again.");
+            }
             setLimited(item.finish_reason === "length");
             history.current = boundHistory([...history.current, { question: currentQuestion, answer: completedAnswer }]);
             setQuestion("");
             setStatus("done");
             return;
           } else if (item.type === "error") {
-            throw new Error(item.message);
+            throw new ChatError("The answer could not finish. Please try again.");
           } else {
-            throw new Error("The answer stream was invalid. Please try again.");
+            throw new ChatError("The answer stream was invalid. Please try again.");
           }
         }
       }
-      throw new Error("The connection ended before the answer finished. Please try again.");
+      throw new ChatError("The connection ended before the answer finished. Please try again.");
     } catch (cause) {
       setStatus("error");
       setError(abort.signal.aborted ? "Generation stopped. The answer is incomplete." :
-        cause instanceof Error ? cause.message : "The answer could not finish. Please try again.");
+        cause instanceof ChatError ? cause.message : "The answer could not finish. Please try again.");
     } finally {
-      await reader?.cancel().catch(() => {});
       controller.current = null;
+      await reader?.cancel().catch(() => {});
     }
   }
 
@@ -133,12 +161,13 @@ export default function Chat() {
       </header>
       <form onSubmit={ask} className="mb-10">
         <label htmlFor="question" className="mb-2 block font-semibold">Your question in English</label>
-        <textarea id="question" value={question} onChange={(event) => setQuestion(event.target.value)}
+        <textarea ref={questionInput} id="question" value={question} onChange={(event) => setQuestion(event.target.value)}
           maxLength={2000} required rows={4} disabled={busy}
           placeholder="Why was Lee concerned about British withdrawal from Southeast Asia in 1967?" aria-describedby="question-help"
           className="w-full resize-y rounded-lg border p-4" />
         <div className="mt-3 flex flex-wrap items-center justify-between gap-4">
-          <p id="question-help" className="text-sm">{question.length.toLocaleString()} / 2,000 characters</p>
+          <p id="question-help" className="text-sm">{question.length.toLocaleString()} / 2,000 characters
+            {question.length === 2000 && <span className="block">Limit reached. Shorten your question to add more.</span>}</p>
           <div className="flex gap-3">
             {busy && <button type="button" className="secondary" onClick={() => controller.current?.abort()}>Stop</button>}
             <button type="submit" disabled={busy || !question.trim()}>{busy ? "Answering…" : "Ask question"}</button>
@@ -154,7 +183,7 @@ export default function Chat() {
             unknownCitations={turn.unknownCitations} prefix={`previous-${index}-`} />
         </article>)}
       </details>}
-      <section aria-labelledby="answer-heading" aria-busy={busy} className="border-t pt-7">
+      <section aria-labelledby="answer-heading" className="border-t pt-7">
         <h2 id="answer-heading" className="mb-3 text-xl font-semibold">{submitted ? "Persona interpretation" : "Start with a question"}</h2>
         {submitted && <p className="mb-5 break-words font-semibold">{submitted}</p>}
         <p role="status" className="mb-4 text-sm">
@@ -164,6 +193,17 @@ export default function Chat() {
           {status === "done" && (limited ? "Complete · Output limit reached" : "Complete")}
           {status === "error" && "Incomplete · Answer could not finish"}
         </p>
+        {status === "idle" && <section aria-labelledby="suggestions-heading" className="mt-7">
+          <h3 id="suggestions-heading" className="mb-2 font-semibold">Questions to explore</h3>
+          <p className="mb-3 text-sm">Choose a starting point, then edit it or ask in your own words.</p>
+          <div className="flex flex-col items-start gap-2">
+            {suggestedQuestions.map(suggestion => <button key={suggestion} type="button"
+              className="secondary suggestion" onClick={() => {
+                setQuestion(suggestion);
+                questionInput.current?.focus();
+              }}>{suggestion}</button>)}
+          </div>
+        </section>}
         <AnswerEvidence answer={answer} sources={sources} status={status} unknownCitations={unknownCitations} />
         {error && <p role="alert" className="error mt-5 rounded-lg border p-4">{error}</p>}
       </section>
@@ -185,7 +225,7 @@ function AnswerEvidence({ answer, sources, status, unknownCitations, prefix = ""
   }
 
   return <>
-        {answer && <div className="answer whitespace-pre-wrap break-words leading-8">{
+        {answer && <div aria-busy={status === "streaming"} className="answer whitespace-pre-wrap break-words leading-8">{
           answer.split(/(\[E\d+\])/g).map((part, position) => {
             const id = part.match(/^\[(E\d+)\]$/)?.[1];
             return id && sources.some((source) => source.citation_id === id)
@@ -195,6 +235,9 @@ function AnswerEvidence({ answer, sources, status, unknownCitations, prefix = ""
           })
         }</div>}
         {unknownCitations && <p className="mt-4 text-sm">An unverified reference was omitted from the evidence list.</p>}
+        {status === "done" && sources.length === 0 && <p className="mt-5 text-sm leading-6">
+          No inspectable evidence passages were cited. This answer does not establish a documented view of Lee Kuan Yew.
+        </p>}
         {sources.length > 0 && <section aria-labelledby={`${prefix}evidence-heading`} className="mt-8">
           <h3 id={`${prefix}evidence-heading`} className="mb-3 text-lg font-semibold">Evidence behind this answer</h3>
           <p className="mb-4 text-sm">These passages are cited by the answer. A citation identifies its source; check whether the passage supports the claim.</p>

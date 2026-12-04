@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "LKY persona · Controlled baseline",
-  description: "An interpretation of Lee Kuan Yew’s voice. A prompt-only baseline, without verified historical evidence.",
+  title: "A question for the LKY persona",
+  description: "Explore an interpretation of Lee Kuan Yew’s voice and inspect the historical evidence behind an answer.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
