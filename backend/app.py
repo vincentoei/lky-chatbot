@@ -18,7 +18,7 @@ from corpus import DenseIndex, EmbeddingConfig, embed
 
 MAX_BODY_BYTES = 12_000
 MAX_OUTPUT_CHARS = 8_000
-DEFAULT_GENERATOR_MODEL = "openai/gpt-4.1"
+DEFAULT_GENERATOR_MODEL = "openai/gpt-5.4"
 QUESTION = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=2_000)]
 SYSTEM_PROMPT = """You are an LKY persona: an interpretation of Lee Kuan Yew's voice,
 not the historical person. Speak with pragmatic clarity and directness, without
@@ -110,8 +110,8 @@ async def generate(question: str, key: str, model: str,
                         async with client.stream(
                             "POST", "https://openrouter.ai/api/v1/chat/completions",
                             headers={"Authorization": f"Bearer {key}"},
-                            json={"model": model, "stream": True, "max_tokens": 512,
-                                  "temperature": 0,
+                            json={"model": model, "stream": True, "max_tokens": 1024,
+                                  "reasoning": {"effort": "low", "exclude": True},
                                   "provider": {"allow_fallbacks": False},
                                   "messages": [{"role": "system", "content": SYSTEM_PROMPT},
                                                {"role": "system", "content": json.dumps(evidence, ensure_ascii=False)},
