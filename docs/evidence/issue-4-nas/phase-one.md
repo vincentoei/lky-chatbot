@@ -122,3 +122,13 @@ uv run --directory backend --env-file ../.env python check_boundaries.py --nas-o
 ```
 
 The runner checks budget and saves actual results for manual review; it does not automatically grade historical support. Phase-2 growth, full held-out retrieval/answer evaluation and deployment measurements remain later work; issue #4 stays open.
+
+## Standards
+
+Independent review of `78bdc3e..f5c1def`, against the branch's updated-main baseline `62ff26a`, found **0 documented-standard violations and 0 actionable code-smell findings**. The reviewer also checked the root README correction. Offline staging and prebuilt serving remain consistent with ADR 0001, and the commit follows Conventional Commits.
+
+## Spec
+
+Independent review reported **0 actionable first-batch defects** after reconstructing all 41 selected texts from pinned spans and checking the 21 permission IDs, PDF/page-cache hashes, 26 manifest hashes, artifact/report counts, topic totals, unchanged FRUS passages/vectors, and the 11 captured answers. The reviewer checked the root README correction. The specification findings were delivered before the reviewer's final turn was interrupted by the session usage limit; no additional independent pypdf installation/re-extraction was performed by that reviewer.
+
+Remaining scope is explicitly incomplete: later expansion toward 1,000+, memoir/article inclusion, held-out evaluation and deployment/cold-start verification. Written NAS terms were not independently inspected; the recorded use basis remains the owner's confirmation. **Review result: Standards 0; Spec 0 actionable first-batch findings**, with these stated limits.
