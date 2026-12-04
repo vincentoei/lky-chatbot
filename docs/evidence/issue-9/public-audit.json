@@ -1,8 +1,8 @@
 {
-  "observed_at": "2026-12-04T13:41:04.804524+00:00",
-  "head": "c98ff0429e58802b2aac619c4963b86d6f1d8bb5",
+  "observed_at": "2026-12-04T13:43:08.165204+00:00",
+  "head": "7f34e1079c77871b03fced0f6bf5092549ddd921",
   "scope": "All locally reachable branches/tags and current tracked files. Literal local credentials and common provider/GitHub/private-key patterns; not a proof that every possible secret is absent. No remote unreachable objects or hosting-provider stored environment values audited.",
-  "blobs_scanned": 842,
+  "blobs_scanned": 845,
   "forbidden_tracked_or_history_paths": [],
   "credential_findings": [],
   "historical_indexes_checked": 6,

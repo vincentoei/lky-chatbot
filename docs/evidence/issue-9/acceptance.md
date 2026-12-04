@@ -34,4 +34,4 @@ Existing untracked planning/glossary/ADR/catalogue files and the local assessmen
 
 ## Post-commit review
 
-Pending the implement skill's separate Standards and Spec reviews against the starting `main` commit. The two explicit verification gaps above remain disclosed rather than being relabelled as passes.
+[Separate Standards and Spec reviews](review.md) completed against the starting `main` commit after the implementation/evidence commits. Standards found no actionable violations or smells; Spec found no new implementation defect or scope creep and retained the two accurately disclosed partial-verification items (cold start and original NAS links). No implementation fix was required. Issue #9 remains open; no parent issue was changed or closed.
