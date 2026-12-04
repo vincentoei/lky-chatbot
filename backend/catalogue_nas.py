@@ -40,13 +40,12 @@ def parse_page(text: str, url: str) -> tuple[list[dict[str, Any]], tuple[int, in
         links = sorted(set(LINK.findall(section)))
         pdfs = [link for link in links if urlsplit(link).path.lower().endswith(".pdf")]
         html = [link for link in links if urlsplit(link).path.lower().endswith((".htm", ".html"))]
-        hints = {hint[1] for link in links if (hint := re.search(r"/pdfdoc/(\d{8,14})(?:/|\.htm)", link))}
         rows.append({"record_id": urlsplit(match[2]).path.rstrip("/").split("/")[-1],
                      "title": match[1], "speaker": speaker,
                      "event_date": datetime.datetime.strptime(date[2], "%d/%m/%Y").date().isoformat(),
                      "publication_date": "", "agency": agency, "record_url": match[2],
                      "pdf_urls": pdfs, "html_urls": html,
-                     "document_number_hint": next(iter(hints)) if len(hints) == 1 else "",
+                     "document_number_hint": "",
                      "eligible_for_review": speaker == "Lee, Kuan Yew" and bool(pdfs or html),
                      "selection_reason": "Speaker field matches; content/language/use still require review"
                                          if speaker == "Lee, Kuan Yew" else "No exact Lee speaker attribution in result metadata",
@@ -90,6 +89,10 @@ def main(argv: list[str] | None = None) -> dict[str, Any]:
     rows = list(records.values())
     for row in rows:
         row["eligible_for_review"] = row["speaker"] == "Lee, Kuan Yew" and bool(row["pdf_urls"] or row["html_urls"])
+        links = row["pdf_urls"] + row["html_urls"]
+        hints = {hint[1] for link in links if (hint := re.search(r"/pdfdoc/(\d{8,14})(?:/|\.htm)", link))}
+        row["document_number_hint"] = next(iter(hints)) if len(hints) == 1 else ""
+    for row in rows:
         if row["document_number_hint"]:
             row["duplicate_candidate_ids"] = [other["record_id"] for other in rows
                                               if other["record_id"] != row["record_id"]

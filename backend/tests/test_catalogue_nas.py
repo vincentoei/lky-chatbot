@@ -68,6 +68,7 @@ def test_repeated_records_merge_formats_before_deciding_review_eligibility(tmp_p
     rows = json.loads((output / "catalogue.json").read_text())
     assert len(rows) == 1
     assert rows[0]["eligible_for_review"] is True
+    assert rows[0]["document_number_hint"] == "1999122802"
     assert len(rows[0]["source_pages"]) == 2
     assert rows[0]["pdf_urls"] == ["https://www.nas.gov.sg/archivesonline/data/pdfdoc/1999122802/synthetic.pdf"]
     assert report["repeated_record_appearances"] == 1

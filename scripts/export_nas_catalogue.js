@@ -50,22 +50,29 @@
   };
   try {
     const initial = read(document, location.href);
+    // The visible page is already available even if an earlier page cannot be
+    // fetched. Preserve it immediately rather than waiting for its ordinal.
+    exported.items.push(initial.item);
+    const currentPage = Number(base.searchParams.get("page-num") || "1");
+    if (initial.start !== (currentPage - 1) * pageSize + 1
+        || initial.end !== Math.min(currentPage * pageSize, initial.total)) {
+      throw new Error("Visible page range disagrees with its URL; saved for manual review.");
+    }
     const pages = Math.ceil(initial.total / pageSize);
     if (pages > 250) throw new Error("More than 250 pages; narrow the query before exporting.");
     for (let number = 1; number <= pages; number++) {
       if (controller.signal.aborted) throw new Error("Cancelled by user.");
       const url = new URL(base);
       url.searchParams.set("page-num", String(number));
-      let result;
-      if (Number(base.searchParams.get("page-num") || "1") === number) {
-        result = initial;
-      } else {
-        await new Promise((resolve) => setTimeout(resolve, 3000));
-        const response = await fetch(url, { signal: controller.signal, credentials: "same-origin" });
-        if (!response.ok) throw new Error(`HTTP ${response.status}; stopped without retries.`);
-        const html = await response.text();
-        result = read(new DOMParser().parseFromString(html, "text/html"), url.href);
+      if (number === currentPage) {
+        console.log(`NAS catalogue: page ${number}/${pages} already captured.`);
+        continue;
       }
+      await new Promise((resolve) => setTimeout(resolve, 3000));
+      const response = await fetch(url, { signal: controller.signal, credentials: "same-origin" });
+      if (!response.ok) throw new Error(`HTTP ${response.status}; stopped without retries.`);
+      const html = await response.text();
+      const result = read(new DOMParser().parseFromString(html, "text/html"), url.href);
       if (result.start !== (number - 1) * pageSize + 1 || result.end !== Math.min(number * pageSize, initial.total)
           || result.total !== initial.total) throw new Error("Pagination shifted during export; inspect partial data.");
       exported.items.push(result.item);
@@ -79,6 +86,7 @@
     window.nasCatalogueExport.running = false;
     exported.catalogue_run.finished_at = new Date().toISOString();
     if (exported.items.length) {
+      exported.items.sort((a, b) => Number.parseInt(a.text, 10) - Number.parseInt(b.text, 10));
       const objectUrl = URL.createObjectURL(new Blob([JSON.stringify(exported, null, 2)], { type: "application/json" }));
       const download = document.createElement("a");
       download.href = objectUrl;

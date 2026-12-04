@@ -61,7 +61,7 @@ The [browser exporter](../../../scripts/export_nas_catalogue.js) runs on the NAS
 4. The browser saves **nas-search-metadata.json**, including a completion flag or stop reason. If another verification page appears, keep the partial export; do not force retries or disable site protections.
 5. Attach that JSON in this conversation. I can import it, check overlaps/missing ranges and duplicate candidates, and extend the shortlist. A partial export is still useful. The full archive remains unverified until the exported results are reconciled.
 
-The exporter was checked **offline**, with all browser requests intercepted: a saved real 20-record page produced 20 records, and a simulated next-page verification response stopped collection and saved only the completed page. No full live browser export has been verified yet.
+The exporter was checked **offline**, with all browser requests intercepted: a saved real 20-record page produced 20 records, a simulated next-page verification response stopped collection and saved only the completed page, and starting on page 2 preserved that page when fetching page 1 encountered verification. No full live browser export has been verified yet.
 
 ## Reproduce the local catalogue
 
@@ -84,3 +84,16 @@ node --check scripts/export_nas_catalogue.js
 The NAS request draft is ready for you to edit and submit through [NAS eRequest](https://www.nas.gov.sg/erequest/) or the permissions channel NAS specifies. Ask NAS to identify any other relevant rights holders, particularly for the interview. No request has been sent, and response time or approval is not assumed.
 
 Verification: **31 backend tests passed**, strict Python typechecking passed for **9 files**, and JavaScript syntax checking passed. [Offline exporter checks](exporter-checks.json) record the saved-page and verification-stop cases plus agreement between browser-exported and earlier reader-exported metadata. No paid model calls were made for this sourcing continuation.
+
+
+## Standards
+
+Independent review found **0 documented-standard violations and 0 material smell findings**. The catalogue and private inspection cache remain separate from the serving corpus under ADR 0001; commit style follows AGENTS.md. A separately identified correctness concern about stale attachment-derived document hints was fixed and rechecked by both reviewers.
+
+## Spec
+
+Initial review found **2 helper defects** and the already-disclosed incomplete deliverables. Repeated records now derive document-number hints from all merged attachment links before duplicate grouping. A regression assertion failed before the fix and passed after it. The exporter now saves the visible page immediately, even when starting after page 1; an offline regression reproduced the lost-export bug, then verified a saved page-2 partial file after correction. Both fixes were independently rechecked.
+
+The remaining specification finding is **partial inventory/selection**: 20 of 1,989 keyword matches and six recommendations plus one reserve, with weak historical spread/geopolitics breadth and unresolved use permission. The live full export remains unverified because pagination reached human verification. No scope creep, unauthorized publication or request sending was found.
+
+Final review: **Standards 0 findings; Spec 1 remaining completeness finding**. The outstanding source/data access requirement prevents treating this as a completed full catalogue or accepted 20–25-source batch.

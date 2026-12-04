@@ -11,6 +11,11 @@
       "passed": true
     },
     {
+      "case": "starting on page 2 preserves its 20 records when page 1 requires verification",
+      "records": 20,
+      "passed": true
+    },
+    {
       "case": "browser export imports same metadata as earlier reader export",
       "records": 20,
       "passed": true
@@ -22,6 +27,6 @@
     }
   ],
   "network": "All browser-exporter check requests intercepted locally; no live pagination success claimed",
-  "script_sha256": "204407070be9d8832875902c0b7fb7b74bfa100c95d6d0b2fe96e7b7ac37b43b",
+  "script_sha256": "39a47794840f6c900e1443ff7031e1f000382bf43afc31180eaef1db94ac77e1",
   "saved_search_html_sha256": "c8b02cb4b8a8e15d3797ac9c6fef147284f8f685b13766a8d2c59e2658d63362"
 }
