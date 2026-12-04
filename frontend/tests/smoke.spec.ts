@@ -309,3 +309,25 @@ test("earlier answers retain their output-limit notice", async ({ page }) => {
   await page.getByText("Earlier in this chat", { exact: true }).click();
   await expect(page.locator("article").getByText("Complete · Output limit reached", { exact: true })).toBeVisible();
 });
+
+
+test("NAS evidence offers a pinned reviewed excerpt while preserving original provenance", async ({ page }) => {
+  test.skip(deployed, "Deterministic source stream is local only.");
+  await page.route("**/api/chat", route => route.fulfill({contentType: "application/x-ndjson", body: [
+    {type: "delta", text: "An interpretation [E1]."},
+    {type: "sources", sources: [{citation_id: "E1", passage_id: "nas-fixture", title: "Suzhou retrospective",
+      url: "https://www.nas.gov.sg/archivesonline/speeches/record-details/784ae26c-115d-11e3-83d5-0050568939ad",
+      author: "Lee Kuan Yew", speaker: "Lee Kuan Yew", type: "speech-text", event_date: "2004-06-10",
+      publication_date: null, locators: ["HTML paragraph 16"], context: "June 2004 retrospective", text: "Reviewed fixture",
+      permitted_use: {display: true, status: "Owner-reported permission"}}]},
+    {type: "done", finish_reason: "stop"}
+  ].map(item => JSON.stringify(item)).join("\n") + "\n"}));
+  await page.goto("/");
+  await page.getByLabel("Your question in English").fill("Explain the Suzhou retrospective.");
+  await page.getByRole("button", {name: "Ask question"}).click();
+  await expect(page.getByRole("status")).toHaveText("Complete");
+  await page.locator(".evidence summary").click();
+  await expect(page.getByRole("link", {name: "Open original source"})).toHaveAttribute("href", "https://www.nas.gov.sg/archivesonline/speeches/record-details/784ae26c-115d-11e3-83d5-0050568939ad");
+  await expect(page.getByRole("link", {name: "Read reviewed excerpt"})).toHaveAttribute("href", "https://github.com/vincentoei/lky-chatbot/blob/c98ff0429e58802b2aac619c4963b86d6f1d8bb5/backend/corpus/nas-784ae26c-115d-11e3-83d5-0050568939ad.json");
+  await expect(page.getByText("This is a reviewed selection, not the full original archive document.")).toBeVisible();
+});

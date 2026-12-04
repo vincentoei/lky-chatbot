@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useRef, useState } from "react";
+import { reviewedExcerptUrl } from "./reviewed-excerpt";
 import { requestErrorMessage } from "./chat-errors";
 
 // Only errors authored here may be shown to visitors.
@@ -255,6 +256,11 @@ function AnswerEvidence({ answer, sources, status, unknownCitations, prefix = ""
               <blockquote className="whitespace-pre-wrap break-words leading-7">{source.text}</blockquote>
               <p className="mt-4 text-sm"><a href={source.url} target="_blank" rel="noopener noreferrer">Open original source (new tab)</a>
                 {" · "}{source.permitted_use.status}</p>
+              {reviewedExcerptUrl(source.url) && <p className="mt-3 text-sm leading-6">
+                If the archive is unavailable, <a href={reviewedExcerptUrl(source.url)!} target="_blank" rel="noopener noreferrer">Read reviewed excerpt (new tab)</a>.
+                {" "}<span>This is a reviewed selection, not the full original archive document.</span>
+                {" "}It preserves the selected text, location and historical context in the public repository.
+              </p>}
             </div>
           </details>)}
         </section>}
