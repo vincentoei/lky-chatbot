@@ -1,0 +1,21 @@
+{
+  "coverage": "partial",
+  "observed_total": 1989,
+  "pages_imported": 1,
+  "record_appearances": 20,
+  "distinct_records": 20,
+  "repeated_record_appearances": 0,
+  "eligible_for_review": 7,
+  "other_or_uncertain_attribution": 13,
+  "sources_approved_for_serving": 0,
+  "pages": [
+    {
+      "input": "search-page-001.json",
+      "sha256": "5ceedb6050ed75c8c699746267b201e9dd56540145dc956e4363fdcca03b80ef",
+      "url": "https://www.nas.gov.sg/archivesonline/speeches/search-result?search-type=advanced&redirectedFrom=main&search-type=advanced&keywords=Lee+Kuan+Yew&keywords-type=all&max-display=20",
+      "start": 1,
+      "end": 20,
+      "observed_total": 1989
+    }
+  ]
+}

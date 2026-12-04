@@ -29,6 +29,8 @@ Reviewed on 4 December 2026. These are metadata-only leads, not sources in the s
 
 No rights-holder communication was sent. Remaining work is specific reuse clearance or discovery of attributable openly licensed speech/interview, memoir and article material. No broad claim that such sources do not exist is made.
 
+The [NAS sourcing continuation](../../docs/evidence/issue-4-nas/README.md) provides a partial 20-result catalogue, seven privately inspected PDFs, six recommended candidates plus a reserve, and an itemised permission-request draft. Pagination encountered a human-verification challenge, so the full inventory and 20–25-source selection remain pending. Downloaded PDFs/text are ignored private review material; this catalogue does not grant permission or change the serving manifest.
+
 ## Original seed provenance
 
 The seed is one English U.S. diplomatic record of Lee Kuan Yew's meeting with Dean Rusk on **17 October 1967**, drafted by **Francis J. Galbraith**. It is historical evidence of a recorded conversation, **not a verbatim transcript or a speech authored by Lee**. Both the passage text and context preserve Rusk's replies and the drafter's judgments. Do not turn either into Lee's own statements.

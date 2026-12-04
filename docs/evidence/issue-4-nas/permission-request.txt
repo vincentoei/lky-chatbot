@@ -1,0 +1,63 @@
+Subject: Permission enquiry — selected Lee Kuan Yew speeches/interview for an assessment chatbot
+
+To the National Archives of Singapore permissions team,
+
+I am developing an engineering-assessment prototype that answers questions using an explicitly labelled interpretation of Lee Kuan Yew's voice. The repository contains application code; the demonstration initially has controlled access, with intended assessment/reviewer access. Historical claims link to identifiable sources and distinguish interpretation from recorded statements.
+
+The attached initial candidate list identifies seven NAS records (six speeches/remarks and one interview). We have reviewed representative passages privately, but have not added this material to the deployed retrieval corpus or published the PDFs, transcript text or embeddings in the public repository. The code currently serves separately licensed U.S. diplomatic material.
+
+Could you confirm which uses are permitted for the listed records, and whether NAS can grant the relevant rights or another agency, publisher or rights holder must be contacted?
+
+Please consider these uses separately:
+
+1. Downloading, extracting and storing source text locally for this project.
+2. Creating passage embeddings, and sending relevant text excerpts through OpenRouter to its upstream embedding/generation providers for retrieval-augmented answers. This project does not fine-tune or train a model.
+3. Displaying short attributed supporting passages in the reviewer-accessible demonstration, alongside title, event date, locator and original-source link. Please specify any excerpt-length or audience limits.
+4. Publishing cleaned source text, full PDFs and/or embeddings in a public GitHub repository. If this is not permitted, we can keep those artifacts private and publish code, suitable metadata and reproduction instructions instead. Please distinguish redistribution of embeddings from redistribution of text.
+5. Collecting and publishing a factual catalogue of record titles, speakers, dates, identifiers and source links for a larger collection of Lee-attributed records. Is there a preferred bulk metadata export or licence for this?
+
+A longer-term corpus may include hundreds of eligible speeches/interviews. Is collection-level permission available, or should we submit an itemised list for each batch? We would appreciate any approved access/export route, fees, required credit lines, permitted duration, restrictions on third-party API processing, and relevant source-specific conditions.
+
+We will follow the scope actually granted rather than treating public access as permission for every use. For the interview, please also clarify any separate rights in the interviewer's questions or publisher's transcript.
+
+Initial candidate appendix (metadata only; Youth Olympics remarks are a lower-priority reserve):
+
+1. TRANSCRIPT OF MINISTER MENTOR LEE KUAN YEW’S INTERVIEW WITH SETH MYDANS OF NEW YORK TIMES & IHT ON 1 SEPTEMBER 2010
+Event date: 2010-09-01
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/80e4563e-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20100920006/transcript_of_minister_mentor_lee_kuan_yew.pdf
+
+2. ADDRESS BY MINISTER MENTOR LEE KUAN YEW AT THE ASIAN STRATEGY AND LEADERSHIP INSTITUTE'S "WORLD ETHICS AND INTEGRITY FORUM 2005" AT KUALA LUMPUR ON 28 APRIL 2005
+Event date: 2005-04-28
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/78ad7a52-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/2005042803/2005042803.pdf
+
+3. SPEECH BY SENIOR MINISTER LEE KUAN YEW, AT THE SCCCI MILLENNIUM CELEBRATION DINNER, TUESDAY 28 DEC 1999, 8 PM
+Event date: 1999-12-28
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/75623b7b-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/1999122802/lky19991228c.pdf
+
+4. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT TANJONG PAGAR GRC FAMILY DAY 2011, 23 APRIL 2011, 7:00 PM AT BUKIT MERAH VIEW
+Event date: 2011-04-23
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/81253f71-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20110502002/tpgrc_family_day_%28f%29.pdf
+
+5. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT LAUNCH OF THE NEW CAAS AND THE CHANGI AIRPORT GROUP , 01 JULY 2009, 4:00 PM AT CHANGI AIRPORT TERMINAL 3
+Event date: 2009-07-01
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/803cbf8b-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20090708001/caaslaunch6f.pdf
+
+6. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT NARAYANA MURTHY'S BOOK LAUNCH OF "A BETTER INDIA: A BETTER WORLD", 11 MAY 2009, 5:35 PM AT 1 MEI CHIN ROAD
+Event date: 2009-05-11
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/8023f350-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20090519002/mm11may09.pdf
+
+7. SPEECH BY MR LEE KUAN YEW, MINISTER MENTOR, AT CLOSE OF THE SINGAPORE LEG OF THE JOURNEY OF THE YOUTH OLYMPIC FLAME AND OPENING OF THE SINGAPORE 2010 CITY CELEBRATION SITE, 13 AUGUST 2010, 7:30 PM AT MARINA BAY PROMENADE
+Event date: 2010-08-13
+Record: https://www.nas.gov.sg/archivesonline/speeches/record-details/80dc548a-115d-11e3-83d5-0050568939ad
+PDF: https://www.nas.gov.sg/archivesonline/data/pdfdoc/20100823002/speech_by_mm_lee_13_aug_2010_730pm.pdf
+
+Thank you,
+[Your name]
+[Your contact details]
+Project repository: https://github.com/vincentoei/lky-chatbot

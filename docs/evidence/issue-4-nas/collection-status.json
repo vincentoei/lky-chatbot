@@ -1,0 +1,25 @@
+{
+  "scope": "Only result positions 1–20 of the supplied keyword query, not a speaker-filtered archive inventory",
+  "observed_keyword_total": 1989,
+  "catalogued": 20,
+  "metadata_speaker_matches": 7,
+  "other_or_uncertain_attribution": 13,
+  "repeated_record_appearances": 0,
+  "shared_document_number_hints": 0,
+  "private_pdfs_downloaded": 7,
+  "private_pdf_bytes": 866207,
+  "private_pdf_pages": 51,
+  "representative_content_inspected": 7,
+  "recommended_for_future_clearance": 6,
+  "reserve_candidates": 1,
+  "sources_added_to_serving_corpus": 0,
+  "full_catalogue_complete": false,
+  "first_20_to_25_sources_finalized": false,
+  "blockers": [
+    "Normal browser request to NAS advanced search returned CloudFront 403 Request blocked.",
+    "Verified page-num/sort-by controls from public search-result.min.js. Subsequent sorted results returned an AWS human-verification challenge, so unattended pagination stopped.",
+    "The user independently reported the Advanced Search form did not navigate. No speaker-filtered URL was obtained.",
+    "Reuse permission unresolved; source bodies/extractions remain only in ignored cache."
+  ],
+  "next_input": "Run scripts/export_nas_catalogue.js on the normal NAS results page after any required human verification; provide the resulting metadata JSON or partial export."
+}

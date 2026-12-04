@@ -48,7 +48,7 @@ None of these variables uses `NEXT_PUBLIC_`. Do not commit `.env`, `.env.local`,
 
 ```bash
 uv run --directory backend python -m pytest
-uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py acquire_topics.py check_boundaries.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
+uv run --directory backend mypy app.py corpus.py prepare.py acquire_frus.py acquire_topics.py catalogue_nas.py check_boundaries.py ../scripts/check_cold_chat.py ../scripts/check_temporal_grounding.py
 npm --prefix frontend run typecheck
 npm --prefix frontend run build
 npx --prefix frontend playwright install chromium
