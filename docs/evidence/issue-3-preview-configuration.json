@@ -1,0 +1,148 @@
+[
+  {
+    "project": "backend",
+    "variables": [
+      {
+        "key": "EMBEDDING_DIMENSIONS",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "EMBEDDING_MODEL",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "DEMO_ENABLED",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "OPENROUTER_MODEL",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "OPENROUTER_API_KEY",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "API_ACCESS_TOKEN",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "DEMO_ENABLED",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "key": "API_ACCESS_TOKEN",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "key": "OPENROUTER_MODEL",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "key": "OPENROUTER_API_KEY",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      }
+    ]
+  },
+  {
+    "project": "frontend",
+    "variables": [
+      {
+        "key": "API_PROTECTION_BYPASS",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "API_BASE_URL",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "API_ACCESS_TOKEN",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "DEMO_PASSWORD",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "feat/issue-3-dense-evidence"
+      },
+      {
+        "key": "DEMO_PASSWORD",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "key": "API_ACCESS_TOKEN",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "key": "API_BASE_URL",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      }
+    ]
+  }
+]

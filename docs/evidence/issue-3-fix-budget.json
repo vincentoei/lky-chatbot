@@ -1,0 +1,20 @@
+{
+  "before": {
+    "at": "2026-12-04T01:50:08.963672+00:00",
+    "limit": 10,
+    "limit_remaining": 9.30587555,
+    "usage": 0.69412445,
+    "is_free_tier": false,
+    "limit_reset": null
+  },
+  "after": {
+    "at": "2026-12-04T02:24:41.773319+00:00",
+    "limit": 10,
+    "limit_remaining": 9.08652239,
+    "usage": 0.91347761,
+    "is_free_tier": false,
+    "limit_reset": null
+  },
+  "observed_usage_increase": 0.21935316,
+  "scope": "Observed key usage during the fix/verification window, including unsuccessful comparisons and browser-harness retry. No exclusive attribution to this task is implied."
+}

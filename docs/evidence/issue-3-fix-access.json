@@ -1,0 +1,23 @@
+{
+  "api_health": {
+    "status": "ok",
+    "mode": "dense",
+    "generator": "openai/gpt-5.4",
+    "environment": "preview",
+    "index": {
+      "sha256": "ff4ec906b580f52266ba9c5dc43a8e6bcf9e7223978745f842f19d3101b9c269",
+      "bytes": 72275,
+      "passages": 2,
+      "embedding": {
+        "model": "openai/text-embedding-3-small",
+        "dimensions": 1536
+      }
+    }
+  },
+  "anonymous_frontend": 401,
+  "authenticated_frontend": 200,
+  "unauthenticated_api": 401,
+  "api_deployment": "dpl_C2KX4q9RuGcVgmqgN7p14DCXLPob",
+  "frontend_deployment": "dpl_Ab3qwtvJ9omA2BXzjdC3XVQh7aKB",
+  "code_commit": "43b381f688f501cfad17eaa1a4ba76560ec895c4"
+}

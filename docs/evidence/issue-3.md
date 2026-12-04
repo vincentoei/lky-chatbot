@@ -4,6 +4,8 @@ Implemented on `feat/issue-3-dense-evidence`, starting from freshly fetched/fast
 
 **Support-review correction:** a later live PR check found an unsupported April 1971 completion date despite correct retrieval and citation mapping. The original blanket answer-support verdict below is superseded by the captured [failure](issue-3-temporal-before.json) and targeted regression work. The original raw answers and cold measurements remain historical records; valid citation identities alone do not establish factual support.
 
+**Resolved follow-up:** [PR review fixes](issue-3-fixes.md) records the corrected generator, eight independently reviewed deployed temporal cases, working automatic PR previews, fresh cold verification and desktop/mobile checks. The resolution is scoped to those targeted cases, not general answer accuracy.
+
 ## Acceptance criteria
 
 | Criterion | Evidence and result |
